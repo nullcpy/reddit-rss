@@ -22,7 +22,7 @@ def main():
     curl = shutil.which("curl")
     if not curl:
         print("Discord notification failed: curl is not installed", file=sys.stderr)
-        return 0
+        return 1
 
     payload = json.dumps({"content": message[:1900], **EXTRA_FIELDS})
     for attempt in range(2):
@@ -33,7 +33,7 @@ def main():
         )
         if result.returncode != 0:
             print(f"Discord webhook request failed: {result.stderr.strip()}", file=sys.stderr)
-            return 0
+            return 1
         body, _, code = result.stdout.rpartition("\n")
         if code.startswith("2"):
             return 0
@@ -41,7 +41,7 @@ def main():
             time.sleep(2)
             continue
         print(f"Discord notification failed (HTTP {code}): {body.strip()[:200]}", file=sys.stderr)
-        return 0
+        return 1
     return 0
 
 

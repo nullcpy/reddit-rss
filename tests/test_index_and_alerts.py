@@ -86,15 +86,28 @@ class DiscordTests(unittest.TestCase):
             self.assertEqual(payload["allowed_mentions"], {"parse": []})
 
     @patch.object(notify_discord.time, "sleep")
-    def test_rate_limit_retries_once_and_errors_are_not_fatal(self, sleep):
+    def test_retries_once_on_rate_limit_then_reports_failure(self, sleep):
         limited = subprocess.CompletedProcess([], 0, stdout='{"message":"rate limited"}\n429', stderr="")
         rejected = subprocess.CompletedProcess([], 0, stdout='{"message":"forbidden"}\n403', stderr="")
         with (patch.dict(os.environ, {"DISCORD_WEBHOOK_URL": "https://discord.com/api/webhooks/test"}),
               patch.object(notify_discord.subprocess, "run", side_effect=[limited, rejected]) as run):
             with patch("sys.stdin", io.StringIO("hello")):
-                self.assertEqual(notify_discord.main(), 0)
+                self.assertEqual(notify_discord.main(), 1)
             self.assertEqual(run.call_count, 2)
             sleep.assert_called_once_with(2)
+
+    def test_empty_message_posts_nothing(self):
+        with (patch.dict(os.environ, {"DISCORD_WEBHOOK_URL": "https://discord.com/api/webhooks/test"}),
+              patch.object(notify_discord.subprocess, "run") as run):
+            with patch("sys.stdin", io.StringIO("   \n ")):
+                self.assertEqual(notify_discord.main(), 0)
+        run.assert_not_called()
+
+    def test_missing_curl_reports_failure(self):
+        with (patch.dict(os.environ, {"DISCORD_WEBHOOK_URL": "https://discord.com/api/webhooks/test"}),
+              patch.object(notify_discord.shutil, "which", return_value=None)):
+            with patch("sys.stdin", io.StringIO("hello")):
+                self.assertEqual(notify_discord.main(), 1)
 
 
 if __name__ == "__main__":

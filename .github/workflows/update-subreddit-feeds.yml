@@ -54,7 +54,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.13'
+          python-version: "3.13"
 
       - name: Install Brave and scraper dependencies
         run: |
@@ -136,3 +136,11 @@ jobs:
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           printf 'Feed refresh failed\n%s\n' "$RUN_URL" | python scripts/notify_discord.py
+
+      - name: Cleanup runs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run list -L 100 --json databaseId -q '.[].databaseId' | tail -n+10 |
+            xargs -r -P 8 -IID gh api -X DELETE "repos/$GITHUB_REPOSITORY/actions/runs/ID" ||
+            echo "::warning::Some run deletions failed"
