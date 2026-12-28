@@ -2,10 +2,153 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-28T08:43:48.001000+00:00</updated>
+  <updated>2026-12-28T13:00:37.546000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvl30j/gitgrow_see_how_many_lines_of_code_any_git_repo/</id>
+    <title>git-grow: see how many lines of code any Git repo has, and how it grew</title>
+    <updated>2026-12-28T13:00:37.546000+00:00</updated>
+    <author>
+      <name>/u/Mechming</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/Mechming/git-grow"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvl30j/gitgrow_see_how_many_lines_of_code_any_git_repo/"/>
+    <published>2026-12-28T13:00:37.546000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvl08z/ringme_your_ai_agent_rings_your_phone_like_a_real/</id>
+    <title>Ringme — your AI agent rings your phone like a real call, self-hosted relay, on-device voice</title>
+    <updated>2026-12-28T12:56:56.917000+00:00</updated>
+    <author>
+      <name>/u/Soft_Lengthiness_529</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/jooexploit/ringme"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvl08z/ringme_your_ai_agent_rings_your_phone_like_a_real/"/>
+    <published>2026-12-28T12:56:56.917000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvkd6g/an_offline_version_of_scroundrel/</id>
+    <title>An offline version of Scroundrel!</title>
+    <updated>2026-12-28T12:22:44.089000+00:00</updated>
+    <author>
+      <name>/u/ReyG116</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/ReyG116/Scoundrel"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvkd6g/an_offline_version_of_scroundrel/"/>
+    <published>2026-12-28T12:22:44.089000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvka6x/cutty_one_long_recording_in_tagged_songs_out/</id>
+    <title>Cutty: one long recording in, tagged songs out</title>
+    <updated>2026-12-28T12:18:04.027000+00:00</updated>
+    <author>
+      <name>/u/zeroghostdev</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/zeroghostdev/cutty"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvka6x/cutty_one_long_recording_in_tagged_songs_out/"/>
+    <published>2026-12-28T12:18:04.027000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvk471/openfinanceterminal_a_free_keyboarddriven_finance/</id>
+    <title>OpenFinanceTerminal: a free, keyboard-driven finance terminal that runs on your own computer (Python, no dependencies)</title>
+    <updated>2026-12-28T12:08:57.209000+00:00</updated>
+    <author>
+      <name>/u/benginNN</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/benginN/OpenFinanceTerminal"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvk471/openfinanceterminal_a_free_keyboarddriven_finance/"/>
+    <published>2026-12-28T12:08:57.209000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvjxk0/i_built_an_opensource_tool_to_verify_dependency/</id>
+    <title>I built an open-source tool to verify dependency upgrades beyond passing tests</title>
+    <updated>2026-12-28T11:59:41.371000+00:00</updated>
+    <author>
+      <name>/u/Broad-Mirror3873</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/Aparajith24/ReLink"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvjxk0/i_built_an_opensource_tool_to_verify_dependency/"/>
+    <published>2026-12-28T11:59:41.371000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvjt1r/i_made_a_linux_program_that_notifies_you_when/</id>
+    <title>I made a Linux program that notifies you when your RAM is nearly full</title>
+    <updated>2026-12-28T11:52:04.397000+00:00</updated>
+    <author>
+      <name>/u/Tear-Top</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/srosy2/ram-guard"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvjt1r/i_made_a_linux_program_that_notifies_you_when/"/>
+    <published>2026-12-28T11:52:04.397000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvj4ig/freefull_3d_shorts_video_editing_engine_wuth_codex/</id>
+    <title>FREE-FULL 3D SHORTS VIDEO EDITING ENGINE WUTH CODEX</title>
+    <updated>2026-12-28T11:11:40.717000+00:00</updated>
+    <author>
+      <name>/u/AutoZeRo21</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/ZeRo002YT/ZeRoFrames"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvj4ig/freefull_3d_shorts_video_editing_engine_wuth_codex/"/>
+    <published>2026-12-28T11:11:40.717000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvj2fm/color_coordinates_a_color_harmony_experiment_in_3d/</id>
+    <title>Color Coordinates - a color harmony experiment in 3D</title>
+    <updated>2026-12-28T11:08:08.950000+00:00</updated>
+    <author>
+      <name>/u/AffectionateRepair44</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/dehyde/Color-coordinates"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvj2fm/color_coordinates_a_color_harmony_experiment_in_3d/"/>
+    <published>2026-12-28T11:08:08.950000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvizvo/my_claude_code_limit_kept_running_out_so_i/</id>
+    <title>My Claude Code limit kept running out, so I measured it — 94.7% was cache re-reads. I built a local tool to see where it goes</title>
+    <updated>2026-12-28T11:04:08.379000+00:00</updated>
+    <author>
+      <name>/u/Outrageous_Fan_5849</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/MohitBansal321/ai-usage-mcp"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvizvo/my_claude_code_limit_kept_running_out_so_i/"/>
+    <published>2026-12-28T11:04:08.379000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yviy8b/a_mac_dictation_app_in_blood_a_new_language_to/</id>
+    <title>a Mac dictation app in Blood, a new language, to see how far it goes</title>
+    <updated>2026-12-28T11:01:31.556000+00:00</updated>
+    <author>
+      <name>/u/Late-Delivery-3812</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/cloudyonthemic/keshi"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yviy8b/a_mac_dictation_app_in_blood_a_new_language_to/"/>
+    <published>2026-12-28T11:01:31.556000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvi81o/openpiano_a_free_opensource_piano_app_for_windows/</id>
+    <title>OpenPiano — a free, open-source piano app for Windows with a beginner tutorial and easy SoundFont support (v2.2.0)</title>
+    <updated>2026-12-28T10:17:43.980000+00:00</updated>
+    <author>
+      <name>/u/elassall</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/el3ssal/OpenPiano"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvi81o/openpiano_a_free_opensource_piano_app_for_windows/"/>
+    <published>2026-12-28T10:17:43.980000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvhh1i/i_rewrote_github_artifact_to_actualy_go_fast_up/</id>
+    <title>I rewrote github artifact to actualy go fast, up to 7x faster</title>
+    <updated>2026-12-28T09:30:42.944000+00:00</updated>
+    <author>
+      <name>/u/orighost</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/zipline-ci/fast-artifact"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvhh1i/i_rewrote_github_artifact_to_actualy_go_fast_up/"/>
+    <published>2026-12-28T09:30:42.944000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvgq2c/i_made_a_tool_that_replaces_windows_search_and_is/</id>
     <title>I made a tool that replaces Windows Search and is 67x faster</title>
@@ -137,148 +280,5 @@
     <content type="html">&lt;a href="https://github.com/alnadher/Madar"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvdpwb/built_an_offline_spatial_notes_desktop_widgets/"/>
     <published>2026-12-28T05:46:59.124000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvdaxv/my_first_ever_program_an_agent_to_interfere_live/</id>
-    <title>My first ever program, an agent to interfere live on excel</title>
-    <updated>2026-12-28T05:23:23.152000+00:00</updated>
-    <author>
-      <name>/u/Nyra_machines</name>
-    </author>
-    <content type="html">&lt;a href="https://github.com/nyra-machines/NYRA_agent.git"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvdaxv/my_first_ever_program_an_agent_to_interfere_live/"/>
-    <published>2026-12-28T05:23:23.152000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvbydh/hindsight_open_source_chess_coach_that_runs_fully/</id>
-    <title>Hindsight - open source chess coach that runs fully on ur phone (Flutter, Rust, Stockfish)</title>
-    <updated>2026-12-28T04:12:03.163000+00:00</updated>
-    <author>
-      <name>/u/Then_Switch2314</name>
-    </author>
-    <content type="html">&lt;a href="https://github.com/Shreyvats01/chess"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvbydh/hindsight_open_source_chess_coach_that_runs_fully/"/>
-    <published>2026-12-28T04:12:03.163000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvbu2s/i_built_a_100_free_windows_ott_app_that_puts/</id>
-    <title>I built a 100% free Windows OTT app that puts Netflix, Prime, Disney+ etc. in one app built on rust</title>
-    <updated>2026-12-28T04:05:58.533000+00:00</updated>
-    <author>
-      <name>/u/issac_john</name>
-    </author>
-    <content type="html">&lt;a href="https://github.com/issacjohn/streamhub/releases/download/v0.2.1/StreamHub_0.2.1_windows_x64.exe"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvbu2s/i_built_a_100_free_windows_ott_app_that_puts/"/>
-    <published>2026-12-28T04:05:58.533000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvbr0a/free_opensource_joysfusion_batch_renamer/</id>
-    <title>Free, open-source Joysfusion batch renamer</title>
-    <updated>2026-12-28T04:01:36.882000+00:00</updated>
-    <author>
-      <name>/u/Think-Inflation8401</name>
-    </author>
-    <content type="html">&lt;a href="https://github.com/jjlytle/joysfusion-batch-renamer"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvbr0a/free_opensource_joysfusion_batch_renamer/"/>
-    <published>2026-12-28T04:01:36.882000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvblb5/gitstress_a_free_scanner_that_finds_the_code_that/</id>
-    <title>GitStress: a free scanner that finds the code that gets slow first when many users come</title>
-    <updated>2026-12-28T03:53:44.248000+00:00</updated>
-    <author>
-      <name>/u/Welookatthesamesky</name>
-    </author>
-    <content type="html">&lt;a href="https://github.com/gitstress/gitstress"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvblb5/gitstress_a_free_scanner_that_finds_the_code_that/"/>
-    <published>2026-12-28T03:53:44.248000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvaw5k/sysdeck/</id>
-    <title>sysdeck</title>
-    <updated>2026-12-28T03:16:56.710000+00:00</updated>
-    <author>
-      <name>/u/absolute_mog</name>
-    </author>
-    <content type="html">&lt;a href="https://github.com/czech858/sysdeck"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvaw5k/sysdeck/"/>
-    <published>2026-12-28T03:16:56.710000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvavvg/lowkeybox_a_tiny_lightweight_minecraftinspired/</id>
-    <title>LowkeyBox: A tiny, lightweight Minecraft-inspired desktop jukebox for Windows</title>
-    <updated>2026-12-28T03:16:32.315000+00:00</updated>
-    <author>
-      <name>/u/stick-ganger</name>
-    </author>
-    <content type="html">&lt;a href="https://github.com/tsc032/Lowkeybox"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvavvg/lowkeybox_a_tiny_lightweight_minecraftinspired/"/>
-    <published>2026-12-28T03:16:32.315000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yva2nz/althive_opensource_roblox_account_manager_rust/</id>
-    <title>AltHive – open-source Roblox account manager (Rust + Tauri)</title>
-    <updated>2026-12-28T02:35:30.225000+00:00</updated>
-    <author>
-      <name>/u/Scrimismyballsack</name>
-    </author>
-    <content type="html">&lt;a href="https://github.com/ShervinBabaei2007/althive"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yva2nz/althive_opensource_roblox_account_manager_rust/"/>
-    <published>2026-12-28T02:35:30.225000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv9zjf/dvn_version_control_for_data_with_gitstyle/</id>
-    <title>dvn — Version control for data, with Git-style commands and dataset-aware diffs</title>
-    <updated>2026-12-28T02:31:05.297000+00:00</updated>
-    <author>
-      <name>/u/DogtorGao</name>
-    </author>
-    <content type="html">&lt;a href="https://github.com/mgao6767/dvn"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv9zjf/dvn_version_control_for_data_with_gitstyle/"/>
-    <published>2026-12-28T02:31:05.297000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv9f8a/i_got_tired_of_bulky_replay_overlays_eating_2_gb/</id>
-    <title>I got tired of bulky replay overlays eating 2 GB of VRAM, silently turning off on DRM pages, or writing constantly to SSD — so I built ReplayRS (MIT, open-source Rust)</title>
-    <updated>2026-12-28T02:02:32.526000+00:00</updated>
-    <author>
-      <name>/u/ContributionSea7415</name>
-    </author>
-    <content type="html">&lt;a href="https://github.com/Warabimochiy/ReplayRS"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv9f8a/i_got_tired_of_bulky_replay_overlays_eating_2_gb/"/>
-    <published>2026-12-28T02:02:32.526000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv8rfe/i_made_warden_hub_a_gtk4_security_dashboard_and/</id>
-    <title>I made Warden Hub: A GTK4 security dashboard and real-time threat daemon for Linux (ClamAV + YARA-X + fanotify)</title>
-    <updated>2026-12-28T01:29:22.052000+00:00</updated>
-    <author>
-      <name>/u/Relevant-Window-9926</name>
-    </author>
-    <content type="html">&lt;a href="http://github.com/phlthydelphya/wardenhub"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv8rfe/i_made_warden_hub_a_gtk4_security_dashboard_and/"/>
-    <published>2026-12-28T01:29:22.052000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv8qv7/journey_a_localfirst_engine_that_turns_real/</id>
-    <title>Journey — a local-first engine that turns real websites into directed product demo videos</title>
-    <updated>2026-12-28T01:28:38.972000+00:00</updated>
-    <author>
-      <name>/u/RemarkableInternet97</name>
-    </author>
-    <content type="html">&lt;a href="https://github.com/AdamEddahmouni/Journey"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv8qv7/journey_a_localfirst_engine_that_turns_real/"/>
-    <published>2026-12-28T01:28:38.972000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv890l/redact_doctor_finds_text_still_hidden_under_black/</id>
-    <title>Redact Doctor - finds text still hidden under black boxes in PDFs and removes it, in the browser</title>
-    <updated>2026-12-28T01:04:20.608000+00:00</updated>
-    <author>
-      <name>/u/mkprimestudio</name>
-    </author>
-    <content type="html">&lt;a href="https://github.com/mkprimestudio/redact-doctor"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv890l/redact_doctor_finds_text_still_hidden_under_black/"/>
-    <published>2026-12-28T01:04:20.608000+00:00</published>
   </entry>
 </feed>

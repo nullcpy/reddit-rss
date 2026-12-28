@@ -2,10 +2,65 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-28T08:54:10.559000+00:00</updated>
+  <updated>2026-12-28T12:36:20.336000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yvkm71/leakedcx_the_largest_music_leaking_platform_has/</id>
+    <title>Leaked.CX The largest music leaking platform has officially shut down</title>
+    <updated>2026-12-28T12:36:20.336000+00:00</updated>
+    <author>
+      <name>/u/GamingHax</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/gallery/1yvkm71"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yvkm71/leakedcx_the_largest_music_leaking_platform_has/"/>
+    <published>2026-12-28T12:36:20.336000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yvkk8b/safe_streaming_with_debrid/</id>
+    <title>“Safe” streaming with debrid?</title>
+    <updated>2026-12-28T12:33:19.488000+00:00</updated>
+    <author>
+      <name>/u/Medical_guy</name>
+    </author>
+    <content type="html">A friend recently opened up a discussion about how I&amp;#x27;m putting my friends at risk. I&amp;#x27;ve been installing Stremio on some close friends&amp;#x27; TVs and hooking them up with one of the couple of debrid services I&amp;#x27;m subscribed to, so they can watch stuff. &lt;br&gt;&lt;br&gt;He says we&amp;#x27;re all going to receive $12,000+ fines. &lt;br&gt;&lt;br&gt;I started to talk about:&lt;br&gt;&lt;br&gt;how torrent pools work&lt;br&gt;&lt;br&gt;IP tracking&lt;br&gt;&lt;br&gt;VPNs&lt;br&gt;&lt;br&gt;downloading vs. streaming vs. seeding&lt;br&gt;&lt;br&gt;what a debrid service actually is&lt;br&gt;&lt;br&gt;But he just kept replying that he works in cybersecurity and knows what he&amp;#x27;s talking about. &lt;br&gt;&lt;br&gt;People were actually taken aback by this and didn&amp;#x27;t want my Stremio setup anymore. Eventually, I just told them to do their own research. &lt;br&gt;&lt;br&gt;How do you deal with people who know very little about any of this and are just very, very afraid of any legal repercussions?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yvkk8b/safe_streaming_with_debrid/"/>
+    <published>2026-12-28T12:33:19.488000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yvijni/cant_remember_website_with_mp4_downloads_in_360p/</id>
+    <title>Can't remember website with MP4 downloads in 360p. The logo looks kinda like this.</title>
+    <updated>2026-12-28T10:37:36.289000+00:00</updated>
+    <author>
+      <name>/u/The_Baddboy</name>
+    </author>
+    <content type="html">&lt;a href="https://i.redd.it/ltsyutsu3aai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yvijni/cant_remember_website_with_mp4_downloads_in_360p/"/>
+    <published>2026-12-28T10:37:36.289000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yvhycp/sport_sites_with_replays/</id>
+    <title>sport  sites with replays</title>
+    <updated>2026-12-28T10:01:16.942000+00:00</updated>
+    <author>
+      <name>/u/henkkid200</name>
+    </author>
+    <content type="html">does anyone have or know site where they might keep replays for old nhl games for couple days. id love to see more games than one a week.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yvhycp/sport_sites_with_replays/"/>
+    <published>2026-12-28T10:01:16.942000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yvhrud/a_shot_in_the_foot_hurts_less/</id>
+    <title>A shot in the foot hurts less.</title>
+    <updated>2026-12-28T09:50:12.424000+00:00</updated>
+    <author>
+      <name>/u/UserWithoutDoritos</name>
+    </author>
+    <content type="html">&lt;a href="https://i.redd.it/qqzby9dev9ai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yvhrud/a_shot_in_the_foot_hurts_less/"/>
+    <published>2026-12-28T09:50:12.424000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yvgvye/malware_torrents_from_eztv_hack_spread_to_the/</id>
     <title>Malware Torrents From EZTV Hack Spread to The Pirate Bay * TorrentFreak</title>
@@ -225,60 +280,5 @@
     <content type="html">&lt;a href="https://torrentfreak.com/accused-pirate-refuses-5750-flavaworks-settlement-fights-google-subpoena/"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yuwrkv/accused_pirate_refuses_5750_flavaworks_settlement/"/>
     <published>2026-12-27T16:44:28.198000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yuwoyg/data_nodes_quick_check/</id>
-    <title>Data Nodes Quick Check?</title>
-    <updated>2026-12-27T16:41:28.903000+00:00</updated>
-    <author>
-      <name>/u/takumei-sei</name>
-    </author>
-    <content type="html">&lt;a href="https://i.redd.it/k0max34vr4ai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yuwoyg/data_nodes_quick_check/"/>
-    <published>2026-12-27T16:41:28.903000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yuwonx/how_do_i_add_dlc_in_zelda_botw_savage_port/</id>
-    <title>How do i add dlc in zelda botw savage port?</title>
-    <updated>2026-12-27T16:41:08.159000+00:00</updated>
-    <author>
-      <name>/u/Decent_Philosophy891</name>
-    </author>
-    <content type="html">I have the file like I wasable to find them but game doesn&amp;#x27;t recognize it and after a lil research ,i had to extract them but than it was asking for product or key or smtg its kind of confusing so can anyone guide me? Is there any place where i can find these files which directly work on pc port or smtg</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yuwonx/how_do_i_add_dlc_in_zelda_botw_savage_port/"/>
-    <published>2026-12-27T16:41:08.159000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yuwf0g/1337x_still_safe_and_what_can_i_do_to_prevent_the/</id>
-    <title>1337x still safe? And what can I do to prevent the EZTV hacks and alike?</title>
-    <updated>2026-12-27T16:29:38.112000+00:00</updated>
-    <author>
-      <name>/u/acidrain333</name>
-    </author>
-    <content type="html">&lt;a href="https://i.redd.it/mrdy7pq9p4ai1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yuwf0g/1337x_still_safe_and_what_can_i_do_to_prevent_the/"/>
-    <published>2026-12-27T16:29:38.112000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yuvxrr/question_on_a_site_from_fmhy_switch_roms/</id>
-    <title>Question on a Site from FMHY (Switch Rom's)</title>
-    <updated>2026-12-27T16:09:04.449000+00:00</updated>
-    <author>
-      <name>/u/aki-dns</name>
-    </author>
-    <content type="html">Hey, &lt;br&gt;&lt;br&gt;I found this site for Switch NSPs (SakuraShop.st) on FMHY. &lt;br&gt;&lt;br&gt;Does anyone know if it&amp;#x27;s safe, or has experience with it? FMHY gives it a star, but I&amp;#x27;m new to the whole scene, so I just wanted to ask before downloading. &lt;br&gt;&lt;br&gt;Thanks!</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yuvxrr/question_on_a_site_from_fmhy_switch_roms/"/>
-    <published>2026-12-27T16:09:04.449000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yuvrft/any_good_piracy_websites_that_arent_vibecoded/</id>
-    <title>any good piracy websites that AREN'T vibecoded?</title>
-    <updated>2026-12-27T16:01:40.829000+00:00</updated>
-    <author>
-      <name>/u/_THE_G00SE_</name>
-    </author>
-    <content type="html">i tried looking around for some websites lately and most of them have that extremely generic and obviously AI-generated blob UI with enough moving parts to give me a seizure, not to mention the weird unnessecary taglines on everything that are a dead giveaway. i don&amp;#x27;t trust these websites, as it&amp;#x27;s clearly a sign of wanting to cut corners to deceive people into thinking the site is more &amp;#x27;professional&amp;#x27; and &amp;#x27;trustworthy&amp;#x27; than it is.&lt;br&gt;i don&amp;#x27;t know if there are really many left, but i seriously just want a website that&amp;#x27;s actually honest about how poorly it&amp;#x27;s put together, and actually gets to the damn point and lets me download shit.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yuvrft/any_good_piracy_websites_that_arent_vibecoded/"/>
-    <published>2026-12-27T16:01:40.829000+00:00</published>
   </entry>
 </feed>
