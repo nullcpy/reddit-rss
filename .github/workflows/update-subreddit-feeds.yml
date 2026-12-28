@@ -124,8 +124,9 @@ jobs:
           lines = ["Feed subscription changes:"]
           lines += ["Added r/{}: {}".format(x["name"], x["url"]) for x in added]
           lines += ["Removed r/{}: {}".format(x["name"], x["url"]) for x in removed]
-          lines.append(os.environ["RUN_URL"])
           print("\n".join(lines))
+          print()
+          print(os.environ["RUN_URL"])
           ' | python scripts/notify_discord.py
 
       - name: Notify Discord on failure
