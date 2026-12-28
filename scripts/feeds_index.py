@@ -147,57 +147,6 @@ HTML_FOOT = """    </ul>
         }, 1500);
       });
     });
-
-    // Open feed in user's preferred RSS reader
-    document.querySelectorAll('.add-btn').forEach(button => {
-      button.addEventListener('click', (event) => {
-        event.preventDefault();
-        const feedUrl = button.dataset.feed;
-        if (!feedUrl) return;
-
-        // Try common feed reader URL schemes
-        const readers = [
-          { name: 'Feedly', url: `https://feedly.com/i/subscription/feed/${encodeURIComponent(feedUrl)}` },
-          { name: 'Inoreader', url: `https://www.inoreader.com/?add_feed=${encodeURIComponent(feedUrl)}` },
-          { name: 'Feedbin', url: `https://feedbin.com/bookmarklets/add?url=${encodeURIComponent(feedUrl)}` },
-          { name: 'The Old Reader', url: `https://theoldreader.com/subscriptions/edit?follow=${encodeURIComponent(feedUrl)}` },
-          { name: 'NewsBlur', url: `https://newsblur.com/subscribe/?url=${encodeURIComponent(feedUrl)}` },
-        ];
-
-        // Show a simple picker
-        const picker = document.createElement('div');
-        picker.style.cssText = `
-          position: fixed; top: 0; left: 0; right: 0; bottom: 0;
-          background: rgba(0,0,0,0.5); display: flex; align-items: center;
-          justify-content: center; z-index: 1000;
-        `;
-        picker.innerHTML = `
-          <div style="background: var(--bg-secondary, #fff); padding: 24px; border-radius: 12px; max-width: 320px; width: 90%;">
-            <h3 style="margin: 0 0 16px; font-size: 1.1rem;">Choose your RSS reader</h3>
-            <div style="display: flex; flex-direction: column; gap: 8px;">
-              ${readers.map(r => `
-                <a href="${r.url}" target="_blank" rel="noopener" style="
-                  display: block; padding: 10px 16px; background: var(--bg-tertiary, #f2ede6);
-                  border-radius: 8px; text-decoration: none; color: var(--text-primary, #1c1a17);
-                  font-weight: 600; text-align: center;
-                ">${r.name}</a>
-              `).join('')}
-              <button type="button" class="close-picker" style="
-                padding: 10px 16px; background: transparent; border: 1px solid var(--border, #e8e0d5);
-                border-radius: 8px; cursor: pointer; font-weight: 600;
-                color: var(--text-secondary, #3d3730);
-              ">Cancel</button>
-            </div>
-          </div>
-        `;
-        document.body.append(picker);
-
-        picker.querySelector('.close-picker').addEventListener('click', () => picker.remove());
-        picker.addEventListener('click', (e) => {
-          if (e.target === picker) picker.remove();
-        });
-      });
-    });
   </script>
 </body>
 </html>
@@ -229,7 +178,7 @@ def render_html(subreddits, base_url):
         </div>
         <div class="asset-right">
           <button type="button" class="copy-btn" data-url="{url}">Copy</button>
-          <a class="add-btn" href="{url}" rel="alternate" type="application/atom+xml" title="Add r/{name} to your RSS reader" data-feed="{url}">Add</a>
+          <a class="add-btn" href="{url}" rel="alternate" type="application/atom+xml" title="Add r/{name} to your RSS reader">Add</a>
         </div>
       </li>""".format(name=escape(name), url=escape(feed_url(name, base_url), quote=True))
             for name in subreddits
