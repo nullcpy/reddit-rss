@@ -86,15 +86,17 @@ class DiscordTests(unittest.TestCase):
             self.assertEqual(payload["allowed_mentions"], {"parse": []})
 
     @patch.object(notify_discord.time, "sleep")
-    def test_retries_once_on_rate_limit_then_reports_failure(self, sleep):
+    def test_retries_on_rate_limit_and_warns_without_failing(self, sleep):
         limited = subprocess.CompletedProcess([], 0, stdout='{"message":"rate limited"}\n429', stderr="")
         rejected = subprocess.CompletedProcess([], 0, stdout='{"message":"forbidden"}\n403', stderr="")
         with (patch.dict(os.environ, {"DISCORD_WEBHOOK_URL": "https://discord.com/api/webhooks/test"}),
-              patch.object(notify_discord.subprocess, "run", side_effect=[limited, rejected]) as run):
+              patch.object(notify_discord.subprocess, "run", side_effect=[limited, rejected]) as run,
+              patch("sys.stderr", io.StringIO()) as err):
             with patch("sys.stdin", io.StringIO("hello")):
-                self.assertEqual(notify_discord.main(), 1)
+                self.assertEqual(notify_discord.main(), 0)
             self.assertEqual(run.call_count, 2)
             sleep.assert_called_once_with(2)
+            self.assertIn("::warning::", err.getvalue())
 
     def test_empty_message_posts_nothing(self):
         with (patch.dict(os.environ, {"DISCORD_WEBHOOK_URL": "https://discord.com/api/webhooks/test"}),
@@ -103,11 +105,22 @@ class DiscordTests(unittest.TestCase):
                 self.assertEqual(notify_discord.main(), 0)
         run.assert_not_called()
 
-    def test_missing_curl_reports_failure(self):
+    def test_missing_curl_warns_without_failing(self):
         with (patch.dict(os.environ, {"DISCORD_WEBHOOK_URL": "https://discord.com/api/webhooks/test"}),
-              patch.object(notify_discord.shutil, "which", return_value=None)):
+              patch.object(notify_discord.shutil, "which", return_value=None),
+              patch("sys.stderr", io.StringIO()) as err):
             with patch("sys.stdin", io.StringIO("hello")):
-                self.assertEqual(notify_discord.main(), 1)
+                self.assertEqual(notify_discord.main(), 0)
+            self.assertIn("::warning::", err.getvalue())
+
+    def test_transport_error_warns_without_failing(self):
+        broken = subprocess.CompletedProcess([], 1, stdout="", stderr="curl: (6) Could not resolve host")
+        with (patch.dict(os.environ, {"DISCORD_WEBHOOK_URL": "https://discord.com/api/webhooks/test"}),
+              patch.object(notify_discord.subprocess, "run", return_value=broken),
+              patch("sys.stderr", io.StringIO()) as err):
+            with patch("sys.stdin", io.StringIO("hello")):
+                self.assertEqual(notify_discord.main(), 0)
+            self.assertIn("::warning::", err.getvalue())
 
 
 if __name__ == "__main__":

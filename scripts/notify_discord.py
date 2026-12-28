@@ -1,4 +1,8 @@
-"""Post a message read from stdin to DISCORD_WEBHOOK_URL (no-op if unset)."""
+"""Post a message read from stdin to DISCORD_WEBHOOK_URL (no-op if unset).
+
+Delivery failures emit ::warning:: annotations and exit 0 so a flaky webhook
+never reddens the workflow that tried to report it.
+"""
 
 import json
 import os
@@ -21,8 +25,8 @@ def main():
         return 0
     curl = shutil.which("curl")
     if not curl:
-        print("Discord notification failed: curl is not installed", file=sys.stderr)
-        return 1
+        print("::warning::Discord notification failed: curl is not installed", file=sys.stderr)
+        return 0
 
     payload = json.dumps({"content": message[:1900], **EXTRA_FIELDS})
     for attempt in range(2):
@@ -32,16 +36,16 @@ def main():
             input=payload, text=True, capture_output=True, timeout=20,
         )
         if result.returncode != 0:
-            print(f"Discord webhook request failed: {result.stderr.strip()}", file=sys.stderr)
-            return 1
+            print(f"::warning::Discord webhook request failed: {result.stderr.strip()[:200]}", file=sys.stderr)
+            return 0
         body, _, code = result.stdout.rpartition("\n")
         if code.startswith("2"):
             return 0
         if code == "429" and attempt == 0:
             time.sleep(2)
             continue
-        print(f"Discord notification failed (HTTP {code}): {body.strip()[:200]}", file=sys.stderr)
-        return 1
+        print(f"::warning::Discord notification failed (HTTP {code}): {body.strip()[:200]}", file=sys.stderr)
+        return 0
     return 0
 
 
