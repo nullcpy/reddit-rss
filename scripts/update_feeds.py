@@ -142,9 +142,23 @@ def scrape_listing(page, subreddit):
             author: post.getAttribute('author'),
             target: post.getAttribute('content-href'),
             text: post.querySelector('[slot="text-body"]')?.innerText || '',
-            images: Array.from(post.querySelectorAll('img')).map(image =>
-                image.getAttribute('src') || (image.getAttribute('srcset') || '').split(',').pop().trim().split(' ')[0]
-            ).filter(Boolean),
+            images: Array.from(post.querySelectorAll('img, source, faceplate-image, shreddit-image'))
+                .filter(el => {
+                    // Skip avatars and decorative images.
+                    const alt = (el.getAttribute('alt') || '').toLowerCase();
+                    const src = (el.getAttribute('src') || '').toLowerCase();
+                    return !alt.includes('avatar') && !src.includes('avatar')
+                        && !src.startsWith('data:');
+                })
+                .map(el => {
+                    // Prefer explicit src/data-src, then srcset last candidate.
+                    let url = el.getAttribute('src') || el.getAttribute('data-src') || '';
+                    if (!url && el.getAttribute('srcset')) {
+                        const candidates = el.getAttribute('srcset').split(',').map(s => s.trim().split(' ')[0]).filter(Boolean);
+                        url = candidates[candidates.length - 1] || '';
+                    }
+                    return url;
+                }).filter(Boolean),
             promoted: post.hasAttribute('promoted') || !!post.closest('shreddit-ad-post')
         }))""")
         for post in posts:
@@ -163,10 +177,38 @@ def scrape_listing(page, subreddit):
                 continue
             link = urljoin(FEED_BASE_URL, post["path"])
             target = urljoin(FEED_BASE_URL, post["target"] or post["path"])
-            images = list(dict.fromkeys(
-                image for image in (urljoin(FEED_BASE_URL, src) for src in post["images"])
-                if image.startswith(("http://", "https://"))
-            ))
+            # Prefer full-size i.redd.it URLs over preview.redd.it variants.
+            def image_rank(url):
+                if "i.redd.it" in url:
+                    return 0
+                if "preview.redd.it" in url:
+                    return 1
+                return 2
+            def image_key(url):
+                """Extract a dedup key from the URL (base filename or image ID)."""
+                parsed = urlparse(url)
+                # For i.redd.it/ID.ext, use ID (without extension)
+                if "i.redd.it" in url:
+                    return parsed.path.rsplit("/", 1)[-1].split("?")[0].split(".")[0]
+                # For preview.redd.it/slug-v0-ID.ext?params, extract ID
+                if "preview.redd.it" in url:
+                    filename = parsed.path.rsplit("/", 1)[-1]
+                    # Match patterns like ...-v0-iiwhyr9roaai1.png
+                    if "-v0-" in filename:
+                        return filename.split("-v0-")[-1].split(".")[0]
+                    return filename.split("?")[0].split(".")[0]
+                return parsed.path.rsplit("/", 1)[-1].split("?")[0].split(".")[0]
+            
+            raw_images = [urljoin(FEED_BASE_URL, src) for src in post["images"]
+                          if src.startswith(("http://", "https://")) or not src.startswith("data:")]
+            # Sort by preference, then deduplicate by image key.
+            seen_keys = set()
+            images = []
+            for url in sorted(raw_images, key=image_rank):
+                key = image_key(url)
+                if key not in seen_keys:
+                    seen_keys.add(key)
+                    images.append(url)
             content = escape(post["text"].strip()).replace("\n", "<br>")
             if images:
                 first = images[0]
