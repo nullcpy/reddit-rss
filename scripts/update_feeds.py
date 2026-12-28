@@ -36,6 +36,19 @@ POST_LIMIT = 25
 SUBREDDIT_DELAY = 65
 SELECTOR_TIMEOUT = 15000
 PERMALINK = re.compile(r"/r/([^/]+)/comments/([a-z0-9]+)(?:/[^/?#]*)?/?")
+IMAGE_TYPES = {
+    ".jpg": "image/jpeg",
+    ".jpeg": "image/jpeg",
+    ".png": "image/png",
+    ".gif": "image/gif",
+    ".webp": "image/webp",
+    ".avif": "image/avif",
+}
+
+
+def image_type(url):
+    """Guess an enclosure MIME type from an image URL's file extension."""
+    return IMAGE_TYPES.get(Path(urlparse(url).path).suffix.lower(), "image/jpeg")
 
 
 def render_feed(feed_data, subreddit):
@@ -67,12 +80,15 @@ def render_feed(feed_data, subreddit):
                 fe.category(term=term, label=getattr(tag, "label", term))
 
         fe.title(entry.title)
-        fe.link({"href": entry.link})
+        fe.link({"href": entry.link, "rel": "alternate"})
         fe.id(entry.id)
         if entry.updated:
             fe.updated(entry.updated)
         if entry.published:
             fe.published(entry.published)
+
+        for url in getattr(entry, "enclosures", []):
+            fe.link({"href": url, "rel": "enclosure", "type": image_type(url)})
 
         content = getattr(entry, "content", "")
         if content:
@@ -80,7 +96,20 @@ def render_feed(feed_data, subreddit):
         else:
             fe.summary(getattr(entry, "summary", ""))
 
-    return fg.atom_str(pretty=True)
+    # Work around feedgen 1.0.0 bug: atom_entry() shadows the link dict with
+    # the XML element, so rel/type attributes are never serialized. We patch
+    # the serialized XML to add them back.
+    xml = fg.atom_str(pretty=True)
+    xml_str = xml.decode("utf-8")
+    # Re-inject rel and type for enclosure links that feedgen dropped.
+    for entry in feed_data.entries:
+        for url in getattr(entry, "enclosures", []):
+            mime = image_type(url)
+            # Find the bare <link href="URL"/> and add rel/type.
+            old = f'<link href="{url}"/>'
+            new = f'<link href="{url}" rel="enclosure" type="{mime}"/>'
+            xml_str = xml_str.replace(old, new)
+    return xml_str.encode("utf-8")
 
 
 def scrape_listing(page, subreddit):
@@ -113,6 +142,9 @@ def scrape_listing(page, subreddit):
             author: post.getAttribute('author'),
             target: post.getAttribute('content-href'),
             text: post.querySelector('[slot="text-body"]')?.innerText || '',
+            images: Array.from(post.querySelectorAll('img')).map(image =>
+                image.getAttribute('src') || (image.getAttribute('srcset') || '').split(',').pop().trim().split(' ')[0]
+            ).filter(Boolean),
             promoted: post.hasAttribute('promoted') || !!post.closest('shreddit-ad-post')
         }))""")
         for post in posts:
@@ -124,18 +156,29 @@ def scrape_listing(page, subreddit):
             try:
                 published = datetime.fromisoformat(post["timestamp"] or "")
             except ValueError:
-                raise ValueError("Post has an invalid timestamp") from None
+                print(f"Skipping r/{subreddit} post {match[2]}: invalid timestamp", file=sys.stderr)
+                continue
             if not title or published.tzinfo is None:
-                raise ValueError("Post has an invalid title or timestamp")
+                print(f"Skipping r/{subreddit} post {match[2]}: invalid title or timestamp", file=sys.stderr)
+                continue
             link = urljoin(FEED_BASE_URL, post["path"])
             target = urljoin(FEED_BASE_URL, post["target"] or post["path"])
+            images = list(dict.fromkeys(
+                image for image in (urljoin(FEED_BASE_URL, src) for src in post["images"])
+                if image.startswith(("http://", "https://"))
+            ))
             content = escape(post["text"].strip()).replace("\n", "<br>")
+            if images:
+                first = images[0]
+                content += f' <img src="{escape(first, quote=True)}" alt="{escape(title, quote=True)}" loading="lazy">'
             if urlparse(target).scheme in {"http", "https"} and target.rstrip("/") != link.rstrip("/"):
                 content += f' <a href="{escape(target, quote=True)}">[link]</a>'
+            if not post["text"].strip() and not images:
+                content = f'<a href="{escape(link, quote=True)}">{escape(title)}</a>'
             entries.append(SimpleNamespace(
                 title=title, id=link, link=link, author=f"/u/{post['author'] or '[deleted]'}",
                 published=published.isoformat(), updated=published.isoformat(),
-                content=content.strip(), tags=[],
+                content=content.strip(), tags=[], enclosures=images,
             ))
             if len(entries) == POST_LIMIT:
                 break

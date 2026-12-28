@@ -15,6 +15,12 @@ USER = '<shreddit-app user-logged-in="true"></shreddit-app>'
 POST = """<shreddit-post permalink="/r/test/comments/abc/hello/" author="writer"
 post-title="Hello" created-timestamp="2026-11-19T08:00:00.000+0000"
 content-href="https://example.org/"><div slot="text-body">Test body</div></shreddit-post>"""
+IMAGE_POST = """<shreddit-post permalink="/r/test/comments/img1/photo-only/" author="photog"
+ post-title="Photo only" created-timestamp="2026-11-19T09:00:00.000+0000"
+ content-href="https://i.redd.it/one.jpg">
+ <img src="https://i.redd.it/one.jpg" alt="Photo only">
+ <img src="https://i.redd.it/two.webp" alt="Second image">
+</shreddit-post>"""
 
 
 class BrowserFeedTests(unittest.TestCase):
@@ -59,6 +65,34 @@ class BrowserFeedTests(unittest.TestCase):
         parsed = feedparser.parse(updater.render_feed(self.scrape(USER, self_post), "test"))
         self.assertNotIn("[link]", parsed.entries[0].content[0].value)
         self.assertIn("Test body", parsed.entries[0].content[0].value)
+
+    def test_image_only_post_embeds_image_and_enclosures(self):
+        data = self.scrape(USER, IMAGE_POST)
+        parsed = feedparser.parse(updater.render_feed(data, "test"))
+        self.assertFalse(parsed.bozo)
+        entry = parsed.entries[0]
+        content = entry.content[0].value
+        self.assertIn("<img", content)
+        self.assertIn('src="https://i.redd.it/one.jpg"', content)
+        self.assertIn('alt="Photo only"', content)
+        enclosure_urls = {link.href for link in entry.links if link.get("rel") == "enclosure"}
+        self.assertEqual(enclosure_urls, {"https://i.redd.it/one.jpg", "https://i.redd.it/two.webp"})
+        enclosure_types = {link.type for link in entry.links if link.get("rel") == "enclosure"}
+        self.assertEqual(enclosure_types, {"image/jpeg", "image/webp"})
+
+    def test_bad_timestamp_post_is_skipped_without_failing_batch(self):
+        bad = POST.replace('created-timestamp="2026-11-19T08:00:00.000+0000"',
+                           'created-timestamp="not-a-date"').replace("abc", "bad1")
+        good = POST.replace("abc", "good1")
+        data = self.scrape(USER, bad + good)
+        self.assertEqual(len(data.entries), 1)
+        self.assertEqual(data.entries[0].link, "https://www.reddit.com/r/test/comments/good1/hello/")
+
+    def test_post_without_text_or_images_falls_back_to_title_link(self):
+        bare = POST.replace('<div slot="text-body">Test body</div>', "")
+        data = self.scrape(USER, bare)
+        self.assertIn(data.entries[0].title, data.entries[0].content)
+        self.assertIn(data.entries[0].link, data.entries[0].content)
 
     @patch.object(updater, "POST_LIMIT", 2)
     def test_collects_later_posts_on_scroll(self):
