@@ -2,10 +2,35 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-28T12:36:20.336000+00:00</updated>
+  <updated>2026-12-28T14:25:55.778000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yvmx9f/need_help_with_torrenting_a_music_producing/</id>
+    <title>Need help with torrenting a music producing software</title>
+    <updated>2026-12-28T14:25:55.778000+00:00</updated>
+    <author>
+      <name>/u/disgustangx</name>
+    </author>
+    <content type="html">&lt;img src="https://cf.preview.redd.it/need-help-with-torrenting-a-music-producing-software-v0-tydxg0ik8bai1.jpeg?width=640&amp;amp;crop=smart&amp;amp;auto=webp&amp;amp;s=bccda503e7e076fc284cd5f376d3929fdb56f838" alt="Need help with torrenting a music producing software" loading="lazy"&gt; &lt;a href="https://i.redd.it/tydxg0ik8bai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yvmx9f/need_help_with_torrenting_a_music_producing/"/>
+    <link href="https://cf.preview.redd.it/need-help-with-torrenting-a-music-producing-software-v0-tydxg0ik8bai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=bccda503e7e076fc284cd5f376d3929fdb56f838"/>
+    <link href="https://i.redd.it/tydxg0ik8bai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-28T14:25:55.778000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yvlyxd/where_can_i_download_hourlongplus_youtube_videos/</id>
+    <title>Where can I download hour-long-plus youtube videos?</title>
+    <updated>2026-12-28T13:43:20.087000+00:00</updated>
+    <author>
+      <name>/u/Yellow_Capcicum</name>
+    </author>
+    <content type="html">I&amp;#x27;m looking for online youtube video downloaders that can download 1hr+ videos and most importantly, in at least 1080p format. &lt;br&gt;&lt;br&gt;However, all the sites that I&amp;#x27;ve found either have a duration limit on youtube videos or size limits (they cannot download videos exceeding 1gb). Some sites that do provide the download option only do so for upto 360p resolution and that too, you have to download the video and audio separately. &lt;br&gt;&lt;br&gt;More importantly, I&amp;#x27;m on-the-go and I only have my android with me, so no DLP. I looked at the megathread but found nothing so here I am... &lt;br&gt;&lt;br&gt;Can anyone help? &lt;br&gt;&lt;br&gt;Thanks in advance... &lt;img src="https://styles.redditmedia.com/t5_l93tj7/styles/profileIcon_21c9r50g2b6i1.jpeg?width=64&amp;amp;height=64&amp;amp;frame=1&amp;amp;auto=webp&amp;amp;crop=64%3A64%2Csmart&amp;amp;s=e10807cd9cee1e62e015321c77533129c59fa6e7" alt="Where can I download hour-long-plus youtube videos?" loading="lazy"&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yvlyxd/where_can_i_download_hourlongplus_youtube_videos/"/>
+    <link href="https://styles.redditmedia.com/t5_l93tj7/styles/profileIcon_21c9r50g2b6i1.jpeg?width=64&amp;height=64&amp;frame=1&amp;auto=webp&amp;crop=64%3A64%2Csmart&amp;s=e10807cd9cee1e62e015321c77533129c59fa6e7"/>
+    <published>2026-12-28T13:43:20.087000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yvkm71/leakedcx_the_largest_music_leaking_platform_has/</id>
     <title>Leaked.CX The largest music leaking platform has officially shut down</title>
@@ -13,8 +38,15 @@
     <author>
       <name>/u/GamingHax</name>
     </author>
-    <content type="html">&lt;a href="https://www.reddit.com/gallery/1yvkm71"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png" alt="Leaked.CX The largest music leaking platform has officially shut down" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yvkm71"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yvkm71/leakedcx_the_largest_music_leaking_platform_has/"/>
+    <link href="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png" rel="enclosure" type="image/png"/>
+    <link href="https://cf.preview.redd.it/leaked-cx-the-largest-music-leaking-platform-has-officially-v0-iiwhyr9roaai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=852686ec1880b1748d7e8a60f588db60386cb3f1"/>
+    <link href="https://i.redd.it/iiwhyr9roaai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://cf.preview.redd.it/leaked-cx-the-largest-music-leaking-platform-has-officially-v0-ugzhie2toaai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=0632e78bd5cc41af29858f104228ae34d617a46e"/>
+    <link href="https://i.redd.it/ugzhie2toaai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://cf.preview.redd.it/leaked-cx-the-largest-music-leaking-platform-has-officially-v0-i1ywfqqwoaai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=3a446032303d53ff2a4e9df8dcc437b546d7c9bb"/>
+    <link href="https://i.redd.it/i1ywfqqwoaai1.png" rel="enclosure" type="image/png"/>
     <published>2026-12-28T12:36:20.336000+00:00</published>
   </entry>
   <entry>
@@ -35,8 +67,10 @@
     <author>
       <name>/u/The_Baddboy</name>
     </author>
-    <content type="html">&lt;a href="https://i.redd.it/ltsyutsu3aai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://cf.preview.redd.it/cant-remember-website-with-mp4-downloads-in-360p-the-logo-v0-ltsyutsu3aai1.jpeg?width=640&amp;amp;crop=smart&amp;amp;auto=webp&amp;amp;s=cdbfc28cf17a0079d605b039c915997945df597d" alt="Can&amp;#x27;t remember website with MP4 downloads in 360p. The logo looks kinda like this." loading="lazy"&gt; &lt;a href="https://i.redd.it/ltsyutsu3aai1.jpeg"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yvijni/cant_remember_website_with_mp4_downloads_in_360p/"/>
+    <link href="https://cf.preview.redd.it/cant-remember-website-with-mp4-downloads-in-360p-the-logo-v0-ltsyutsu3aai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=cdbfc28cf17a0079d605b039c915997945df597d"/>
+    <link href="https://i.redd.it/ltsyutsu3aai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-28T10:37:36.289000+00:00</published>
   </entry>
   <entry>
@@ -57,8 +91,11 @@
     <author>
       <name>/u/UserWithoutDoritos</name>
     </author>
-    <content type="html">&lt;a href="https://i.redd.it/qqzby9dev9ai1.png"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://styles.redditmedia.com/t5_3mi4w0/styles/profileIcon_oed4cveyc2eg1.jpeg?width=64&amp;amp;height=64&amp;amp;frame=1&amp;amp;auto=webp&amp;amp;crop=64%3A64%2Csmart&amp;amp;s=68fe03e0ab38f798a3a6d61ddc8a3ac193af4951" alt="A shot in the foot hurts less." loading="lazy"&gt; &lt;a href="https://i.redd.it/qqzby9dev9ai1.png"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yvhrud/a_shot_in_the_foot_hurts_less/"/>
+    <link href="https://styles.redditmedia.com/t5_3mi4w0/styles/profileIcon_oed4cveyc2eg1.jpeg?width=64&amp;height=64&amp;frame=1&amp;auto=webp&amp;crop=64%3A64%2Csmart&amp;s=68fe03e0ab38f798a3a6d61ddc8a3ac193af4951"/>
+    <link href="https://cf.preview.redd.it/a-shot-in-the-foot-hurts-less-v0-qqzby9dev9ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=1aca2d1e230449cc0d39d740fa5ccdd8a08b5327"/>
+    <link href="https://i.redd.it/qqzby9dev9ai1.png" rel="enclosure" type="image/png"/>
     <published>2026-12-28T09:50:12.424000+00:00</published>
   </entry>
   <entry>
@@ -68,8 +105,9 @@
     <author>
       <name>/u/LighteningOneIN</name>
     </author>
-    <content type="html">&lt;a href="https://torrentfreak.com/malware-torrents-from-eztv-hack-spread-to-the-pirate-bay/"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://b.thumbs.redditmedia.com/fUqfAekRSF2sBn1F-lMTnFBygN71pCvlwovZe1JHtZI.png" alt="Malware Torrents From EZTV Hack Spread to The Pirate Bay * TorrentFreak" loading="lazy"&gt; &lt;a href="https://torrentfreak.com/malware-torrents-from-eztv-hack-spread-to-the-pirate-bay/"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yvgvye/malware_torrents_from_eztv_hack_spread_to_the/"/>
+    <link href="https://b.thumbs.redditmedia.com/fUqfAekRSF2sBn1F-lMTnFBygN71pCvlwovZe1JHtZI.png" rel="enclosure" type="image/png"/>
     <published>2026-12-28T08:54:10.559000+00:00</published>
   </entry>
   <entry>
@@ -79,8 +117,10 @@
     <author>
       <name>/u/themostawesomebest</name>
     </author>
-    <content type="html">&lt;a href="https://i.redd.it/u201jk3d59ai1.png"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://cf.preview.redd.it/help-me-im-new-to-this-why-is-it-not-downloading-v0-u201jk3d59ai1.png?width=640&amp;amp;crop=smart&amp;amp;auto=webp&amp;amp;s=03bc0239ea443dae85284d4001ad03be11d1c7a1" alt="Help Me, I&amp;#x27;m New to This: Why is it not downloading?" loading="lazy"&gt; &lt;a href="https://i.redd.it/u201jk3d59ai1.png"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yvffbm/help_me_im_new_to_this_why_is_it_not_downloading/"/>
+    <link href="https://cf.preview.redd.it/help-me-im-new-to-this-why-is-it-not-downloading-v0-u201jk3d59ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=03bc0239ea443dae85284d4001ad03be11d1c7a1"/>
+    <link href="https://i.redd.it/u201jk3d59ai1.png" rel="enclosure" type="image/png"/>
     <published>2026-12-28T07:25:02.225000+00:00</published>
   </entry>
   <entry>
@@ -90,8 +130,9 @@
     <author>
       <name>/u/conscientiousrevolt</name>
     </author>
-    <content type="html">Apparently the only made 1000??? So resales are going for **$1500.** Fuck that. Fuck them. I&amp;#x27;m stealing it now. This is their fault. Haven&amp;#x27;t sailed the seven seas since I was homeless 13 years ago and I had a sweet Romanian streaming site I could just right click and save any video I played on it. &lt;br&gt;&lt;br&gt;Anyway. I want exact clones of the disks so I can have the physical media experience. Anyone know where I could find something like that?</content>
+    <content type="html">Apparently the only made 1000??? So resales are going for **$1500.** Fuck that. Fuck them. I&amp;#x27;m stealing it now. This is their fault. Haven&amp;#x27;t sailed the seven seas since I was homeless 13 years ago and I had a sweet Romanian streaming site I could just right click and save any video I played on it. &lt;br&gt;&lt;br&gt;Anyway. I want exact clones of the disks so I can have the physical media experience. Anyone know where I could find something like that? &lt;img src="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png" alt="Source for disc clones of official tv show releases?" loading="lazy"&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yvcg40/source_for_disc_clones_of_official_tv_show/"/>
+    <link href="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png" rel="enclosure" type="image/png"/>
     <published>2026-12-28T04:38:27.149000+00:00</published>
   </entry>
   <entry>
@@ -101,8 +142,11 @@
     <author>
       <name>/u/Gloryflux</name>
     </author>
-    <content type="html">&lt;a href="https://i.redd.it/icuzkeit68ai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://styles.redditmedia.com/t5_co99bv/styles/profileIcon_q76sru8saqth1.png?width=64&amp;amp;height=64&amp;amp;frame=1&amp;amp;auto=webp&amp;amp;crop=64%3A64%2Csmart&amp;amp;s=c8169823ab073725b7c6692cd99fc151fd608588" alt="Why Blu-Ray Remux has permanent black bar? Why the black bar is not cropped like in WEB release?" loading="lazy"&gt; &lt;a href="https://i.redd.it/icuzkeit68ai1.jpeg"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yvbxhu/why_bluray_remux_has_permanent_black_bar_why_the/"/>
+    <link href="https://styles.redditmedia.com/t5_co99bv/styles/profileIcon_q76sru8saqth1.png?width=64&amp;height=64&amp;frame=1&amp;auto=webp&amp;crop=64%3A64%2Csmart&amp;s=c8169823ab073725b7c6692cd99fc151fd608588"/>
+    <link href="https://cf.preview.redd.it/why-blu-ray-remux-has-permanent-black-bar-why-the-black-bar-v0-icuzkeit68ai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=34e9a59ca9aad84aba641ebbe5d206427f1e2993"/>
+    <link href="https://i.redd.it/icuzkeit68ai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-28T04:10:42.835000+00:00</published>
   </entry>
   <entry>
@@ -112,8 +156,11 @@
     <author>
       <name>/u/trainwreck_summer</name>
     </author>
-    <content type="html">&lt;a href="https://www.reddit.com/gallery/1yvav41"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://cf.preview.redd.it/question-radarr-stop-malicious-grabs-v0-32angegxw7ai1.png?width=640&amp;amp;crop=smart&amp;amp;auto=webp&amp;amp;s=fe3a1c872f741c70f6159466853d3810e10ea786" alt="[Question] Radarr - Stop malicious grabs" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yvav41"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yvav41/question_radarr_stop_malicious_grabs/"/>
+    <link href="https://cf.preview.redd.it/question-radarr-stop-malicious-grabs-v0-32angegxw7ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=fe3a1c872f741c70f6159466853d3810e10ea786"/>
+    <link href="https://i.redd.it/32angegxw7ai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/koklwrbyw7ai1.png" rel="enclosure" type="image/png"/>
     <published>2026-12-28T03:15:27.602000+00:00</published>
   </entry>
   <entry>
@@ -134,8 +181,9 @@
     <author>
       <name>/u/gvbarry</name>
     </author>
-    <content type="html">I understand that it&amp;#x27;s a 1000% more simple to pirate on a PC, but are there any known clients for tv/movies on android that work well? My phone is my main device.</content>
+    <content type="html">I understand that it&amp;#x27;s a 1000% more simple to pirate on a PC, but are there any known clients for tv/movies on android that work well? My phone is my main device. &lt;img src="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png" alt="Phone streaming clients?" loading="lazy"&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yv90e6/phone_streaming_clients/"/>
+    <link href="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png" rel="enclosure" type="image/png"/>
     <published>2026-12-28T01:42:08.387000+00:00</published>
   </entry>
   <entry>
@@ -145,8 +193,9 @@
     <author>
       <name>/u/MangoHeroin</name>
     </author>
-    <content type="html">Im struggling to complete a download of any .fpkg files. Ive used orbitzero, jdownloader2 and direct links. But after several days I have nothing but failed downloads that won&amp;#x27;t restart. &lt;br&gt;&lt;br&gt;Mostly from akia but ive tried multiple hosts. &lt;br&gt;&lt;br&gt;What are you all doing to reliably download these files, anyone else having issues or have workarounds. Maybe an alternative place to download?</content>
+    <content type="html">Im struggling to complete a download of any .fpkg files. Ive used orbitzero, jdownloader2 and direct links. But after several days I have nothing but failed downloads that won&amp;#x27;t restart. &lt;br&gt;&lt;br&gt;Mostly from akia but ive tried multiple hosts. &lt;br&gt;&lt;br&gt;What are you all doing to reliably download these files, anyone else having issues or have workarounds. Maybe an alternative place to download? &lt;img src="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png" alt="Getting .fpkg for jailbroken ps5" loading="lazy"&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yv7plo/getting_fpkg_for_jailbroken_ps5/"/>
+    <link href="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png" rel="enclosure" type="image/png"/>
     <published>2026-12-28T00:38:30.263000+00:00</published>
   </entry>
   <entry>
@@ -156,8 +205,9 @@
     <author>
       <name>/u/Hyperversum</name>
     </author>
-    <content type="html">With the premise that we are pirates and let everyone pirate how much and what they want, I try to not pirate indie games that I am interested in, but I do make an exception when I know they got huge attention and popularity, like Chants of Sennaar or Hades. &lt;br&gt;&lt;br&gt;I know it&amp;#x27;s a silly thing to think about, in particular in the prince range beloe 10 bucks, but it&amp;#x27;s something I do try to pay attention to lol.&lt;br&gt;I was about to buy Ai: The Somnium Files at 6 Euros as I a fan of the writer of the series and felt like being a good boy for once, but then I realized that it&amp;#x27;s a game from 2022 from a larger publisher, so it felt... silly, considering I have pirated way less popular stuff, and that small amount of money could go into some other obscure title in my wishlist like Occlude or Burggeist. &lt;br&gt;&lt;br&gt;Again, I know it&amp;#x27;s a silly thing to consider, but I did stop and think about it, so I would like to see what other pirates think with their &amp;quot;occasional giving the fuckers some money&amp;quot; limits</content>
+    <content type="html">With the premise that we are pirates and let everyone pirate how much and what they want, I try to not pirate indie games that I am interested in, but I do make an exception when I know they got huge attention and popularity, like Chants of Sennaar or Hades. &lt;br&gt;&lt;br&gt;I know it&amp;#x27;s a silly thing to think about, in particular in the prince range beloe 10 bucks, but it&amp;#x27;s something I do try to pay attention to lol.&lt;br&gt;I was about to buy Ai: The Somnium Files at 6 Euros as I a fan of the writer of the series and felt like being a good boy for once, but then I realized that it&amp;#x27;s a game from 2022 from a larger publisher, so it felt... silly, considering I have pirated way less popular stuff, and that small amount of money could go into some other obscure title in my wishlist like Occlude or Burggeist. &lt;br&gt;&lt;br&gt;Again, I know it&amp;#x27;s a silly thing to consider, but I did stop and think about it, so I would like to see what other pirates think with their &amp;quot;occasional giving the fuckers some money&amp;quot; limits &lt;img src="https://styles.redditmedia.com/t5_175exz/styles/profileIcon_6x9oh7cvw6l31.jpg?width=64&amp;amp;height=64&amp;amp;frame=1&amp;amp;auto=webp&amp;amp;crop=64%3A64%2Csmart&amp;amp;s=8a1e38d31da8369f855067045c0f53766cd3aae4" alt="At what level of &amp;quot;popularity&amp;quot; do you pirate indie stuff?" loading="lazy"&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yv75x7/at_what_level_of_popularity_do_you_pirate_indie/"/>
+    <link href="https://styles.redditmedia.com/t5_175exz/styles/profileIcon_6x9oh7cvw6l31.jpg?width=64&amp;height=64&amp;frame=1&amp;auto=webp&amp;crop=64%3A64%2Csmart&amp;s=8a1e38d31da8369f855067045c0f53766cd3aae4"/>
     <published>2026-12-28T00:13:02.837000+00:00</published>
   </entry>
   <entry>
@@ -178,8 +228,9 @@
     <author>
       <name>/u/Yangman3x</name>
     </author>
-    <content type="html">I downloaded the game with a direct download website, the first on fmhy if I&amp;#x27;m not mistaken. The download size is 17gb. I have the recomilation tools bundled with it and the windows version is already recompiled. I could easily find the nsp/nsz game file to recompile it again, but the dlc&amp;#x27;s nsp/nsz file is nowhere to be found. So here i am asking you if it is possible to download that somewhere or a source that allows me to download only the original files and recompile them all myself. Thank you</content>
+    <content type="html">I downloaded the game with a direct download website, the first on fmhy if I&amp;#x27;m not mistaken. The download size is 17gb. I have the recomilation tools bundled with it and the windows version is already recompiled. I could easily find the nsp/nsz game file to recompile it again, but the dlc&amp;#x27;s nsp/nsz file is nowhere to be found. So here i am asking you if it is possible to download that somewhere or a source that allows me to download only the original files and recompile them all myself. Thank you &lt;br&gt;&lt;br&gt;Edit: the dlc file can be found as a separate download on some of the websites in the rom section of fmhy &lt;img src="https://styles.redditmedia.com/t5_2ed4gu/styles/profileIcon_jpxezt87ga671.jpg?width=64&amp;amp;height=64&amp;amp;frame=1&amp;amp;auto=webp&amp;amp;crop=64%3A64%2Csmart&amp;amp;s=2b9abdc5263049a31ed45bcebee993f229e52c5b" alt="[Techincal help] Seeking help for Mario kart 8 deluxe recomp. Dlc file missing" loading="lazy"&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yv43zb/techincal_help_seeking_help_for_mario_kart_8/"/>
+    <link href="https://styles.redditmedia.com/t5_2ed4gu/styles/profileIcon_jpxezt87ga671.jpg?width=64&amp;height=64&amp;frame=1&amp;auto=webp&amp;crop=64%3A64%2Csmart&amp;s=2b9abdc5263049a31ed45bcebee993f229e52c5b"/>
     <published>2026-12-27T21:57:12.657000+00:00</published>
   </entry>
   <entry>
@@ -200,8 +251,11 @@
     <author>
       <name>/u/curcacat</name>
     </author>
-    <content type="html">&lt;a href="https://i.redd.it/da6lkvcph5ai1.png"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png" alt="Anyone remember BitGamer? This is their farewell message from 2012" loading="lazy"&gt; &lt;a href="https://i.redd.it/da6lkvcph5ai1.png"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yv074i/anyone_remember_bitgamer_this_is_their_farewell/"/>
+    <link href="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png" rel="enclosure" type="image/png"/>
+    <link href="https://cf.preview.redd.it/anyone-remember-bitgamer-this-is-their-farewell-message-v0-da6lkvcph5ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=dbb81836ee0314bb5a4c65578dbc3ee8658c006b"/>
+    <link href="https://i.redd.it/da6lkvcph5ai1.png" rel="enclosure" type="image/png"/>
     <published>2026-12-27T19:06:55.801000+00:00</published>
   </entry>
   <entry>
@@ -222,8 +276,11 @@
     <author>
       <name>/u/Jonix300I</name>
     </author>
-    <content type="html">&lt;a href="https://i.redd.it/aqz4t9j6f5ai1.png"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png" alt="I&amp;#x27;m having trouble accessing FitGirl Repacks" loading="lazy"&gt; &lt;a href="https://i.redd.it/aqz4t9j6f5ai1.png"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yuzube/im_having_trouble_accessing_fitgirl_repacks/"/>
+    <link href="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png" rel="enclosure" type="image/png"/>
+    <link href="https://cf.preview.redd.it/im-having-trouble-accessing-fitgirl-repacks-v0-aqz4t9j6f5ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=d5587aa4305df8e45e243eb416ff656672ee7b4e"/>
+    <link href="https://i.redd.it/aqz4t9j6f5ai1.png" rel="enclosure" type="image/png"/>
     <published>2026-12-27T18:52:15.566000+00:00</published>
   </entry>
   <entry>
@@ -233,8 +290,10 @@
     <author>
       <name>/u/DreadDiana</name>
     </author>
-    <content type="html">&lt;a href="https://i.redd.it/5tiw4rpba5ai1.gif"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png" alt="When will they learn?" loading="lazy"&gt; &lt;a href="https://i.redd.it/5tiw4rpba5ai1.gif"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yuz6to/when_will_they_learn/"/>
+    <link href="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png" rel="enclosure" type="image/png"/>
+    <link href="https://cf.preview.redd.it/when-will-they-learn-v0-5tiw4rpba5ai1.gif?format=png8&amp;s=6faa72272cda968939143e9a6eadda972fe29fd8"/>
     <published>2026-12-27T18:25:15.148000+00:00</published>
   </entry>
   <entry>
@@ -255,30 +314,9 @@
     <author>
       <name>/u/AutoModerator</name>
     </author>
-    <content type="html">The Weekly General Discussion Thread is for the r/Piracy community to discuss whatever is on their mind, whether it is related to digital piracy or not. &lt;br&gt;&lt;br&gt;🪶 ➜ Follow the Rules&lt;br&gt;&lt;br&gt;Rules are still applicable, so please do not request specific pirated content (ie. specific movie, book, etc.) and definitely don&amp;#x27;t link to any. Do not mention specific media names asking for help in finding them.&lt;br&gt;&lt;br&gt;📜 ➜ Wiki + Megathread&lt;br&gt;&lt;br&gt;Don&amp;#x27;t forget to browse the Wiki, which contains a Megathread with a list of sites/apps, tools, FAQ, and other useful resources.&lt;br&gt;&lt;br&gt;Your question also may have been asked previously - you can search the subreddit via the search bar or even google - example: https://i.imgur.com/1jA767u.jpg&lt;br&gt;&lt;br&gt;For previous weekly threads, click here.</content>
+    <content type="html">The Weekly General Discussion Thread is for the r/Piracy community to discuss whatever is on their mind, whether it is related to digital piracy or not. &lt;br&gt;&lt;br&gt;🪶 ➜ Follow the Rules&lt;br&gt;&lt;br&gt;Rules are still applicable, so please do not request specific pirated content (ie. specific movie, book, etc.) and definitely don&amp;#x27;t link to any. Do not mention specific media names asking for help in finding them.&lt;br&gt;&lt;br&gt;📜 ➜ Wiki + Megathread&lt;br&gt;&lt;br&gt;Don&amp;#x27;t forget to browse the Wiki, which contains a Megathread with a list of sites/apps, tools, FAQ, and other useful resources.&lt;br&gt;&lt;br&gt;Your question also may have been asked previously - you can search the subreddit via the search bar or even google - example: https://i.imgur.com/1jA767u.jpg&lt;br&gt;&lt;br&gt;For previous weekly threads, click here. &lt;img src="https://styles.redditmedia.com/t5_1yz875/styles/profileIcon_klqlly9fc4l41.png?width=64&amp;amp;height=64&amp;amp;frame=1&amp;amp;auto=webp&amp;amp;crop=64%3A64%2Csmart&amp;amp;s=4cd002de4de73dc33950158eb385a54026d627e1" alt="Weekly General Discussion Thread (December 27, 2026)" loading="lazy"&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yuykuo/weekly_general_discussion_thread_december_27_2026/"/>
+    <link href="https://styles.redditmedia.com/t5_1yz875/styles/profileIcon_klqlly9fc4l41.png?width=64&amp;height=64&amp;frame=1&amp;auto=webp&amp;crop=64%3A64%2Csmart&amp;s=4cd002de4de73dc33950158eb385a54026d627e1"/>
     <published>2026-12-27T18:00:32.070000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yuwtea/downloading_on_different_users_on_pc_question/</id>
-    <title>Downloading on different users on pc question</title>
-    <updated>2026-12-27T16:46:32.583000+00:00</updated>
-    <author>
-      <name>/u/billygoatsniffer</name>
-    </author>
-    <content type="html">Hello! So this may be a dumb question but im new to this haha, My question if i make a new user on my pc that is only made for downloading stuff does this help with protection? Im assuming if something i download has a virus that would apply to the whole computer but im also not actually sure if thats how it works! Thanks in advance!</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yuwtea/downloading_on_different_users_on_pc_question/"/>
-    <published>2026-12-27T16:46:32.583000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yuwrkv/accused_pirate_refuses_5750_flavaworks_settlement/</id>
-    <title>Accused Pirate Refuses $5,750 FlavaWorks Settlement, Fights Google Subpoena * TorrentFreak</title>
-    <updated>2026-12-27T16:44:28.198000+00:00</updated>
-    <author>
-      <name>/u/LighteningOneIN</name>
-    </author>
-    <content type="html">&lt;a href="https://torrentfreak.com/accused-pirate-refuses-5750-flavaworks-settlement-fights-google-subpoena/"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yuwrkv/accused_pirate_refuses_5750_flavaworks_settlement/"/>
-    <published>2026-12-27T16:44:28.198000+00:00</published>
   </entry>
 </feed>
