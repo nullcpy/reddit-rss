@@ -1,5 +1,6 @@
 """Upload Reddit cookies from the dedicated Brave profile to GitHub Actions."""
 import json
+import os
 from pathlib import Path
 import shutil
 import subprocess
@@ -10,7 +11,7 @@ from playwright.sync_api import sync_playwright
 
 def main():
     profile = Path("playwright/.auth/brave-test").resolve()
-    brave = shutil.which("brave") or shutil.which("brave-browser")
+    brave = os.environ.get("REDDIT_BROWSER_EXECUTABLE") or shutil.which("brave") or shutil.which("brave-browser")
     if not brave or not (profile / "Default").is_dir():
         raise SystemExit("Sign in with the dedicated Brave profile first.")
     with sync_playwright() as playwright:

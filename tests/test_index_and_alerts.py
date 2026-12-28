@@ -1,0 +1,84 @@
+import io
+import json
+import os
+from pathlib import Path
+import tempfile
+import unittest
+from unittest.mock import patch
+
+from scripts import detect_changes as changes
+from scripts import feeds_index, notify_discord
+from scripts.subreddits import feed_url
+
+
+BASE = "https://example.github.io/reddit-rss"
+
+
+class IndexTests(unittest.TestCase):
+    def test_feed_url_and_markdown_index(self):
+        self.assertEqual(feed_url("mcp", BASE + "/"), f"{BASE}/mcp.xml")
+        markdown = feeds_index.render_markdown(["mcp", "ollama"], BASE)
+        self.assertIn("| r/mcp | https://example.github.io/reddit-rss/mcp.xml |", markdown)
+        self.assertIn("| r/ollama | https://example.github.io/reddit-rss/ollama.xml |", markdown)
+
+    def test_empty_index(self):
+        self.assertIn("No subreddits configured yet", feeds_index.render_markdown([], BASE))
+        self.assertIn("No subreddits configured yet", feeds_index.render_html([], BASE))
+
+    def test_html_index_has_auto_theme_copy_and_add_buttons(self):
+        html = feeds_index.render_html(["mcp"], "https://example.org/a?b=1&c=2")
+        self.assertIn("https://example.org/a?b=1&amp;c=2/mcp.xml", html)
+        self.assertIn("--bg-primary: #faf8f5", html)
+        self.assertIn("@media (prefers-color-scheme: dark)", html)
+        self.assertIn("--bg-primary: #1a1814", html)
+        self.assertIn("matchMedia('(prefers-color-scheme: dark)')", html)
+        self.assertIn('class="copy-btn"', html)
+        self.assertIn('class="add-btn"', html)
+        self.assertIn('type="application/atom+xml"', html)
+        self.assertIn("navigator.clipboard.writeText", html)
+        self.assertIn("Want another subreddit? Ask in", html)
+        self.assertNotIn("<footer>", html)
+        self.assertNotIn("Generated from <code>subreddits.txt</code>", html)
+
+    def test_cli_writes_requested_kind(self):
+        with tempfile.TemporaryDirectory() as directory:
+            source = Path(directory) / "subreddits.txt"
+            source.write_text("mcp\n", encoding="utf-8")
+            out = Path(directory) / "site"
+            with patch("sys.argv", ["feeds_index.py", "--base-url", BASE,
+                                    "--output-dir", str(out), "--subreddits", str(source)]):
+                self.assertEqual(feeds_index.main(), 0)
+            self.assertTrue((out / "FEEDS.md").exists())
+            self.assertTrue((out / "index.html").exists())
+
+
+class ChangeDetectionTests(unittest.TestCase):
+    def test_detects_added_and_removed_feeds(self):
+        published = [Path("mcp.xml"), Path("old.xml")]
+        added, removed = changes.detect_changes(["mcp", "new"], published, BASE)
+        self.assertEqual(added, [{"name": "new", "url": f"{BASE}/new.xml"}])
+        self.assertEqual(removed, [{"name": "old", "url": f"{BASE}/old.xml"}])
+        added, removed = changes.detect_changes([], [Path("mcp.xml")], BASE)
+        self.assertEqual(added, [])
+        self.assertEqual(removed, [{"name": "mcp", "url": f"{BASE}/mcp.xml"}])
+
+
+class DiscordTests(unittest.TestCase):
+    def test_noop_without_webhook(self):
+        with patch.dict(os.environ, {}, clear=True), patch.object(notify_discord.urllib.request, "urlopen") as urlopen:
+            with patch("sys.stdin", io.StringIO("hello")):
+                self.assertEqual(notify_discord.main(), 0)
+        urlopen.assert_not_called()
+
+    def test_posts_message_to_webhook(self):
+        response = patch.object(notify_discord.urllib.request, "urlopen")
+        with patch.dict(os.environ, {"DISCORD_WEBHOOK_URL": "https://discord.com/api/webhooks/test"}), response as urlopen:
+            with patch("sys.stdin", io.StringIO("Added r/mcp: https://example.org/mcp.xml\n")):
+                self.assertEqual(notify_discord.main(), 0)
+            request = urlopen.call_args.args[0]
+            self.assertEqual(request.full_url, "https://discord.com/api/webhooks/test")
+            self.assertEqual(json.loads(request.data)["content"], "Added r/mcp: https://example.org/mcp.xml")
+
+
+if __name__ == "__main__":
+    unittest.main()

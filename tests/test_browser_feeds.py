@@ -1,6 +1,7 @@
 import os
 from pathlib import Path
 import shutil
+import tempfile
 import unittest
 from unittest.mock import patch
 
@@ -21,9 +22,10 @@ class BrowserFeedTests(unittest.TestCase):
     def setUpClass(cls):
         pw = sync_playwright().start()
         cls.addClassCleanup(pw.stop)
-        executable = pw.chromium.executable_path
+        executable = os.environ.get("REDDIT_BROWSER_EXECUTABLE") or pw.chromium.executable_path
         if not Path(executable).exists():
-            executable = shutil.which("chromium") or shutil.which("google-chrome")
+            executable = (shutil.which("brave-browser") or shutil.which("chromium")
+                          or shutil.which("google-chrome"))
         if not executable:
             raise unittest.SkipTest("Chromium is required for listing tests")
         cls.browser = pw.chromium.launch(executable_path=executable)
@@ -40,9 +42,9 @@ class BrowserFeedTests(unittest.TestCase):
         posts = POST + POST + POST.replace("/r/test/", "/r/other/") + POST.replace(
             '<shreddit-post ', '<shreddit-post promoted ').replace("abc", "def")
         data = self.scrape(USER, posts)
-        parsed = feedparser.parse(updater.render_feed(data, "", "test"))
+        parsed = feedparser.parse(updater.render_feed(data, "test"))
         self.assertFalse(parsed.bozo)
-        self.assertEqual(parsed.feed.id, "https://old.reddit.com/r/test/.rss")
+        self.assertEqual(parsed.feed.id, "https://www.reddit.com/r/test/.rss")
         self.assertEqual(len(parsed.entries), 1)
         entry = parsed.entries[0]
         self.assertEqual(entry.id, "https://www.reddit.com/r/test/comments/abc/hello/")
@@ -50,6 +52,13 @@ class BrowserFeedTests(unittest.TestCase):
         self.assertEqual(entry.author, "/u/writer")
         self.assertIn("https://example.org/", entry.content[0].value)
         self.assertEqual(entry.published, parsed.feed.updated)
+
+    def test_self_post_does_not_append_redundant_link(self):
+        self_post = POST.replace('content-href="https://example.org/"',
+                                 'content-href="/r/test/comments/abc/hello/"')
+        parsed = feedparser.parse(updater.render_feed(self.scrape(USER, self_post), "test"))
+        self.assertNotIn("[link]", parsed.entries[0].content[0].value)
+        self.assertIn("Test body", parsed.entries[0].content[0].value)
 
     @patch.object(updater, "POST_LIMIT", 2)
     def test_collects_later_posts_on_scroll(self):
@@ -61,12 +70,22 @@ class BrowserFeedTests(unittest.TestCase):
         data = self.scrape(USER, POST + lazy)
         self.assertEqual([entry.link.split("/")[-3] for entry in data.entries], ["abc", "def"])
 
+    @patch.object(updater, "SELECTOR_TIMEOUT", 250)
     def test_signed_out_or_empty_listing_fails(self):
         for user, posts in [("", POST), (USER, "")]:
             with self.subTest(user=user), self.assertRaises(ValueError):
                 self.scrape(user, posts)
 
     def test_malformed_session_fails_before_public_fetch(self):
-        with patch.dict(os.environ, REDDIT_STORAGE_STATE="invalid"), patch.object(updater, "fetch_feed") as fetch:
-            self.assertEqual(updater.main(), 1)
-            fetch.assert_not_called()
+        with tempfile.TemporaryDirectory() as directory:
+            source = Path(directory) / "subreddits.txt"
+            source.write_text("test\n", encoding="utf-8")
+            with (patch.dict(os.environ, REDDIT_STORAGE_STATE="invalid"),
+                  patch.object(updater, "SUBREDDITS_FILE", source),
+                  patch.object(updater, "scrape_listing") as scrape):
+                self.assertEqual(updater.main(), 1)
+            scrape.assert_not_called()
+
+
+if __name__ == "__main__":
+    unittest.main()

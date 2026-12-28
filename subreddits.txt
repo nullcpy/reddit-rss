@@ -1,0 +1,6 @@
+# One subreddit name per line. Lines starting with # and blank lines are ignored.
+PiratingWebsites
+coolgithubprojects
+Piracy
+whatsapp
+signal

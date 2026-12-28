@@ -1,160 +1,86 @@
 # /// script
 # requires-python = ">=3.12.2"
 # dependencies = [
-#   "feedparser",
 #   "feedgen",
-#   "requests",
 #   "playwright",
 # ]
 # ///
-# This script reads a list of subreddits from a CSV file, fetches their RSS feeds, and generates ATOM feeds for each subreddit.
 #!/usr/bin/env python3
+"""Scrape signed-in Reddit listings and publish Atom feeds for subreddits.txt."""
 
-import csv
 import json
-import re
-from contextlib import ExitStack
-from datetime import datetime
-from html import escape
 import os
+import re
 import shutil
 import sys
 import time
+from contextlib import ExitStack
+from datetime import datetime
+from html import escape
 from pathlib import Path
+from types import SimpleNamespace
 from urllib.parse import urljoin, urlparse
 
-import feedparser
 from feedgen.feed import FeedGenerator
-import requests
 from playwright.sync_api import Error as BrowserError, TimeoutError as BrowserTimeout, sync_playwright
 
-REDDIT_BASE_URL = "https://old.reddit.com"
+try:
+    from scripts.subreddits import SUBREDDITS_FILE, load_subreddits
+except ModuleNotFoundError:
+    from subreddits import SUBREDDITS_FILE, load_subreddits
 
-
-def absolute_url(value, base_url=REDDIT_BASE_URL):
-    """Return value as an absolute URL, or an empty string if it cannot be one."""
-    if not value:
-        return ""
-
-    parsed = urlparse(value)
-    if parsed.scheme and parsed.netloc:
-        return value
-    if value.startswith("/"):
-        return urljoin(base_url, value)
-
-    return ""
-
-
-def reddit_url(path):
-    return urljoin(REDDIT_BASE_URL, path)
-
-
-# Keep the historical base for relative Atom IDs so existing subscriptions do not
-# see every post as new when the fetch endpoint changes.
+ROOT = Path(__file__).resolve().parent.parent
+FEEDS_DIR = ROOT / "feeds"
 FEED_BASE_URL = "https://www.reddit.com"
-REQUEST_INTERVAL = 65
-HEADERS = {
-    "User-Agent": "reddit-rss-proxy/1.0 (https://github.com/conoro/reddit-rss-proxy)",
-    "Accept": "application/atom+xml, application/rss+xml",
-}
+POST_LIMIT = 25
+SUBREDDIT_DELAY = 65
+SELECTOR_TIMEOUT = 15000
+PERMALINK = re.compile(r"/r/([^/]+)/comments/([a-z0-9]+)(?:/[^/?#]*)?/?")
 
 
-def fetch_feed(feed_url):
-    """Fetch actual feed XML; HTML login pages can also return HTTP 200."""
-    for attempt in range(2):
-        response = requests.get(feed_url, headers=HEADERS, timeout=30)
-        if response.status_code == 429 and attempt == 0:
-            try:
-                delay = float(response.headers.get("Retry-After", REQUEST_INTERVAL))
-            except ValueError:
-                delay = REQUEST_INTERVAL
-            time.sleep(max(REQUEST_INTERVAL, min(delay, 120)))
-            continue
-        response.raise_for_status()
-        feed_data = feedparser.parse(response.content)
-        if feed_data.bozo or not feed_data.get("version") or not feed_data.entries:
-            raise ValueError(f"Expected a non-empty valid feed from {response.url}")
-        return feed_data
-
-
-def render_feed(feed_data, feed_url, subreddit):
-    """Convert a validated Reddit feed to the proxy's Atom format."""
+def render_feed(feed_data, subreddit):
+    """Convert a validated listing into the proxy's Atom format."""
     fg = FeedGenerator()
+    feed = feed_data.feed
+    feed_link = getattr(feed, "link", "") or f"{FEED_BASE_URL}/r/{subreddit}/"
+    feed_id = getattr(feed, "id", "") or f"{FEED_BASE_URL}/r/{subreddit}/.rss"
+    feed_desc = getattr(feed, "subtitle", "") or f"Atom feed for r/{subreddit}"
 
-    # Top-level feed fields
-    feed_title   = getattr(feed_data.feed, 'title',    f"r/{subreddit}")
-    feed_link    = absolute_url(getattr(feed_data.feed, 'link', '')) or feed_url
-    feed_desc    = getattr(feed_data.feed, 'subtitle', f"Atom feed for r/{subreddit}")
-    feed_icon    = absolute_url(getattr(feed_data.feed, 'icon', ''))
-    feed_id      = absolute_url(getattr(feed_data.feed, 'id', '')) or feed_url
-    feed_updated = getattr(feed_data.feed, 'updated',  '')
-
-    fg.title(feed_title)
-    fg.link({'href': feed_link, 'rel': 'alternate'})
+    fg.title(getattr(feed, "title", "") or f"r/{subreddit}")
+    fg.link({"href": feed_link, "rel": "alternate"})
     fg.id(feed_id)
     fg.description(feed_desc)
 
-    if feed_icon:
-        fg.icon(feed_icon)
-    if feed_updated:
-        fg.updated(feed_updated)
+    if getattr(feed, "icon", None):
+        fg.icon(feed.icon)
+    if getattr(feed, "updated", None):
+        fg.updated(feed.updated)
 
-    # Copy entries
-    for entry_index, entry in enumerate(feed_data.entries, start=1):
+    for entry in feed_data.entries:
         fe = fg.add_entry(order="append")
 
-        # Author info (Reddit’s <author><name>...<uri>...</author>)
-        author_name = getattr(entry, 'author', None)
-        author_href = getattr(entry, 'author_detail', {}).get('href', None)
-        if author_name or author_href:
-            author_dict = {'name': author_name} if author_name else {}
-            if author_href:
-                author_dict['uri'] = author_href
-            fe.author(author_dict)
+        if getattr(entry, "author", None):
+            fe.author({"name": entry.author})
+        for tag in getattr(entry, "tags", []):
+            term = getattr(tag, "term", None)
+            if term:
+                fe.category(term=term, label=getattr(tag, "label", term))
 
-        # Tags become categories
-        if hasattr(entry, 'tags'):
-            for tag in entry.tags:
-                term = getattr(tag, 'term', None)
-                label = getattr(tag, 'label', term)
-                if term:
-                    fe.category(term=term, label=label)
+        fe.title(entry.title)
+        fe.link({"href": entry.link})
+        fe.id(entry.id)
+        if entry.updated:
+            fe.updated(entry.updated)
+        if entry.published:
+            fe.published(entry.published)
 
-        entry_title     = getattr(entry, 'title', 'No Title')
-        raw_entry_link  = getattr(entry, 'link', '')
-        raw_entry_id    = getattr(entry, 'id', '')
-        entry_link      = absolute_url(raw_entry_link)
-        entry_id        = (
-            absolute_url(raw_entry_id)
-            or entry_link
-            or (reddit_url(f"/{raw_entry_id}") if raw_entry_id else f"{feed_url}#entry-{entry_index}")
-        )
-        entry_updated   = getattr(entry, 'updated', '')
-        entry_published = getattr(entry, 'published', '')
-        entry_content   = getattr(entry, 'content', None)
-        entry_summary   = getattr(entry, 'summary', '')
-
-        fe.title(entry_title)
-        fe.link({'href': entry_link})
-        fe.id(entry_id)
-
-        if entry_updated:
-            fe.updated(entry_updated)
-        if entry_published:
-            fe.published(entry_published)
-
-        # In Atom, 'content' might be a list of { 'type': 'html', 'value': '...' }
-        if entry_content and isinstance(entry_content, list):
-            content_value = entry_content[0].get('value', '')
-            fe.content(content_value, type='html')
+        content = getattr(entry, "content", "")
+        if content:
+            fe.content(content, type="html")
         else:
-            # fallback to 'summary'
-            fe.summary(entry_summary)
+            fe.summary(getattr(entry, "summary", ""))
 
     return fg.atom_str(pretty=True)
-
-
-POST_LIMIT = 25
 
 
 def scrape_listing(page, subreddit):
@@ -163,10 +89,18 @@ def scrape_listing(page, subreddit):
     response = page.goto(url, wait_until="domcontentloaded", timeout=45000)
     if not response or not response.ok:
         raise ValueError(f"Listing request failed (HTTP {response.status if response else 'unknown'})")
-    if page.url.rstrip("/").lower() != url.rstrip("/").lower():
+    current, expected = urlparse(page.url), urlparse(url)
+    if (current.netloc.lower() != expected.netloc.lower()
+            or current.path.rstrip("/").lower() != expected.path.rstrip("/").lower()):
         raise ValueError("Reddit redirected the listing. Check the saved login.")
-    if not page.locator('shreddit-app[user-logged-in="true"]').count():
-        raise ValueError("Reddit session is signed out. Renew the saved login.")
+    try:
+        page.wait_for_selector('shreddit-app[user-logged-in="true"]', state="attached", timeout=SELECTOR_TIMEOUT)
+    except BrowserTimeout:
+        raise ValueError("Reddit session is signed out. Renew the saved login.") from None
+    try:
+        page.wait_for_selector("shreddit-post[permalink]", state="attached", timeout=SELECTOR_TIMEOUT)
+    except BrowserTimeout:
+        raise ValueError("No posts found in the signed-in subreddit listing") from None
 
     entries = []
     seen = set()
@@ -181,32 +115,36 @@ def scrape_listing(page, subreddit):
             text: post.querySelector('[slot="text-body"]')?.innerText || '',
             promoted: post.hasAttribute('promoted') || !!post.closest('shreddit-ad-post')
         }))""")
-        if not posts:
-            raise ValueError("No posts found in the signed-in subreddit listing")
         for post in posts:
-            match = re.fullmatch(r"/r/([^/]+)/comments/([a-z0-9]+)(?:/[^/?#]*)?/?", post["path"])
+            match = PERMALINK.fullmatch(post["path"] or "")
             if post["promoted"] or not match or match[1].lower() != subreddit.lower() or match[2] in seen:
                 continue
             seen.add(match[2])
             title = (post["title"] or "").strip()
-            published = datetime.fromisoformat(post["timestamp"] or "")
+            try:
+                published = datetime.fromisoformat(post["timestamp"] or "")
+            except ValueError:
+                raise ValueError("Post has an invalid timestamp") from None
             if not title or published.tzinfo is None:
                 raise ValueError("Post has an invalid title or timestamp")
             link = urljoin(FEED_BASE_URL, post["path"])
             target = urljoin(FEED_BASE_URL, post["target"] or post["path"])
             content = escape(post["text"].strip()).replace("\n", "<br>")
-            if urlparse(target).scheme in {"http", "https"}:
+            if urlparse(target).scheme in {"http", "https"} and target.rstrip("/") != link.rstrip("/"):
                 content += f' <a href="{escape(target, quote=True)}">[link]</a>'
-            entries.append(feedparser.FeedParserDict(
+            entries.append(SimpleNamespace(
                 title=title, id=link, link=link, author=f"/u/{post['author'] or '[deleted]'}",
                 published=published.isoformat(), updated=published.isoformat(),
-                content=[{"value": content.strip()}],
+                content=content.strip(), tags=[],
             ))
             if len(entries) == POST_LIMIT:
                 break
         if len(entries) == POST_LIMIT:
             break
-        listing.last.scroll_into_view_if_needed()
+        try:
+            listing.last.scroll_into_view_if_needed()
+        except BrowserError:
+            break
         page.mouse.wheel(0, 850)
         try:
             page.wait_for_function(
@@ -218,23 +156,28 @@ def scrape_listing(page, subreddit):
             break
     if not entries:
         raise ValueError("No matching posts in the signed-in subreddit listing")
-    metadata = feedparser.FeedParserDict(
-        id=reddit_url(f"/r/{subreddit}/.rss"), title=f"r/{subreddit}",
+    metadata = SimpleNamespace(
+        id=f"{FEED_BASE_URL}/r/{subreddit}/.rss", title=f"r/{subreddit}",
         link=f"{FEED_BASE_URL}/r/{subreddit}/",
         updated=max((entry.updated for entry in entries), key=datetime.fromisoformat),
     )
-    return feedparser.FeedParserDict(feed=metadata, entries=entries)
+    return SimpleNamespace(feed=metadata, entries=entries)
 
 
 def main():
     try:
+        if not load_subreddits(SUBREDDITS_FILE):
+            print("No subreddits configured; nothing to refresh.")
+            return 0
+        if not os.environ.get("REDDIT_BRAVE_PROFILE") and not os.environ.get("REDDIT_STORAGE_STATE"):
+            raise ValueError("No Reddit session configured: set REDDIT_BRAVE_PROFILE or REDDIT_STORAGE_STATE.")
         with ExitStack() as stack:
-            state = os.environ.get("REDDIT_STORAGE_STATE")
             page = None
             profile = os.environ.get("REDDIT_BRAVE_PROFILE")
             if profile:
                 directory = Path(profile).resolve()
-                brave = shutil.which("brave") or shutil.which("brave-browser")
+                brave = (os.environ.get("REDDIT_BROWSER_EXECUTABLE")
+                         or shutil.which("brave") or shutil.which("brave-browser"))
                 if not brave or not (directory / "Default").is_dir():
                     raise ValueError("Expected an installed Brave browser and a signed-in dedicated profile.")
                 playwright = stack.enter_context(sync_playwright())
@@ -244,9 +187,9 @@ def main():
                 )
                 stack.callback(context.close)
                 page = context.new_page()
-            elif state:
+            elif os.environ.get("REDDIT_STORAGE_STATE"):
                 try:
-                    session = json.loads(state)
+                    session = json.loads(os.environ["REDDIT_STORAGE_STATE"])
                     if not isinstance(session, dict) or not isinstance(session.get("cookies"), list):
                         raise ValueError()
                 except ValueError:
@@ -262,36 +205,29 @@ def main():
                     raise ValueError("Could not load REDDIT_STORAGE_STATE. Renew the saved login.") from None
                 page = context.new_page()
             return refresh_feeds(page)
-    except (BrowserError, ValueError) as error:
+    except (BrowserError, ValueError, OSError) as error:
         print(f"Feed refresh failed: {error}", file=sys.stderr)
         return 1
 
 
-def refresh_feeds(page=None):
+def refresh_feeds(page, subreddits_file=None, feeds_dir=None):
     """Refresh feeds only after every source has been fetched and validated."""
-    with open("subreddits.csv", newline="", encoding="utf-8") as source:
-        subreddits = list(dict.fromkeys(
-            row[0].strip() for row in csv.reader(source) if row and row[0].strip()
-        ))
+    subreddits = load_subreddits(subreddits_file or SUBREDDITS_FILE)
     if not subreddits:
-        print("No subreddits configured", file=sys.stderr)
-        return 1
-
-    if any(not re.fullmatch(r"[A-Za-z0-9_]+", name) for name in subreddits):
-        raise ValueError("Expected subreddit names in subreddits.csv")
+        return 0
+    destination_dir = Path(feeds_dir or FEEDS_DIR)
 
     pending = {}
     failures = []
     for index, subreddit in enumerate(subreddits):
         if index:
-            time.sleep(REQUEST_INTERVAL)
-        feed_url = f"{FEED_BASE_URL}/r/{subreddit}/.rss"
+            time.sleep(SUBREDDIT_DELAY)
         print(f"Processing r/{subreddit}", flush=True)
         try:
-            feed_data = scrape_listing(page, subreddit) if page is not None else fetch_feed(feed_url)
-            pending[subreddit] = render_feed(feed_data, feed_url, subreddit)
+            feed_data = scrape_listing(page, subreddit)
+            pending[subreddit] = render_feed(feed_data, subreddit)
             print(f"Validated {len(feed_data.entries)} entries for r/{subreddit}", flush=True)
-        except (requests.exceptions.RequestException, BrowserError, ValueError) as error:
+        except (BrowserError, ValueError) as error:
             print(f"Error updating r/{subreddit}: {error}", file=sys.stderr)
             failures.append(subreddit)
 
@@ -299,9 +235,9 @@ def refresh_feeds(page=None):
         print("Keeping existing feeds; failed: " + ", ".join(failures), file=sys.stderr)
         return 1
 
-    Path("feeds").mkdir(exist_ok=True)
+    destination_dir.mkdir(parents=True, exist_ok=True)
     for subreddit, content in pending.items():
-        destination = Path("feeds") / f"{subreddit}.xml"
+        destination = destination_dir / f"{subreddit}.xml"
         temporary = destination.with_suffix(".xml.tmp")
         temporary.write_bytes(content)
         os.replace(temporary, destination)
