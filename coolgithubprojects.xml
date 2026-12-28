@@ -1,0 +1,284 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
+  <title>r/coolgithubprojects</title>
+  <updated>2026-12-28T04:12:03.163000+00:00</updated>
+  <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
+  <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvbydh/hindsight_open_source_chess_coach_that_runs_fully/</id>
+    <title>Hindsight - open source chess coach that runs fully on ur phone (Flutter, Rust, Stockfish)</title>
+    <updated>2026-12-28T04:12:03.163000+00:00</updated>
+    <author>
+      <name>/u/Then_Switch2314</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/Shreyvats01/chess"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvbydh/hindsight_open_source_chess_coach_that_runs_fully/"/>
+    <published>2026-12-28T04:12:03.163000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvbu2s/i_built_a_100_free_windows_ott_app_that_puts/</id>
+    <title>I built a 100% free Windows OTT app that puts Netflix, Prime, Disney+ etc. in one app built on rust</title>
+    <updated>2026-12-28T04:05:58.533000+00:00</updated>
+    <author>
+      <name>/u/issac_john</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/issacjohn/streamhub/releases/download/v0.2.1/StreamHub_0.2.1_windows_x64.exe"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvbu2s/i_built_a_100_free_windows_ott_app_that_puts/"/>
+    <published>2026-12-28T04:05:58.533000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvbr0a/free_opensource_joysfusion_batch_renamer/</id>
+    <title>Free, open-source Joysfusion batch renamer</title>
+    <updated>2026-12-28T04:01:36.882000+00:00</updated>
+    <author>
+      <name>/u/Think-Inflation8401</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/jjlytle/joysfusion-batch-renamer"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvbr0a/free_opensource_joysfusion_batch_renamer/"/>
+    <published>2026-12-28T04:01:36.882000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvblb5/gitstress_a_free_scanner_that_finds_the_code_that/</id>
+    <title>GitStress: a free scanner that finds the code that gets slow first when many users come</title>
+    <updated>2026-12-28T03:53:44.248000+00:00</updated>
+    <author>
+      <name>/u/Welookatthesamesky</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/gitstress/gitstress"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvblb5/gitstress_a_free_scanner_that_finds_the_code_that/"/>
+    <published>2026-12-28T03:53:44.248000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvaw5k/sysdeck/</id>
+    <title>sysdeck</title>
+    <updated>2026-12-28T03:16:56.710000+00:00</updated>
+    <author>
+      <name>/u/absolute_mog</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/czech858/sysdeck"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvaw5k/sysdeck/"/>
+    <published>2026-12-28T03:16:56.710000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvavvg/lowkeybox_a_tiny_lightweight_minecraftinspired/</id>
+    <title>LowkeyBox: A tiny, lightweight Minecraft-inspired desktop jukebox for Windows</title>
+    <updated>2026-12-28T03:16:32.315000+00:00</updated>
+    <author>
+      <name>/u/stick-ganger</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/tsc032/Lowkeybox"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvavvg/lowkeybox_a_tiny_lightweight_minecraftinspired/"/>
+    <published>2026-12-28T03:16:32.315000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yva2nz/althive_opensource_roblox_account_manager_rust/</id>
+    <title>AltHive – open-source Roblox account manager (Rust + Tauri)</title>
+    <updated>2026-12-28T02:35:30.225000+00:00</updated>
+    <author>
+      <name>/u/Scrimismyballsack</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/ShervinBabaei2007/althive"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yva2nz/althive_opensource_roblox_account_manager_rust/"/>
+    <published>2026-12-28T02:35:30.225000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yva1so/coilbase_petclinic_a_lightweight_spring_petclinic/</id>
+    <title>CoilBase PetClinic: A lightweight Spring PetClinic rewrite with lower memory usage, faster startup, and improved latency</title>
+    <updated>2026-12-28T02:34:12.849000+00:00</updated>
+    <author>
+      <name>/u/fykup</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/ejboy/coilbase-petclinic"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yva1so/coilbase_petclinic_a_lightweight_spring_petclinic/"/>
+    <published>2026-12-28T02:34:12.849000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv9zjf/dvn_version_control_for_data_with_gitstyle/</id>
+    <title>dvn — Version control for data, with Git-style commands and dataset-aware diffs</title>
+    <updated>2026-12-28T02:31:05.297000+00:00</updated>
+    <author>
+      <name>/u/DogtorGao</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/mgao6767/dvn"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv9zjf/dvn_version_control_for_data_with_gitstyle/"/>
+    <published>2026-12-28T02:31:05.297000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv9f8a/i_got_tired_of_bulky_replay_overlays_eating_2_gb/</id>
+    <title>I got tired of bulky replay overlays eating 2 GB of VRAM, silently turning off on DRM pages, or writing constantly to SSD — so I built ReplayRS (MIT, open-source Rust)</title>
+    <updated>2026-12-28T02:02:32.526000+00:00</updated>
+    <author>
+      <name>/u/ContributionSea7415</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/Warabimochiy/ReplayRS"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv9f8a/i_got_tired_of_bulky_replay_overlays_eating_2_gb/"/>
+    <published>2026-12-28T02:02:32.526000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv8rfe/i_made_warden_hub_a_gtk4_security_dashboard_and/</id>
+    <title>I made Warden Hub: A GTK4 security dashboard and real-time threat daemon for Linux (ClamAV + YARA-X + fanotify)</title>
+    <updated>2026-12-28T01:29:22.052000+00:00</updated>
+    <author>
+      <name>/u/Relevant-Window-9926</name>
+    </author>
+    <content type="html">&lt;a href="http://github.com/phlthydelphya/wardenhub"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv8rfe/i_made_warden_hub_a_gtk4_security_dashboard_and/"/>
+    <published>2026-12-28T01:29:22.052000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv8qv7/journey_a_localfirst_engine_that_turns_real/</id>
+    <title>Journey — a local-first engine that turns real websites into directed product demo videos</title>
+    <updated>2026-12-28T01:28:38.972000+00:00</updated>
+    <author>
+      <name>/u/RemarkableInternet97</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/AdamEddahmouni/Journey"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv8qv7/journey_a_localfirst_engine_that_turns_real/"/>
+    <published>2026-12-28T01:28:38.972000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv890l/redact_doctor_finds_text_still_hidden_under_black/</id>
+    <title>Redact Doctor - finds text still hidden under black boxes in PDFs and removes it, in the browser</title>
+    <updated>2026-12-28T01:04:20.608000+00:00</updated>
+    <author>
+      <name>/u/mkprimestudio</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/mkprimestudio/redact-doctor"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv890l/redact_doctor_finds_text_still_hidden_under_black/"/>
+    <published>2026-12-28T01:04:20.608000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv7z5t/fander_a_free_opensource_fanfiction_and_ebook/</id>
+    <title>Fander: a free, open-source fanfiction and ebook reader that searches AO3, reads stories aloud and translates them offline</title>
+    <updated>2026-12-28T00:51:23.177000+00:00</updated>
+    <author>
+      <name>/u/Critical_Smile183</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/Juan17la/fander"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv7z5t/fander_a_free_opensource_fanfiction_and_ebook/"/>
+    <published>2026-12-28T00:51:23.177000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv5w4v/i_made_a_small_slightly_silly_thing_star_the_repo/</id>
+    <title>I made a small, slightly silly thing: star the repo and you show up as a star in its README</title>
+    <updated>2026-12-27T23:18:09.758000+00:00</updated>
+    <author>
+      <name>/u/Awacer</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/emrehangorgec/starsky"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv5w4v/i_made_a_small_slightly_silly_thing_star_the_repo/"/>
+    <published>2026-12-27T23:18:09.758000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv596o/winstats_system_monitor_that_lives_inside_the/</id>
+    <title>winstats - system monitor that lives inside the Windows taskbar (Rust, MIT)</title>
+    <updated>2026-12-27T22:49:07.357000+00:00</updated>
+    <author>
+      <name>/u/m_g_v_s</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/mgvs/winstats"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv596o/winstats_system_monitor_that_lives_inside_the/"/>
+    <published>2026-12-27T22:49:07.357000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv505s/pawdeck_i_turned_my_old_tablet_into_a_windows/</id>
+    <title>PawDeck — I turned my old tablet into a Windows audio mixer that switches to ETS2 and Minecraft controls</title>
+    <updated>2026-12-27T22:37:27.944000+00:00</updated>
+    <author>
+      <name>/u/_timo_lays_</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/milktimo6/PawDeck/"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv505s/pawdeck_i_turned_my_old_tablet_into_a_windows/"/>
+    <published>2026-12-27T22:37:27.944000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv4xa3/unexport_turn_app_data_exports_whatsapp_chatgpt/</id>
+    <title>unexport — turn app data exports (WhatsApp, ChatGPT, Instagram, Discord, Telegram...) into clean Markdown + JSON</title>
+    <updated>2026-12-27T22:33:51.040000+00:00</updated>
+    <author>
+      <name>/u/wa6mProject</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/Wa6m/unexport"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv4xa3/unexport_turn_app_data_exports_whatsapp_chatgpt/"/>
+    <published>2026-12-27T22:33:51.040000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv4ujl/i_made_questlog_pixel_art_cards_for_your_github/</id>
+    <title>I made Questlog, pixel art cards for your GitHub profile, written in rust</title>
+    <updated>2026-12-27T22:30:33.572000+00:00</updated>
+    <author>
+      <name>/u/warparri</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/BaranDev/questlog-github-stats"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv4ujl/i_made_questlog_pixel_art_cards_for_your_github/"/>
+    <published>2026-12-27T22:30:33.572000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv4u8r/unsleep_for_everyone_who_wiggles_the_mouse_so/</id>
+    <title>Unsleep – for everyone who wiggles the mouse so their Mac won't fall asleep</title>
+    <updated>2026-12-27T22:30:11.717000+00:00</updated>
+    <author>
+      <name>/u/fndri_</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/fndri/unsleep"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv4u8r/unsleep_for_everyone_who_wiggles_the_mouse_so/"/>
+    <published>2026-12-27T22:30:11.717000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv44tu/shell_passwordgated_linux_dev_workspace_security/</id>
+    <title>Shell: Password-gated Linux dev workspace + security scanner that runs from a USB in RAM</title>
+    <updated>2026-12-27T21:58:14.058000+00:00</updated>
+    <author>
+      <name>/u/Only_Bath697</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/Sou1lah/portable-env"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv44tu/shell_passwordgated_linux_dev_workspace_security/"/>
+    <published>2026-12-27T21:58:14.058000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv3up8/archetypepy_write_import_rules_for_your_python/</id>
+    <title>archetype-py: write import rules for your Python project as functions, and CI fails when someone breaks one</title>
+    <updated>2026-12-27T21:45:30.426000+00:00</updated>
+    <author>
+      <name>/u/mossab_tech</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/MossabArektout/archetype-py"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv3up8/archetypepy_write_import_rules_for_your_python/"/>
+    <published>2026-12-27T21:45:30.426000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv3nws/madriguera_a_private_cozy_new_tab_page_for/</id>
+    <title>Madriguera: a private, cozy new tab page for Chromium browsers, themed with Catppuccin Mocha</title>
+    <updated>2026-12-27T21:37:02.201000+00:00</updated>
+    <author>
+      <name>/u/dreamofdeathz7</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/Dreamofdeathz/Madriguera"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv3nws/madriguera_a_private_cozy_new_tab_page_for/"/>
+    <published>2026-12-27T21:37:02.201000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv35qy/i_made_a_pixel_pet_for_github_profiles_and/</id>
+    <title>I made a pixel pet for GitHub profiles and somehow ended up building a multiplayer pet world</title>
+    <updated>2026-12-27T21:14:48.592000+00:00</updated>
+    <author>
+      <name>/u/7nullbyte</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/7NullByte/pixel-pet"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv35qy/i_made_a_pixel_pet_for_github_profiles_and/"/>
+    <published>2026-12-27T21:14:48.592000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv2xbg/i_built_rustifinizer_a_tool_that_analyzes_any/</id>
+    <title>I built Rustifinizer — a tool that analyzes any codebase and turns it into Rust with the best architecture possible for 1-to-1 functionality</title>
+    <updated>2026-12-27T21:04:30.120000+00:00</updated>
+    <author>
+      <name>/u/AbbreviationsFar7257</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/Yahiaashry/rustifinizer"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv2xbg/i_built_rustifinizer_a_tool_that_analyzes_any/"/>
+    <published>2026-12-27T21:04:30.120000+00:00</published>
+  </entry>
+</feed>
