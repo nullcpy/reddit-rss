@@ -2,10 +2,91 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-28T14:07:45.127000+00:00</updated>
+  <updated>2026-12-28T17:51:36.529000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yvs0zp/deleting_photos/</id>
+    <title>Deleting photos</title>
+    <updated>2026-12-28T17:51:36.529000+00:00</updated>
+    <author>
+      <name>/u/EquivalentFalse315</name>
+    </author>
+    <content type="html">Hi there! I want to delete some photos (for both recipients) in a WhatsApp chat. If these are historic and I delete for everyone, will the other person receive a notification at the time to say that I’ve deleted messages??</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yvs0zp/deleting_photos/"/>
+    <published>2026-12-28T17:51:36.529000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yvr0c5/how_do_i_avoid_my_account_getting_suspendedbanned/</id>
+    <title>How do I avoid my account getting suspended/banned for doing normal things?</title>
+    <updated>2026-12-28T17:10:55.440000+00:00</updated>
+    <author>
+      <name>/u/TankTheTech</name>
+    </author>
+    <content type="html">Long story short, I&amp;#x27;ve used WhatsApp for years with no problems, and have a community set up for my work that has 60+ people on it. I&amp;#x27;ve NEVER had an issue adding people before, even in mass (30+ at a time). &lt;br&gt;&lt;br&gt;Last night, I was setting up new people and the second I tried to add people, my account gets locked up and suspended with no reasoning. I requested a review, which did get turned around, and I start using WhatsApp again. &lt;br&gt;&lt;br&gt;Less than 24 hours later, it happens again when trying to add more people to the group (only about 15 this time, cause I figure less would be better), and it suspended my account again. &lt;br&gt;&lt;br&gt;Is there a way to explain this to WhatsApp or contact them directly in a way that will get an actual answer? My only thought is that their Meta Spam/Scam parameters are just ridiculously strict, but you&amp;#x27;d think that it could differentiate between someone adding a bunch of random numbers, or someone who&amp;#x27;s actually had that group active for 2+ years and is adding new people.</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yvr0c5/how_do_i_avoid_my_account_getting_suspendedbanned/"/>
+    <published>2026-12-28T17:10:55.440000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yvqjvv/what_happened_to_the_messages_reminder_option/</id>
+    <title>what happened to the messages reminder option?</title>
+    <updated>2026-12-28T16:53:47.587000+00:00</updated>
+    <author>
+      <name>/u/BernardoHein</name>
+    </author>
+    <content type="html">does anyone else remember when WA had an option to remind users to read a message, just like a reminder? &lt;br&gt;&lt;br&gt;now it seems the update is simply gone, idk why</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yvqjvv/what_happened_to_the_messages_reminder_option/"/>
+    <published>2026-12-28T16:53:47.587000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yvqcmk/the_scheduled_messages_are_a_bit_quirky/</id>
+    <title>the scheduled messages are a bit quirky</title>
+    <updated>2026-12-28T16:46:00.302000+00:00</updated>
+    <author>
+      <name>/u/BernardoHein</name>
+    </author>
+    <content type="html">so, I just got the scheduled messages update some days ago and I noticed a few things: &lt;br&gt;&lt;br&gt;- you can&amp;#x27;t edit the messages you have sent, nor the date/time &lt;br&gt;&lt;br&gt;- the messages are sent one minute before you set the date/time. f.e., if i schedule a message to be sent at 12:00, it&amp;#x27;ll be sent at 11:59 &lt;br&gt;&lt;br&gt;is that how it should be?</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yvqcmk/the_scheduled_messages_are_a_bit_quirky/"/>
+    <published>2026-12-28T16:46:00.302000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yvoq54/whatsapp_scam/</id>
+    <title>Whatsapp Scam</title>
+    <updated>2026-12-28T15:41:05.045000+00:00</updated>
+    <author>
+      <name>/u/Round-Floor-1662</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/cmbsdwizlbai1.jpeg" alt="Whatsapp Scam" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yvoq54"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yvoq54/whatsapp_scam/"/>
+    <link href="https://i.redd.it/cmbsdwizlbai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/naiiuwizlbai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/zmgj5wizlbai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-28T15:41:05.045000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yvo1mq/is_there_any_way_to_remove_an_unwanted_emoji_from/</id>
+    <title>Is There Any Way to Remove an Unwanted Emoji from WhatsApp Status Reply?</title>
+    <updated>2026-12-28T15:13:33.861000+00:00</updated>
+    <author>
+      <name>/u/Benzene-1-diol</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/9gr5tw43hbai1.jpeg" alt="Is There Any Way to Remove an Unwanted Emoji from WhatsApp Status Reply?" loading="lazy"&gt; &lt;a href="https://i.redd.it/9gr5tw43hbai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yvo1mq/is_there_any_way_to_remove_an_unwanted_emoji_from/"/>
+    <link href="https://i.redd.it/9gr5tw43hbai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-28T15:13:33.861000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yvnhd2/is_it_possible_to_recover_whatsapp_conversations/</id>
+    <title>Is it possible to recover WhatsApp conversations from a device where the mobile number has been changed and the previous number is no longer accessible?</title>
+    <updated>2026-12-28T14:50:29.325000+00:00</updated>
+    <author>
+      <name>/u/DeckManXX</name>
+    </author>
+    <content type="html">I would like to know if it is possible to recover conversations from a smartphone without having access to the previous phone number. &lt;br&gt;&lt;br&gt;Are they stored locally?</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yvnhd2/is_it_possible_to_recover_whatsapp_conversations/"/>
+    <published>2026-12-28T14:50:29.325000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yvmikf/tech_help_backup_stuck_on_not_enough_storage/</id>
     <title>[Tech help] Backup stuck on "not enough storage"</title>
@@ -13,9 +94,8 @@
     <author>
       <name>/u/IntoTheMirage</name>
     </author>
-    <content type="html">I&amp;#x27;m using an Android phone and trying to get my WhatsApp backup to start working again, but it&amp;#x27;s just not having it. I ran out of cloud storage at some point (using Google Drive for the backup) and it took a while for me to get to clearing it and backing up all my photos and videos on external harddrives instead. Today, I cleared my entire storage, there&amp;#x27;s 14GB of free space now and my phone system backup is working fine again, but WhatsApp is still displaying the error message and I cannot find a way to force it to manually check for storage again, there&amp;#x27;s no button for this. If I click on the error cloud storage message, WhatsApp redirects me to the correct Google Drive account displaying 14GB of free space. The problem doesn&amp;#x27;t seem to be uncommon, but none of the fixes I found online worked. Here&amp;#x27;s what I tried so far: &lt;br&gt;&lt;br&gt;- completely shutting off the phone and restarting it &lt;br&gt;&lt;br&gt;- clearing the WhatsApp cache (multiple times) &lt;br&gt;&lt;br&gt;- force shutting the app (also multiple times) &lt;br&gt;&lt;br&gt;- switching off WLAN and restarting it &lt;br&gt;&lt;br&gt;- switching on airplane mode and switching it off again &lt;br&gt;&lt;br&gt;- fully loading the phone &lt;br&gt;&lt;br&gt;- checked for WhatsApp updates (none) &lt;br&gt;&lt;br&gt;I&amp;#x27;m at my wit&amp;#x27;s end by now. Does anyone have any ideas how I can get WhatsApp to actually recheck for space? &lt;img src="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png" alt="[Tech help] Backup stuck on &amp;quot;not enough storage&amp;quot;" loading="lazy"&gt;</content>
+    <content type="html">I&amp;#x27;m using an Android phone and trying to get my WhatsApp backup to start working again, but it&amp;#x27;s just not having it. I ran out of cloud storage at some point (using Google Drive for the backup) and it took a while for me to get to clearing it and backing up all my photos and videos on external harddrives instead. Today, I cleared my entire storage, there&amp;#x27;s 14GB of free space now and my phone system backup is working fine again, but WhatsApp is still displaying the error message and I cannot find a way to force it to manually check for storage again, there&amp;#x27;s no button for this. If I click on the error cloud storage message, WhatsApp redirects me to the correct Google Drive account displaying 14GB of free space. The problem doesn&amp;#x27;t seem to be uncommon, but none of the fixes I found online worked. Here&amp;#x27;s what I tried so far: &lt;br&gt;&lt;br&gt;- completely shutting off the phone and restarting it &lt;br&gt;&lt;br&gt;- clearing the WhatsApp cache (multiple times) &lt;br&gt;&lt;br&gt;- force shutting the app (also multiple times) &lt;br&gt;&lt;br&gt;- switching off WLAN and restarting it &lt;br&gt;&lt;br&gt;- switching on airplane mode and switching it off again &lt;br&gt;&lt;br&gt;- fully loading the phone &lt;br&gt;&lt;br&gt;- checked for WhatsApp updates (none) &lt;br&gt;&lt;br&gt;I&amp;#x27;m at my wit&amp;#x27;s end by now. Does anyone have any ideas how I can get WhatsApp to actually recheck for space?</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yvmikf/tech_help_backup_stuck_on_not_enough_storage/"/>
-    <link href="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png" rel="enclosure" type="image/png"/>
     <published>2026-12-28T14:07:45.127000+00:00</published>
   </entry>
   <entry>
@@ -25,9 +105,8 @@
     <author>
       <name>/u/TanCannon</name>
     </author>
-    <content type="html">&lt;img src="https://cf.preview.redd.it/what-is-whatsapp-sending-automatically-v0-rmnxw6ra4bai1.jpeg?width=640&amp;amp;crop=smart&amp;amp;auto=webp&amp;amp;s=eea70f0c396d9bdea193c49d575f04fff53b6c39" alt="What is whatsapp sending automatically?" loading="lazy"&gt; &lt;a href="https://i.redd.it/rmnxw6ra4bai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://i.redd.it/rmnxw6ra4bai1.jpeg" alt="What is whatsapp sending automatically?" loading="lazy"&gt; &lt;a href="https://i.redd.it/rmnxw6ra4bai1.jpeg"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yvmdmn/what_is_whatsapp_sending_automatically/"/>
-    <link href="https://cf.preview.redd.it/what-is-whatsapp-sending-automatically-v0-rmnxw6ra4bai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=eea70f0c396d9bdea193c49d575f04fff53b6c39"/>
     <link href="https://i.redd.it/rmnxw6ra4bai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-28T14:01:52.586000+00:00</published>
   </entry>
@@ -49,9 +128,8 @@
     <author>
       <name>/u/mekmookbro</name>
     </author>
-    <content type="html">&lt;img src="https://cf.preview.redd.it/it-keeps-logging-me-out-on-my-pc-i-reconnect-with-my-v0-5p39nfy7qaai1.png?width=640&amp;amp;crop=smart&amp;amp;auto=webp&amp;amp;s=7717a48dbbb0f80560237e380de9e078a1854a9f" alt="It keeps logging me out on my PC. I reconnect with my primary phone, and 5 mins later it logs me out again. Any solution?" loading="lazy"&gt; &lt;a href="https://i.redd.it/5p39nfy7qaai1.png"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://i.redd.it/5p39nfy7qaai1.png" alt="It keeps logging me out on my PC. I reconnect with my primary phone, and 5 mins later it logs me out again. Any solution?" loading="lazy"&gt; &lt;a href="https://i.redd.it/5p39nfy7qaai1.png"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yvkr2g/it_keeps_logging_me_out_on_my_pc_i_reconnect_with/"/>
-    <link href="https://cf.preview.redd.it/it-keeps-logging-me-out-on-my-pc-i-reconnect-with-my-v0-5p39nfy7qaai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=7717a48dbbb0f80560237e380de9e078a1854a9f"/>
     <link href="https://i.redd.it/5p39nfy7qaai1.png" rel="enclosure" type="image/png"/>
     <published>2026-12-28T12:43:35.707000+00:00</published>
   </entry>
@@ -73,9 +151,8 @@
     <author>
       <name>/u/IamAnAlphabet</name>
     </author>
-    <content type="html">We run a lot of daily operations through one WhatsApp group. &lt;br&gt;&lt;br&gt;Team members post: &lt;br&gt;&lt;br&gt;- Attendance updates &lt;br&gt;&lt;br&gt;- Bills and reimbursement photos / PDFs &lt;br&gt;&lt;br&gt;- Project updates &lt;br&gt;&lt;br&gt;- Documents that need to be saved &lt;br&gt;&lt;br&gt;- Questions and approval requests for owner / manager &lt;br&gt;&lt;br&gt;Problem is, WhatsApp group is easy for team, but impossible to manage later. &lt;br&gt;&lt;br&gt;Attendance gets buried. Bills are difficult to search. Same bill can be submitted twice. Project documents stay in chat, not in proper folders. Questions get missed, nobody knows what is answered, pending, who owns it, or deadline. &lt;br&gt;&lt;br&gt;At month end, someone manually scrolls group, downloads bills, updates Excel sheets, and still misses things. &lt;br&gt;&lt;br&gt;What we actually need:&lt;br&gt;&lt;br&gt;When a bill or document is posted, copy/save it into respective Google Drive folder, project-wise or month-wise.&lt;br&gt;&lt;br&gt;For attendance messages, extract employee name, date, in/out time, location if mentioned, and update attendance Google Sheet.&lt;br&gt;&lt;br&gt;For reimbursement bills, extract employee name, date, amount, vendor, category, project, and update reimbursement sheet.&lt;br&gt;&lt;br&gt;Project updates should be saved / summarised project-wise, so owner can see latest status without scrolling 500 messages.&lt;br&gt;&lt;br&gt;Duplicate bill detection, missing amount/date flag, and approval status would be useful.&lt;br&gt;&lt;br&gt;Detect questions / approval requests and create task tracker: question, asked by, project, date/time, responsible person, status pending/answered, answer summary, due date.&lt;br&gt;&lt;br&gt;Daily pending summary to owner: unanswered questions, approvals waiting, overdue tasks, absent without intimation, duplicate bills, bill above limit.&lt;br&gt;&lt;br&gt;When owner replies, mark question answered and save decision project-wise, so same question is not asked again.&lt;br&gt;&lt;br&gt;What is practical solution people are using? &lt;br&gt;&lt;br&gt;- Dedicated WhatsApp Business number where team sends attendance/bills? &lt;br&gt;&lt;br&gt;- WhatsApp group agent / bot added to group? &lt;br&gt;&lt;br&gt;- Make / Zapier / n8n + Google Drive + Sheets? &lt;br&gt;&lt;br&gt;We do not want team to learn new app. WhatsApp is habit. &lt;br&gt;&lt;br&gt;Has anyone built this for manufacturing / construction / field team operations in India? What worked, what failed, cost, and privacy / number ban risk? &lt;br&gt;&lt;br&gt;Looking for a practical solution. &lt;img src="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png" alt="WhatsApp group runs our company: attendance, bills, documents, project updates, questions. How to organise automatically?" loading="lazy"&gt;</content>
+    <content type="html">We run a lot of daily operations through one WhatsApp group. &lt;br&gt;&lt;br&gt;Team members post: &lt;br&gt;&lt;br&gt;- Attendance updates &lt;br&gt;&lt;br&gt;- Bills and reimbursement photos / PDFs &lt;br&gt;&lt;br&gt;- Project updates &lt;br&gt;&lt;br&gt;- Documents that need to be saved &lt;br&gt;&lt;br&gt;- Questions and approval requests for owner / manager &lt;br&gt;&lt;br&gt;Problem is, WhatsApp group is easy for team, but impossible to manage later. &lt;br&gt;&lt;br&gt;Attendance gets buried. Bills are difficult to search. Same bill can be submitted twice. Project documents stay in chat, not in proper folders. Questions get missed, nobody knows what is answered, pending, who owns it, or deadline. &lt;br&gt;&lt;br&gt;At month end, someone manually scrolls group, downloads bills, updates Excel sheets, and still misses things. &lt;br&gt;&lt;br&gt;What we actually need:&lt;br&gt;&lt;br&gt;When a bill or document is posted, copy/save it into respective Google Drive folder, project-wise or month-wise.&lt;br&gt;&lt;br&gt;For attendance messages, extract employee name, date, in/out time, location if mentioned, and update attendance Google Sheet.&lt;br&gt;&lt;br&gt;For reimbursement bills, extract employee name, date, amount, vendor, category, project, and update reimbursement sheet.&lt;br&gt;&lt;br&gt;Project updates should be saved / summarised project-wise, so owner can see latest status without scrolling 500 messages.&lt;br&gt;&lt;br&gt;Duplicate bill detection, missing amount/date flag, and approval status would be useful.&lt;br&gt;&lt;br&gt;Detect questions / approval requests and create task tracker: question, asked by, project, date/time, responsible person, status pending/answered, answer summary, due date.&lt;br&gt;&lt;br&gt;Daily pending summary to owner: unanswered questions, approvals waiting, overdue tasks, absent without intimation, duplicate bills, bill above limit.&lt;br&gt;&lt;br&gt;When owner replies, mark question answered and save decision project-wise, so same question is not asked again.&lt;br&gt;&lt;br&gt;What is practical solution people are using? &lt;br&gt;&lt;br&gt;- Dedicated WhatsApp Business number where team sends attendance/bills? &lt;br&gt;&lt;br&gt;- WhatsApp group agent / bot added to group? &lt;br&gt;&lt;br&gt;- Make / Zapier / n8n + Google Drive + Sheets? &lt;br&gt;&lt;br&gt;We do not want team to learn new app. WhatsApp is habit. &lt;br&gt;&lt;br&gt;Has anyone built this for manufacturing / construction / field team operations in India? What worked, what failed, cost, and privacy / number ban risk? &lt;br&gt;&lt;br&gt;Looking for a practical solution.</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yvjh7o/whatsapp_group_runs_our_company_attendance_bills/"/>
-    <link href="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png" rel="enclosure" type="image/png"/>
     <published>2026-12-28T11:32:44.941000+00:00</published>
   </entry>
   <entry>
@@ -85,9 +162,8 @@
     <author>
       <name>/u/WABetaInfo</name>
     </author>
-    <content type="html">&lt;img src="https://styles.redditmedia.com/t5_dn5pc/styles/profileIcon_x8jytwlr0uc61.PNG?width=64&amp;amp;height=64&amp;amp;frame=1&amp;amp;auto=webp&amp;amp;crop=64%3A64%2Csmart&amp;amp;s=64ff29246bbd2d59ce630623eb8240d57e0c380e" alt="WhatsApp is rolling out a hub to find recent media files on iOS!" loading="lazy"&gt; &lt;a href="https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-to-find-recent-media-files-on-ios/"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://external-preview.redd.it/WD1LRQhOXxlYBC33kN1FO3_sgqT0Tdo73btkTYHVtfw.jpeg?width=140&amp;amp;height=78&amp;amp;auto=webp&amp;amp;s=9efd0313d41b4c47ec0ddfdd5dd29272a900076e" alt="WhatsApp is rolling out a hub to find recent media files on iOS!" loading="lazy"&gt; &lt;a href="https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-to-find-recent-media-files-on-ios/"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yvix4j/whatsapp_is_rolling_out_a_hub_to_find_recent/"/>
-    <link href="https://styles.redditmedia.com/t5_dn5pc/styles/profileIcon_x8jytwlr0uc61.PNG?width=64&amp;height=64&amp;frame=1&amp;auto=webp&amp;crop=64%3A64%2Csmart&amp;s=64ff29246bbd2d59ce630623eb8240d57e0c380e"/>
     <link href="https://external-preview.redd.it/WD1LRQhOXxlYBC33kN1FO3_sgqT0Tdo73btkTYHVtfw.jpeg?width=140&amp;height=78&amp;auto=webp&amp;s=9efd0313d41b4c47ec0ddfdd5dd29272a900076e"/>
     <published>2026-12-28T11:00:06.993000+00:00</published>
   </entry>
@@ -120,9 +196,8 @@
     <author>
       <name>/u/Major-Car-8871</name>
     </author>
-    <content type="html">&lt;img src="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png" alt="Anyone have there AI 🤖 TALK BACK, yell at you, laugh make jokes or be threatening? How about coughing or clearing their throat????" loading="lazy"&gt; &lt;a href="https://www.reddit.com/r/ChatGPT/comments/1yviejl/anyone_have_there_ai_talk_back_yell_at_you_laugh/"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1yviqnd/anyone_have_there_ai_talk_back_yell_at_you_laugh/"&gt;Anyone have there AI 🤖 TALK BACK, yell at you, laugh make jokes or be threatening? How about coughing or clearing their throat????&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yviqnd/anyone_have_there_ai_talk_back_yell_at_you_laugh/"/>
-    <link href="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png" rel="enclosure" type="image/png"/>
     <published>2026-12-28T10:49:19.656000+00:00</published>
   </entry>
   <entry>
@@ -132,9 +207,8 @@
     <author>
       <name>/u/Anemicgirl7</name>
     </author>
-    <content type="html">WhatsApp Data Recovery &lt;br&gt;&lt;br&gt;Hi all, if someones gone through this or could assist me in any way I would greatly appreciate it.&lt;br&gt;Basically, I have my whatsapp on 2 phones, the primary device and then a linked device. I woke up to being logged out of my linked device for some reason and i wanted to transfer to my linked device anyways so i started the transfer between the two phones.&lt;br&gt;About 40% into the transfer, it failed and got cancelled but on my primary, I was logged out and on my linked device, i was logged in but with no chat history. Now, on my primary, it says “you’ve been logged out” and its giving me a few options;&lt;br&gt;&lt;br&gt;Transfer chats&lt;br&gt;&lt;br&gt;Delete chats&lt;br&gt;&lt;br&gt;Log back in&lt;br&gt;&lt;br&gt;I tried transfer chats but i wasnt able to receive the verification code and it asked me to try again in an hour. I tried again in an hour on my linked device and i got a whatsapp notification saying “you’ve requested a code” but i cant open the notification. Now its asking me to try again in 22 hours. I cant access the notification codes, tried deleting the whole app on my phone as well. &lt;br&gt;&lt;br&gt;Now my question is, if I press log back in on my primary device, will I get access to my chats again? These chats werent backed up recently and I have that code issue.&lt;br&gt;Should i log back in on my primary and hope they’re there or should I try to transfer my chats to a third phone? My iphone storage on my primary still says whatsapp has 34gb of data so im kind of hopeful of that. &lt;img src="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png" alt="Logged out of WhatsApp - Chat Recovery?" loading="lazy"&gt;</content>
+    <content type="html">WhatsApp Data Recovery &lt;br&gt;&lt;br&gt;Hi all, if someones gone through this or could assist me in any way I would greatly appreciate it.&lt;br&gt;Basically, I have my whatsapp on 2 phones, the primary device and then a linked device. I woke up to being logged out of my linked device for some reason and i wanted to transfer to my linked device anyways so i started the transfer between the two phones.&lt;br&gt;About 40% into the transfer, it failed and got cancelled but on my primary, I was logged out and on my linked device, i was logged in but with no chat history. Now, on my primary, it says “you’ve been logged out” and its giving me a few options;&lt;br&gt;&lt;br&gt;Transfer chats&lt;br&gt;&lt;br&gt;Delete chats&lt;br&gt;&lt;br&gt;Log back in&lt;br&gt;&lt;br&gt;I tried transfer chats but i wasnt able to receive the verification code and it asked me to try again in an hour. I tried again in an hour on my linked device and i got a whatsapp notification saying “you’ve requested a code” but i cant open the notification. Now its asking me to try again in 22 hours. I cant access the notification codes, tried deleting the whole app on my phone as well. &lt;br&gt;&lt;br&gt;Now my question is, if I press log back in on my primary device, will I get access to my chats again? These chats werent backed up recently and I have that code issue.&lt;br&gt;Should i log back in on my primary and hope they’re there or should I try to transfer my chats to a third phone? My iphone storage on my primary still says whatsapp has 34gb of data so im kind of hopeful of that.</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yvikfl/logged_out_of_whatsapp_chat_recovery/"/>
-    <link href="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png" rel="enclosure" type="image/png"/>
     <published>2026-12-28T10:38:53.077000+00:00</published>
   </entry>
   <entry>
@@ -155,10 +229,8 @@
     <author>
       <name>/u/One-Tomatillo6125</name>
     </author>
-    <content type="html">&lt;img src="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png" alt="30 days without access to my WhatsApp account, and support keeps sending useless automated replies." loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yvb8bx"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://i.redd.it/07rkyzlf08ai1.jpeg" alt="30 days without access to my WhatsApp account, and support keeps sending useless automated replies." loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yvb8bx"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yvb8bx/30_days_without_access_to_my_whatsapp_account_and/"/>
-    <link href="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png" rel="enclosure" type="image/png"/>
-    <link href="https://cf.preview.redd.it/30-days-without-access-to-my-whatsapp-account-and-support-v0-07rkyzlf08ai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=f56e44fd46adf6fe222e3ef407f0a3fccdb7ebed"/>
     <link href="https://i.redd.it/07rkyzlf08ai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <link href="https://i.redd.it/3u8lbzlf08ai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <link href="https://i.redd.it/6d4340mf08ai1.jpeg" rel="enclosure" type="image/jpeg"/>
@@ -171,9 +243,8 @@
     <author>
       <name>/u/WABetaInfo</name>
     </author>
-    <content type="html">&lt;img src="https://styles.redditmedia.com/t5_dn5pc/styles/profileIcon_x8jytwlr0uc61.PNG?width=64&amp;amp;height=64&amp;amp;frame=1&amp;amp;auto=webp&amp;amp;crop=64%3A64%2Csmart&amp;amp;s=64ff29246bbd2d59ce630623eb8240d57e0c380e" alt="WhatsApp is rolling out a hub for recent chat media on Android!" loading="lazy"&gt; &lt;a href="https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-for-recent-chat-media-on-android/"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://external-preview.redd.it/Dmlr1gQjWhu_tPAqPmssr1g-aa6CBqTN_GFRdhxJixU.jpeg?width=140&amp;amp;height=78&amp;amp;auto=webp&amp;amp;s=cd98e7263dffd6ab1a49e51f55d8d6942727e120" alt="WhatsApp is rolling out a hub for recent chat media on Android!" loading="lazy"&gt; &lt;a href="https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-for-recent-chat-media-on-android/"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yv85o8/whatsapp_is_rolling_out_a_hub_for_recent_chat/"/>
-    <link href="https://styles.redditmedia.com/t5_dn5pc/styles/profileIcon_x8jytwlr0uc61.PNG?width=64&amp;height=64&amp;frame=1&amp;auto=webp&amp;crop=64%3A64%2Csmart&amp;s=64ff29246bbd2d59ce630623eb8240d57e0c380e"/>
     <link href="https://external-preview.redd.it/Dmlr1gQjWhu_tPAqPmssr1g-aa6CBqTN_GFRdhxJixU.jpeg?width=140&amp;height=78&amp;auto=webp&amp;s=cd98e7263dffd6ab1a49e51f55d8d6942727e120"/>
     <published>2026-12-28T01:00:06.854000+00:00</published>
   </entry>
@@ -184,9 +255,8 @@
     <author>
       <name>/u/oblivion_d</name>
     </author>
-    <content type="html">Naming all my problems &lt;br&gt;&lt;br&gt;1.My primary phone had WhatsApp but I had been using WhatsApp through linked device on both secondary phone and laptop and one day they both logged out.&lt;br&gt;2.Then I logged into secondary phone but then saw the chat isn’t there.&lt;br&gt;3.The primary phone has been switched off the whole time so now I’m not sure if it stayed there.&lt;br&gt;4.I also cannot ask the other person to send it back to me&lt;br&gt;Is there any way I can retrieve that chat from the time I had been using the secondary device..I needed it very much &lt;img src="https://styles.redditmedia.com/t5_gkszd2/styles/profileIcon_3mpqwp1sbfmg1.jpeg?width=64&amp;amp;height=64&amp;amp;frame=1&amp;amp;auto=webp&amp;amp;crop=64%3A64%2Csmart&amp;amp;s=c63d27c5e72cdb42cfdc45fd1a132141b3f47b91" alt="Recover a chat from someone" loading="lazy"&gt;</content>
+    <content type="html">Naming all my problems &lt;br&gt;&lt;br&gt;1.My primary phone had WhatsApp but I had been using WhatsApp through linked device on both secondary phone and laptop and one day they both logged out.&lt;br&gt;2.Then I logged into secondary phone but then saw the chat isn’t there.&lt;br&gt;3.The primary phone has been switched off the whole time so now I’m not sure if it stayed there.&lt;br&gt;4.I also cannot ask the other person to send it back to me&lt;br&gt;Is there any way I can retrieve that chat from the time I had been using the secondary device..I needed it very much</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yv1fiw/recover_a_chat_from_someone/"/>
-    <link href="https://styles.redditmedia.com/t5_gkszd2/styles/profileIcon_3mpqwp1sbfmg1.jpeg?width=64&amp;height=64&amp;frame=1&amp;auto=webp&amp;crop=64%3A64%2Csmart&amp;s=c63d27c5e72cdb42cfdc45fd1a132141b3f47b91"/>
     <published>2026-12-27T19:59:42.983000+00:00</published>
   </entry>
   <entry>
@@ -207,9 +277,8 @@
     <author>
       <name>/u/sapphireeex</name>
     </author>
-    <content type="html">hello everyone, i have a problem with whatsapp chat.. yesterday i bought a new iphone and tried to transfer all of my data from my old Samsung, but then when i tried whatsapp some of the chats transferred, but the group chats did not, it’s all wiped out. i tried logging into my samsung again to check if it’s still there and it has been wiped out in there too. what do i do? i had important work files in these groups..i still haven’t deleted whatsapp or reset my old Samsung, but I don’t know what to do next.. &lt;br&gt;&lt;br&gt;Please help🙏🏻 &lt;img src="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png" alt="samsung to ios chats" loading="lazy"&gt;</content>
+    <content type="html">hello everyone, i have a problem with whatsapp chat.. yesterday i bought a new iphone and tried to transfer all of my data from my old Samsung, but then when i tried whatsapp some of the chats transferred, but the group chats did not, it’s all wiped out. i tried logging into my samsung again to check if it’s still there and it has been wiped out in there too. what do i do? i had important work files in these groups..i still haven’t deleted whatsapp or reset my old Samsung, but I don’t know what to do next.. &lt;br&gt;&lt;br&gt;Please help🙏🏻</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yv0aei/samsung_to_ios_chats/"/>
-    <link href="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png" rel="enclosure" type="image/png"/>
     <published>2026-12-27T19:10:47.352000+00:00</published>
   </entry>
   <entry>
@@ -219,97 +288,8 @@
     <author>
       <name>/u/TildeIcewill</name>
     </author>
-    <content type="html">Hey y&amp;#x27;all, I just want to start off by saying that I&amp;#x27;m completely clueless on this matter, so please bare with me if this was something already known. &lt;br&gt;&lt;br&gt;Recently, my mom tasked me with designing a tattoo for her, which I happily did on paper and later digitalized using CSP, and sent both versions over to my mom, the digital one containing versions for a white and transparent background. The digital ones are the ones of interest, by the way.&lt;br&gt;My mom uses AI to visualize concepts, occasionally to edit photos (like removing people or obstacles from a picture she took) and asks it questions she wants a quick answer to, and I&amp;#x27;d also like to add that my mom did not ask AI to edit the picture I have questions about. &lt;br&gt;&lt;br&gt;When she pulled me aside yesterday to discuss a few things about the digital drawing of the tattoo I&amp;#x27;d made, she pointed out a few things (mostly how she wanted some color/contrast different) and that besides the &amp;quot;circles at the top&amp;quot; she didn&amp;#x27;t see a difference between the three digital drawings. Wait, three? I only sent two. I was confused and looked closer, and then she pointed out that my name wasn&amp;#x27;t in one of the pictures anymore, instead replaced with similar looking orbs I&amp;#x27;d drawn for the tattoo. I immediately saw that it was AI as well, given I&amp;#x27;d used a ruler took to make even circles and the new circles had a clear difference in line thickness. Safe to say, AI altered one of the pictures I&amp;#x27;d sent over. Something else to note is that the altered image was in the WhatsApp Images folder, and that it shared the same timestamp as the original, non-altered images. &lt;br&gt;&lt;br&gt;My mom at some point did ask Gemini, the AI she uses for what I described earlier, to try and integrate my name better into the tattoo, and only afterwards did we both note that she used the already AI-altered, name-removed picture that had appeared in her gallery. Other than that she didn&amp;#x27;t feed anything into AI. &lt;br&gt;&lt;br&gt;Does anyone know if WhatsApp just... does this? If WhatsApp just randomly lets AI alter images? I am very anti-AI and always will be, so I absolutely want to know if this could be a new feature of that shitass Muse bot Meta added recently, something else that was added to WhatsApp, or if it has another cause separate to WhatsApp. &lt;br&gt;&lt;br&gt;Thanks in advance if anyone can answer this. ❤️ &lt;img src="https://styles.redditmedia.com/t5_3n8aqc/styles/profileIcon_e0gl9d8domzh1.png?width=64&amp;amp;height=64&amp;amp;frame=1&amp;amp;auto=webp&amp;amp;crop=64%3A64%2Csmart&amp;amp;s=b0814689bb2f99cb8ddd9279b21aa5530ec371aa" alt="WhatsApp used AI to alter an image?" loading="lazy"&gt;</content>
+    <content type="html">Hey y&amp;#x27;all, I just want to start off by saying that I&amp;#x27;m completely clueless on this matter, so please bare with me if this was something already known. &lt;br&gt;&lt;br&gt;Recently, my mom tasked me with designing a tattoo for her, which I happily did on paper and later digitalized using CSP, and sent both versions over to my mom, the digital one containing versions for a white and transparent background. The digital ones are the ones of interest, by the way.&lt;br&gt;My mom uses AI to visualize concepts, occasionally to edit photos (like removing people or obstacles from a picture she took) and asks it questions she wants a quick answer to, and I&amp;#x27;d also like to add that my mom did not ask AI to edit the picture I have questions about. &lt;br&gt;&lt;br&gt;When she pulled me aside yesterday to discuss a few things about the digital drawing of the tattoo I&amp;#x27;d made, she pointed out a few things (mostly how she wanted some color/contrast different) and that besides the &amp;quot;circles at the top&amp;quot; she didn&amp;#x27;t see a difference between the three digital drawings. Wait, three? I only sent two. I was confused and looked closer, and then she pointed out that my name wasn&amp;#x27;t in one of the pictures anymore, instead replaced with similar looking orbs I&amp;#x27;d drawn for the tattoo. I immediately saw that it was AI as well, given I&amp;#x27;d used a ruler took to make even circles and the new circles had a clear difference in line thickness. Safe to say, AI altered one of the pictures I&amp;#x27;d sent over. Something else to note is that the altered image was in the WhatsApp Images folder, and that it shared the same timestamp as the original, non-altered images. &lt;br&gt;&lt;br&gt;My mom at some point did ask Gemini, the AI she uses for what I described earlier, to try and integrate my name better into the tattoo, and only afterwards did we both note that she used the already AI-altered, name-removed picture that had appeared in her gallery. Other than that she didn&amp;#x27;t feed anything into AI. &lt;br&gt;&lt;br&gt;Does anyone know if WhatsApp just... does this? If WhatsApp just randomly lets AI alter images? I am very anti-AI and always will be, so I absolutely want to know if this could be a new feature of that shitass Muse bot Meta added recently, something else that was added to WhatsApp, or if it has another cause separate to WhatsApp. &lt;br&gt;&lt;br&gt;Thanks in advance if anyone can answer this. ❤️</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yv05sn/whatsapp_used_ai_to_alter_an_image/"/>
-    <link href="https://styles.redditmedia.com/t5_3n8aqc/styles/profileIcon_e0gl9d8domzh1.png?width=64&amp;height=64&amp;frame=1&amp;auto=webp&amp;crop=64%3A64%2Csmart&amp;s=b0814689bb2f99cb8ddd9279b21aa5530ec371aa"/>
     <published>2026-12-27T19:05:24.672000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yuzhwp/workaround_stopping_an_accidental_group_call_in/</id>
-    <title>Workaround: Stopping an accidental group call in WhatsApp by calling the initiator directly</title>
-    <updated>2026-12-27T18:37:49.030000+00:00</updated>
-    <author>
-      <name>/u/BlueDiver87</name>
-    </author>
-    <content type="html">Someone in my group accidentally started a group call that rang everyone, and I found a workaround that ended it: I placed a direct WhatsApp video call to the person who started it, and the moment they answered, the group call dropped.&lt;br&gt;I’m sharing this here as a workaround rather than an official setting, since WhatsApp still lacks a simple &amp;quot;end call for everyone&amp;quot; button for accidental group rings.&lt;br&gt;Steps to reproduce&lt;br&gt;&lt;br&gt;A member accidentally initiates a group call (ringing the group).&lt;br&gt;&lt;br&gt;Open a 1-on-1 chat with that initiator and start a direct WhatsApp video call.&lt;br&gt;&lt;br&gt;Wait for them to answer.&lt;br&gt;&lt;br&gt;Check whether the group call banner/ringing clears for the rest of the group after the direct call ends.&lt;br&gt;Conditions where it seems to work&lt;br&gt;• Early stage / no active bridge: Most likely to clear the call when the initiator hasn’t already pulled multiple active participants into an ongoing conversation.&lt;br&gt;• Single-session handoff: Appears to rely on the OS/app prioritizing the incoming direct video call over the outgoing/initial group call state.&lt;br&gt;Limitations &amp;amp; side effects&lt;br&gt;• Not guaranteed across all states: If other members have already joined and stayed connected, the room may persist even after the initiator’s device switches away.&lt;br&gt;• Extra noise &amp;amp; confusion: Calling the initiator directly adds another ring to their phone and can confuse group members who already saw the first alert.&lt;br&gt;• OS &amp;amp; version sensitivity: Behavior can differ between iOS (CallKit) and Android, and server-side call routing changes in future WhatsApp updates can break it.&lt;br&gt;• Verification needed: Test in a small group with a third device first before relying on it in a large or active chat.&lt;br&gt;Question for the sub: Has anyone else reproduced this on both iOS and Android, or seen it fail once a second person joins? &lt;img src="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png" alt="Workaround: Stopping an accidental group call in WhatsApp by calling the initiator directly" loading="lazy"&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yuzhwp/workaround_stopping_an_accidental_group_call_in/"/>
-    <link href="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-27T18:37:49.030000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yux98g/couldnt_transfer_backup/</id>
-    <title>Couldn’t transfer backup</title>
-    <updated>2026-12-27T17:04:38.808000+00:00</updated>
-    <author>
-      <name>/u/ArtRelevant7124</name>
-    </author>
-    <content type="html">I recently bought an iPhone 17 so I was doing the backup transfer from Samsung to the iPhone. It worked on the chats but the call history didn’t, only 2 months call history and I have more than 2 years call history on my android, I already checked, restored the iPhone like 3 times, I used the transfer from iOS app, I tried to do it directly from the WhatsApp app but nothing. &lt;br&gt;&lt;br&gt;Also some of my messages says that my version of WhatsApp doesn’t support it, so I don’t understand, the iPhone is brand new. &lt;br&gt;&lt;br&gt;If anyone knows how to fix this please help me, it’s important to me.</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yux98g/couldnt_transfer_backup/"/>
-    <published>2026-12-27T17:04:38.808000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yux0m3/nris_could_soon_lose_access_to_whatsapp_on_their/</id>
-    <title>NRIs Could Soon Lose Access to WhatsApp on Their Indian Numbers?</title>
-    <updated>2026-12-27T16:55:00.699000+00:00</updated>
-    <author>
-      <name>/u/ElegantAd6816</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1yux0m3/nris_could_soon_lose_access_to_whatsapp_on_their/"&gt;NRIs Could Soon Lose Access to WhatsApp on Their Indian Numbers?&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yux0m3/nris_could_soon_lose_access_to_whatsapp_on_their/"/>
-    <published>2026-12-27T16:55:00.699000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yuwpn2/no_schedule_messages_feature/</id>
-    <title>No "Schedule Messages" Feature</title>
-    <updated>2026-12-27T16:42:13.901000+00:00</updated>
-    <author>
-      <name>/u/shadowphobe</name>
-    </author>
-    <content type="html">&lt;img src="https://styles.redditmedia.com/t5_28mpd7/styles/profileIcon_g6kowp25kez31.jpg?width=64&amp;amp;height=64&amp;amp;frame=1&amp;amp;auto=webp&amp;amp;crop=64%3A64%2Csmart&amp;amp;s=717d24b5778efdf742231260c03616af6ca783d0" alt="No &amp;quot;Schedule Messages&amp;quot; Feature" loading="lazy"&gt; &lt;a href="https://i.redd.it/kagd4ivzr4ai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yuwpn2/no_schedule_messages_feature/"/>
-    <link href="https://styles.redditmedia.com/t5_28mpd7/styles/profileIcon_g6kowp25kez31.jpg?width=64&amp;height=64&amp;frame=1&amp;auto=webp&amp;crop=64%3A64%2Csmart&amp;s=717d24b5778efdf742231260c03616af6ca783d0"/>
-    <link href="https://cf.preview.redd.it/no-schedule-messages-feature-v0-kagd4ivzr4ai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=a56f6ed957b17a0cd0ec5dd92ca6712d02372586"/>
-    <link href="https://i.redd.it/kagd4ivzr4ai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-27T16:42:13.901000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yuwbuc/how_i_can_save_view_once_whatsapp_photos_and/</id>
-    <title>How I can save view once whatsapp photos and videos</title>
-    <updated>2026-12-27T16:25:46.742000+00:00</updated>
-    <author>
-      <name>/u/Acrobatic-Jeweler770</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1yuwbuc/how_i_can_save_view_once_whatsapp_photos_and/"&gt;How I can save view once whatsapp photos and videos&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yuwbuc/how_i_can_save_view_once_whatsapp_photos_and/"/>
-    <published>2026-12-27T16:25:46.742000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yuvd8w/even_tho_permission_to_media_is_off_how_is/</id>
-    <title>Even tho permission to media is off, how is whatsapp still showing recent pictures? Isnt this a security breach?</title>
-    <updated>2026-12-27T15:44:36.705000+00:00</updated>
-    <author>
-      <name>/u/_cyril0curry</name>
-    </author>
-    <content type="html">&lt;img src="https://cf.preview.redd.it/even-tho-permission-to-media-is-off-how-is-whatsapp-still-v0-3ppm190kh4ai1.jpeg?width=640&amp;amp;crop=smart&amp;amp;auto=webp&amp;amp;s=fcf6f76c0c407dedd75cdf9b5d476e506fc993a7" alt="Even tho permission to media is off, how is whatsapp still showing recent pictures? Isnt this a security breach?" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yuvd8w"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yuvd8w/even_tho_permission_to_media_is_off_how_is/"/>
-    <link href="https://cf.preview.redd.it/even-tho-permission-to-media-is-off-how-is-whatsapp-still-v0-3ppm190kh4ai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=fcf6f76c0c407dedd75cdf9b5d476e506fc993a7"/>
-    <link href="https://i.redd.it/3ppm190kh4ai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/zwjulb0kh4ai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/lrgy180kh4ai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-27T15:44:36.705000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yutsj8/whatsapp_is_temporarily_unavailable_for_multiple/</id>
-    <title>“WhatsApp is temporarily unavailable” … for multiple days.</title>
-    <updated>2026-12-27T14:34:01.774000+00:00</updated>
-    <author>
-      <name>/u/03156731320babanavee</name>
-    </author>
-    <content type="html">&lt;img src="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png" alt="“WhatsApp is temporarily unavailable” … for multiple days." loading="lazy"&gt; &lt;a href="https://www.reddit.com/r/whatsapp/comments/1ytcldb/whatsapp_is_temporarily_unavailable_for_multiple/"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yutsj8/whatsapp_is_temporarily_unavailable_for_multiple/"/>
-    <link href="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png" rel="enclosure" type="image/png"/>
-    <link href="https://cf.preview.redd.it/whatsapp-is-temporarily-unavailable-for-multiple-days-v0-gb3zpn011q9i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=a1236d3b2b9ed883dcbb9dcecb2001a6cedfe765"/>
-    <link href="https://i.redd.it/gb3zpn011q9i1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-27T14:34:01.774000+00:00</published>
   </entry>
 </feed>
