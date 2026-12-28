@@ -37,7 +37,7 @@ jobs:
           ref: feeds
           path: site
 
-      - name: Initialize feeds branch checkout if missing
+      - name: Prepare feeds branch checkout
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -45,11 +45,11 @@ jobs:
             rm -rf site
             mkdir site
             git -C site init -b feeds
-            git -C site config user.name "GitHub Action"
-            git -C site config user.email "action@github.com"
             git -C site remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
             git -C site config http.https://github.com/.extraheader "AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
           fi
+          git -C site config user.name "GitHub Action"
+          git -C site config user.email "action@github.com"
 
       - name: Set up Python
         uses: actions/setup-python@v5

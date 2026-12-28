@@ -5,6 +5,7 @@ from pathlib import Path
 import tempfile
 import unittest
 from unittest.mock import patch
+import urllib.error
 
 from scripts import detect_changes as changes
 from scripts import feeds_index, notify_discord
@@ -78,6 +79,14 @@ class DiscordTests(unittest.TestCase):
             request = urlopen.call_args.args[0]
             self.assertEqual(request.full_url, "https://discord.com/api/webhooks/test")
             self.assertEqual(json.loads(request.data)["content"], "Added r/mcp: https://example.org/mcp.xml")
+            self.assertIn("Mozilla/", request.headers["User-agent"])
+
+    def test_http_error_is_not_fatal(self):
+        failure = urllib.error.HTTPError("https://discord.com/api/webhooks/test", 403, "Forbidden", {}, None)
+        with (patch.dict(os.environ, {"DISCORD_WEBHOOK_URL": "https://discord.com/api/webhooks/test"}),
+              patch.object(notify_discord.urllib.request, "urlopen", side_effect=failure)):
+            with patch("sys.stdin", io.StringIO("hello")):
+                self.assertEqual(notify_discord.main(), 0)
 
 
 if __name__ == "__main__":

@@ -3,7 +3,14 @@
 import json
 import os
 import sys
+import urllib.error
 import urllib.request
+
+HEADERS = {
+    "Content-Type": "application/json",
+    "Accept": "application/json",
+    "User-Agent": "Mozilla/5.0 (compatible; reddit-rss-proxy/1.0; +https://github.com/nullcpy/reddit-rss)",
+}
 
 
 def main():
@@ -15,11 +22,15 @@ def main():
         print("DISCORD_WEBHOOK_URL is not set; skipping notification", file=sys.stderr)
         return 0
     payload = json.dumps({"content": message[:1900]}).encode("utf-8")
-    request = urllib.request.Request(
-        webhook, data=payload, headers={"Content-Type": "application/json"}, method="POST"
-    )
-    with urllib.request.urlopen(request, timeout=15) as response:
-        response.read()
+    request = urllib.request.Request(webhook, data=payload, headers=HEADERS, method="POST")
+    try:
+        with urllib.request.urlopen(request, timeout=15) as response:
+            response.read()
+    except urllib.error.HTTPError as error:
+        print(f"Discord notification failed (HTTP {error.code}): {error.read().decode(errors='replace')}",
+              file=sys.stderr)
+    except urllib.error.URLError as error:
+        print(f"Discord notification failed: {error.reason}", file=sys.stderr)
     return 0
 
 
