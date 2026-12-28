@@ -2,10 +2,153 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-28T04:12:03.163000+00:00</updated>
+  <updated>2026-12-28T08:43:48.001000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvgq2c/i_made_a_tool_that_replaces_windows_search_and_is/</id>
+    <title>I made a tool that replaces Windows Search and is 67x faster</title>
+    <updated>2026-12-28T08:43:48.001000+00:00</updated>
+    <author>
+      <name>/u/Efficient_Comb_6176</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/zhoskicoder/rustyseek"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvgq2c/i_made_a_tool_that_replaces_windows_search_and_is/"/>
+    <published>2026-12-28T08:43:48.001000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvgi1o/oraimo_sound_desktop_an_opensource_python_desktop/</id>
+    <title>Oraimo Sound Desktop: An open-source Python desktop app and CLI for Oraimo earbuds over Bluetooth SPP</title>
+    <updated>2026-12-28T08:29:30.236000+00:00</updated>
+    <author>
+      <name>/u/LumpyPresentation874</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/0xKernelEclipse/oraimo-sound-desktop"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvgi1o/oraimo_sound_desktop_an_opensource_python_desktop/"/>
+    <published>2026-12-28T08:29:30.236000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvga3e/i_built_pisces_an_aiassisted_selfhealing_security/</id>
+    <title>I built PISCES – an AI-assisted, self-healing security remediation tool for Python and published it on PyPi!!</title>
+    <updated>2026-12-28T08:15:42.142000+00:00</updated>
+    <author>
+      <name>/u/Ricochet_46</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/richochetclementine1315/Pisces"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvga3e/i_built_pisces_an_aiassisted_selfhealing_security/"/>
+    <published>2026-12-28T08:15:42.142000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvfigo/merapi_a_java_compiler_written_in_rust_compatible/</id>
+    <title>Merapi – a Java compiler written in Rust, compatible with javac (4.3× faster compilation on 995 projects)</title>
+    <updated>2026-12-28T07:30:19.992000+00:00</updated>
+    <author>
+      <name>/u/RoiSoleil54</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/RoiSoleil/merapi"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvfigo/merapi_a_java_compiler_written_in_rust_compatible/"/>
+    <published>2026-12-28T07:30:19.992000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvfdiu/built_sidha_synthetic_health_data_that_keeps_fhir/</id>
+    <title>built SIDHA, synthetic health data that keeps FHIR and OMOP structure, looking for feedback</title>
+    <updated>2026-12-28T07:22:01.882000+00:00</updated>
+    <author>
+      <name>/u/rockingpj</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/developer-rpai/sidha"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvfdiu/built_sidha_synthetic_health_data_that_keeps_fhir/"/>
+    <published>2026-12-28T07:22:01.882000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvfb90/rattleguard_finds_proofs_that_dont_promise_much/</id>
+    <title>rattle-guard: finds proofs that don't promise much, for Anthropic's Rattle language</title>
+    <updated>2026-12-28T07:18:26.030000+00:00</updated>
+    <author>
+      <name>/u/No-Park-2894</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/Krshs90/rattle-guard"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvfb90/rattleguard_finds_proofs_that_dont_promise_much/"/>
+    <published>2026-12-28T07:18:26.030000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvf0oz/i_made_nutmate_a_generator_of_3dprintable_screws/</id>
+    <title>I made nut-mate, a generator of 3D-printable screws and nuts. Since version 1.1 it makes bearings too.</title>
+    <updated>2026-12-28T07:01:06.710000+00:00</updated>
+    <author>
+      <name>/u/Vrillux</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/Vrillux/nut-mate"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvf0oz/i_made_nutmate_a_generator_of_3dprintable_screws/"/>
+    <published>2026-12-28T07:01:06.710000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yves8r/i_built_amplura_for_windows_a_15_mb_opensource/</id>
+    <title>I built Amplura for Windows — a 1.5 MB open-source Rust app for per-app volume, routing, 10-band EQ, 3D Sound &amp; earbud controls (no installer, no driver)</title>
+    <updated>2026-12-28T06:47:40.595000+00:00</updated>
+    <author>
+      <name>/u/Available-Gap-5504</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/Saurabh1616/Amplura-Windows"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yves8r/i_built_amplura_for_windows_a_15_mb_opensource/"/>
+    <published>2026-12-28T06:47:40.595000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yved3b/sshnote_see_your_own_notes_for_each_ssh_host_when/</id>
+    <title>sshnote - see your own notes for each SSH host when you press Tab</title>
+    <updated>2026-12-28T06:22:59.994000+00:00</updated>
+    <author>
+      <name>/u/Tatu-9</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/ta-061/sshnote"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yved3b/sshnote_see_your_own_notes_for_each_ssh_host_when/"/>
+    <published>2026-12-28T06:22:59.994000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yve62e/roamforge_open_source_cross_platform_flash_forge/</id>
+    <title>RoamForge - Open source cross platform flash forge printer app.</title>
+    <updated>2026-12-28T06:11:38.407000+00:00</updated>
+    <author>
+      <name>/u/RelativeSudden1814</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/grimmdev/RoamForge"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yve62e/roamforge_open_source_cross_platform_flash_forge/"/>
+    <published>2026-12-28T06:11:38.407000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvdwz3/i_built_fast_mcp_gears_that_lets_your_ai_agent/</id>
+    <title>I built Fast MCP Gears, that lets your AI agent watch, cut and stabilize video on your own machine</title>
+    <updated>2026-12-28T05:58:06.789000+00:00</updated>
+    <author>
+      <name>/u/abhi_uno</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/abhiTronix/fast-mcp-gears"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvdwz3/i_built_fast_mcp_gears_that_lets_your_ai_agent/"/>
+    <published>2026-12-28T05:58:06.789000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvdpwb/built_an_offline_spatial_notes_desktop_widgets/</id>
+    <title>Built an offline spatial notes &amp; desktop widgets app for Windows (Beta) — looking for honest feedback</title>
+    <updated>2026-12-28T05:46:59.124000+00:00</updated>
+    <author>
+      <name>/u/Almanthari</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/alnadher/Madar"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvdpwb/built_an_offline_spatial_notes_desktop_widgets/"/>
+    <published>2026-12-28T05:46:59.124000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvdaxv/my_first_ever_program_an_agent_to_interfere_live/</id>
+    <title>My first ever program, an agent to interfere live on excel</title>
+    <updated>2026-12-28T05:23:23.152000+00:00</updated>
+    <author>
+      <name>/u/Nyra_machines</name>
+    </author>
+    <content type="html">&lt;a href="https://github.com/nyra-machines/NYRA_agent.git"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvdaxv/my_first_ever_program_an_agent_to_interfere_live/"/>
+    <published>2026-12-28T05:23:23.152000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvbydh/hindsight_open_source_chess_coach_that_runs_fully/</id>
     <title>Hindsight - open source chess coach that runs fully on ur phone (Flutter, Rust, Stockfish)</title>
@@ -84,17 +227,6 @@
     <published>2026-12-28T02:35:30.225000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yva1so/coilbase_petclinic_a_lightweight_spring_petclinic/</id>
-    <title>CoilBase PetClinic: A lightweight Spring PetClinic rewrite with lower memory usage, faster startup, and improved latency</title>
-    <updated>2026-12-28T02:34:12.849000+00:00</updated>
-    <author>
-      <name>/u/fykup</name>
-    </author>
-    <content type="html">&lt;a href="https://github.com/ejboy/coilbase-petclinic"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yva1so/coilbase_petclinic_a_lightweight_spring_petclinic/"/>
-    <published>2026-12-28T02:34:12.849000+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv9zjf/dvn_version_control_for_data_with_gitstyle/</id>
     <title>dvn — Version control for data, with Git-style commands and dataset-aware diffs</title>
     <updated>2026-12-28T02:31:05.297000+00:00</updated>
@@ -148,137 +280,5 @@
     <content type="html">&lt;a href="https://github.com/mkprimestudio/redact-doctor"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv890l/redact_doctor_finds_text_still_hidden_under_black/"/>
     <published>2026-12-28T01:04:20.608000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv7z5t/fander_a_free_opensource_fanfiction_and_ebook/</id>
-    <title>Fander: a free, open-source fanfiction and ebook reader that searches AO3, reads stories aloud and translates them offline</title>
-    <updated>2026-12-28T00:51:23.177000+00:00</updated>
-    <author>
-      <name>/u/Critical_Smile183</name>
-    </author>
-    <content type="html">&lt;a href="https://github.com/Juan17la/fander"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv7z5t/fander_a_free_opensource_fanfiction_and_ebook/"/>
-    <published>2026-12-28T00:51:23.177000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv5w4v/i_made_a_small_slightly_silly_thing_star_the_repo/</id>
-    <title>I made a small, slightly silly thing: star the repo and you show up as a star in its README</title>
-    <updated>2026-12-27T23:18:09.758000+00:00</updated>
-    <author>
-      <name>/u/Awacer</name>
-    </author>
-    <content type="html">&lt;a href="https://github.com/emrehangorgec/starsky"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv5w4v/i_made_a_small_slightly_silly_thing_star_the_repo/"/>
-    <published>2026-12-27T23:18:09.758000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv596o/winstats_system_monitor_that_lives_inside_the/</id>
-    <title>winstats - system monitor that lives inside the Windows taskbar (Rust, MIT)</title>
-    <updated>2026-12-27T22:49:07.357000+00:00</updated>
-    <author>
-      <name>/u/m_g_v_s</name>
-    </author>
-    <content type="html">&lt;a href="https://github.com/mgvs/winstats"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv596o/winstats_system_monitor_that_lives_inside_the/"/>
-    <published>2026-12-27T22:49:07.357000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv505s/pawdeck_i_turned_my_old_tablet_into_a_windows/</id>
-    <title>PawDeck — I turned my old tablet into a Windows audio mixer that switches to ETS2 and Minecraft controls</title>
-    <updated>2026-12-27T22:37:27.944000+00:00</updated>
-    <author>
-      <name>/u/_timo_lays_</name>
-    </author>
-    <content type="html">&lt;a href="https://github.com/milktimo6/PawDeck/"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv505s/pawdeck_i_turned_my_old_tablet_into_a_windows/"/>
-    <published>2026-12-27T22:37:27.944000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv4xa3/unexport_turn_app_data_exports_whatsapp_chatgpt/</id>
-    <title>unexport — turn app data exports (WhatsApp, ChatGPT, Instagram, Discord, Telegram...) into clean Markdown + JSON</title>
-    <updated>2026-12-27T22:33:51.040000+00:00</updated>
-    <author>
-      <name>/u/wa6mProject</name>
-    </author>
-    <content type="html">&lt;a href="https://github.com/Wa6m/unexport"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv4xa3/unexport_turn_app_data_exports_whatsapp_chatgpt/"/>
-    <published>2026-12-27T22:33:51.040000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv4ujl/i_made_questlog_pixel_art_cards_for_your_github/</id>
-    <title>I made Questlog, pixel art cards for your GitHub profile, written in rust</title>
-    <updated>2026-12-27T22:30:33.572000+00:00</updated>
-    <author>
-      <name>/u/warparri</name>
-    </author>
-    <content type="html">&lt;a href="https://github.com/BaranDev/questlog-github-stats"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv4ujl/i_made_questlog_pixel_art_cards_for_your_github/"/>
-    <published>2026-12-27T22:30:33.572000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv4u8r/unsleep_for_everyone_who_wiggles_the_mouse_so/</id>
-    <title>Unsleep – for everyone who wiggles the mouse so their Mac won't fall asleep</title>
-    <updated>2026-12-27T22:30:11.717000+00:00</updated>
-    <author>
-      <name>/u/fndri_</name>
-    </author>
-    <content type="html">&lt;a href="https://github.com/fndri/unsleep"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv4u8r/unsleep_for_everyone_who_wiggles_the_mouse_so/"/>
-    <published>2026-12-27T22:30:11.717000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv44tu/shell_passwordgated_linux_dev_workspace_security/</id>
-    <title>Shell: Password-gated Linux dev workspace + security scanner that runs from a USB in RAM</title>
-    <updated>2026-12-27T21:58:14.058000+00:00</updated>
-    <author>
-      <name>/u/Only_Bath697</name>
-    </author>
-    <content type="html">&lt;a href="https://github.com/Sou1lah/portable-env"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv44tu/shell_passwordgated_linux_dev_workspace_security/"/>
-    <published>2026-12-27T21:58:14.058000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv3up8/archetypepy_write_import_rules_for_your_python/</id>
-    <title>archetype-py: write import rules for your Python project as functions, and CI fails when someone breaks one</title>
-    <updated>2026-12-27T21:45:30.426000+00:00</updated>
-    <author>
-      <name>/u/mossab_tech</name>
-    </author>
-    <content type="html">&lt;a href="https://github.com/MossabArektout/archetype-py"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv3up8/archetypepy_write_import_rules_for_your_python/"/>
-    <published>2026-12-27T21:45:30.426000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv3nws/madriguera_a_private_cozy_new_tab_page_for/</id>
-    <title>Madriguera: a private, cozy new tab page for Chromium browsers, themed with Catppuccin Mocha</title>
-    <updated>2026-12-27T21:37:02.201000+00:00</updated>
-    <author>
-      <name>/u/dreamofdeathz7</name>
-    </author>
-    <content type="html">&lt;a href="https://github.com/Dreamofdeathz/Madriguera"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv3nws/madriguera_a_private_cozy_new_tab_page_for/"/>
-    <published>2026-12-27T21:37:02.201000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv35qy/i_made_a_pixel_pet_for_github_profiles_and/</id>
-    <title>I made a pixel pet for GitHub profiles and somehow ended up building a multiplayer pet world</title>
-    <updated>2026-12-27T21:14:48.592000+00:00</updated>
-    <author>
-      <name>/u/7nullbyte</name>
-    </author>
-    <content type="html">&lt;a href="https://github.com/7NullByte/pixel-pet"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv35qy/i_made_a_pixel_pet_for_github_profiles_and/"/>
-    <published>2026-12-27T21:14:48.592000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yv2xbg/i_built_rustifinizer_a_tool_that_analyzes_any/</id>
-    <title>I built Rustifinizer — a tool that analyzes any codebase and turns it into Rust with the best architecture possible for 1-to-1 functionality</title>
-    <updated>2026-12-27T21:04:30.120000+00:00</updated>
-    <author>
-      <name>/u/AbbreviationsFar7257</name>
-    </author>
-    <content type="html">&lt;a href="https://github.com/Yahiaashry/rustifinizer"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yv2xbg/i_built_rustifinizer_a_tool_that_analyzes_any/"/>
-    <published>2026-12-27T21:04:30.120000+00:00</published>
   </entry>
 </feed>

@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/signal/.rss</id>
   <title>r/signal</title>
-  <updated>2026-12-27T20:37:54.043000+00:00</updated>
+  <updated>2026-12-28T08:16:20.219000+00:00</updated>
   <link href="https://www.reddit.com/r/signal/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/signal</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/signal/comments/1yvgag3/why_the_additional_need_for_these_permissions/</id>
+    <title>Why the additional need for these permissions when updating flatpak on Linux?</title>
+    <updated>2026-12-28T08:16:20.219000+00:00</updated>
+    <author>
+      <name>/u/SeaColorSnow</name>
+    </author>
+    <content type="html">I am no specialist here and I also looked up the latest release notes on GitHub, but can anyone help me understand the need for SDA with elevated permissions? &lt;br&gt;&lt;br&gt;Thank you in advance.</content>
+    <link href="https://www.reddit.com/r/signal/comments/1yvgag3/why_the_additional_need_for_these_permissions/"/>
+    <published>2026-12-28T08:16:20.219000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/signal/comments/1yv2bp9/invite_a_friend/</id>
     <title>Invite a friend</title>
@@ -269,16 +280,5 @@
     <content type="html">Re-registration failure. Beein inactive for a while. It asked me to register again. When I try, it writes: &amp;quot;We are unable to send an SMS to your number. Please try again in several hours.&amp;quot; It&amp;#x27;s been several days. What can be an issue?</content>
     <link href="https://www.reddit.com/r/signal/comments/1yoyzui/having_issue_with_reregistration/"/>
     <published>2026-12-19T22:04:23.117000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/signal/comments/1yox36x/signals_finances_2025/</id>
-    <title>Signals Finances 2025</title>
-    <updated>2026-12-19T20:34:06.120000+00:00</updated>
-    <author>
-      <name>/u/bangersandmash2020</name>
-    </author>
-    <content type="html">I figured Ill update my previous years post with how things look like like today. Signal has posted their annual financial information here https://projects.propublica.org/nonprofits/organizations/824506840 &lt;br&gt;&lt;br&gt;There is zero use of AI in this post, so if there are any mistakes its purely human :) . &lt;br&gt;&lt;br&gt;in 2025, Signal had revenues of $37mn, with expenses of $41.2mn. Their net income was -$4.2mn and net assets was -$8.4mn &lt;br&gt;&lt;br&gt;Revenue sources - This is their highest revenue on record, driven primarily by donations. Previous years had included sales, royalties etc but this year is simpler. Donations grew by 56.7% which is massive. Program services has been steadily dropping while investment income is in the same region. &lt;br&gt;&lt;br&gt;Items 2025 2024 2023 Contributions $34,227,716 $21,843,492 $22,687,563 Program Services $2,128,353 $6,386,666 $10,269,447 Investment Income $669,315 $677,712 $661,779 Sale of Assets $505,667 $862,193 Royalties $1,270,012 Total $37,025,384 $29,413,537 $35,750,994 &lt;br&gt;&lt;br&gt;Expenses - Salaries are 50% of the expenses, with Meredith Whitaker taking a salary cut going from $743,531 to $568,908. &lt;br&gt;&lt;br&gt;Items 2025 2024 2023 Salaries $20,828,435 $19,573,873 $17,510,729 Other Expenses $20,455,195 $18,445,823 $18,297,765 Total $41,283,630 $38,019,696 $35,808,494 &lt;br&gt;&lt;br&gt;Cloud Provider - Microsoft is no longer a cloud service provider, Infobib has been added as a phone services provider. SMS verification continues being a huge expense. &lt;br&gt;&lt;br&gt;Items 2025 2024 2023 Twilio $4,902,790 $2,798,943 $4,123,429 Amazon Web Svc $2,861,729 $2,665,591 $2,298,031 Google $1,406,260 $2,244,772 $1,869,005 Microsoft $0 $832,970 $1,384,922 Messagebird $1,367,891 $1,270,470 $1,392,653 Infobib $1,206,998 $0 $0 Total $11,745,668 $9,812,746 $11,068,040 &lt;br&gt;&lt;br&gt;Overall I think next year we start seeing the impact of paid services like message backup come in to play and If donations keep pace we might finally see Signal break even or even have a profit. How much of Actons loan gift is left is also difficult to decipher &lt;br&gt;&lt;br&gt;Your friendly reminder to donate and if your company has a matching program, thats an easy way to double your impact.</content>
-    <link href="https://www.reddit.com/r/signal/comments/1yox36x/signals_finances_2025/"/>
-    <published>2026-12-19T20:34:06.120000+00:00</published>
   </entry>
 </feed>
