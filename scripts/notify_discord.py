@@ -2,15 +2,13 @@
 
 import json
 import os
+import shutil
+import subprocess
 import sys
-import urllib.error
-import urllib.request
+import time
 
-HEADERS = {
-    "Content-Type": "application/json",
-    "Accept": "application/json",
-    "User-Agent": "Mozilla/5.0 (compatible; reddit-rss-proxy/1.0; +https://github.com/nullcpy/reddit-rss)",
-}
+# flags: 4 = SUPPRESS_EMBEDS, so feed URLs and Discord invites do not unfurl.
+EXTRA_FIELDS = {"allowed_mentions": {"parse": []}, "flags": 4}
 
 
 def main():
@@ -21,16 +19,29 @@ def main():
     if not webhook:
         print("DISCORD_WEBHOOK_URL is not set; skipping notification", file=sys.stderr)
         return 0
-    payload = json.dumps({"content": message[:1900]}).encode("utf-8")
-    request = urllib.request.Request(webhook, data=payload, headers=HEADERS, method="POST")
-    try:
-        with urllib.request.urlopen(request, timeout=15) as response:
-            response.read()
-    except urllib.error.HTTPError as error:
-        print(f"Discord notification failed (HTTP {error.code}): {error.read().decode(errors='replace')}",
-              file=sys.stderr)
-    except urllib.error.URLError as error:
-        print(f"Discord notification failed: {error.reason}", file=sys.stderr)
+    curl = shutil.which("curl")
+    if not curl:
+        print("Discord notification failed: curl is not installed", file=sys.stderr)
+        return 0
+
+    payload = json.dumps({"content": message[:1900], **EXTRA_FIELDS})
+    for attempt in range(2):
+        result = subprocess.run(
+            [curl, "-sS", "-o", "-", "-w", "\n%{http_code}", "-X", "POST",
+             "-H", "Content-Type: application/json", "--data-binary", "@-", webhook],
+            input=payload, text=True, capture_output=True, timeout=20,
+        )
+        if result.returncode != 0:
+            print(f"Discord webhook request failed: {result.stderr.strip()}", file=sys.stderr)
+            return 0
+        body, _, code = result.stdout.rpartition("\n")
+        if code.startswith("2"):
+            return 0
+        if code == "429" and attempt == 0:
+            time.sleep(2)
+            continue
+        print(f"Discord notification failed (HTTP {code}): {body.strip()[:200]}", file=sys.stderr)
+        return 0
     return 0
 
 

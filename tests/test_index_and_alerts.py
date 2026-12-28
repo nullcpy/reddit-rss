@@ -2,10 +2,10 @@ import io
 import json
 import os
 from pathlib import Path
+import subprocess
 import tempfile
 import unittest
 from unittest.mock import patch
-import urllib.error
 
 from scripts import detect_changes as changes
 from scripts import feeds_index, notify_discord
@@ -66,27 +66,35 @@ class ChangeDetectionTests(unittest.TestCase):
 
 class DiscordTests(unittest.TestCase):
     def test_noop_without_webhook(self):
-        with patch.dict(os.environ, {}, clear=True), patch.object(notify_discord.urllib.request, "urlopen") as urlopen:
+        with (patch.dict(os.environ, {}, clear=True),
+              patch.object(notify_discord.subprocess, "run") as run):
             with patch("sys.stdin", io.StringIO("hello")):
                 self.assertEqual(notify_discord.main(), 0)
-        urlopen.assert_not_called()
+        run.assert_not_called()
 
-    def test_posts_message_to_webhook(self):
-        response = patch.object(notify_discord.urllib.request, "urlopen")
-        with patch.dict(os.environ, {"DISCORD_WEBHOOK_URL": "https://discord.com/api/webhooks/test"}), response as urlopen:
+    def test_posts_message_with_embeds_suppressed(self):
+        result = subprocess.CompletedProcess([], 0, stdout="\n204", stderr="")
+        with (patch.dict(os.environ, {"DISCORD_WEBHOOK_URL": "https://discord.com/api/webhooks/test"}),
+              patch.object(notify_discord.subprocess, "run", return_value=result) as run):
             with patch("sys.stdin", io.StringIO("Added r/mcp: https://example.org/mcp.xml\n")):
                 self.assertEqual(notify_discord.main(), 0)
-            request = urlopen.call_args.args[0]
-            self.assertEqual(request.full_url, "https://discord.com/api/webhooks/test")
-            self.assertEqual(json.loads(request.data)["content"], "Added r/mcp: https://example.org/mcp.xml")
-            self.assertIn("Mozilla/", request.headers["User-agent"])
+            args = run.call_args.args[0]
+            self.assertEqual(args[-1], "https://discord.com/api/webhooks/test")
+            payload = json.loads(run.call_args.kwargs["input"])
+            self.assertEqual(payload["content"], "Added r/mcp: https://example.org/mcp.xml")
+            self.assertEqual(payload["flags"], 4)
+            self.assertEqual(payload["allowed_mentions"], {"parse": []})
 
-    def test_http_error_is_not_fatal(self):
-        failure = urllib.error.HTTPError("https://discord.com/api/webhooks/test", 403, "Forbidden", {}, None)
+    @patch.object(notify_discord.time, "sleep")
+    def test_rate_limit_retries_once_and_errors_are_not_fatal(self, sleep):
+        limited = subprocess.CompletedProcess([], 0, stdout='{"message":"rate limited"}\n429', stderr="")
+        rejected = subprocess.CompletedProcess([], 0, stdout='{"message":"forbidden"}\n403', stderr="")
         with (patch.dict(os.environ, {"DISCORD_WEBHOOK_URL": "https://discord.com/api/webhooks/test"}),
-              patch.object(notify_discord.urllib.request, "urlopen", side_effect=failure)):
+              patch.object(notify_discord.subprocess, "run", side_effect=[limited, rejected]) as run):
             with patch("sys.stdin", io.StringIO("hello")):
                 self.assertEqual(notify_discord.main(), 0)
+            self.assertEqual(run.call_count, 2)
+            sleep.assert_called_once_with(2)
 
 
 if __name__ == "__main__":
