@@ -8,7 +8,7 @@ This helps Feedly or FreshRSS grab the latest Atom feeds for various subreddits 
 
 To add a new subreddit to this repo, ask in Discord: https://discord.gg/8ek9e9yMfb
 
-You can copy the available feed URLs from [FEEDS.md](FEEDS.md).
+You can copy the available feed URLs from [here](https://nullcpy.github.io/reddit-rss).
 
 ## Host your own copy
 
