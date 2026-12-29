@@ -2,10 +2,25 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-29T01:13:44.644000+00:00</updated>
+  <updated>2026-12-29T02:13:37.555000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yw3uwz/creamapi_not_unlocking_dlc_planet_zoo_2/</id>
+    <title>CreamAPI not unlocking DLC? (Planet Zoo 2)</title>
+    <updated>2026-12-29T02:13:37.555000+00:00</updated>
+    <author>
+      <name>/u/Ytrewq467</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/bsqb4qzlqeai1.png" alt="CreamAPI not unlocking DLC? (Planet Zoo 2)" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yw3uwz"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yw3uwz/creamapi_not_unlocking_dlc_planet_zoo_2/"/>
+    <link href="https://i.redd.it/bsqb4qzlqeai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/5nke9oiqqeai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/kylx5iytqeai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/ti53qnytqeai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-29T02:13:37.555000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yw2n05/pre_made_planner_pdf/</id>
     <title>Pre made Planner pdf</title>
@@ -269,16 +284,5 @@
     <content type="html">Saw avengers doomsday a few days ago,a little disappointed so decided to watch secret wars(2015)✌🏿.need some website to read.</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yvqfwx/where_to_read_marvel_comics/"/>
     <published>2026-12-28T16:49:32.212000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yvoez0/is_filecr_is_safe_for_downloading_softwares/</id>
-    <title>Is Filecr is safe for downloading softwares ?</title>
-    <updated>2026-12-28T15:28:44.658000+00:00</updated>
-    <author>
-      <name>/u/Overall_Charge_773</name>
-    </author>
-    <content type="html">Am a student and i cant afford a editing softwares montly subscriptions , i have downloaded many times from filecr and nothing happend but in my previous pc and now i have new and i dont wanna take any risk ! &lt;br&gt;&lt;br&gt;If it is not safe, do you guys have alternatives for these softwares ?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yvoez0/is_filecr_is_safe_for_downloading_softwares/"/>
-    <published>2026-12-28T15:28:44.658000+00:00</published>
   </entry>
 </feed>
