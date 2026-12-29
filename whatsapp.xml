@@ -2,10 +2,56 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-29T07:58:38.548000+00:00</updated>
+  <updated>2026-12-29T10:44:29.563000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1ywd1gm/cant_log_in_to_whatsapp_after_software_update_ios/</id>
+    <title>Can't log in to Whatsapp after software update (iOS)</title>
+    <updated>2026-12-29T10:44:29.563000+00:00</updated>
+    <author>
+      <name>/u/Maleficent-Use7191</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/ogdk89nz9hai1.png" alt="Can&amp;#x27;t log in to Whatsapp after software update (iOS)" loading="lazy"&gt; &lt;a href="https://i.redd.it/ogdk89nz9hai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1ywd1gm/cant_log_in_to_whatsapp_after_software_update_ios/"/>
+    <link href="https://i.redd.it/ogdk89nz9hai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-29T10:44:29.563000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1ywcjrm/help_to_recover_my_account/</id>
+    <title>Help to recover my account</title>
+    <updated>2026-12-29T10:14:51.176000+00:00</updated>
+    <author>
+      <name>/u/Equivalent-Year-6967</name>
+    </author>
+    <content type="html">I&amp;#x27;m about to reach day 60 of my ban. For those who have recovered their accounts, how did you do it?</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1ywcjrm/help_to_recover_my_account/"/>
+    <published>2026-12-29T10:14:51.176000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1ywcjkn/facebook_disabled_with_whatsapp_connected_to_it/</id>
+    <title>Facebook disabled with Whatsapp connected to it! Help!</title>
+    <updated>2026-12-29T10:14:29.780000+00:00</updated>
+    <author>
+      <name>/u/True-Newspaper9301</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1ywcjkn/facebook_disabled_with_whatsapp_connected_to_it/"&gt;Facebook disabled with Whatsapp connected to it! Help!&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1ywcjkn/facebook_disabled_with_whatsapp_connected_to_it/"/>
+    <published>2026-12-29T10:14:29.780000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1ywcj5y/whatsapp_cloud_storage_when/</id>
+    <title>WhatsApp cloud storage, when ????</title>
+    <updated>2026-12-29T10:13:47.284000+00:00</updated>
+    <author>
+      <name>/u/Human_History01</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/wgtblili4hai1.png" alt="WhatsApp cloud storage, when ????" loading="lazy"&gt; &lt;a href="https://i.redd.it/wgtblili4hai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1ywcj5y/whatsapp_cloud_storage_when/"/>
+    <link href="https://i.redd.it/wgtblili4hai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-29T10:13:47.284000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1ywacq6/unable_to_reinstall_whatsapp_facing_an/</id>
     <title>Unable to Reinstall WhatsApp – Facing an Installation Error</title>
@@ -245,52 +291,5 @@
     <content type="html">Hi there! I want to delete some photos (for both recipients) in a WhatsApp chat. If these are historic and I delete for everyone, will the other person receive a notification at the time to say that I’ve deleted messages??</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yvs0zp/deleting_photos/"/>
     <published>2026-12-28T17:51:36.529000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yvr0c5/how_do_i_avoid_my_account_getting_suspendedbanned/</id>
-    <title>How do I avoid my account getting suspended/banned for doing normal things?</title>
-    <updated>2026-12-28T17:10:55.440000+00:00</updated>
-    <author>
-      <name>/u/TankTheTech</name>
-    </author>
-    <content type="html">Long story short, I&amp;#x27;ve used WhatsApp for years with no problems, and have a community set up for my work that has 60+ people on it. I&amp;#x27;ve NEVER had an issue adding people before, even in mass (30+ at a time). &lt;br&gt;&lt;br&gt;Last night, I was setting up new people and the second I tried to add people, my account gets locked up and suspended with no reasoning. I requested a review, which did get turned around, and I start using WhatsApp again. &lt;br&gt;&lt;br&gt;Less than 24 hours later, it happens again when trying to add more people to the group (only about 15 this time, cause I figure less would be better), and it suspended my account again. &lt;br&gt;&lt;br&gt;Is there a way to explain this to WhatsApp or contact them directly in a way that will get an actual answer? My only thought is that their Meta Spam/Scam parameters are just ridiculously strict, but you&amp;#x27;d think that it could differentiate between someone adding a bunch of random numbers, or someone who&amp;#x27;s actually had that group active for 2+ years and is adding new people.</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yvr0c5/how_do_i_avoid_my_account_getting_suspendedbanned/"/>
-    <published>2026-12-28T17:10:55.440000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yvqjvv/what_happened_to_the_messages_reminder_option/</id>
-    <title>what happened to the messages reminder option?</title>
-    <updated>2026-12-28T16:53:47.587000+00:00</updated>
-    <author>
-      <name>/u/BernardoHein</name>
-    </author>
-    <content type="html">does anyone else remember when WA had an option to remind users to read a message, just like a reminder? &lt;br&gt;&lt;br&gt;now it seems the update is simply gone, idk why</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yvqjvv/what_happened_to_the_messages_reminder_option/"/>
-    <published>2026-12-28T16:53:47.587000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yvqcmk/the_scheduled_messages_are_a_bit_quirky/</id>
-    <title>the scheduled messages are a bit quirky</title>
-    <updated>2026-12-28T16:46:00.302000+00:00</updated>
-    <author>
-      <name>/u/BernardoHein</name>
-    </author>
-    <content type="html">so, I just got the scheduled messages update some days ago and I noticed a few things: &lt;br&gt;&lt;br&gt;- you can&amp;#x27;t edit the messages you have sent, nor the date/time &lt;br&gt;&lt;br&gt;- the messages are sent one minute before you set the date/time. f.e., if i schedule a message to be sent at 12:00, it&amp;#x27;ll be sent at 11:59 &lt;br&gt;&lt;br&gt;is that how it should be?</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yvqcmk/the_scheduled_messages_are_a_bit_quirky/"/>
-    <published>2026-12-28T16:46:00.302000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yvoq54/whatsapp_scam/</id>
-    <title>Whatsapp Scam</title>
-    <updated>2026-12-28T15:41:05.045000+00:00</updated>
-    <author>
-      <name>/u/Round-Floor-1662</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/cmbsdwizlbai1.jpeg" alt="Whatsapp Scam" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yvoq54"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yvoq54/whatsapp_scam/"/>
-    <link href="https://i.redd.it/cmbsdwizlbai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/naiiuwizlbai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/zmgj5wizlbai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-28T15:41:05.045000+00:00</published>
   </entry>
 </feed>

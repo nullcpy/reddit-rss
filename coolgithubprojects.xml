@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-29T09:59:24.490000+00:00</updated>
+  <updated>2026-12-29T10:15:23.983000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywck1v/preflightsec_a_free_opensource_security_scanner/</id>
+    <title>Preflightsec : a free open-source security scanner for AI-built websites (made in Python)</title>
+    <updated>2026-12-29T10:15:23.983000+00:00</updated>
+    <author>
+      <name>/u/Roggzy</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/BcA18nSsknqf13-Gn35Gt4OppsfuSzELYPGC6LFj1zc.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=7fe1757edeabfa462f2d6ea71cbf135253582522" alt="Preflightsec : a free open-source security scanner for AI-built websites (made in Python)" loading="lazy"&gt; &lt;a href="https://github.com/roggzy/preflightsec"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywck1v/preflightsec_a_free_opensource_security_scanner/"/>
+    <link href="https://external-preview.redd.it/BcA18nSsknqf13-Gn35Gt4OppsfuSzELYPGC6LFj1zc.png?width=140&amp;height=70&amp;auto=webp&amp;s=7fe1757edeabfa462f2d6ea71cbf135253582522"/>
+    <published>2026-12-29T10:15:23.983000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywcaip/godotsfxplayer_play_sound_effects_in_godot_4_by/</id>
     <title>godot-sfx-player: play sound effects in Godot 4 by file name, with 60 free sounds included</title>
@@ -292,17 +304,5 @@
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvzj5v/zrowui_a_native_ui_engine_in_blood_one_codebase/"/>
     <link href="https://external-preview.redd.it/3XAbHMi9jx1K0bsbnepsYZ-Hkl6CfwyQXgfeZbbOuEk.png?width=140&amp;height=70&amp;auto=webp&amp;s=6e97b1d7131960e589d359daf75ebbb5163a9fc5"/>
     <published>2026-12-28T22:58:20.707000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvz2jc/introducing_bloodcore_a_utility_library_for_blood/</id>
-    <title>🩸 Introducing BloodCore — A utility library for Blood</title>
-    <updated>2026-12-28T22:37:57.194000+00:00</updated>
-    <author>
-      <name>/u/Rch-Caesar</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/xmjDPiK_cQ74SYi92r8PsG6jky9N_mGEFJ_R4g9AzeU.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=588a760458cf1b5c7b891856a1abefb4c26de550" alt="🩸 Introducing BloodCore — A utility library for Blood" loading="lazy"&gt; &lt;a href="https://github.com/rachedi-v3x/bloodcore"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvz2jc/introducing_bloodcore_a_utility_library_for_blood/"/>
-    <link href="https://external-preview.redd.it/xmjDPiK_cQ74SYi92r8PsG6jky9N_mGEFJ_R4g9AzeU.png?width=140&amp;height=70&amp;auto=webp&amp;s=588a760458cf1b5c7b891856a1abefb4c26de550"/>
-    <published>2026-12-28T22:37:57.194000+00:00</published>
   </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/PiratingWebsites/.rss</id>
   <title>r/PiratingWebsites</title>
-  <updated>2026-12-29T09:25:13.777000+00:00</updated>
+  <updated>2026-12-29T10:21:23.715000+00:00</updated>
   <link href="https://www.reddit.com/r/PiratingWebsites/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/PiratingWebsites</subtitle>
@@ -17,6 +17,22 @@
     <link href="https://www.reddit.com/r/PiratingWebsites/comments/1xukk3d/welcome_to_rpiratingwebsites/"/>
     <link href="https://styles.redditmedia.com/t5_dr8nhf/styles/profileIcon_ffxhv0nam34i1.png?width=64&amp;height=64&amp;frame=1&amp;auto=webp&amp;crop=64%3A64%2Csmart&amp;s=9e38c9a1d0f2e08407f9923f1424235f6b6c9c2c"/>
     <published>2026-11-12T18:28:44.144000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiratingWebsites/comments/1ywcnr8/streamvault_a_truly_adfree_streaming_experience/</id>
+    <title>StreamVault: A Truly Ad-Free Streaming Experience no ad blockers required and works on all devices a great way to watch your media and its opensource</title>
+    <updated>2026-12-29T10:21:23.715000+00:00</updated>
+    <author>
+      <name>/u/Evening-Newt9015</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/u1m8s9qs5hai1.png" alt="StreamVault: A Truly Ad-Free Streaming Experience no ad blockers required and works on all devices a great way to watch your media and its opensource" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1ywcnr8"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/PiratingWebsites/comments/1ywcnr8/streamvault_a_truly_adfree_streaming_experience/"/>
+    <link href="https://i.redd.it/u1m8s9qs5hai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/bj00uhat5hai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/1gmjysot5hai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/3pyymcau5hai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/in3vadlu5hai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-29T10:21:23.715000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/PiratingWebsites/comments/1ywbrei/any_apk_recommendations_which_streams_max/</id>
@@ -290,16 +306,5 @@
     <content type="html">I&amp;#x27;ve visited many sites, currently on Season 3 Episode 9. Whenever Missy starts saying, &amp;quot;Actually&amp;quot;, it starts to buffer. No matter what. What&amp;#x27;s a site where it can work cleanly?</content>
     <link href="https://www.reddit.com/r/PiratingWebsites/comments/1yvz87k/working_boy_meets_world/"/>
     <published>2026-12-28T22:44:50.871000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiratingWebsites/comments/1yvymp7/world_juniors_stream_site/</id>
-    <title>World Juniors Stream Site 🙏</title>
-    <updated>2026-12-28T22:18:38.098000+00:00</updated>
-    <author>
-      <name>/u/jXoXo__</name>
-    </author>
-    <content type="html">Looking for a site for world juniors and nhl either or but hoping for world juniors</content>
-    <link href="https://www.reddit.com/r/PiratingWebsites/comments/1yvymp7/world_juniors_stream_site/"/>
-    <published>2026-12-28T22:18:38.098000+00:00</published>
   </entry>
 </feed>
