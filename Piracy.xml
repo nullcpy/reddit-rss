@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-29T03:11:56.345000+00:00</updated>
+  <updated>2026-12-29T03:56:17.867000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yw5xtb/8muses_is_done/</id>
+    <title>8Muses is done</title>
+    <updated>2026-12-29T03:56:17.867000+00:00</updated>
+    <author>
+      <name>/u/SubmissiveDinosaur</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/giwcmngu8fai1.png" alt="8Muses is done" loading="lazy"&gt; &lt;a href="https://i.redd.it/giwcmngu8fai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yw5xtb/8muses_is_done/"/>
+    <link href="https://i.redd.it/giwcmngu8fai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-29T03:56:17.867000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yw51nw/why_arent_kino_tvxupermagis_tvtelelatino_like/</id>
     <title>Why aren't Kino TV/Xuper/Magis TV/Telelatino like apps popular in the English speaking pirate community?</title>
@@ -51,7 +63,7 @@
     <content type="html">&lt;img src="https://external-preview.redd.it/used-chatgpt-to-make-me-an-app-for-the-firestick-v0-NzF0MHYzYnh0ZWFpMeNdK8E7EwubWa9hxG7qqqx-TGmz6-2Vlb7QFlCZVm5x.jpeg?width=640&amp;amp;crop=smart&amp;amp;format=pjpg&amp;amp;auto=webp&amp;amp;s=b9b0116eac9b3d7e4f20adc5b675c56536852218" alt="Used chatGPT to make me an app for the firestick" loading="lazy"&gt; &lt;a href="https://v.redd.it/v47ssjdxteai1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yw47r1/used_chatgpt_to_make_me_an_app_for_the_firestick/"/>
     <link href="https://external-preview.redd.it/used-chatgpt-to-make-me-an-app-for-the-firestick-v0-NzF0MHYzYnh0ZWFpMeNdK8E7EwubWa9hxG7qqqx-TGmz6-2Vlb7QFlCZVm5x.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=b9b0116eac9b3d7e4f20adc5b675c56536852218"/>
-    <link href="https://v.redd.it/v47ssjdxteai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801108045%2CZmQ4MTM1Y2M1YjZlZGZkNmVmODY4MGQxYzY0YmU0NWUzYmMxNWMwYjdkZTU0YzM3MDM5N2I2ZGRhM2I4Mzc1YQ%3D%3D"/>
+    <link href="https://v.redd.it/v47ssjdxteai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801110447%2CMGQxOTZiNWZlN2Y4MmE5MDU5NTAzOGYwODQyMTZhMjU2ZmYzODUzMzEzY2MxYjExNzRhMDMyYTM3MmFiMDlhYg%3D%3D"/>
     <published>2026-12-29T02:30:52.538000+00:00</published>
   </entry>
   <entry>
@@ -278,16 +290,5 @@
     <content type="html">Hey all,&lt;br&gt;Very new to sailing. Never use it for myself, but would like to find some toddler storytelling/audiobooks. Any suggestions where to find content and how to go about getting it…? So far I’ve solved YT (which has been okay so far) and I know of LibriVox (which is very limited). Appreciate any and all suggestions. &lt;br&gt;&lt;br&gt;FYI I have no VPN, I’m in USA.</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yvuw18/toddler_stories_audiobooks/"/>
     <published>2026-12-28T19:44:38.994000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yvu7je/are_there_any_good_alternatives_to_annas_archive/</id>
-    <title>Are there any good alternatives to Anna’s Archive?</title>
-    <updated>2026-12-28T19:16:55.364000+00:00</updated>
-    <author>
-      <name>/u/Silent_Case_5282</name>
-    </author>
-    <content type="html">I tried z library but the book I want has a copyright complaint from the author 🤷‍♂️ &lt;br&gt;&lt;br&gt;Please help save lives.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yvu7je/are_there_any_good_alternatives_to_annas_archive/"/>
-    <published>2026-12-28T19:16:55.364000+00:00</published>
   </entry>
 </feed>
