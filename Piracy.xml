@@ -2,10 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-29T07:23:40.279000+00:00</updated>
+  <updated>2026-12-29T08:14:31.028000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywamd8/free_game_from_ea_launcher_mass_effect_legacy/</id>
+    <title>Free Game from EA Launcher (Mass Effect Legacy Edition)</title>
+    <updated>2026-12-29T08:14:31.028000+00:00</updated>
+    <author>
+      <name>/u/AllesMeins</name>
+    </author>
+    <content type="html">I love the Mass Effect games - unfortunately back then I bought them as a physical medium which forced me to put them inside the EA ecosphere. After I just learned by chance that they brought out a new launcher a while ago and you have to migrate (again) I just got tired of jumping through those hoops and I&amp;#x27;m afraid that I might someday lose those games because I eventually miss a deadline to migrate to yet another launcher. &lt;br&gt;&lt;br&gt;So I want to get those games out of there and have a backup that I can install without any launcher. I know that there is no regular way from EAs side to do this so what isv the best way to free the gamed I bought? Is there any at all? Could you give me any hints?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywamd8/free_game_from_ea_launcher_mass_effect_legacy/"/>
+    <published>2026-12-29T08:14:31.028000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywaj4w/fellow_sailor_watching_a_movie_thats_in_theatres/</id>
+    <title>Fellow sailor watching a movie that's in theatres rn</title>
+    <updated>2026-12-29T08:08:47.919000+00:00</updated>
+    <author>
+      <name>/u/Plastic_Tie_9261</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/ukphz5m7igai1.jpeg" alt="Fellow sailor watching a movie that&amp;#x27;s in theatres rn" loading="lazy"&gt; &lt;a href="https://i.redd.it/ukphz5m7igai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywaj4w/fellow_sailor_watching_a_movie_thats_in_theatres/"/>
+    <link href="https://i.redd.it/ukphz5m7igai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-29T08:08:47.919000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yw9ryn/house_of_the_dragon_is_the_most_pirated_tv_show/</id>
     <title>'House of the Dragon' Is The Most Pirated TV Show of 2026 * TorrentFreak</title>
@@ -186,7 +209,7 @@
     <content type="html">&lt;img src="https://external-preview.redd.it/used-chatgpt-to-make-me-an-app-for-the-firestick-v0-NzF0MHYzYnh0ZWFpMeNdK8E7EwubWa9hxG7qqqx-TGmz6-2Vlb7QFlCZVm5x.jpeg?width=640&amp;amp;crop=smart&amp;amp;format=pjpg&amp;amp;auto=webp&amp;amp;s=b9b0116eac9b3d7e4f20adc5b675c56536852218" alt="Used chatGPT to make me an app for the firestick" loading="lazy"&gt; &lt;a href="https://v.redd.it/v47ssjdxteai1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yw47r1/used_chatgpt_to_make_me_an_app_for_the_firestick/"/>
     <link href="https://external-preview.redd.it/used-chatgpt-to-make-me-an-app-for-the-firestick-v0-NzF0MHYzYnh0ZWFpMeNdK8E7EwubWa9hxG7qqqx-TGmz6-2Vlb7QFlCZVm5x.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=b9b0116eac9b3d7e4f20adc5b675c56536852218"/>
-    <link href="https://v.redd.it/v47ssjdxteai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801122263%2CYjMzOGVmODgwM2EyODk5Y2YxZjc3OWM5ZjE1YzNkMGJmNmIxMGUwZjEyZDEzZWY2ZDY5OWYzZmMzYTEzZTJjMg%3D%3D"/>
+    <link href="https://v.redd.it/v47ssjdxteai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801124289%2CZDNiOWE1N2YyMjc4NGZlYTAyNjI2N2U2OWFjODNmZDg2YmJhZmM0ZjBjNzA3MmZmM2Q2OWZlZDQ5ZDQ4YmY0Ng%3D%3D"/>
     <published>2026-12-29T02:30:52.538000+00:00</published>
   </entry>
   <entry>
@@ -270,27 +293,5 @@
     <content type="html">It appears EZTV is working correctly again as of at least a few hours ago. Video files are actually video files, not zipped malware. I generally use TorBox with EZTV and even they had purged most of their cached library from EZTV content for the past few days. Today much of EZTV&amp;#x27;s stuff is back on TorBox and are as they say they are. As always be careful with what you download though. 🏴‍☠️</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yw1edn/eztv_fixed/"/>
     <published>2026-12-29T00:16:11.574000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yw0te1/where_should_i_upload_my_textbooks_and/</id>
-    <title>Where should I upload my textbooks and supplementary materials?</title>
-    <updated>2026-12-28T23:54:50.760000+00:00</updated>
-    <author>
-      <name>/u/Unknow32415</name>
-    </author>
-    <content type="html">Hello, since education is now meaningless due to AI, I am going to post a compressed folder containing all the textbooks I collected while earning my associate&amp;#x27;s and bachelor&amp;#x27;s degrees in cybersecurity. What is a good site to post a compressed folder for others to download?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yw0te1/where_should_i_upload_my_textbooks_and/"/>
-    <published>2026-12-28T23:54:50.760000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yw0mus/how_to_submit_a_book_compilation_to_a_book_site/</id>
-    <title>How to Submit a Book Compilation to a Book Site?</title>
-    <updated>2026-12-28T23:46:40.128000+00:00</updated>
-    <author>
-      <name>/u/rickandmortyfan36</name>
-    </author>
-    <content type="html">I have recently made a compilation of &amp;quot;The Adventures of Ulysses&amp;quot; comics from my &amp;quot;Odyssey&amp;quot; magazine collection from the 80&amp;#x27;s, and I don&amp;#x27;t know where, or how, to submit them to a comics site. I can&amp;#x27;t find any &amp;#x27;submit&amp;#x27; button on the comics download sites. Can anyone help me? Thanks in advance.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yw0mus/how_to_submit_a_book_compilation_to_a_book_site/"/>
-    <published>2026-12-28T23:46:40.128000+00:00</published>
   </entry>
 </feed>

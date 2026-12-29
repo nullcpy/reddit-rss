@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-29T07:23:54.466000+00:00</updated>
+  <updated>2026-12-29T07:58:38.548000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1ywacq6/unable_to_reinstall_whatsapp_facing_an/</id>
+    <title>Unable to Reinstall WhatsApp – Facing an Installation Error</title>
+    <updated>2026-12-29T07:58:38.548000+00:00</updated>
+    <author>
+      <name>/u/6footwaalalaunda</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/knvscyheggai1.png" alt="Unable to Reinstall WhatsApp – Facing an Installation Error" loading="lazy"&gt; &lt;a href="https://i.redd.it/knvscyheggai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1ywacq6/unable_to_reinstall_whatsapp_facing_an/"/>
+    <link href="https://i.redd.it/knvscyheggai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-29T07:58:38.548000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yw9s3r/whatsapp_privacy_question_can_strangers_see_my/</id>
     <title>WhatsApp Privacy Question: Can Strangers See My Display Name?</title>
@@ -280,17 +292,5 @@
     <link href="https://i.redd.it/naiiuwizlbai1.png" rel="enclosure" type="image/png"/>
     <link href="https://i.redd.it/zmgj5wizlbai1.png" rel="enclosure" type="image/png"/>
     <published>2026-12-28T15:41:05.045000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yvo1mq/is_there_any_way_to_remove_an_unwanted_emoji_from/</id>
-    <title>Is There Any Way to Remove an Unwanted Emoji from WhatsApp Status Reply?</title>
-    <updated>2026-12-28T15:13:33.861000+00:00</updated>
-    <author>
-      <name>/u/Benzene-1-diol</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/9gr5tw43hbai1.jpeg" alt="Is There Any Way to Remove an Unwanted Emoji from WhatsApp Status Reply?" loading="lazy"&gt; &lt;a href="https://i.redd.it/9gr5tw43hbai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yvo1mq/is_there_any_way_to_remove_an_unwanted_emoji_from/"/>
-    <link href="https://i.redd.it/9gr5tw43hbai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-28T15:13:33.861000+00:00</published>
   </entry>
 </feed>
