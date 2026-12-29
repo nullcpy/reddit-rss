@@ -2,10 +2,45 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-29T14:34:38.781000+00:00</updated>
+  <updated>2026-12-29T15:53:57.830000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1ywjf0s/now_isnt_whatsapp_also_free/</id>
+    <title>Now isn't WhatsApp also free?</title>
+    <updated>2026-12-29T15:53:57.830000+00:00</updated>
+    <author>
+      <name>/u/No-Arm1744</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/jt778jf7tiai1.jpeg" alt="Now isn&amp;#x27;t WhatsApp also free?" loading="lazy"&gt; &lt;a href="https://i.redd.it/jt778jf7tiai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1ywjf0s/now_isnt_whatsapp_also_free/"/>
+    <link href="https://i.redd.it/jt778jf7tiai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-29T15:53:57.830000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1ywjd9o/just_tranferred_my_data_to_new_iphone_18_pro_and/</id>
+    <title>Just tranferred my data to new iphone 18 pro and got this error!</title>
+    <updated>2026-12-29T15:51:56.356000+00:00</updated>
+    <author>
+      <name>/u/ronikoberoi</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/thaysmeusiai1.png" alt="Just tranferred my data to new iphone 18 pro and got this error!" loading="lazy"&gt; &lt;a href="https://i.redd.it/thaysmeusiai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1ywjd9o/just_tranferred_my_data_to_new_iphone_18_pro_and/"/>
+    <link href="https://i.redd.it/thaysmeusiai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-29T15:51:56.356000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1ywj3me/admins_von_bestehenden_schreibgruppen_gesucht/</id>
+    <title>Admins von bestehenden Schreibgruppen gesucht – gemeinsames Dach als WhatsApp-Community</title>
+    <updated>2026-12-29T15:41:06.973000+00:00</updated>
+    <author>
+      <name>/u/Z_Element0</name>
+    </author>
+    <content type="html">Hallo zusammen, &lt;br&gt;&lt;br&gt;falls ihr bereits eine bestehende Schreibgruppe für Erwachsene (ab 18) leitet und Lust auf ein ruhiges gemeinsames Dach habt, bei dem alles freiwillig bleibt: &lt;br&gt;&lt;br&gt;Wir bringen aktuell mehrere eigenständige Gruppen in einer WhatsApp-Community zusammen. &lt;br&gt;&lt;br&gt;Die Idee dahinter ist vor allem praktisch für euch als Admins: So können neue Mitglieder gleich mehreren Gruppen beitreten, und eure Runde wird leichter mitgefunden, ohne dass ihr ständig allein nach neuen Leuten suchen müsst. &lt;br&gt;&lt;br&gt;Wie das aufgebaut ist: &lt;br&gt;&lt;br&gt;• Die Gruppen stehen dort wie getrennte Räume nebeneinander an einem Ort. &lt;br&gt;&lt;br&gt;• Eure Gruppe bleibt komplett für sich – mit eigenen Themen, eigenem Tempo und euch als Gruppenadmins. &lt;br&gt;&lt;br&gt;• Alles läuft entspannt, unaufgeregt und ohne Verpflichtungen. &lt;br&gt;&lt;br&gt;Klingt passend? &lt;br&gt;&lt;br&gt;Dann schreibt mir gern eine DM oder kurz in die Kommentare. &lt;br&gt;&lt;br&gt;PS: Solltest du selbst keine Gruppe leiten, kannst du mir natürlich trotzdem gerne schreiben und der Community einfach so beitreten.</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1ywj3me/admins_von_bestehenden_schreibgruppen_gesucht/"/>
+    <published>2026-12-29T15:41:06.973000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1ywhhvh/my_account_has_been_compromised/</id>
     <title>My account has been compromised</title>
@@ -40,17 +75,6 @@
     <link href="https://www.reddit.com/r/whatsapp/comments/1ywgz5y/just_why/"/>
     <link href="https://i.redd.it/5uqhmkmyaiai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-29T14:11:41.284000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1ywgx5a/accidentally_set_whatsapp_parental_controls_to/</id>
-    <title>Accidentally set WhatsApp Parental Controls to age 9 on iPhone — any way to reach human support or fix without deleting?</title>
-    <updated>2026-12-29T14:09:18.159000+00:00</updated>
-    <author>
-      <name>/u/Brave-Car-9482</name>
-    </author>
-    <content type="html">I was testing Parental Controls on my primary iPhone account, accidentally entered age 9, and linked it to my secondary account. Now I’m locked out of features like location sharing, and there’s no option to edit the age or turn off parental controls. &lt;br&gt;&lt;br&gt;I contacted WhatsApp Support, but I’m only getting automated AI/FAQ replies saying age verification isn&amp;#x27;t possible. Since it&amp;#x27;s my primary number, I don&amp;#x27;t want to delete the account and lose my chats and groups. &lt;br&gt;&lt;br&gt;Has anyone managed to reach an actual human at WhatsApp Support for this, or found any workaround to restore the account to normal without wiping it?</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1ywgx5a/accidentally_set_whatsapp_parental_controls_to/"/>
-    <published>2026-12-29T14:09:18.159000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1ywgwe0/whatsapp_keep_crash/</id>
@@ -129,18 +153,6 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1yweemn/250_too_2000_limit_increase/"&gt;250 too 2000 limit increase&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yweemn/250_too_2000_limit_increase/"/>
     <published>2026-12-29T12:03:44.451000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1ywe59t/unable_to_reinstall_whatsapp_facing_an/</id>
-    <title>Unable to Reinstall WhatsApp – Facing an Installation Error</title>
-    <updated>2026-12-29T11:49:47.513000+00:00</updated>
-    <author>
-      <name>/u/Spiritual_Pear7837</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/knvscyheggai1.png" alt="Unable to Reinstall WhatsApp – Facing an Installation Error" loading="lazy"&gt; &lt;a href="https://www.reddit.com/r/whatsapp/comments/1ywacq6/unable_to_reinstall_whatsapp_facing_an/"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1ywe59t/unable_to_reinstall_whatsapp_facing_an/"/>
-    <link href="https://i.redd.it/knvscyheggai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-29T11:49:47.513000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1ywe43y/scammers_and_groups/</id>
@@ -277,17 +289,5 @@
     <link href="https://www.reddit.com/r/whatsapp/comments/1yw2mdr/liquid_glass_on_ios_18/"/>
     <link href="https://i.redd.it/1wrrw6r0geai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-29T01:12:55.260000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yw2ccy/whatsapp_celebrates_2027_with_a_disco_ball_in_the/</id>
-    <title>WhatsApp celebrates 2027 with a disco ball in the chat screen!</title>
-    <updated>2026-12-29T01:00:05.674000+00:00</updated>
-    <author>
-      <name>/u/WABetaInfo</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/KVHvL8J3hfQPpkCyzkRdZ1suDppW2j8ylPxJVW9c3ks.jpeg?width=140&amp;amp;height=78&amp;amp;auto=webp&amp;amp;s=40834ef26461b92b4af8939f9fd830686485718a" alt="WhatsApp celebrates 2027 with a disco ball in the chat screen!" loading="lazy"&gt; &lt;a href="https://wabetainfo.com/whatsapp-celebrates-2027-with-a-disco-ball-in-the-chat-screen/"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yw2ccy/whatsapp_celebrates_2027_with_a_disco_ball_in_the/"/>
-    <link href="https://external-preview.redd.it/KVHvL8J3hfQPpkCyzkRdZ1suDppW2j8ylPxJVW9c3ks.jpeg?width=140&amp;height=78&amp;auto=webp&amp;s=40834ef26461b92b4af8939f9fd830686485718a"/>
-    <published>2026-12-29T01:00:05.674000+00:00</published>
   </entry>
 </feed>

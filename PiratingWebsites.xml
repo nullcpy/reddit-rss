@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/PiratingWebsites/.rss</id>
   <title>r/PiratingWebsites</title>
-  <updated>2026-12-29T14:24:22.077000+00:00</updated>
+  <updated>2026-12-29T15:25:38.126000+00:00</updated>
   <link href="https://www.reddit.com/r/PiratingWebsites/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/PiratingWebsites</subtitle>
@@ -19,15 +19,15 @@
     <published>2026-11-12T18:28:44.144000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/PiratingWebsites/comments/1ywh9gm/are_there_any_sites_that_let_you_watch_kc/</id>
-    <title>Are there any sites that let you watch kc undercover?</title>
-    <updated>2026-12-29T14:24:22.077000+00:00</updated>
+    <id>https://www.reddit.com/r/PiratingWebsites/comments/1ywiq74/movie_kill_me_charlie_day_2026/</id>
+    <title>(Movie) Kill Me. Charlie Day (2026)</title>
+    <updated>2026-12-29T15:25:38.126000+00:00</updated>
     <author>
-      <name>/u/unknown_redditor2009</name>
+      <name>/u/Hot-Region187</name>
     </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/PiratingWebsites/comments/1ywh9gm/are_there_any_sites_that_let_you_watch_kc/"&gt;Are there any sites that let you watch kc undercover?&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/PiratingWebsites/comments/1ywh9gm/are_there_any_sites_that_let_you_watch_kc/"/>
-    <published>2026-12-29T14:24:22.077000+00:00</published>
+    <content type="html">Does anyone know where I can watch this movie in the uk? I can’t find it anywhere, not even online.</content>
+    <link href="https://www.reddit.com/r/PiratingWebsites/comments/1ywiq74/movie_kill_me_charlie_day_2026/"/>
+    <published>2026-12-29T15:25:38.126000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/PiratingWebsites/comments/1ywgffh/best_website_for_pirating/</id>
