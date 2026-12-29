@@ -2,308 +2,307 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-28T18:03:23.497000+00:00</updated>
+  <updated>2026-12-29T00:09:04.635000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvsc6e/cfusage_a_tiny_localfirst_cloudflare_usage_tracker/</id>
-    <title>CFUsage: A tiny local-first cloudflare usage tracker</title>
-    <updated>2026-12-28T18:03:23.497000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yw18jl/threatx_a_selfhosted_opensource_ai_penetration/</id>
+    <title>ThreatX: a self-hosted, open-source AI penetration testing platform</title>
+    <updated>2026-12-29T00:09:04.635000+00:00</updated>
     <author>
-      <name>/u/fizzydrinksnot</name>
+      <name>/u/SyRex1013</name>
     </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/4JPDoFmqmaxprLiaZpt7167ixnkEEwQJdMqOqB9vA_Y.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=2b2e933eaeeb9a4fd7df420243c810828db65994" alt="CFUsage: A tiny local-first cloudflare usage tracker" loading="lazy"&gt; &lt;a href="https://github.com/royalsportsdev/cloudflare-usage-dashboard"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvsc6e/cfusage_a_tiny_localfirst_cloudflare_usage_tracker/"/>
-    <link href="https://external-preview.redd.it/4JPDoFmqmaxprLiaZpt7167ixnkEEwQJdMqOqB9vA_Y.png?width=140&amp;height=70&amp;auto=webp&amp;s=2b2e933eaeeb9a4fd7df420243c810828db65994"/>
-    <published>2026-12-28T18:03:23.497000+00:00</published>
+    <content type="html">&lt;img src="https://external-preview.redd.it/SsYlqiLZzho-OxeHYQCH5iTViE_WVZhTofcVnsCQ67Y.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=fa5d8375351be8fd7530b81f872d763ea7b5864d" alt="ThreatX: a self-hosted, open-source AI penetration testing platform" loading="lazy"&gt; &lt;a href="https://github.com/syrex1013/ThreatX"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yw18jl/threatx_a_selfhosted_opensource_ai_penetration/"/>
+    <link href="https://external-preview.redd.it/SsYlqiLZzho-OxeHYQCH5iTViE_WVZhTofcVnsCQ67Y.png?width=140&amp;height=70&amp;auto=webp&amp;s=fa5d8375351be8fd7530b81f872d763ea7b5864d"/>
+    <published>2026-12-29T00:09:04.635000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvs562/kindleghosttouchfix_makes_a_kindle_with_a_damaged/</id>
-    <title>kindle-ghost-touch-fix: makes a Kindle with a damaged touch screen usable again, with a reading interface for KOReader (built with Claude Code)</title>
-    <updated>2026-12-28T17:56:14.375000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yw0zk2/cutout_a_free_opensource_macos_dynamic_island/</id>
+    <title>Cutout: A free, open-source macOS Dynamic Island with modular add-ons</title>
+    <updated>2026-12-29T00:00:47.277000+00:00</updated>
     <author>
-      <name>/u/thesagarsharma1</name>
+      <name>/u/Franky_il_Panino</name>
     </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/DVRyujSEMYEvOu_vfVYfcnRwMCxMj2XfCWuZ_sfEj5Q.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=b1445e09bc1b6c147c07c7f237ee460a262c57f4" alt="kindle-ghost-touch-fix: makes a Kindle with a damaged touch screen usable again, with a reading interface for KOReader (built with Claude Code)" loading="lazy"&gt; &lt;a href="https://github.com/sudoer-sagar/kindle-ghost-touch-fix"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvs562/kindleghosttouchfix_makes_a_kindle_with_a_damaged/"/>
-    <link href="https://external-preview.redd.it/DVRyujSEMYEvOu_vfVYfcnRwMCxMj2XfCWuZ_sfEj5Q.png?width=140&amp;height=70&amp;auto=webp&amp;s=b1445e09bc1b6c147c07c7f237ee460a262c57f4"/>
-    <published>2026-12-28T17:56:14.375000+00:00</published>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yw0zk2/cutout_a_free_opensource_macos_dynamic_island/"&gt;Cutout: A free, open-source macOS Dynamic Island with modular add-ons&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yw0zk2/cutout_a_free_opensource_macos_dynamic_island/"/>
+    <published>2026-12-29T00:00:47.277000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvqvgf/a_zerodependency_c99_2d_graphics_font_and_ui/</id>
-    <title>A zero-dependency C99 2D graphics, font, and UI library - SolsticeSFG</title>
-    <updated>2026-12-28T17:05:44.763000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yw0wso/what_could_claude_desktop_see_about_my_computer/</id>
+    <title>What could Claude Desktop see about my computer? Umber Finch and other coding agents update</title>
+    <updated>2026-12-28T23:58:57.372000+00:00</updated>
     <author>
-      <name>/u/Successful_Clerk_495</name>
+      <name>/u/Weak_Mobile2554</name>
     </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/JdyDSlXvs8uQZ3O21VfZxqoACThvbYXGDupqLWyKZx4.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=58923a9cd11e614fb1d1d63b8a75b1c9efe6bc42" alt="A zero-dependency C99 2D graphics, font, and UI library - SolsticeSFG" loading="lazy"&gt; &lt;a href="https://github.com/Hidotu-Labs/SolsticeSFG"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvqvgf/a_zerodependency_c99_2d_graphics_font_and_ui/"/>
-    <link href="https://external-preview.redd.it/JdyDSlXvs8uQZ3O21VfZxqoACThvbYXGDupqLWyKZx4.png?width=140&amp;height=70&amp;auto=webp&amp;s=58923a9cd11e614fb1d1d63b8a75b1c9efe6bc42"/>
-    <published>2026-12-28T17:05:44.763000+00:00</published>
+    <content type="html">&lt;img src="https://external-preview.redd.it/_d6m6B5ibcuy8zyrMW2EjhQr7bZzlOUu8_m0sdEJM04.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=fa5e7e699eb305b5606d6d417077d0b8ea4c3b58" alt="What could Claude Desktop see about my computer? Umber Finch and other coding agents update" loading="lazy"&gt; &lt;a href="https://github.com/Davidtar12/umber-finch-finder"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yw0wso/what_could_claude_desktop_see_about_my_computer/"/>
+    <link href="https://external-preview.redd.it/_d6m6B5ibcuy8zyrMW2EjhQr7bZzlOUu8_m0sdEJM04.png?width=140&amp;height=70&amp;auto=webp&amp;s=fa5e7e699eb305b5606d6d417077d0b8ea4c3b58"/>
+    <published>2026-12-28T23:58:57.372000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvqv3j/i_made_a_site_that_races_two_programs_and_tells/</id>
-    <title>I made a site that races two programs and tells you which is actually faster :)</title>
-    <updated>2026-12-28T17:05:19.172000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yw0tl2/star_citizen_touchscreen_flight_deck_rust_host/</id>
+    <title>[Star Citizen touchscreen flight deck, Rust host] - Voidglass Touch</title>
+    <updated>2026-12-28T23:55:04.356000+00:00</updated>
     <author>
-      <name>/u/Sea_Shell_2801</name>
+      <name>/u/Vyviel</name>
     </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/2l2w2AWpjokqlwqcYLdKbPFsxX4-CTO0nx8bWHuwV8o.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=afa9a71cef355cef311b6f4d092413a64d502b6d" alt="I made a site that races two programs and tells you which is actually faster :)" loading="lazy"&gt; &lt;a href="https://github.com/bhavishy2801/Hiyu"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvqv3j/i_made_a_site_that_races_two_programs_and_tells/"/>
-    <link href="https://external-preview.redd.it/2l2w2AWpjokqlwqcYLdKbPFsxX4-CTO0nx8bWHuwV8o.png?width=140&amp;height=70&amp;auto=webp&amp;s=afa9a71cef355cef311b6f4d092413a64d502b6d"/>
-    <published>2026-12-28T17:05:19.172000+00:00</published>
+    <content type="html">&lt;img src="https://external-preview.redd.it/QfnhEbpcDIU2udVXUmf_wvSzWu98RgoUmgBwgEf43-A.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=c76bc765877f47ec683225c3806457e3577e9b57" alt="[Star Citizen touchscreen flight deck, Rust host] - Voidglass Touch" loading="lazy"&gt; &lt;a href="https://github.com/voidglass-dev/voidglass-touch"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yw0tl2/star_citizen_touchscreen_flight_deck_rust_host/"/>
+    <link href="https://external-preview.redd.it/QfnhEbpcDIU2udVXUmf_wvSzWu98RgoUmgBwgEf43-A.png?width=140&amp;height=70&amp;auto=webp&amp;s=c76bc765877f47ec683225c3806457e3577e9b57"/>
+    <published>2026-12-28T23:55:04.356000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvqrzv/you_dont_need_to_vibecode_another_browser_clone/</id>
-    <title>You don’t need to vibe-code ANOTHER browser clone if the original becomes malleable enough to change anything</title>
-    <updated>2026-12-28T17:02:00.569000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yw0j2e/gpu_inspector_an_opensource_windows_tool_for/</id>
+    <title>GPU Inspector — an open-source Windows tool for offline GPU diagnostics and HTML reports</title>
+    <updated>2026-12-28T23:41:51.836000+00:00</updated>
     <author>
-      <name>/u/Xephex</name>
+      <name>/u/Lollociko</name>
     </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/SXhkSn0FsWezI-a4C--gWDxGVCXyEwyD8TRSr4KXjkE.png?width=140&amp;amp;height=73&amp;amp;auto=webp&amp;amp;s=f012f4af66218363b58295d9b3b4973d8e5d42ce" alt="You don’t need to vibe-code ANOTHER browser clone if the original becomes malleable enough to change anything" loading="lazy"&gt; &lt;a href="https://github.com/MorganDavid/describe-browser"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvqrzv/you_dont_need_to_vibecode_another_browser_clone/"/>
-    <link href="https://external-preview.redd.it/SXhkSn0FsWezI-a4C--gWDxGVCXyEwyD8TRSr4KXjkE.png?width=140&amp;height=73&amp;auto=webp&amp;s=f012f4af66218363b58295d9b3b4973d8e5d42ce"/>
-    <published>2026-12-28T17:02:00.569000+00:00</published>
+    <content type="html">&lt;img src="https://external-preview.redd.it/vPXMFotpkuNhWXcDi6JDgZ3n1enrHZmzgOcK_LuzoEo.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=fd475cff97a14bb2fd0b63181ad830ea0e3cbfca" alt="GPU Inspector — an open-source Windows tool for offline GPU diagnostics and HTML reports" loading="lazy"&gt; &lt;a href="http://github.com/lollociko/gpu-inspector-tpc-future-unlock"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yw0j2e/gpu_inspector_an_opensource_windows_tool_for/"/>
+    <link href="https://external-preview.redd.it/vPXMFotpkuNhWXcDi6JDgZ3n1enrHZmzgOcK_LuzoEo.png?width=140&amp;height=70&amp;auto=webp&amp;s=fd475cff97a14bb2fd0b63181ad830ea0e3cbfca"/>
+    <published>2026-12-28T23:41:51.836000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvqows/i_extended_an_opensource_couch_remote_to_work_on/</id>
-    <title>I extended an open-source couch remote to work on Mac: control your Mac from your phone's browser</title>
-    <updated>2026-12-28T16:59:08.848000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yw0iun/i_made_a_mac_app_for_changing_your_cursor_free/</id>
+    <title>i made a mac app for changing your cursor, free and open source</title>
+    <updated>2026-12-28T23:41:35.042000+00:00</updated>
     <author>
-      <name>/u/Upbeat_Detail4049</name>
+      <name>/u/dttdrv</name>
     </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/IkGGaoUL_uOt4lMBd-w4BDrWQj2ZS4DsCaoIoES126Q.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=940fccdfdbc2366201d8047475bcb054c0835ab1" alt="I extended an open-source couch remote to work on Mac: control your Mac from your phone&amp;#x27;s browser" loading="lazy"&gt; &lt;a href="https://github.com/Shivansh-Raj/Couchpad-mac/releases/latest"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvqows/i_extended_an_opensource_couch_remote_to_work_on/"/>
-    <link href="https://external-preview.redd.it/IkGGaoUL_uOt4lMBd-w4BDrWQj2ZS4DsCaoIoES126Q.png?width=140&amp;height=70&amp;auto=webp&amp;s=940fccdfdbc2366201d8047475bcb054c0835ab1"/>
-    <published>2026-12-28T16:59:08.848000+00:00</published>
+    <content type="html">&lt;img src="https://external-preview.redd.it/_JaaZMgUvwlsTjcK5xySBnYq2bcg3VvtUsTfTnRBitg.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=08aafcd34f9983b6279030d8b2cbda6e3d9640fb" alt="i made a mac app for changing your cursor, free and open source" loading="lazy"&gt; &lt;a href="https://github.com/dttdrv/fletch"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yw0iun/i_made_a_mac_app_for_changing_your_cursor_free/"/>
+    <link href="https://external-preview.redd.it/_JaaZMgUvwlsTjcK5xySBnYq2bcg3VvtUsTfTnRBitg.png?width=140&amp;height=70&amp;auto=webp&amp;s=08aafcd34f9983b6279030d8b2cbda6e3d9640fb"/>
+    <published>2026-12-28T23:41:35.042000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvq8ye/offline_navigation_for_android_that_prefers_the/</id>
-    <title>Offline navigation for Android that prefers the scenic route - Longcut</title>
-    <updated>2026-12-28T16:41:47.093000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvzn9l/wisp_10_is_out_free_open_source_windows_dock_and/</id>
+    <title>Wisp 1.0 is out: free, open source Windows dock and launcher now has plugins (you can write your own), a much better look (dynamic contrast + theme engine) and smoother animations.</title>
+    <updated>2026-12-28T23:02:58.845000+00:00</updated>
     <author>
-      <name>/u/Perfect-Car-7624</name>
+      <name>/u/Spookie_Stunkk</name>
     </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/cingThdvX1jZ3NAKDh-9C5wCJLVnFhHeB4QqDMw6JWs.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=679284a0f125740689ce6289ec9e535ee33331ba" alt="Offline navigation for Android that prefers the scenic route - Longcut" loading="lazy"&gt; &lt;a href="https://github.com/norobb/longcut"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvq8ye/offline_navigation_for_android_that_prefers_the/"/>
-    <link href="https://external-preview.redd.it/cingThdvX1jZ3NAKDh-9C5wCJLVnFhHeB4QqDMw6JWs.png?width=140&amp;height=70&amp;auto=webp&amp;s=679284a0f125740689ce6289ec9e535ee33331ba"/>
-    <published>2026-12-28T16:41:47.093000+00:00</published>
+    <content type="html">&lt;img src="https://external-preview.redd.it/It2dQMjFO5dq78MWrSK30W_Pn52V8wWl2BLr5RYWSWM.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=e195f02c31acdff186e514b34618876f77e5b4ad" alt="Wisp 1.0 is out: free, open source Windows dock and launcher now has plugins (you can write your own), a much better look (dynamic contrast + theme engine) and smoother animations." loading="lazy"&gt; &lt;a href="https://github.com/SumirSeth/wisp"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvzn9l/wisp_10_is_out_free_open_source_windows_dock_and/"/>
+    <link href="https://external-preview.redd.it/It2dQMjFO5dq78MWrSK30W_Pn52V8wWl2BLr5RYWSWM.png?width=140&amp;height=70&amp;auto=webp&amp;s=e195f02c31acdff186e514b34618876f77e5b4ad"/>
+    <published>2026-12-28T23:02:58.845000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvq5an/i_built_a_compiler_for_voice_agents_it_turns_a/</id>
-    <title>I built a compiler for voice agents: it turns a prompt into one file, and the LLM only answers what nobody planned</title>
-    <updated>2026-12-28T16:37:40.588000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvzlto/show_rgolang_kintaro_v110_local_financial/</id>
+    <title>Show r/golang: KINTARO v1.1.0 – Local financial circuit-breaker for AI agents (Pure Go, CGO_ENABLED=0, 0 external deps, 0 float64)</title>
+    <updated>2026-12-28T23:01:13.085000+00:00</updated>
     <author>
-      <name>/u/sanderspedro</name>
+      <name>/u/KINTARO_ATLAS</name>
     </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/cHCNqt8lhRC7mQTxxdQo-uYyw0YmDji5BiGhdqX5hKU.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=e01c65f3804a5a5b8064165c69596c7e12862b06" alt="I built a compiler for voice agents: it turns a prompt into one file, and the LLM only answers what nobody planned" loading="lazy"&gt; &lt;a href="https://github.com/fonoster/answr"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvq5an/i_built_a_compiler_for_voice_agents_it_turns_a/"/>
-    <link href="https://external-preview.redd.it/cHCNqt8lhRC7mQTxxdQo-uYyw0YmDji5BiGhdqX5hKU.png?width=140&amp;height=70&amp;auto=webp&amp;s=e01c65f3804a5a5b8064165c69596c7e12862b06"/>
-    <published>2026-12-28T16:37:40.588000+00:00</published>
+    <content type="html">&lt;img src="https://external-preview.redd.it/STygqSQFKzegZnSdtCEjVcHJ_ZHKMeHRCuyuIIQxnMs.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=d4244de3eece77aac2b5921b206ef06669c3893e" alt="Show r/golang: KINTARO v1.1.0 – Local financial circuit-breaker for AI agents (Pure Go, CGO_ENABLED=0, 0 external deps, 0 float64)" loading="lazy"&gt; &lt;a href="https://github.com/x328741-droid/kintaro/releases/tag/v1.1.0"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvzlto/show_rgolang_kintaro_v110_local_financial/"/>
+    <link href="https://external-preview.redd.it/STygqSQFKzegZnSdtCEjVcHJ_ZHKMeHRCuyuIIQxnMs.png?width=140&amp;height=70&amp;auto=webp&amp;s=d4244de3eece77aac2b5921b206ef06669c3893e"/>
+    <published>2026-12-28T23:01:13.085000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvpjln/i_made_a_dynamic_island_for_claude_code/</id>
-    <title>I made a Dynamic Island for Claude Code!</title>
-    <updated>2026-12-28T16:13:44.625000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvzj5v/zrowui_a_native_ui_engine_in_blood_one_codebase/</id>
+    <title>zrowui: a native UI engine in Blood. One codebase for macOS, Windows, Linux, iOS, Android and the web</title>
+    <updated>2026-12-28T22:58:20.707000+00:00</updated>
     <author>
-      <name>/u/marescaaa</name>
+      <name>/u/Jealous-Schedule9622</name>
     </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/ZrjxNDpY6eGLvOlJz9FNWVmXnz9gWG5V-1tZgtPG_PU.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=16fa34303e807df7a2ff2054cc50c318d70ccbe6" alt="I made a Dynamic Island for Claude Code!" loading="lazy"&gt; &lt;a href="https://github.com/Marescaa/wavemascot"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvpjln/i_made_a_dynamic_island_for_claude_code/"/>
-    <link href="https://external-preview.redd.it/ZrjxNDpY6eGLvOlJz9FNWVmXnz9gWG5V-1tZgtPG_PU.png?width=140&amp;height=70&amp;auto=webp&amp;s=16fa34303e807df7a2ff2054cc50c318d70ccbe6"/>
-    <published>2026-12-28T16:13:44.625000+00:00</published>
+    <content type="html">&lt;img src="https://external-preview.redd.it/3XAbHMi9jx1K0bsbnepsYZ-Hkl6CfwyQXgfeZbbOuEk.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=6e97b1d7131960e589d359daf75ebbb5163a9fc5" alt="zrowui: a native UI engine in Blood. One codebase for macOS, Windows, Linux, iOS, Android and the web" loading="lazy"&gt; &lt;a href="https://github.com/StringNick/zrowui"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvzj5v/zrowui_a_native_ui_engine_in_blood_one_codebase/"/>
+    <link href="https://external-preview.redd.it/3XAbHMi9jx1K0bsbnepsYZ-Hkl6CfwyQXgfeZbbOuEk.png?width=140&amp;height=70&amp;auto=webp&amp;s=6e97b1d7131960e589d359daf75ebbb5163a9fc5"/>
+    <published>2026-12-28T22:58:20.707000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvpbtc/euclasedls/</id>
-    <title>EuclaseDLS</title>
-    <updated>2026-12-28T16:05:09.486000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvz2jc/introducing_bloodcore_a_utility_library_for_blood/</id>
+    <title>🩸 Introducing BloodCore — A utility library for Blood</title>
+    <updated>2026-12-28T22:37:57.194000+00:00</updated>
     <author>
-      <name>/u/ChemicalDev</name>
+      <name>/u/Rch-Caesar</name>
     </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/R0PCd-LTvIz4FeiZA0oeRpJRY3bjjBo8IxaKQGRcJlc.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=e6dd33a6e0deb7ceb9cec96c837fbedeb67f4a62" alt="EuclaseDLS" loading="lazy"&gt; &lt;a href="https://github.com/mongzera/EuclaseDLS"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvpbtc/euclasedls/"/>
-    <link href="https://external-preview.redd.it/R0PCd-LTvIz4FeiZA0oeRpJRY3bjjBo8IxaKQGRcJlc.png?width=140&amp;height=70&amp;auto=webp&amp;s=e6dd33a6e0deb7ceb9cec96c837fbedeb67f4a62"/>
-    <published>2026-12-28T16:05:09.486000+00:00</published>
+    <content type="html">&lt;img src="https://external-preview.redd.it/xmjDPiK_cQ74SYi92r8PsG6jky9N_mGEFJ_R4g9AzeU.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=588a760458cf1b5c7b891856a1abefb4c26de550" alt="🩸 Introducing BloodCore — A utility library for Blood" loading="lazy"&gt; &lt;a href="https://github.com/rachedi-v3x/bloodcore"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvz2jc/introducing_bloodcore_a_utility_library_for_blood/"/>
+    <link href="https://external-preview.redd.it/xmjDPiK_cQ74SYi92r8PsG6jky9N_mGEFJ_R4g9AzeU.png?width=140&amp;height=70&amp;auto=webp&amp;s=588a760458cf1b5c7b891856a1abefb4c26de550"/>
+    <published>2026-12-28T22:37:57.194000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvp78d/veinexplorer_v010_a_bloodthemed_file_explorer_for/</id>
-    <title>VeinExplorer v0.1.0: a blood-themed file explorer for Windows, written in Blood</title>
-    <updated>2026-12-28T16:00:29.003000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvz1x2/krakken2048_my_opensource_cryptographic_research/</id>
+    <title>Krakken-2048 — My open-source cryptographic research project and cryptanalysis challenge</title>
+    <updated>2026-12-28T22:37:05.657000+00:00</updated>
     <author>
-      <name>/u/DMorais92</name>
+      <name>/u/Krakken-2048</name>
     </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/ar1CvwyplPrd54ZN53L1GW9p0-2H4l_ZutC0mffJcJE.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=0de5f7f5f156813aaf6ff7dd93c755470bc6ca4a" alt="VeinExplorer v0.1.0: a blood-themed file explorer for Windows, written in Blood" loading="lazy"&gt; &lt;a href="https://github.com/davidsmorais/vein"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvp78d/veinexplorer_v010_a_bloodthemed_file_explorer_for/"/>
-    <link href="https://external-preview.redd.it/ar1CvwyplPrd54ZN53L1GW9p0-2H4l_ZutC0mffJcJE.png?width=140&amp;height=70&amp;auto=webp&amp;s=0de5f7f5f156813aaf6ff7dd93c755470bc6ca4a"/>
-    <published>2026-12-28T16:00:29.003000+00:00</published>
+    <content type="html">&lt;img src="https://external-preview.redd.it/eV8DT8eJaDbilqoe8wSKXaOx7nMuUQiw9Pgc6R-34LM.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=148aa369a5023c172f3d6311f7aa1d008adfd050" alt="Krakken-2048 — My open-source cryptographic research project and cryptanalysis challenge" loading="lazy"&gt; &lt;a href="https://github.com/effjy/krakken-cryptanalysis-challenge"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvz1x2/krakken2048_my_opensource_cryptographic_research/"/>
+    <link href="https://external-preview.redd.it/eV8DT8eJaDbilqoe8wSKXaOx7nMuUQiw9Pgc6R-34LM.png?width=140&amp;height=70&amp;auto=webp&amp;s=148aa369a5023c172f3d6311f7aa1d008adfd050"/>
+    <published>2026-12-28T22:37:05.657000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvp67n/companies_charge_money_to_name_a_star_after_you/</id>
-    <title>Companies charge money to name a star after you. My GitHub repo does it for free.</title>
-    <updated>2026-12-28T15:59:29.677000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvylqq/mthreads_a_free_opensource_tool_that_turns_a/</id>
+    <title>mThreads: a free, open-source tool that turns a domain or email into a map of everything connected to it. Maltego but in Rust.</title>
+    <updated>2026-12-28T22:17:27.384000+00:00</updated>
     <author>
-      <name>/u/Awacer</name>
+      <name>/u/Particular-Edge6468</name>
     </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/MhRGXmk1jov-b3QBcJNnCOAOgnPqd022G3q_lohGa4Q.jpeg?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=431c8d50d5388d7b632e12e5f83d21cdb625d5ad" alt="Companies charge money to name a star after you. My GitHub repo does it for free." loading="lazy"&gt; &lt;a href="https://github.com/emrehangorgec/starsky"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvp67n/companies_charge_money_to_name_a_star_after_you/"/>
-    <link href="https://external-preview.redd.it/MhRGXmk1jov-b3QBcJNnCOAOgnPqd022G3q_lohGa4Q.jpeg?width=140&amp;height=70&amp;auto=webp&amp;s=431c8d50d5388d7b632e12e5f83d21cdb625d5ad"/>
-    <published>2026-12-28T15:59:29.677000+00:00</published>
+    <content type="html">&lt;img src="https://external-preview.redd.it/LUw8ShtpTWUJUuHEQGOyGggOqirrnz3QcIEvRwZDoDM.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=804b5dae6e33b1a0642dc6471bed5bd70f336e6c" alt="mThreads: a free, open-source tool that turns a domain or email into a map of everything connected to it. Maltego but in Rust." loading="lazy"&gt; &lt;a href="https://github.com/dipanshwave/mThreads"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvylqq/mthreads_a_free_opensource_tool_that_turns_a/"/>
+    <link href="https://external-preview.redd.it/LUw8ShtpTWUJUuHEQGOyGggOqirrnz3QcIEvRwZDoDM.png?width=140&amp;height=70&amp;auto=webp&amp;s=804b5dae6e33b1a0642dc6471bed5bd70f336e6c"/>
+    <published>2026-12-28T22:17:27.384000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvp3yp/argontrace_a_cli_tool_for_tracing_crypto/</id>
-    <title>ArgonTrace – a CLI tool for tracing crypto transactions across 11 blockchains</title>
-    <updated>2026-12-28T15:56:59.999000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvy9v8/github_kajola1969radiofolders_a_simple_radio_app/</id>
+    <title>GitHub - kajola1969/RadioFolders: A Simple radio app</title>
+    <updated>2026-12-28T22:03:03.443000+00:00</updated>
     <author>
-      <name>/u/kakabus125</name>
+      <name>/u/kajola1969</name>
     </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/mZg2f_u_VVEm1X3hGB2kRpJdtZ55bQyedkM-iX0xU5M.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=fd4d74d2d035df8f636f8ea2df9743ea7ef885ec" alt="ArgonTrace – a CLI tool for tracing crypto transactions across 11 blockchains" loading="lazy"&gt; &lt;a href="https://github.com/kakabus125/ArgonTrace"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvp3yp/argontrace_a_cli_tool_for_tracing_crypto/"/>
-    <link href="https://external-preview.redd.it/mZg2f_u_VVEm1X3hGB2kRpJdtZ55bQyedkM-iX0xU5M.png?width=140&amp;height=70&amp;auto=webp&amp;s=fd4d74d2d035df8f636f8ea2df9743ea7ef885ec"/>
-    <published>2026-12-28T15:56:59.999000+00:00</published>
+    <content type="html">&lt;img src="https://external-preview.redd.it/3XSHkDXytsL_x2AS752JIeSJUslb3K8ohrYR7X1F8EY.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=bb8233cb8933959a25fb727add3c65b1d381424f" alt="GitHub - kajola1969/RadioFolders: A Simple radio app" loading="lazy"&gt; &lt;a href="https://github.com/kajola1969/RadioFolders"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvy9v8/github_kajola1969radiofolders_a_simple_radio_app/"/>
+    <link href="https://external-preview.redd.it/3XSHkDXytsL_x2AS752JIeSJUslb3K8ohrYR7X1F8EY.png?width=140&amp;height=70&amp;auto=webp&amp;s=bb8233cb8933959a25fb727add3c65b1d381424f"/>
+    <published>2026-12-28T22:03:03.443000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvp3lf/i_fixed_google_santa_trackers_tilt_games_for/</id>
-    <title>I fixed Google Santa Tracker’s tilt games for iPhone, broken since 2021</title>
-    <updated>2026-12-28T15:56:35.836000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvxrea/renderium_my_modular_webgpuinspired_api_just/</id>
+    <title>Renderium, my modular WebGPU-inspired API, just rendered its first triangle!</title>
+    <updated>2026-12-28T21:41:31.199000+00:00</updated>
     <author>
-      <name>/u/No_Implement9373</name>
+      <name>/u/Nemenium_dev</name>
     </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/fS6PXx8aUVyjTvYPKhaU7qNdUVezL4TDYdUe2z21_is.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=f28991c0a99ea5e98df6e0029e66f9550b96cc54" alt="I fixed Google Santa Tracker’s tilt games for iPhone, broken since 2021" loading="lazy"&gt; &lt;a href="https://github.com/belda4/santa-tracker"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvp3lf/i_fixed_google_santa_trackers_tilt_games_for/"/>
-    <link href="https://external-preview.redd.it/fS6PXx8aUVyjTvYPKhaU7qNdUVezL4TDYdUe2z21_is.png?width=140&amp;height=70&amp;auto=webp&amp;s=f28991c0a99ea5e98df6e0029e66f9550b96cc54"/>
-    <published>2026-12-28T15:56:35.836000+00:00</published>
+    <content type="html">&lt;img src="https://external-preview.redd.it/Bwe_mOiV2RVEtXmUnM6PIyfNu52RmUVdm1gIRYnaIPc.png?width=140&amp;amp;height=140&amp;amp;auto=webp&amp;amp;s=f8ed7c258d341f1261d1d69b8c41ddc43b3606c0" alt="Renderium, my modular WebGPU-inspired API, just rendered its first triangle!" loading="lazy"&gt; &lt;a href="https://github.com/nemenium/Renderium"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvxrea/renderium_my_modular_webgpuinspired_api_just/"/>
+    <link href="https://external-preview.redd.it/Bwe_mOiV2RVEtXmUnM6PIyfNu52RmUVdm1gIRYnaIPc.png?width=140&amp;height=140&amp;auto=webp&amp;s=f8ed7c258d341f1261d1d69b8c41ddc43b3606c0"/>
+    <published>2026-12-28T21:41:31.199000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvopai/carepass_ai_consentbased_hospital_intake_lab_ocr/</id>
-    <title>CarePass AI — consent-based hospital intake, lab OCR and explainable X-ray screening (medical-vision student project)</title>
-    <updated>2026-12-28T15:40:10.825000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvxmt5/kshare_v400_opensource_local_file_sharing_across/</id>
+    <title>K-Share v4.0.0 – Open-source local file sharing across Android, Wear OS, Windows &amp; Linux</title>
+    <updated>2026-12-28T21:36:02.111000+00:00</updated>
     <author>
-      <name>/u/happy7reader</name>
+      <name>/u/kazikate1</name>
     </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/Ffg2Inlz8nP1pstTi8gQBsTPUb6VxSuAylRhxsnh3xc.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=69ce5fae34c56771f6f5ddec6cc38c0e49586d05" alt="CarePass AI — consent-based hospital intake, lab OCR and explainable X-ray screening (medical-vision student project)" loading="lazy"&gt; &lt;a href="https://github.com/RyannB01/CarePass"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvopai/carepass_ai_consentbased_hospital_intake_lab_ocr/"/>
-    <link href="https://external-preview.redd.it/Ffg2Inlz8nP1pstTi8gQBsTPUb6VxSuAylRhxsnh3xc.png?width=140&amp;height=70&amp;auto=webp&amp;s=69ce5fae34c56771f6f5ddec6cc38c0e49586d05"/>
-    <published>2026-12-28T15:40:10.825000+00:00</published>
+    <content type="html">&lt;img src="https://external-preview.redd.it/1EpyFBxvuUOoiBUWuJ4LHSBh2TwLoRzSGaH3gyEdasc.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=ea483f7e625b2c70ccdf518d56dab92c3bac52cb" alt="K-Share v4.0.0 – Open-source local file sharing across Android, Wear OS, Windows &amp;amp; Linux" loading="lazy"&gt; &lt;a href="https://github.com/kazikate/K-Share"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvxmt5/kshare_v400_opensource_local_file_sharing_across/"/>
+    <link href="https://external-preview.redd.it/1EpyFBxvuUOoiBUWuJ4LHSBh2TwLoRzSGaH3gyEdasc.png?width=140&amp;height=70&amp;auto=webp&amp;s=ea483f7e625b2c70ccdf518d56dab92c3bac52cb"/>
+    <published>2026-12-28T21:36:02.111000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvoot9/markupever_100_fast_htmlxml_parser_and_builder/</id>
-    <title>MarkupEver 1.0.0 – Fast HTML/XML parser and builder for Python powered by Rust/Servo</title>
-    <updated>2026-12-28T15:39:36.617000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvxe3a/ezgi_a_youtube_music_player_for_the_terminal/</id>
+    <title>ezgi: a YouTube Music player for the terminal where the lyrics move with the song</title>
+    <updated>2026-12-28T21:25:48.642000+00:00</updated>
     <author>
-      <name>/u/awolverp_</name>
+      <name>/u/Exciting-Warthog-527</name>
     </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/ftS2swlP-EASHcvdAL2aZnloKuaL1wVLF8dFV7kmv_Y.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=78844d64d420ca58d1adc9b578ba57d922234769" alt="MarkupEver 1.0.0 – Fast HTML/XML parser and builder for Python powered by Rust/Servo" loading="lazy"&gt; &lt;a href="https://github.com/awolverp/markupever"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvoot9/markupever_100_fast_htmlxml_parser_and_builder/"/>
-    <link href="https://external-preview.redd.it/ftS2swlP-EASHcvdAL2aZnloKuaL1wVLF8dFV7kmv_Y.png?width=140&amp;height=70&amp;auto=webp&amp;s=78844d64d420ca58d1adc9b578ba57d922234769"/>
-    <published>2026-12-28T15:39:36.617000+00:00</published>
+    <content type="html">&lt;img src="https://external-preview.redd.it/vo6ODzux-sM1xGe0DkRhi3XSWG4WMGluzo0KaM3qQ7w.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=ef9b2c9504f7a73843ec17be64466dd28fa2d502" alt="ezgi: a YouTube Music player for the terminal where the lyrics move with the song" loading="lazy"&gt; &lt;a href="https://github.com/shabyous/ezgi"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvxe3a/ezgi_a_youtube_music_player_for_the_terminal/"/>
+    <link href="https://external-preview.redd.it/vo6ODzux-sM1xGe0DkRhi3XSWG4WMGluzo0KaM3qQ7w.png?width=140&amp;height=70&amp;auto=webp&amp;s=ef9b2c9504f7a73843ec17be64466dd28fa2d502"/>
+    <published>2026-12-28T21:25:48.642000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvomg6/coinlattice_postquantum_key_generation_and/</id>
-    <title>coinlattice: Post-quantum key generation and signatures (ML-DSA, FIPS 204) on a C core, deterministic from seeds.</title>
-    <updated>2026-12-28T15:36:58.976000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvxccy/task_control_a_calm_opensource_task_manager_for/</id>
+    <title>Task Control: a calm, open-source task manager for Windows 11 with per-app history, in Rust</title>
+    <updated>2026-12-28T21:23:50.256000+00:00</updated>
     <author>
-      <name>/u/meherett</name>
+      <name>/u/yokitorisama</name>
     </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/vjPJpIPTEgMUBSc_RqxHir-Ebq6v6vx4exTm02F7HhM.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=fb5c56cf8159f41bacfa7195c15fbba8bf5db796" alt="coinlattice: Post-quantum key generation and signatures (ML-DSA, FIPS 204) on a C core, deterministic from seeds." loading="lazy"&gt; &lt;a href="https://github.com/meherett/coinlattice"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvomg6/coinlattice_postquantum_key_generation_and/"/>
-    <link href="https://external-preview.redd.it/vjPJpIPTEgMUBSc_RqxHir-Ebq6v6vx4exTm02F7HhM.png?width=140&amp;height=70&amp;auto=webp&amp;s=fb5c56cf8159f41bacfa7195c15fbba8bf5db796"/>
-    <published>2026-12-28T15:36:58.976000+00:00</published>
+    <content type="html">&lt;img src="https://external-preview.redd.it/WUN7qvymGijME30L3KXPcAZAAUuLzgG89u2EooK_vpM.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=be2746e18ee2ffc4a368516ead996426b981c39e" alt="Task Control: a calm, open-source task manager for Windows 11 with per-app history, in Rust" loading="lazy"&gt; &lt;a href="https://github.com/ahad-hossin/task-control"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvxccy/task_control_a_calm_opensource_task_manager_for/"/>
+    <link href="https://external-preview.redd.it/WUN7qvymGijME30L3KXPcAZAAUuLzgG89u2EooK_vpM.png?width=140&amp;height=70&amp;auto=webp&amp;s=be2746e18ee2ffc4a368516ead996426b981c39e"/>
+    <published>2026-12-28T21:23:50.256000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvoizp/a_vs_code_stylesheet_that_adds_a_subtle/</id>
-    <title>A VS Code stylesheet that adds a subtle, low-opacity language watermark to the bottom-right corner of your editor</title>
-    <updated>2026-12-28T15:33:05.535000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvx84l/tally_a_notepad_calculator_for_when_excel_is_too/</id>
+    <title>Tally - a notepad calculator for when Excel is too much and a calculator isn't enough (TypeScript, GPLv3)</title>
+    <updated>2026-12-28T21:18:56.587000+00:00</updated>
     <author>
-      <name>/u/WebFearless9292</name>
+      <name>/u/Ecstatic_Moment_3932</name>
     </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/bDqr8E20t29ZF1z3yGExddWdnQSgPA8OXrSAw0_8XvE.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=a682ddb7569b9dafce8f6c4120ac7e5024c014de" alt="A VS Code stylesheet that adds a subtle, low-opacity language watermark to the bottom-right corner of your editor" loading="lazy"&gt; &lt;a href="https://github.com/The-BigMan-tech/language-watermarks-vscode"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvoizp/a_vs_code_stylesheet_that_adds_a_subtle/"/>
-    <link href="https://external-preview.redd.it/bDqr8E20t29ZF1z3yGExddWdnQSgPA8OXrSAw0_8XvE.png?width=140&amp;height=70&amp;auto=webp&amp;s=a682ddb7569b9dafce8f6c4120ac7e5024c014de"/>
-    <published>2026-12-28T15:33:05.535000+00:00</published>
+    <content type="html">&lt;img src="https://external-preview.redd.it/nvcd1vmHY7BQOsyfMiHyzIrhNEgRk2Xx5Zi8MpHRNRY.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=01181b5b4cbecd3a16b5ee8224d62bf769469770" alt="Tally - a notepad calculator for when Excel is too much and a calculator isn&amp;#x27;t enough (TypeScript, GPLv3)" loading="lazy"&gt; &lt;a href="https://github.com/chrism-ai-labs/tally-web"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvx84l/tally_a_notepad_calculator_for_when_excel_is_too/"/>
+    <link href="https://external-preview.redd.it/nvcd1vmHY7BQOsyfMiHyzIrhNEgRk2Xx5Zi8MpHRNRY.png?width=140&amp;height=70&amp;auto=webp&amp;s=01181b5b4cbecd3a16b5ee8224d62bf769469770"/>
+    <published>2026-12-28T21:18:56.587000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvocn4/a_weekly_planner_that_looks_like_a_paper_one_the/</id>
-    <title>A weekly planner that looks like a paper one: the whole week on one screen, works offline, self-hosts in one container with SQLite (MIT)</title>
-    <updated>2026-12-28T15:26:04.108000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvwght/sight_new_github_repo/</id>
+    <title>Sight - New Github Repo</title>
+    <updated>2026-12-28T20:47:52.424000+00:00</updated>
     <author>
-      <name>/u/victoor89</name>
+      <name>/u/Specialist-Reality43</name>
     </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/fHjI4AiLHn7nhE2HYFM6Hu56vDP5wvGa8AfcEPaN1hc.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=074bff087359e7d1c4854bff7acad991af474242" alt="A weekly planner that looks like a paper one: the whole week on one screen, works offline, self-hosts in one container with SQLite (MIT)" loading="lazy"&gt; &lt;a href="https://github.com/victor-falcon/plain-week"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvocn4/a_weekly_planner_that_looks_like_a_paper_one_the/"/>
-    <link href="https://external-preview.redd.it/fHjI4AiLHn7nhE2HYFM6Hu56vDP5wvGa8AfcEPaN1hc.png?width=140&amp;height=70&amp;auto=webp&amp;s=074bff087359e7d1c4854bff7acad991af474242"/>
-    <published>2026-12-28T15:26:04.108000+00:00</published>
+    <content type="html">&lt;img src="https://external-preview.redd.it/Tir6shWFebBdMKpPgg5FlktfaFwoKYmgzuSrDHxPYJk.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=a7fc5cf9f1eb94e95dd7582a8847da491c72febb" alt="Sight - New Github Repo" loading="lazy"&gt; &lt;a href="https://github.com/sivi29y/sight"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvwght/sight_new_github_repo/"/>
+    <link href="https://external-preview.redd.it/Tir6shWFebBdMKpPgg5FlktfaFwoKYmgzuSrDHxPYJk.png?width=140&amp;height=70&amp;auto=webp&amp;s=a7fc5cf9f1eb94e95dd7582a8847da491c72febb"/>
+    <published>2026-12-28T20:47:52.424000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvo1nq/githon_a_pixelart_python_that_grows_from_your/</id>
-    <title>Githon: a pixel-art python that grows from your GitHub activity, for your profile README</title>
-    <updated>2026-12-28T15:13:35.720000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvwcc6/sentinel_an_opensource_mit_evidence_verifier_for/</id>
+    <title>SENTINEL: an open-source (MIT) evidence verifier for what an AI agent actually did, plus an audit-record conformance suite for OWASP ACS</title>
+    <updated>2026-12-28T20:43:07.829000+00:00</updated>
     <author>
-      <name>/u/WeeklyFirefighter607</name>
+      <name>/u/Ok-Cellist2024</name>
     </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/-inYx_nxRJ1ryeF42ExrQ6PwD9ECcy2HYXcIJzyWfEQ.png?width=140&amp;amp;height=69&amp;amp;auto=webp&amp;amp;s=e852a4210594e12d05f2ea6316f6ef3d79c88989" alt="Githon: a pixel-art python that grows from your GitHub activity, for your profile README" loading="lazy"&gt; &lt;a href="https://github.com/REvDl/githon"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvo1nq/githon_a_pixelart_python_that_grows_from_your/"/>
-    <link href="https://external-preview.redd.it/-inYx_nxRJ1ryeF42ExrQ6PwD9ECcy2HYXcIJzyWfEQ.png?width=140&amp;height=69&amp;auto=webp&amp;s=e852a4210594e12d05f2ea6316f6ef3d79c88989"/>
-    <published>2026-12-28T15:13:35.720000+00:00</published>
+    <content type="html">&lt;img src="https://external-preview.redd.it/_MNs24WEszYO9dayMQ64YhsZJekriQw3dujM2zSez2s.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=0575b1c057358798dd11001679e88e744901916e" alt="SENTINEL: an open-source (MIT) evidence verifier for what an AI agent actually did, plus an audit-record conformance suite for OWASP ACS" loading="lazy"&gt; &lt;a href="https://github.com/zopair/SENTINEL"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvwcc6/sentinel_an_opensource_mit_evidence_verifier_for/"/>
+    <link href="https://external-preview.redd.it/_MNs24WEszYO9dayMQ64YhsZJekriQw3dujM2zSez2s.png?width=140&amp;height=70&amp;auto=webp&amp;s=0575b1c057358798dd11001679e88e744901916e"/>
+    <published>2026-12-28T20:43:07.829000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvnyoy/i_rebuilt_my_opensource_ai_governance_engine_in/</id>
-    <title>I rebuilt my open-source AI governance engine in Rust. Where can I find people willing to challenge its security and architecture?</title>
-    <updated>2026-12-28T15:10:15.687000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvw608/four_offline_browser_tools_for_retro_tech_ipod/</id>
+    <title>Four offline browser tools for retro tech: iPod storage, CRT visuals and LED resistance (MIT)</title>
+    <updated>2026-12-28T20:35:55.362000+00:00</updated>
     <author>
-      <name>/u/InfinriDev</name>
+      <name>/u/CerebroHibrido</name>
     </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/O0Bgan2BbnfcFA029XEuVwwSQo-I8GvWGq_YibMVVEY.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=ede2f7005cd5f49dbb7efd8f3351fb7c44f868f4" alt="I rebuilt my open-source AI governance engine in Rust. Where can I find people willing to challenge its security and architecture?" loading="lazy"&gt; &lt;a href="https://github.com/infinri/Writ"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvnyoy/i_rebuilt_my_opensource_ai_governance_engine_in/"/>
-    <link href="https://external-preview.redd.it/O0Bgan2BbnfcFA029XEuVwwSQo-I8GvWGq_YibMVVEY.png?width=140&amp;height=70&amp;auto=webp&amp;s=ede2f7005cd5f49dbb7efd8f3351fb7c44f868f4"/>
-    <published>2026-12-28T15:10:15.687000+00:00</published>
+    <content type="html">&lt;img src="https://external-preview.redd.it/ltlyFb_lzWL_ZzuiBCR_qiq_GtCXc0iUnJdscxdzST4.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=4ad3be6dc4544dcac5ac4eababf1fa3f80f24b80" alt="Four offline browser tools for retro tech: iPod storage, CRT visuals and LED resistance (MIT)" loading="lazy"&gt; &lt;a href="https://github.com/danielconstante8-cyber/cerebro-modding-toolkit"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvw608/four_offline_browser_tools_for_retro_tech_ipod/"/>
+    <link href="https://external-preview.redd.it/ltlyFb_lzWL_ZzuiBCR_qiq_GtCXc0iUnJdscxdzST4.png?width=140&amp;height=70&amp;auto=webp&amp;s=4ad3be6dc4544dcac5ac4eababf1fa3f80f24b80"/>
+    <published>2026-12-28T20:35:55.362000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvnof2/opensourced_a_python_package_ive_been_using_to/</id>
-    <title>Open-sourced a Python package I've been using to sanity-check CV models before deployment (vision-trust)</title>
-    <updated>2026-12-28T14:59:01.282000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvvyuf/added_a_3rd_character_to_my_open_source_companion/</id>
+    <title>added a 3rd character to my open source companion thing</title>
+    <updated>2026-12-28T20:27:43.929000+00:00</updated>
     <author>
-      <name>/u/Independent_Boss3902</name>
+      <name>/u/Chota_bheem_xd</name>
     </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/9Y52mIr-XEC1VUmk1IIoSr3N6bncCvMMCTTyN-eOCH4.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=e2133bbad274e418c225ea844d0543191cd429ed" alt="Open-sourced a Python package I&amp;#x27;ve been using to sanity-check CV models before deployment (vision-trust)" loading="lazy"&gt; &lt;a href="https://github.com/afzal-joy/vision-trust"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvnof2/opensourced_a_python_package_ive_been_using_to/"/>
-    <link href="https://external-preview.redd.it/9Y52mIr-XEC1VUmk1IIoSr3N6bncCvMMCTTyN-eOCH4.png?width=140&amp;height=70&amp;auto=webp&amp;s=e2133bbad274e418c225ea844d0543191cd429ed"/>
-    <published>2026-12-28T14:59:01.282000+00:00</published>
+    <content type="html">&lt;img src="https://external-preview.redd.it/a17w0IY7iOgExCnKA06RkMeClg3VqmCDDIGf1i1nZ1M.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=9f3bc96ec7ef847ffc460a206fd181207a4278f5" alt="added a 3rd character to my open source companion thing" loading="lazy"&gt; &lt;a href="https://github.com/Nikhil-Vzo/perch"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvvyuf/added_a_3rd_character_to_my_open_source_companion/"/>
+    <link href="https://external-preview.redd.it/a17w0IY7iOgExCnKA06RkMeClg3VqmCDDIGf1i1nZ1M.png?width=140&amp;height=70&amp;auto=webp&amp;s=9f3bc96ec7ef847ffc460a206fd181207a4278f5"/>
+    <published>2026-12-28T20:27:43.929000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvne2y/rain_a_rainsounds_web_app_with_no_audio_files/</id>
-    <title>Rain: a rain-sounds web app with no audio files.</title>
-    <updated>2026-12-28T14:46:32.245000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvvxqe/vesper_a_selfhosted_dashboard_built_in_rust_for/</id>
+    <title>Vesper: A self-hosted dashboard built in Rust for any screen, with a built-in MCP server, CLI, and low-vision-first design</title>
+    <updated>2026-12-28T20:26:24.371000+00:00</updated>
     <author>
-      <name>/u/putoraska</name>
+      <name>/u/itsadefaultusername</name>
     </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/R2d7ggQ7dXWYjGIARUnEluuS0p4tROtxWEY4MQ2tAUQ.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=b4d56959fd8a662ad3d442067d22d760ec0b307c" alt="Rain: a rain-sounds web app with no audio files." loading="lazy"&gt; &lt;a href="https://github.com/brunosilva808/rain"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvne2y/rain_a_rainsounds_web_app_with_no_audio_files/"/>
-    <link href="https://external-preview.redd.it/R2d7ggQ7dXWYjGIARUnEluuS0p4tROtxWEY4MQ2tAUQ.png?width=140&amp;height=70&amp;auto=webp&amp;s=b4d56959fd8a662ad3d442067d22d760ec0b307c"/>
-    <published>2026-12-28T14:46:32.245000+00:00</published>
+    <content type="html">&lt;img src="https://external-preview.redd.it/6YnZttSSVNroLJlKQWGoe3GDLWJsj2cdZWNh1cd1PIc.png?width=140&amp;amp;height=78&amp;amp;auto=webp&amp;amp;s=9102d49983e6d133783392202fc3eb27ba72a0b4" alt="Vesper: A self-hosted dashboard built in Rust for any screen, with a built-in MCP server, CLI, and low-vision-first design" loading="lazy"&gt; &lt;a href="https://github.com/ibrahimroshdy/vesper/"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvvxqe/vesper_a_selfhosted_dashboard_built_in_rust_for/"/>
+    <link href="https://external-preview.redd.it/6YnZttSSVNroLJlKQWGoe3GDLWJsj2cdZWNh1cd1PIc.png?width=140&amp;height=78&amp;auto=webp&amp;s=9102d49983e6d133783392202fc3eb27ba72a0b4"/>
+    <published>2026-12-28T20:26:24.371000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvn6ep/built_a_free_retrostyled_excel_addin_vba_groq/</id>
-    <title>Built a free retro-styled Excel Add-in (VBA + Groq BYOK) with live sheet editing &amp; Undo</title>
-    <updated>2026-12-28T14:37:05.266000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvvuzh/tobbyinbox_a_selfhosted_ai_assistant_whose/</id>
+    <title>TobbyInbox: a self-hosted AI assistant whose browser you can watch and take over</title>
+    <updated>2026-12-28T20:23:16.844000+00:00</updated>
     <author>
-      <name>/u/Nyra_machines</name>
+      <name>/u/thinkeryzu</name>
     </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/-l7he8GDxHlaYJk__x9Jhg24y0v-wbcP4Z_n2eXHljk.png?width=140&amp;amp;height=140&amp;amp;auto=webp&amp;amp;s=ce3df54f06b3c63ee72fb355438a003a30bb3a2b" alt="Built a free retro-styled Excel Add-in (VBA + Groq BYOK) with live sheet editing &amp;amp; Undo" loading="lazy"&gt; &lt;a href="https://github.com/nyra-machines"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvn6ep/built_a_free_retrostyled_excel_addin_vba_groq/"/>
-    <link href="https://external-preview.redd.it/-l7he8GDxHlaYJk__x9Jhg24y0v-wbcP4Z_n2eXHljk.png?width=140&amp;height=140&amp;auto=webp&amp;s=ce3df54f06b3c63ee72fb355438a003a30bb3a2b"/>
-    <published>2026-12-28T14:37:05.266000+00:00</published>
+    <content type="html">&lt;img src="https://external-preview.redd.it/mpL7nl1FiOROGx4MJoDtyAeARkkb6O3L45m_19_SJSE.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=b6c7739afe221362fe6c80efbf538e02a43f38d7" alt="TobbyInbox: a self-hosted AI assistant whose browser you can watch and take over" loading="lazy"&gt; &lt;a href="https://github.com/ThinkerYzu/tobby-inbox"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvvuzh/tobbyinbox_a_selfhosted_ai_assistant_whose/"/>
+    <link href="https://external-preview.redd.it/mpL7nl1FiOROGx4MJoDtyAeARkkb6O3L45m_19_SJSE.png?width=140&amp;height=70&amp;auto=webp&amp;s=b6c7739afe221362fe6c80efbf538e02a43f38d7"/>
+    <published>2026-12-28T20:23:16.844000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvn1jc/splitup_a_free_open_source_android_app_to_split/</id>
-    <title>SplitUp - a free, open source Android app to split shared bills, scan receipts on the phone and settle up with the fewest payments (MIT, no ads)</title>
-    <updated>2026-12-28T14:30:59.929000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvv2go/commits_control_over_your_commint_reviews_and/</id>
+    <title>Commits: control over your commint, reviews, and tracking AI agent work in real time</title>
+    <updated>2026-12-28T19:51:55.543000+00:00</updated>
     <author>
-      <name>/u/Esar93</name>
+      <name>/u/agramakov</name>
     </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/WmhSlce9JjWPxCy_vdFqcF_aApZ-bVpn0D5kbN5yB-8.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=f69ab9327a6a92ebeca5df3176c2d1ca18c84145" alt="SplitUp - a free, open source Android app to split shared bills, scan receipts on the phone and settle up with the fewest payments (MIT, no ads)" loading="lazy"&gt; &lt;a href="https://github.com/sreejith19931/SplitUp"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvn1jc/splitup_a_free_open_source_android_app_to_split/"/>
-    <link href="https://external-preview.redd.it/WmhSlce9JjWPxCy_vdFqcF_aApZ-bVpn0D5kbN5yB-8.png?width=140&amp;height=70&amp;auto=webp&amp;s=f69ab9327a6a92ebeca5df3176c2d1ca18c84145"/>
-    <published>2026-12-28T14:30:59.929000+00:00</published>
+    <content type="html">&lt;img src="https://external-preview.redd.it/SvipnvT5yN23yeOC-bG_o9Rp6adVAaYgWthcRKhY7rE.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=babb3758dde72ded252a81bec80c574a339e18d4" alt="Commits: control over your commint, reviews, and tracking AI agent work in real time" loading="lazy"&gt; &lt;a href="https://github.com/an-dr/commits"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvv2go/commits_control_over_your_commint_reviews_and/"/>
+    <link href="https://external-preview.redd.it/SvipnvT5yN23yeOC-bG_o9Rp6adVAaYgWthcRKhY7rE.png?width=140&amp;height=70&amp;auto=webp&amp;s=babb3758dde72ded252a81bec80c574a339e18d4"/>
+    <published>2026-12-28T19:51:55.543000+00:00</published>
   </entry>
 </feed>

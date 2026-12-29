@@ -2,10 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/signal/.rss</id>
   <title>r/signal</title>
-  <updated>2026-12-28T08:16:20.219000+00:00</updated>
+  <updated>2026-12-29T00:03:17.056000+00:00</updated>
   <link href="https://www.reddit.com/r/signal/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/signal</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/signal/comments/1yw130i/what_is_wrong_why_cant_i_join_this_group_i_was/</id>
+    <title>what is wrong why can’t i join this group. i was part of the group before and left and now get an error when trying to re join</title>
+    <updated>2026-12-29T00:03:17.056000+00:00</updated>
+    <author>
+      <name>/u/eevily</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/0v9hoy6i3eai1.jpeg" alt="what is wrong why can’t i join this group. i was part of the group before and left and now get an error when trying to re join" loading="lazy"&gt; &lt;a href="https://i.redd.it/0v9hoy6i3eai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/signal/comments/1yw130i/what_is_wrong_why_cant_i_join_this_group_i_was/"/>
+    <link href="https://i.redd.it/0v9hoy6i3eai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-29T00:03:17.056000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/signal/comments/1yvgag3/why_the_additional_need_for_these_permissions/</id>
     <title>Why the additional need for these permissions when updating flatpak on Linux?</title>
@@ -298,17 +311,5 @@
     <link href="https://www.reddit.com/r/signal/comments/1ypb9ek/how_to_fix_signal_not_sending_verfication_code/"/>
     <link href="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-20T09:52:02.516000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/signal/comments/1yoyzui/having_issue_with_reregistration/</id>
-    <title>Having issue with re-registration.</title>
-    <updated>2026-12-19T22:04:23.117000+00:00</updated>
-    <author>
-      <name>/u/JustARandomPersonBud</name>
-    </author>
-    <content type="html">Re-registration failure. Beein inactive for a while. It asked me to register again. When I try, it writes: &amp;quot;We are unable to send an SMS to your number. Please try again in several hours.&amp;quot; It&amp;#x27;s been several days. What can be an issue? &lt;img src="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" alt="Having issue with re-registration." loading="lazy"&gt;</content>
-    <link href="https://www.reddit.com/r/signal/comments/1yoyzui/having_issue_with_reregistration/"/>
-    <link href="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-19T22:04:23.117000+00:00</published>
   </entry>
 </feed>
