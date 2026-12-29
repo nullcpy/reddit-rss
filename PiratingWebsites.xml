@@ -151,17 +151,6 @@
     <published>2026-12-29T16:13:54.991000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/PiratingWebsites/comments/1ywjlns/guys_this_is_a_great_site/</id>
-    <title>Guys this is a great site!</title>
-    <updated>2026-12-29T16:01:09.459000+00:00</updated>
-    <author>
-      <name>/u/shuttfupbxtch</name>
-    </author>
-    <content type="html">Nflix.eu</content>
-    <link href="https://www.reddit.com/r/PiratingWebsites/comments/1ywjlns/guys_this_is_a_great_site/"/>
-    <published>2026-12-29T16:01:09.459000+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.reddit.com/r/PiratingWebsites/comments/1ywiq74/movie_kill_me_charlie_day_2026/</id>
     <title>(Movie) Kill Me. Charlie Day (2026)</title>
     <updated>2026-12-29T15:25:38.126000+00:00</updated>
@@ -286,5 +275,16 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/PiratingWebsites/comments/1ywbrei/any_apk_recommendations_which_streams_max/"&gt;Any apk recommendations which streams max. movies/series with every avaliable dub. No ads.&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/PiratingWebsites/comments/1ywbrei/any_apk_recommendations_which_streams_max/"/>
     <published>2026-12-29T09:25:13.777000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiratingWebsites/comments/1ywbjch/feedback_on_my_movie_streaming_site/</id>
+    <title>Feedback on my movie streaming site</title>
+    <updated>2026-12-29T09:10:57.418000+00:00</updated>
+    <author>
+      <name>/u/defnotinsane</name>
+    </author>
+    <content type="html">insanemovie .vercel.app &lt;br&gt;&lt;br&gt;I made a site where you can stream movie, series and anime. I want some suggestions on what can i do to improve this site.</content>
+    <link href="https://www.reddit.com/r/PiratingWebsites/comments/1ywbjch/feedback_on_my_movie_streaming_site/"/>
+    <published>2026-12-29T09:10:57.418000+00:00</published>
   </entry>
 </feed>

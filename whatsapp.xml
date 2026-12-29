@@ -2,10 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-29T17:47:38.091000+00:00</updated>
+  <updated>2026-12-29T20:19:24.640000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1ywq5l5/small_business_one_whatsapp_business_app_number/</id>
+    <title>Small business, one WhatsApp Business app number: what actually gets a number restricted?</title>
+    <updated>2026-12-29T20:19:24.640000+00:00</updated>
+    <author>
+      <name>/u/Independent-Exam4141</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1ywq5l5/small_business_one_whatsapp_business_app_number/"&gt;Small business, one WhatsApp Business app number: what actually gets a number restricted?&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1ywq5l5/small_business_one_whatsapp_business_app_number/"/>
+    <published>2026-12-29T20:19:24.640000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1ywpgcd/did_someone/</id>
+    <title>Did someone</title>
+    <updated>2026-12-29T19:52:11.191000+00:00</updated>
+    <author>
+      <name>/u/beaniebooz</name>
+    </author>
+    <content type="html">Did someone unblock me? &lt;br&gt;&lt;br&gt;Someone blocked me over 2 years ago (suddenly couldn&amp;#x27;t see info, profile pic, messages left on one check mark). I have blocked him too and did check every once in a while. He had still blocked me a few weeks ago &lt;br&gt;&lt;br&gt;but today i checked and suddenly i was able to see his info and profile picture. Have no clue if he tried to reach out since I have blocked him too.</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1ywpgcd/did_someone/"/>
+    <published>2026-12-29T19:52:11.191000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1ywoff2/whatsapp_ios_185/</id>
+    <title>Whatsapp ios 18.5</title>
+    <updated>2026-12-29T19:11:16.204000+00:00</updated>
+    <author>
+      <name>/u/Ok-Emotion-3905</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1ywoff2/whatsapp_ios_185/"&gt;Whatsapp ios 18.5&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1ywoff2/whatsapp_ios_185/"/>
+    <published>2026-12-29T19:11:16.204000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1ywm9ww/incoming_calls_dont_work_as_intended/</id>
     <title>Incoming calls dont work as intended</title>
@@ -255,38 +288,5 @@
     <link href="https://www.reddit.com/r/whatsapp/comments/1ywacq6/unable_to_reinstall_whatsapp_facing_an/"/>
     <link href="https://i.redd.it/knvscyheggai1.png" rel="enclosure" type="image/png"/>
     <published>2026-12-29T07:58:38.548000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yw9s3r/whatsapp_privacy_question_can_strangers_see_my/</id>
-    <title>WhatsApp Privacy Question: Can Strangers See My Display Name?</title>
-    <updated>2026-12-29T07:23:54.466000+00:00</updated>
-    <author>
-      <name>/u/Samuel18020</name>
-    </author>
-    <content type="html">I have a few questions about how WhatsApp displays my name to people who don&amp;#x27;t have me saved in their contacts:&lt;br&gt;&lt;br&gt;Accidental Video Call: I recently video-called someone by mistake, which left a &amp;quot;missed call&amp;quot; alert in the chat. I know deleting it on my end doesn&amp;#x27;t remove it from theirs, so what do they actually see? Just my phone number, or my WhatsApp display name as well?&lt;br&gt;&lt;br&gt;Sending Messages: Since my name appears under my profile (&amp;quot;You&amp;quot; tab), does that mean anyone I message or call can automatically see my display name?&lt;br&gt;&lt;br&gt;Receiving Messages (Without Replying): If someone has my phone number and messages me, can they see my display name if I never reply?&lt;br&gt;&lt;br&gt;The thing that has me confused is who only sees my phone number then and not my display name? So it would be better to change my display name to a nickname or just have it show my phone number for better privacy?</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yw9s3r/whatsapp_privacy_question_can_strangers_see_my/"/>
-    <published>2026-12-29T07:23:54.466000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yw992e/losing_access_to_whatsapp_phone_number/</id>
-    <title>Losing Access To Whatsapp Phone Number?</title>
-    <updated>2026-12-29T06:53:37.478000+00:00</updated>
-    <author>
-      <name>/u/Samuel18020</name>
-    </author>
-    <content type="html">I use WhatsApp on my iPhone, and the phone number linked to my account will be deactivated in a few days. I have a new number ready, and I know carriers eventually recycle old numbers to new customers. I have a few concerns about privacy and migrating my account: &lt;br&gt;&lt;br&gt;1. Recycled Number Privacy&lt;br&gt;&lt;br&gt;If someone gets my old number and sets up WhatsApp, can they see my old chats, profile, or contacts?&lt;br&gt;&lt;br&gt;To prevent them from seeing anything, do I need to manually delete every chat, or is there a faster way to wipe everything?&lt;br&gt;&lt;br&gt;2. Account Behavior After Deactivation&lt;br&gt;&lt;br&gt;Once my old number is deactivated, will people still be able to message or call me on WhatsApp, even if I can no longer use the number for regular SMS/calls? So I can&amp;#x27;t text people anymore?&lt;br&gt;&lt;br&gt;3. Backups (Chats &amp;amp; Contacts)&lt;br&gt;&lt;br&gt;Is there a way to back up all my chats offline on an iPhone? (Honestly, I’m fine losing the chat history as long as the next owner of my number can&amp;#x27;t see it.)&lt;br&gt;&lt;br&gt;How can I easily export or back up my WhatsApp contacts without manually typing them into Notes or Excel?&lt;br&gt;&lt;br&gt;4. Changing My Number vs. Starting Fresh&lt;br&gt;&lt;br&gt;If I use WhatsApp’s &amp;quot;Change Number&amp;quot; feature, can I keep my account as-is without notifying my contacts? Will they see my new phone number?&lt;br&gt;&lt;br&gt;If I can&amp;#x27;t hide my new number from my existing contacts, would it be better to just delete my current account and create a brand-new WhatsApp account with my new number? I would then manually add people on whatsapp that way.</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yw992e/losing_access_to_whatsapp_phone_number/"/>
-    <published>2026-12-29T06:53:37.478000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yw8kpl/fui_banido_do_whatsapp/</id>
-    <title>Fui banido do WhatsApp</title>
-    <updated>2026-12-29T06:15:03.778000+00:00</updated>
-    <author>
-      <name>/u/matheusvaleshow</name>
-    </author>
-    <content type="html">Alguém pode me ajudar com dicas reais</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yw8kpl/fui_banido_do_whatsapp/"/>
-    <published>2026-12-29T06:15:03.778000+00:00</published>
   </entry>
 </feed>

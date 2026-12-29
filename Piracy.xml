@@ -2,21 +2,64 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-29T18:35:05.401000+00:00</updated>
+  <updated>2026-12-29T20:17:46.188000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywnhzr/need_help_pirating_this_bum_app_capcut_on_ios/</id>
-    <title>Need help pirating this bum app (CapCut) on ios.</title>
-    <updated>2026-12-29T18:35:05.401000+00:00</updated>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywq42w/whats_going_on_with_the_streaming_links/</id>
+    <title>What’s going on with the streaming links?</title>
+    <updated>2026-12-29T20:17:46.188000+00:00</updated>
     <author>
-      <name>/u/Choppedman6969</name>
+      <name>/u/ActuatorOutside5256</name>
     </author>
-    <content type="html">&lt;img src="https://i.redd.it/2qtbuk8yljai1.png" alt="Need help pirating this bum app (CapCut) on ios." loading="lazy"&gt; &lt;a href="https://i.redd.it/2qtbuk8yljai1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywnhzr/need_help_pirating_this_bum_app_capcut_on_ios/"/>
-    <link href="https://i.redd.it/2qtbuk8yljai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-29T18:35:05.401000+00:00</published>
+    <content type="html">Aether always lags, and Hydra has desynchronized audio. What alternative besides paying for streaming services do I have?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywq42w/whats_going_on_with_the_streaming_links/"/>
+    <published>2026-12-29T20:17:46.188000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywpajg/fire_stick_piracy/</id>
+    <title>Fire stick Piracy</title>
+    <updated>2026-12-29T19:45:43.144000+00:00</updated>
+    <author>
+      <name>/u/DaBasicDev</name>
+    </author>
+    <content type="html">I was trying to mod streamio onto my fire stick but it seems that downloader has been removed, is there any other way to install stremio or just any form of streaming movies/tv shows?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywpajg/fire_stick_piracy/"/>
+    <published>2026-12-29T19:45:43.144000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywp5ne/my_android_says_that_it_cant_download_apks/</id>
+    <title>My android says that it can't download apk's.</title>
+    <updated>2026-12-29T19:40:23.147000+00:00</updated>
+    <author>
+      <name>/u/ice_cream_pizza901</name>
+    </author>
+    <content type="html">Hi mates. I&amp;#x27;ve been trying to get angry birds go on my phone, classic game from my childhood that I desperately want back (especially in a more legal form). I&amp;#x27;ve been finding a good few apks, and gave permission to download them. But when I try to download it, it shows me the progress bar, and then confusingly a popup shows up saying &amp;quot;would you like to install this app?&amp;quot;. I press yes, and a black box at the bottom of the screen says &amp;quot;you can&amp;#x27;t download this app on your device&amp;quot;. &lt;br&gt;&lt;br&gt;I&amp;#x27;m using a TLC Ui 90 I believe, it runs on android mainly. It&amp;#x27;s really starting to annoy me, has this happened to anyone else. I&amp;#x27;ve tried several different sites, but no apk I can find works. And, even more confusingly, I managed to download another apk (bluestacks, which I couldn&amp;#x27;t get working for other reasons) completely successfully. &lt;br&gt;&lt;br&gt;Hope someone can help.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywp5ne/my_android_says_that_it_cant_download_apks/"/>
+    <published>2026-12-29T19:40:23.147000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywp1r0/is_this_file_safe_tips_or_a_guide_on_how_to/</id>
+    <title>Is this file safe? Tips or a guide on how to determine that?</title>
+    <updated>2026-12-29T19:36:03.061000+00:00</updated>
+    <author>
+      <name>/u/Similar_Stop6194</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/Piracy/comments/1ywp1r0/is_this_file_safe_tips_or_a_guide_on_how_to/"&gt;Is this file safe? Tips or a guide on how to determine that?&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywp1r0/is_this_file_safe_tips_or_a_guide_on_how_to/"/>
+    <published>2026-12-29T19:36:03.061000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywokuz/intmusic/</id>
+    <title>Intmusic</title>
+    <updated>2026-12-29T19:17:15.619000+00:00</updated>
+    <author>
+      <name>/u/No_Elevator9464</name>
+    </author>
+    <content type="html">Anybody know what happened to Intmusic??? Been down for awhile??</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywokuz/intmusic/"/>
+    <published>2026-12-29T19:17:15.619000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1ywmm0h/planner_pdfs/</id>
@@ -238,49 +281,5 @@
     <content type="html">Hello, &lt;br&gt;&lt;br&gt;In these days we are witnessing many unofficial ports of other platforms&amp;#x27; games.&lt;br&gt;In the old days you just got a ROM, using it into the emulator.&lt;br&gt;Now you download a recomp and feed it with the ROM but the recomp version is an EXE file. &lt;br&gt;&lt;br&gt;So, instead of using a safe emulator, now we run many EXE files for many games.&lt;br&gt;Could this bring security problems that we haven&amp;#x27;t seen in the past? &lt;br&gt;&lt;br&gt;Please let me know what you think about it.</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1ywc6hq/does_a_recomp_game_bring_new_threats/"/>
     <published>2026-12-29T09:52:05.516000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywbwi3/game_data_for_portmaster_games/</id>
-    <title>Game data for portmaster games</title>
-    <updated>2026-12-29T09:34:18.906000+00:00</updated>
-    <author>
-      <name>/u/chununmunu1</name>
-    </author>
-    <content type="html">Hi, could somebody tell me any links for sites to download games data to play games in handheld retros for portmaster? I&amp;#x27;m pretty new to this so just figuring things out.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywbwi3/game_data_for_portmaster_games/"/>
-    <published>2026-12-29T09:34:18.906000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywamd8/free_game_from_ea_launcher_mass_effect_legacy/</id>
-    <title>Free Game from EA Launcher (Mass Effect Legacy Edition)</title>
-    <updated>2026-12-29T08:14:31.028000+00:00</updated>
-    <author>
-      <name>/u/AllesMeins</name>
-    </author>
-    <content type="html">I love the Mass Effect games - unfortunately back then I bought them as a physical medium which forced me to put them inside the EA ecosphere. After I just learned by chance that they brought out a new launcher a while ago and you have to migrate (again) I just got tired of jumping through those hoops and I&amp;#x27;m afraid that I might someday lose those games because I eventually miss a deadline to migrate to yet another launcher. &lt;br&gt;&lt;br&gt;So I want to get those games out of there and have a backup that I can install without any launcher. I know that there is no regular way from EAs side to do this so what isv the best way to free the gamed I bought? Is there any at all? Could you give me any hints?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywamd8/free_game_from_ea_launcher_mass_effect_legacy/"/>
-    <published>2026-12-29T08:14:31.028000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yw9ryn/house_of_the_dragon_is_the_most_pirated_tv_show/</id>
-    <title>'House of the Dragon' Is The Most Pirated TV Show of 2026 * TorrentFreak</title>
-    <updated>2026-12-29T07:23:40.279000+00:00</updated>
-    <author>
-      <name>/u/LighteningOneIN</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/Piracy/comments/1yw9ryn/house_of_the_dragon_is_the_most_pirated_tv_show/"&gt;&amp;#x27;House of the Dragon&amp;#x27; Is The Most Pirated TV Show of 2026 * TorrentFreak&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yw9ryn/house_of_the_dragon_is_the_most_pirated_tv_show/"/>
-    <published>2026-12-29T07:23:40.279000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yw91jv/extraction_keeps_corrupting/</id>
-    <title>Extraction keeps corrupting</title>
-    <updated>2026-12-29T06:41:38.201000+00:00</updated>
-    <author>
-      <name>/u/Agitated_Cell_7041</name>
-    </author>
-    <content type="html">Files coming from DLPS Game &lt;br&gt;&lt;br&gt;I’ve tried extracting through winrar, breezip, 7zip and mac unarchiver. &lt;br&gt;&lt;br&gt;I always get some form of data error corruption. &lt;br&gt;&lt;br&gt;I’ve tried Miami Simulator 6 and DMC5 &lt;br&gt;&lt;br&gt;I really don’t know what to do, akirabox or viki parts download super slow and fail often, even when using jdownloader2, chrome or Firefox downloader. &lt;br&gt;&lt;br&gt;What to do? Thanks</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yw91jv/extraction_keeps_corrupting/"/>
-    <published>2026-12-29T06:41:38.201000+00:00</published>
   </entry>
 </feed>

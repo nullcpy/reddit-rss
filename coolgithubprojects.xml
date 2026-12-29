@@ -2,10 +2,109 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-29T18:11:09.935000+00:00</updated>
+  <updated>2026-12-29T20:33:20.501000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywqi9f/i_built_a_native_windows_tool_to_switch_google/</id>
+    <title>I built a native Windows tool to switch Google Antigravity accounts when quota runs out mid-task</title>
+    <updated>2026-12-29T20:33:20.501000+00:00</updated>
+    <author>
+      <name>/u/itsatnorz</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywqi9f/i_built_a_native_windows_tool_to_switch_google/"&gt;I built a native Windows tool to switch Google Antigravity accounts when quota runs out mid-task&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywqi9f/i_built_a_native_windows_tool_to_switch_google/"/>
+    <published>2026-12-29T20:33:20.501000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywq4b0/winshotx_a_free_open_source_screenshot_and_screen/</id>
+    <title>winshotx: a free, open source screenshot and screen recorder for Windows and Linux, with a pixel magnifier, GIF and MP4 recording and an editor, faster and better.</title>
+    <updated>2026-12-29T20:18:01.299000+00:00</updated>
+    <author>
+      <name>/u/Munito_O</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywq4b0/winshotx_a_free_open_source_screenshot_and_screen/"&gt;winshotx: a free, open source screenshot and screen recorder for Windows and Linux, with a pixel magnifier, GIF and MP4 recording and an editor, faster and better.&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywq4b0/winshotx_a_free_open_source_screenshot_and_screen/"/>
+    <published>2026-12-29T20:18:01.299000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywq1q5/github_v1rg1leetabspace_a_lightweight_native/</id>
+    <title>GitHub - V1rg1lee/TabSpace: A lightweight, native workspace manager for Windows, written in Rust.</title>
+    <updated>2026-12-29T20:15:05.529000+00:00</updated>
+    <author>
+      <name>/u/giloux2</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywq1q5/github_v1rg1leetabspace_a_lightweight_native/"&gt;GitHub - V1rg1lee/TabSpace: A lightweight, native workspace manager for Windows, written in Rust.&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywq1q5/github_v1rg1leetabspace_a_lightweight_native/"/>
+    <published>2026-12-29T20:15:05.529000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywp7gy/parrot_a_rust_cli_that_finds_tests_which_pass/</id>
+    <title>Parrot: a Rust CLI that finds tests which pass without testing anything</title>
+    <updated>2026-12-29T19:42:25.133000+00:00</updated>
+    <author>
+      <name>/u/Ghassan_G_2574</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywp7gy/parrot_a_rust_cli_that_finds_tests_which_pass/"&gt;Parrot: a Rust CLI that finds tests which pass without testing anything&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywp7gy/parrot_a_rust_cli_that_finds_tests_which_pass/"/>
+    <published>2026-12-29T19:42:25.133000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywo9ah/i_kept_messaging_myself_passwords_api_keys_and/</id>
+    <title>I kept messaging myself passwords, API keys and server IPs, so I built a hotkey vault for them (free, open source, Windows)</title>
+    <updated>2026-12-29T19:04:40.465000+00:00</updated>
+    <author>
+      <name>/u/New-Age-4472</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywo9ah/i_kept_messaging_myself_passwords_api_keys_and/"&gt;I kept messaging myself passwords, API keys and server IPs, so I built a hotkey vault for them (free, open source, Windows)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywo9ah/i_kept_messaging_myself_passwords_api_keys_and/"/>
+    <published>2026-12-29T19:04:40.465000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywo94p/prism_my_free_and_opensource_download_manager_is/</id>
+    <title>Prism, my free and open-source download manager, is coming to Android and iPhone (first beta planned for January 1)</title>
+    <updated>2026-12-29T19:04:29.810000+00:00</updated>
+    <author>
+      <name>/u/Secho32</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywo94p/prism_my_free_and_opensource_download_manager_is/"&gt;Prism, my free and open-source download manager, is coming to Android and iPhone (first beta planned for January 1)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywo94p/prism_my_free_and_opensource_download_manager_is/"/>
+    <published>2026-12-29T19:04:29.810000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywo8sr/verity_mit_ai_firewall_for_llm_apps_first/</id>
+    <title>Verity: MIT AI firewall for LLM apps, first external PR merged</title>
+    <updated>2026-12-29T19:04:07.723000+00:00</updated>
+    <author>
+      <name>/u/Marco-07-</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywo8sr/verity_mit_ai_firewall_for_llm_apps_first/"&gt;Verity: MIT AI firewall for LLM apps, first external PR merged&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywo8sr/verity_mit_ai_firewall_for_llm_apps_first/"/>
+    <published>2026-12-29T19:04:07.723000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywo819/i_made_a_onecommand_installer_that_rebrands/</id>
+    <title>I made a one-command installer that rebrands open-source voice AI platforms (Dograh, LiveKit) as your own product</title>
+    <updated>2026-12-29T19:03:19.499000+00:00</updated>
+    <author>
+      <name>/u/yashubhakt</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywo819/i_made_a_onecommand_installer_that_rebrands/"&gt;I made a one-command installer that rebrands open-source voice AI platforms (Dograh, LiveKit) as your own product&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywo819/i_made_a_onecommand_installer_that_rebrands/"/>
+    <published>2026-12-29T19:03:19.499000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywnu2x/i_built_omniscope_a_free_localfirst_osint_app/</id>
+    <title>I built OMNISCOPE, a free local-first OSINT app that merges username/email/phone checks into one simple UI</title>
+    <updated>2026-12-29T18:48:33.621000+00:00</updated>
+    <author>
+      <name>/u/Joudshali</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywnu2x/i_built_omniscope_a_free_localfirst_osint_app/"&gt;I built OMNISCOPE, a free local-first OSINT app that merges username/email/phone checks into one simple UI&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywnu2x/i_built_omniscope_a_free_localfirst_osint_app/"/>
+    <published>2026-12-29T18:48:33.621000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywmw2v/mitten_a_swift_mcp_server_that_runs_multistep_mac/</id>
     <title>Mitten: a Swift MCP server that runs multi-step Mac workflows by control name</title>
@@ -181,104 +280,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywiwuv/pocket_time_a_pomodoro_timer_that_turns_your/"&gt;Pocket Time – A Pomodoro timer that turns your focus time into Pokémon XP&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywiwuv/pocket_time_a_pomodoro_timer_that_turns_your/"/>
     <published>2026-12-29T15:33:12.472000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywiwth/github_iagodpassostunneldeck_your_vpns_side_by/</id>
-    <title>GitHub - iagodpassos/TunnelDeck: Your VPNs, side by side: a menu bar and tray app for macOS and Linux that connects OpenVPN, FortiGate SSL VPN, IPsec and Cisco Secure Access at once</title>
-    <updated>2026-12-29T15:33:09.745000+00:00</updated>
-    <author>
-      <name>/u/iagodpassos</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywiwth/github_iagodpassostunneldeck_your_vpns_side_by/"&gt;GitHub - iagodpassos/TunnelDeck: Your VPNs, side by side: a menu bar and tray app for macOS and Linux that connects OpenVPN, FortiGate SSL VPN, IPsec and Cisco Secure Access at once&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywiwth/github_iagodpassostunneldeck_your_vpns_side_by/"/>
-    <published>2026-12-29T15:33:09.745000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywiu9r/preview_and_record_up_to_36_tiktok_live_streams/</id>
-    <title>Preview and record up to 36 TikTok LIVE streams to local MP4s - Live Recorder Studio</title>
-    <updated>2026-12-29T15:30:15.399000+00:00</updated>
-    <author>
-      <name>/u/LengthinessWhole9924</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywiu9r/preview_and_record_up_to_36_tiktok_live_streams/"&gt;Preview and record up to 36 TikTok LIVE streams to local MP4s - Live Recorder Studio&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywiu9r/preview_and_record_up_to_36_tiktok_live_streams/"/>
-    <published>2026-12-29T15:30:15.399000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywisqm/github_jabbottiiidoctrina_a_practical_collection/</id>
-    <title>GitHub - jabbott-iii/Doctrina: A practical collection of AI skills, rules, guidelines, and learning materials for core software engineering practices. Including but not limited to testing, QA, security, paired programming, technical writing, architecture, and project planning.</title>
-    <updated>2026-12-29T15:28:32.844000+00:00</updated>
-    <author>
-      <name>/u/jabbottiii</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywisqm/github_jabbottiiidoctrina_a_practical_collection/"&gt;GitHub - jabbott-iii/Doctrina: A practical collection of AI skills, rules, guidelines, and learning materials for core software engineering practices. Including but not limited to testing, QA, security, paired programming, technical writing, architecture, and project planning.&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywisqm/github_jabbottiiidoctrina_a_practical_collection/"/>
-    <published>2026-12-29T15:28:32.844000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywihdx/gnoril_an_open_knowledge_harness_for_reading_and/</id>
-    <title>gnoril — an open knowledge harness for reading and cited research.</title>
-    <updated>2026-12-29T15:15:41.820000+00:00</updated>
-    <author>
-      <name>/u/Douplerer</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywihdx/gnoril_an_open_knowledge_harness_for_reading_and/"&gt;gnoril — an open knowledge harness for reading and cited research.&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywihdx/gnoril_an_open_knowledge_harness_for_reading_and/"/>
-    <published>2026-12-29T15:15:41.820000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywig5i/strata_stem_separation_on_your_own_gpu_in_a/</id>
-    <title>Strata: stem separation on your own GPU in a browser tab, with a deck to play the layers</title>
-    <updated>2026-12-29T15:14:14.053000+00:00</updated>
-    <author>
-      <name>/u/ParticularChampion91</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywig5i/strata_stem_separation_on_your_own_gpu_in_a/"&gt;Strata: stem separation on your own GPU in a browser tab, with a deck to play the layers&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywig5i/strata_stem_separation_on_your_own_gpu_in_a/"/>
-    <published>2026-12-29T15:14:14.053000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywifex/fanet_launcher_lightweight_opensource_minecraft/</id>
-    <title>Fanet Launcher – Lightweight open-source Minecraft launcher &amp; local server manager built with Rust + Tauri 2 (~3.7 MB RAM idle)</title>
-    <updated>2026-12-29T15:13:21.057000+00:00</updated>
-    <author>
-      <name>/u/KasliAtTavuku</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywifex/fanet_launcher_lightweight_opensource_minecraft/"&gt;Fanet Launcher – Lightweight open-source Minecraft launcher &amp;amp; local server manager built with Rust + Tauri 2 (~3.7 MB RAM idle)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywifex/fanet_launcher_lightweight_opensource_minecraft/"/>
-    <published>2026-12-29T15:13:21.057000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywiae3/free_byok_ai_spreadsheet_project_addin_web_app_no/</id>
-    <title>Free BYOK AI spreadsheet project (Add-in, Web &amp; App) — no Copilot subscription, no terminal</title>
-    <updated>2026-12-29T15:07:41.826000+00:00</updated>
-    <author>
-      <name>/u/Nyra_machines</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywiae3/free_byok_ai_spreadsheet_project_addin_web_app_no/"&gt;Free BYOK AI spreadsheet project (Add-in, Web &amp;amp; App) — no Copilot subscription, no terminal&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywiae3/free_byok_ai_spreadsheet_project_addin_web_app_no/"/>
-    <published>2026-12-29T15:07:41.826000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywi3m6/killer_tools_8_free_opensource_apps_for_windows/</id>
-    <title>Killer Tools: 8 free, open-source apps for Windows, Linux and Android (PDF editor, encrypted notes and calendar with sync, file manager, network scanner, screenshot tool, PC repair, MCP server)</title>
-    <updated>2026-12-29T15:00:22.675000+00:00</updated>
-    <author>
-      <name>/u/smilaise</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywi3m6/killer_tools_8_free_opensource_apps_for_windows/"&gt;Killer Tools: 8 free, open-source apps for Windows, Linux and Android (PDF editor, encrypted notes and calendar with sync, file manager, network scanner, screenshot tool, PC repair, MCP server)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywi3m6/killer_tools_8_free_opensource_apps_for_windows/"/>
-    <published>2026-12-29T15:00:22.675000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywhunf/secureml_a_python_library_for_privacypreserving/</id>
-    <title>SecureML: A Python library for privacy-preserving ML and GDPR/CCPA/HIPAA checks</title>
-    <updated>2026-12-29T14:49:58.244000+00:00</updated>
-    <author>
-      <name>/u/Enzo-Biondo</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywhunf/secureml_a_python_library_for_privacypreserving/"&gt;SecureML: A Python library for privacy-preserving ML and GDPR/CCPA/HIPAA checks&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywhunf/secureml_a_python_library_for_privacypreserving/"/>
-    <published>2026-12-29T14:49:58.244000+00:00</published>
   </entry>
 </feed>
