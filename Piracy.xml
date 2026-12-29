@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-29T20:17:46.188000+00:00</updated>
+  <updated>2026-12-29T20:41:54.306000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywqpw6/how_do_i_stop_companies_from_tracking_my_pirated/</id>
+    <title>How do I stop companies from tracking my pirated views as unlicensed viewership?</title>
+    <updated>2026-12-29T20:41:54.306000+00:00</updated>
+    <author>
+      <name>/u/santascoookies</name>
+    </author>
+    <content type="html">A friend recently told me that streaming service companies track pirated views and count them as &amp;quot;unlicensed viewership&amp;quot; somehow. How does that happen? How do I prevent it from happening?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywqpw6/how_do_i_stop_companies_from_tracking_my_pirated/"/>
+    <published>2026-12-29T20:41:54.306000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1ywq42w/whats_going_on_with_the_streaming_links/</id>
     <title>What’s going on with the streaming links?</title>
@@ -270,16 +281,5 @@
     <content type="html">I have player all main story of HFW once and deleated the game i had locally, Is there any known Savefile editor/Is the save file easy to edit for a dumbass like me/someone has a Savefile? &lt;br&gt;&lt;br&gt;I only want the story completed, i wanted to get back to do collectibles, secondary stuff and take nature pics (so no 100% Savefile), anyone can help me? &lt;br&gt;&lt;br&gt;Mainly i want to know if its possible or if there Is anywhere to specifically get savefiles &lt;br&gt;&lt;br&gt;Im not sure this Is the right place but seemed the least worst, thanks die help</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1ywcgnq/is_there_any_way_ti_get_a_horizon_forbidden_west/"/>
     <published>2026-12-29T10:09:28.366000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywc6hq/does_a_recomp_game_bring_new_threats/</id>
-    <title>Does a RECOMP game bring new threats?</title>
-    <updated>2026-12-29T09:52:05.516000+00:00</updated>
-    <author>
-      <name>/u/outlander999</name>
-    </author>
-    <content type="html">Hello, &lt;br&gt;&lt;br&gt;In these days we are witnessing many unofficial ports of other platforms&amp;#x27; games.&lt;br&gt;In the old days you just got a ROM, using it into the emulator.&lt;br&gt;Now you download a recomp and feed it with the ROM but the recomp version is an EXE file. &lt;br&gt;&lt;br&gt;So, instead of using a safe emulator, now we run many EXE files for many games.&lt;br&gt;Could this bring security problems that we haven&amp;#x27;t seen in the past? &lt;br&gt;&lt;br&gt;Please let me know what you think about it.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywc6hq/does_a_recomp_game_bring_new_threats/"/>
-    <published>2026-12-29T09:52:05.516000+00:00</published>
   </entry>
 </feed>

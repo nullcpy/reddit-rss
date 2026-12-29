@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-29T20:33:20.501000+00:00</updated>
+  <updated>2026-12-29T20:43:18.042000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywqr4d/orox_v02_119_kb_zerocuda_gpu_compute_microsdk/</id>
+    <title>OROX v0.2 — ~119 KB zero-CUDA GPU compute micro-SDK (Vulkan 1.2 + Metal 4) with a browser-based CUDA-to-Vulkan WebAssembly transpiler</title>
+    <updated>2026-12-29T20:43:18.042000+00:00</updated>
+    <author>
+      <name>/u/Mission-Sir-1614</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywqr4d/orox_v02_119_kb_zerocuda_gpu_compute_microsdk/"&gt;OROX v0.2 — ~119 KB zero-CUDA GPU compute micro-SDK (Vulkan 1.2 + Metal 4) with a browser-based CUDA-to-Vulkan WebAssembly transpiler&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywqr4d/orox_v02_119_kb_zerocuda_gpu_compute_microsdk/"/>
+    <published>2026-12-29T20:43:18.042000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywqosw/ascii_eye_a_live_wallpaper_for_windows_an_eye/</id>
+    <title>ASCII Eye: a live wallpaper for Windows, an eye made of text characters that follows your cursor</title>
+    <updated>2026-12-29T20:40:38.464000+00:00</updated>
+    <author>
+      <name>/u/Spoonles123</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywqosw/ascii_eye_a_live_wallpaper_for_windows_an_eye/"&gt;ASCII Eye: a live wallpaper for Windows, an eye made of text characters that follows your cursor&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywqosw/ascii_eye_a_live_wallpaper_for_windows_an_eye/"/>
+    <published>2026-12-29T20:40:38.464000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywqi9f/i_built_a_native_windows_tool_to_switch_google/</id>
     <title>I built a native Windows tool to switch Google Antigravity accounts when quota runs out mid-task</title>
@@ -258,27 +280,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywj9lt/why_does_converting_a_ppt_to_pdf_and_compressing/"&gt;Why does converting a PPT to PDF and compressing it still take more than one click in 2026?&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywj9lt/why_does_converting_a_ppt_to_pdf_and_compressing/"/>
     <published>2026-12-29T15:47:42.158000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywj0xc/dapplegrim_a_free_opensource_mac_app_for_moving/</id>
-    <title>Dapplegrim: a free, open-source Mac app for moving files to and from an Android phone</title>
-    <updated>2026-12-29T15:37:57.256000+00:00</updated>
-    <author>
-      <name>/u/sndpiper</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywj0xc/dapplegrim_a_free_opensource_mac_app_for_moving/"&gt;Dapplegrim: a free, open-source Mac app for moving files to and from an Android phone&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywj0xc/dapplegrim_a_free_opensource_mac_app_for_moving/"/>
-    <published>2026-12-29T15:37:57.256000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywiwuv/pocket_time_a_pomodoro_timer_that_turns_your/</id>
-    <title>Pocket Time – A Pomodoro timer that turns your focus time into Pokémon XP</title>
-    <updated>2026-12-29T15:33:12.472000+00:00</updated>
-    <author>
-      <name>/u/h0ng95</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywiwuv/pocket_time_a_pomodoro_timer_that_turns_your/"&gt;Pocket Time – A Pomodoro timer that turns your focus time into Pokémon XP&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywiwuv/pocket_time_a_pomodoro_timer_that_turns_your/"/>
-    <published>2026-12-29T15:33:12.472000+00:00</published>
   </entry>
 </feed>
