@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/PiratingWebsites/.rss</id>
   <title>r/PiratingWebsites</title>
-  <updated>2026-12-29T13:47:23.235000+00:00</updated>
+  <updated>2026-12-29T14:24:22.077000+00:00</updated>
   <link href="https://www.reddit.com/r/PiratingWebsites/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/PiratingWebsites</subtitle>
@@ -17,6 +17,17 @@
     <link href="https://www.reddit.com/r/PiratingWebsites/comments/1xukk3d/welcome_to_rpiratingwebsites/"/>
     <link href="https://styles.redditmedia.com/t5_dr8nhf/styles/profileIcon_ffxhv0nam34i1.png?width=64&amp;height=64&amp;frame=1&amp;auto=webp&amp;crop=64%3A64%2Csmart&amp;s=9e38c9a1d0f2e08407f9923f1424235f6b6c9c2c"/>
     <published>2026-11-12T18:28:44.144000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiratingWebsites/comments/1ywh9gm/are_there_any_sites_that_let_you_watch_kc/</id>
+    <title>Are there any sites that let you watch kc undercover?</title>
+    <updated>2026-12-29T14:24:22.077000+00:00</updated>
+    <author>
+      <name>/u/unknown_redditor2009</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/PiratingWebsites/comments/1ywh9gm/are_there_any_sites_that_let_you_watch_kc/"&gt;Are there any sites that let you watch kc undercover?&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/PiratingWebsites/comments/1ywh9gm/are_there_any_sites_that_let_you_watch_kc/"/>
+    <published>2026-12-29T14:24:22.077000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/PiratingWebsites/comments/1ywgffh/best_website_for_pirating/</id>
@@ -275,16 +286,5 @@
     <content type="html">Does anyone have an invite code to Nflix I could get? I couldn&amp;#x27;t sign up this round because my Discord needs to be at least 5 months old :/ Then they closed sign ups and I had a popup that said I&amp;#x27;d need a referral code to join.</content>
     <link href="https://www.reddit.com/r/PiratingWebsites/comments/1yw6g6a/nflix/"/>
     <published>2026-12-29T04:21:57.580000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiratingWebsites/comments/1yw5t2d/where_can_i_watch_werwulf/</id>
-    <title>Where can i watch werwulf?</title>
-    <updated>2026-12-29T03:49:38.136000+00:00</updated>
-    <author>
-      <name>/u/Thecowboy307</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/PiratingWebsites/comments/1yw5t2d/where_can_i_watch_werwulf/"&gt;Where can i watch werwulf?&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/PiratingWebsites/comments/1yw5t2d/where_can_i_watch_werwulf/"/>
-    <published>2026-12-29T03:49:38.136000+00:00</published>
   </entry>
 </feed>

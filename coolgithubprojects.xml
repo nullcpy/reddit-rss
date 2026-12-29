@@ -2,10 +2,94 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-29T13:57:03.773000+00:00</updated>
+  <updated>2026-12-29T14:49:58.244000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywhunf/secureml_a_python_library_for_privacypreserving/</id>
+    <title>SecureML: A Python library for privacy-preserving ML and GDPR/CCPA/HIPAA checks</title>
+    <updated>2026-12-29T14:49:58.244000+00:00</updated>
+    <author>
+      <name>/u/Enzo-Biondo</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/3xmObVh02dLYl0e1OQH868JT9B8Q8VFN1908FrheMyE.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=b03b6b6e51f799c90462d97a8c0b60ad4360f37f" alt="SecureML: A Python library for privacy-preserving ML and GDPR/CCPA/HIPAA checks" loading="lazy"&gt; &lt;a href="https://github.com/scimorph/secureml"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywhunf/secureml_a_python_library_for_privacypreserving/"/>
+    <link href="https://external-preview.redd.it/3xmObVh02dLYl0e1OQH868JT9B8Q8VFN1908FrheMyE.png?width=140&amp;height=70&amp;auto=webp&amp;s=b03b6b6e51f799c90462d97a8c0b60ad4360f37f"/>
+    <published>2026-12-29T14:49:58.244000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywht29/python_peopleapi_give_it_a_companys_website_get/</id>
+    <title>[Python] people-api: give it a company's website, get who runs it and the page that proves it. MIT, with a public benchmark that also shows where it loses</title>
+    <updated>2026-12-29T14:48:11.422000+00:00</updated>
+    <author>
+      <name>/u/contralai</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/OCcRUu21HSO3xsx4It4dZL7J7mdKYRBsgLKSMsBen68.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=69adbdd9894bcb96d636e0debc4c2e323d8d9408" alt="[Python] people-api: give it a company&amp;#x27;s website, get who runs it and the page that proves it. MIT, with a public benchmark that also shows where it loses" loading="lazy"&gt; &lt;a href="https://github.com/Sumora/people-api"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywht29/python_peopleapi_give_it_a_companys_website_get/"/>
+    <link href="https://external-preview.redd.it/OCcRUu21HSO3xsx4It4dZL7J7mdKYRBsgLKSMsBen68.png?width=140&amp;height=70&amp;auto=webp&amp;s=69adbdd9894bcb96d636e0debc4c2e323d8d9408"/>
+    <published>2026-12-29T14:48:11.422000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywho95/java_deer_client_open_source_desktop_database/</id>
+    <title>[Java] Deer Client: open source desktop database client that shows you the SQL before saving your edits (early MVP)</title>
+    <updated>2026-12-29T14:42:18.924000+00:00</updated>
+    <author>
+      <name>/u/lupolucio25</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/BSww8t1noP7aRhTKYdgg5hnDtdpKVrSs2io0Z4Ag07c.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=5883b77f18f972969bffb05ef4b29afa73e1169b" alt="[Java] Deer Client: open source desktop database client that shows you the SQL before saving your edits (early MVP)" loading="lazy"&gt; &lt;a href="https://github.com/DeerHQ/deer-client"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywho95/java_deer_client_open_source_desktop_database/"/>
+    <link href="https://external-preview.redd.it/BSww8t1noP7aRhTKYdgg5hnDtdpKVrSs2io0Z4Ag07c.png?width=140&amp;height=70&amp;auto=webp&amp;s=5883b77f18f972969bffb05ef4b29afa73e1169b"/>
+    <published>2026-12-29T14:42:18.924000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywhb75/ployrix_gateway_rust_ile_yazdığım_otomatik/</id>
+    <title>Ployrix Gateway: Rust ile yazdığım, otomatik HTTPS'li ters vekil sunucu ve API geçidi (beta)</title>
+    <updated>2026-12-29T14:26:27.897000+00:00</updated>
+    <author>
+      <name>/u/caglayantolga_</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/AHp6dcu93yn8ft8-xTpeJ0NUJtekE8TdQqC6-i9nsho.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=f3e62cd56b93a0f36be453752988e24837322da4" alt="Ployrix Gateway: Rust ile yazdığım, otomatik HTTPS&amp;#x27;li ters vekil sunucu ve API geçidi (beta)" loading="lazy"&gt; &lt;a href="https://github.com/ployrix/gateway"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywhb75/ployrix_gateway_rust_ile_yazdığım_otomatik/"/>
+    <link href="https://external-preview.redd.it/AHp6dcu93yn8ft8-xTpeJ0NUJtekE8TdQqC6-i9nsho.png?width=140&amp;height=70&amp;auto=webp&amp;s=f3e62cd56b93a0f36be453752988e24837322da4"/>
+    <published>2026-12-29T14:26:27.897000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywh53e/tailtomy_browser_a_selfhosted_remote_browser_with/</id>
+    <title>Tailtomy Browser – A self-hosted remote browser with mobile controls, persistent sessions and inactivity alerts</title>
+    <updated>2026-12-29T14:18:56.644000+00:00</updated>
+    <author>
+      <name>/u/Tailtomy</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/fVZic82ybQeRhMZwYkKQN1NNGi_FZ2_dDi8QMXdQkx0.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=d17c367240b71dbeddd134e9c58a624976d7c89c" alt="Tailtomy Browser – A self-hosted remote browser with mobile controls, persistent sessions and inactivity alerts" loading="lazy"&gt; &lt;a href="https://github.com/Tailtomy/tailtomy-browser"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywh53e/tailtomy_browser_a_selfhosted_remote_browser_with/"/>
+    <link href="https://external-preview.redd.it/fVZic82ybQeRhMZwYkKQN1NNGi_FZ2_dDi8QMXdQkx0.png?width=140&amp;height=70&amp;auto=webp&amp;s=d17c367240b71dbeddd134e9c58a624976d7c89c"/>
+    <published>2026-12-29T14:18:56.644000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywh3yr/spozy_a_blazing_fast_vimfriendly_spotify_player/</id>
+    <title>spozy: a blazing fast, vim-friendly Spotify player for your terminal, powered by Spotify Soloist</title>
+    <updated>2026-12-29T14:17:34.390000+00:00</updated>
+    <author>
+      <name>/u/hawkaiimello</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/Q20_mquV-q3S7DOO3hS_IYVeCrrztZYsobiYRfRheVI.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=e05121294e95867fc0e8ad19feccb6711a57d785" alt="spozy: a blazing fast, vim-friendly Spotify player for your terminal, powered by Spotify Soloist" loading="lazy"&gt; &lt;a href="https://github.com/hawkaii/spozy"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywh3yr/spozy_a_blazing_fast_vimfriendly_spotify_player/"/>
+    <link href="https://external-preview.redd.it/Q20_mquV-q3S7DOO3hS_IYVeCrrztZYsobiYRfRheVI.png?width=140&amp;height=70&amp;auto=webp&amp;s=e05121294e95867fc0e8ad19feccb6711a57d785"/>
+    <published>2026-12-29T14:17:34.390000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywgzz4/screenshot_annotation_and_local_ocr_tool_for/</id>
+    <title>Screenshot, annotation and local OCR tool for Linux in Rust/GTK4 - Snipdraft</title>
+    <updated>2026-12-29T14:12:44.384000+00:00</updated>
+    <author>
+      <name>/u/kristianism</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/aUSWJK34OBW67Skv19lIzoWGMGkcAIu1k9-0Ru0dmK0.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=c922bce8dbc904a0553959077e6e84c13d54bee7" alt="Screenshot, annotation and local OCR tool for Linux in Rust/GTK4 - Snipdraft" loading="lazy"&gt; &lt;a href="https://github.com/kristianism/snipdraft"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywgzz4/screenshot_annotation_and_local_ocr_tool_for/"/>
+    <link href="https://external-preview.redd.it/aUSWJK34OBW67Skv19lIzoWGMGkcAIu1k9-0Ru0dmK0.png?width=140&amp;height=70&amp;auto=webp&amp;s=c922bce8dbc904a0553959077e6e84c13d54bee7"/>
+    <published>2026-12-29T14:12:44.384000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywgmto/zenbrowserlite_unofficial_lowmemory_zen_browser/</id>
     <title>zen-browser-lite: unofficial low-memory Zen Browser fork with a zero-dependency Rust core linked into Gecko</title>
@@ -220,89 +304,5 @@
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywdk99/mmi_a_free_private_stock_research_app_that_runs/"/>
     <link href="https://external-preview.redd.it/6Q-YHQJDtO4_dV85yx7bx0R0DXuVPKLICoqV5FQCuM4.png?width=140&amp;height=70&amp;auto=webp&amp;s=a8e9226333e833395d1d4e3c9ab82f6d123f9150"/>
     <published>2026-12-29T11:15:11.445000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywdjrt/i_made_melo_a_free_opensource_youtube_music/</id>
-    <title>I made Melo, a free open-source YouTube Music player for iPhone and Android, with offline mode and playlist import</title>
-    <updated>2026-12-29T11:14:27.019000+00:00</updated>
-    <author>
-      <name>/u/7_7w</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/2rGbooChssxErGIUu8K3COm1oG8voYnOozA_m66WNfw.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=1231f2fe11fb92db4f506f430af2d7e9ac2239cf" alt="I made Melo, a free open-source YouTube Music player for iPhone and Android, with offline mode and playlist import" loading="lazy"&gt; &lt;a href="https://github.com/toussaintrgn/Melo"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywdjrt/i_made_melo_a_free_opensource_youtube_music/"/>
-    <link href="https://external-preview.redd.it/2rGbooChssxErGIUu8K3COm1oG8voYnOozA_m66WNfw.png?width=140&amp;height=70&amp;auto=webp&amp;s=1231f2fe11fb92db4f506f430af2d7e9ac2239cf"/>
-    <published>2026-12-29T11:14:27.019000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywdej9/i_made_a_bunny_that_gets_squashed_by_whatever_is/</id>
-    <title>I made a bunny that gets squashed by whatever is slowing down your laptop</title>
-    <updated>2026-12-29T11:06:06.344000+00:00</updated>
-    <author>
-      <name>/u/FondantConsistent593</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/9iX622F1iB0uwW67ChNrZBr21X_SeZPw22TzmttRInM.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=f80ac51099d943081cb44182f9afeb5ce548f2e8" alt="I made a bunny that gets squashed by whatever is slowing down your laptop" loading="lazy"&gt; &lt;a href="https://github.com/DevadathanBijunath/lapdoc"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywdej9/i_made_a_bunny_that_gets_squashed_by_whatever_is/"/>
-    <link href="https://external-preview.redd.it/9iX622F1iB0uwW67ChNrZBr21X_SeZPw22TzmttRInM.png?width=140&amp;height=70&amp;auto=webp&amp;s=f80ac51099d943081cb44182f9afeb5ce548f2e8"/>
-    <published>2026-12-29T11:06:06.344000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywdcki/oxiplane_customized_telegram_based_on_rust/</id>
-    <title>oxiplane: customized telegram based on rust</title>
-    <updated>2026-12-29T11:02:58.214000+00:00</updated>
-    <author>
-      <name>/u/rzlamrrh</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/4CHCuwt_gR1mN_mXTLfvotIDpj9Un9HHYgvfuDOjQ6Q.png?width=140&amp;amp;height=73&amp;amp;auto=webp&amp;amp;s=2afc2140f0edf60a0c77812998c78039f57f9a6b" alt="oxiplane: customized telegram based on rust" loading="lazy"&gt; &lt;a href="https://github.com/rzlamrr/oxiplane"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywdcki/oxiplane_customized_telegram_based_on_rust/"/>
-    <link href="https://external-preview.redd.it/4CHCuwt_gR1mN_mXTLfvotIDpj9Un9HHYgvfuDOjQ6Q.png?width=140&amp;height=73&amp;auto=webp&amp;s=2afc2140f0edf60a0c77812998c78039f57f9a6b"/>
-    <published>2026-12-29T11:02:58.214000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywd1qj/zerospoiler_an_opensource_wiki_that_avoid_spoiler/</id>
-    <title>Zerospoiler, an opensource wiki that avoid spoiler, at all costs</title>
-    <updated>2026-12-29T10:44:59.198000+00:00</updated>
-    <author>
-      <name>/u/cosimo_chellini</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/z0bfHCa6mRBn_OqkKU7bIOq0XycdTQIX5fBMI_6X0Vw.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=985f2323f2e14bd2998cca446b976e7aec13a53b" alt="Zerospoiler, an opensource wiki that avoid spoiler, at all costs" loading="lazy"&gt; &lt;a href="https://github.com/cosimochellini/zero-spoiler"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywd1qj/zerospoiler_an_opensource_wiki_that_avoid_spoiler/"/>
-    <link href="https://external-preview.redd.it/z0bfHCa6mRBn_OqkKU7bIOq0XycdTQIX5fBMI_6X0Vw.png?width=140&amp;height=70&amp;auto=webp&amp;s=985f2323f2e14bd2998cca446b976e7aec13a53b"/>
-    <published>2026-12-29T10:44:59.198000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywcaip/godotsfxplayer_play_sound_effects_in_godot_4_by/</id>
-    <title>godot-sfx-player: play sound effects in Godot 4 by file name, with 60 free sounds included</title>
-    <updated>2026-12-29T09:59:24.490000+00:00</updated>
-    <author>
-      <name>/u/Grand_Muffin_6365</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/mThc1wTWiREdye5M2y9cvqRC4bRVilV2ZCzh22vacfU.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=7aa0e21f059c1c03da3db820ee25053a13b57624" alt="godot-sfx-player: play sound effects in Godot 4 by file name, with 60 free sounds included" loading="lazy"&gt; &lt;a href="https://github.com/Nogisbogis/godot-sfx-player"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywcaip/godotsfxplayer_play_sound_effects_in_godot_4_by/"/>
-    <link href="https://external-preview.redd.it/mThc1wTWiREdye5M2y9cvqRC4bRVilV2ZCzh22vacfU.png?width=140&amp;height=70&amp;auto=webp&amp;s=7aa0e21f059c1c03da3db820ee25053a13b57624"/>
-    <published>2026-12-29T09:59:24.490000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywboul/i_gave_my_claude_code_sessions_faces_and_now_i/</id>
-    <title>I gave my Claude Code sessions faces, and now I can watch them text each other</title>
-    <updated>2026-12-29T09:20:41.869000+00:00</updated>
-    <author>
-      <name>/u/Rhaast12</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/hdVvQYwFmTZZjJSKTig2_m1a1bevonOiM5LvXXXcIA4.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=fedbe2d7f35b07bf32233d8709c3eea369a1eb76" alt="I gave my Claude Code sessions faces, and now I can watch them text each other" loading="lazy"&gt; &lt;a href="https://github.com/SinanTufekci/tabmancer"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywboul/i_gave_my_claude_code_sessions_faces_and_now_i/"/>
-    <link href="https://external-preview.redd.it/hdVvQYwFmTZZjJSKTig2_m1a1bevonOiM5LvXXXcIA4.png?width=140&amp;height=70&amp;auto=webp&amp;s=fedbe2d7f35b07bf32233d8709c3eea369a1eb76"/>
-    <published>2026-12-29T09:20:41.869000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywboth/github_fedonmansqwatch_a_terminal_ui_for_watching/</id>
-    <title>GitHub - fedonman/sqwatch: A terminal UI for watching and managing SLURM job queues.</title>
-    <updated>2026-12-29T09:20:38.904000+00:00</updated>
-    <author>
-      <name>/u/fedonman</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/oe6J50osve65nV5cntqlLSA18PcYqWN3ZeMr3cWBuHM.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=a1e273592b534224c5305c76d96533b453140c32" alt="GitHub - fedonman/sqwatch: A terminal UI for watching and managing SLURM job queues." loading="lazy"&gt; &lt;a href="https://github.com/fedonman/sqwatch"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywboth/github_fedonmansqwatch_a_terminal_ui_for_watching/"/>
-    <link href="https://external-preview.redd.it/oe6J50osve65nV5cntqlLSA18PcYqWN3ZeMr3cWBuHM.png?width=140&amp;height=70&amp;auto=webp&amp;s=a1e273592b534224c5305c76d96533b453140c32"/>
-    <published>2026-12-29T09:20:38.904000+00:00</published>
   </entry>
 </feed>

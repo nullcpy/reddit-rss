@@ -2,10 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-29T13:43:09.922000+00:00</updated>
+  <updated>2026-12-29T14:44:17.882000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywhpwe/is_safari_the_best_to_bypass_fingerprinting/</id>
+    <title>Is safari the best to bypass fingerprinting powered website new account ban</title>
+    <updated>2026-12-29T14:44:17.882000+00:00</updated>
+    <author>
+      <name>/u/RonovaMiasmaGold</name>
+    </author>
+    <content type="html">There is a website (not Reddit) has fingerprinting powered new account ban. You got your acc banned, you create a new acc, the website will ban you again swiftly. &lt;br&gt;&lt;br&gt;I’ve tried different ip, vpn, devices, browsers, fingerprinting obfuscation browser extensions etc didn’t work &lt;br&gt;&lt;br&gt;Until I used safari, activated all privacy features and I’m back no detection. &lt;br&gt;&lt;br&gt;Wondering if it is the best solution?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywhpwe/is_safari_the_best_to_bypass_fingerprinting/"/>
+    <published>2026-12-29T14:44:17.882000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywhmff/tonies_and_yotos/</id>
+    <title>Tonies and Yotos</title>
+    <updated>2026-12-29T14:40:09.753000+00:00</updated>
+    <author>
+      <name>/u/Lance2020x</name>
+    </author>
+    <content type="html">Hey all, &lt;br&gt;&lt;br&gt;My kids have used Tonies for years and they just got Yoto&amp;#x27;s for Christmas. I found it a lot more convenient to make custom Yoto playlists using blank NFC cards. In that process I wanted to make some Yoto card versions of a lot of the Tonies that they listen to (so that I can travel with the Yoto without having to worry about taking all the figures as well). &lt;br&gt;&lt;br&gt;But I&amp;#x27;m having a really hard time finding a lot of the Tony content for the figures that I already own, namely the Pokemon ones that recently came out. I know that I can manually record the audio through a 3.5 mm cable but figured somebody else had already done that and probably stored them somewhere. I thought I&amp;#x27;d ask if there&amp;#x27;s some place anybody knows of to get Tony content and Tony exclusive files to save me the work of manually doing that myself. I&amp;#x27;ve just been scouring all over the place and have not found Tony exclusive audio files anywhere.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywhmff/tonies_and_yotos/"/>
+    <published>2026-12-29T14:40:09.753000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywh5pb/ive_tried_every_website_listed_on_fmhy_for/</id>
+    <title>I've tried every website listed on fmhy for magazines and non of them are good and almost 3/4 of them use nova file which i wont pay for.</title>
+    <updated>2026-12-29T14:19:43.069000+00:00</updated>
+    <author>
+      <name>/u/Ill_Juggernaut_9632</name>
+    </author>
+    <content type="html">is there any websites recs for magazines that are actually good ? other than listed on fmhy.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywh5pb/ive_tried_every_website_listed_on_fmhy_for/"/>
+    <published>2026-12-29T14:19:43.069000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1ywgc6r/there_are_so_many_websites_for_moviesweb_series/</id>
     <title>There are so many websites for movies,web series and anime but what about courses like any individual person course or udemy courses</title>
@@ -249,38 +282,5 @@
     <content type="html">Files coming from DLPS Game &lt;br&gt;&lt;br&gt;I’ve tried extracting through winrar, breezip, 7zip and mac unarchiver. &lt;br&gt;&lt;br&gt;I always get some form of data error corruption. &lt;br&gt;&lt;br&gt;I’ve tried Miami Simulator 6 and DMC5 &lt;br&gt;&lt;br&gt;I really don’t know what to do, akirabox or viki parts download super slow and fail often, even when using jdownloader2, chrome or Firefox downloader. &lt;br&gt;&lt;br&gt;What to do? Thanks</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yw91jv/extraction_keeps_corrupting/"/>
     <published>2026-12-29T06:41:38.201000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yw90f1/looking_for_a_site_where_i_can_pirate_books_in/</id>
-    <title>Looking for a site where I can pirate books in Serbian or Croatian.</title>
-    <updated>2026-12-29T06:39:45.750000+00:00</updated>
-    <author>
-      <name>/u/Ok_Astronomer_5320</name>
-    </author>
-    <content type="html">Hey everyone I need some help. My dad loves reading but we recently moved to another country and his English isn&amp;#x27;t good enough to read books, and ordering them would be too expensive. I&amp;#x27;ve been struggling to find any sites in our language. If anyone has any recommendations, I&amp;#x27;d be very grateful 🙏.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yw90f1/looking_for_a_site_where_i_can_pirate_books_in/"/>
-    <published>2026-12-29T06:39:45.750000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yw8w6g/music_green_app_is_detecting_my_vpn_tailcale/</id>
-    <title>Music green app is detecting my vpn (tailcale)</title>
-    <updated>2026-12-29T06:32:54.646000+00:00</updated>
-    <author>
-      <name>/u/Big_Race_8649</name>
-    </author>
-    <content type="html">I want to get a licence from another country (ARG) and I&amp;#x27;m using a taiscale to an VPS from there. When I try to subscribe to the green music app, it is detecting that I&amp;#x27;m using a VPN. Any way to step that? &lt;br&gt;&lt;br&gt;Thanks</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yw8w6g/music_green_app_is_detecting_my_vpn_tailcale/"/>
-    <published>2026-12-29T06:32:54.646000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yw82fr/unauthorized_activity_message_on_learning_platform/</id>
-    <title>Unauthorized activity message on learning platform</title>
-    <updated>2026-12-29T05:47:18.119000+00:00</updated>
-    <author>
-      <name>/u/ARClNGSS</name>
-    </author>
-    <content type="html">Sorry if these questions aren&amp;#x27;t allowed on this sub I just want to explain my situation and see if anyone can offer me some advice. I recently was using a subscription based learning account and my account was flagged for unauthorized activity. The reason why my account was terminated was because they claim materials were downloaded using a tool or method outside of the platforms own download options. &lt;br&gt;&lt;br&gt;I recieved an email questioning the method and what I was hoping to do with the downloads for context I have not distributed anything downloaded. &lt;br&gt;&lt;br&gt;Will something happen to me regarding the content I downloaded how real is the possibility that further action will be taken towards me.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yw82fr/unauthorized_activity_message_on_learning_platform/"/>
-    <published>2026-12-29T05:47:18.119000+00:00</published>
   </entry>
 </feed>

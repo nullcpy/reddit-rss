@@ -2,10 +2,67 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-29T13:06:24.956000+00:00</updated>
+  <updated>2026-12-29T14:34:38.781000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1ywhhvh/my_account_has_been_compromised/</id>
+    <title>My account has been compromised</title>
+    <updated>2026-12-29T14:34:38.781000+00:00</updated>
+    <author>
+      <name>/u/DefiantStudy4996</name>
+    </author>
+    <content type="html">Ive been getting these notifications that somebody’s trying to log into my account for a week now, kept ignoring them as i has 2 step verification, but today after waking up, it said my number was moved to a different phone and logged me out, i contacted WhatsApp support immediately and they said they logged everyone out, i tried logging in, received the code, but i cant seem to really remember my 2Fa, i remember my pin but the password not really, what are my options right now? Can the hacker still get into my account? How can i get my account back? This is so frustrating it’s happening on a big exam night and i really need whatsapp.</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1ywhhvh/my_account_has_been_compromised/"/>
+    <published>2026-12-29T14:34:38.781000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1ywhgkf/me_bloquearon_por_culpa_de_una_estafa/</id>
+    <title>Me Bloquearon por culpa de una Estafa</title>
+    <updated>2026-12-29T14:33:03.663000+00:00</updated>
+    <author>
+      <name>/u/Impossible-Volume-31</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/witb58wreiai1.png" alt="Me Bloquearon por culpa de una Estafa" loading="lazy"&gt; &lt;a href="https://i.redd.it/witb58wreiai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1ywhgkf/me_bloquearon_por_culpa_de_una_estafa/"/>
+    <link href="https://i.redd.it/witb58wreiai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-29T14:33:03.663000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1ywgz5y/just_why/</id>
+    <title>Just why</title>
+    <updated>2026-12-29T14:11:41.284000+00:00</updated>
+    <author>
+      <name>/u/You_idi</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/5uqhmkmyaiai1.jpeg" alt="Just why" loading="lazy"&gt; &lt;a href="https://i.redd.it/5uqhmkmyaiai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1ywgz5y/just_why/"/>
+    <link href="https://i.redd.it/5uqhmkmyaiai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-29T14:11:41.284000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1ywgx5a/accidentally_set_whatsapp_parental_controls_to/</id>
+    <title>Accidentally set WhatsApp Parental Controls to age 9 on iPhone — any way to reach human support or fix without deleting?</title>
+    <updated>2026-12-29T14:09:18.159000+00:00</updated>
+    <author>
+      <name>/u/Brave-Car-9482</name>
+    </author>
+    <content type="html">I was testing Parental Controls on my primary iPhone account, accidentally entered age 9, and linked it to my secondary account. Now I’m locked out of features like location sharing, and there’s no option to edit the age or turn off parental controls. &lt;br&gt;&lt;br&gt;I contacted WhatsApp Support, but I’m only getting automated AI/FAQ replies saying age verification isn&amp;#x27;t possible. Since it&amp;#x27;s my primary number, I don&amp;#x27;t want to delete the account and lose my chats and groups. &lt;br&gt;&lt;br&gt;Has anyone managed to reach an actual human at WhatsApp Support for this, or found any workaround to restore the account to normal without wiping it?</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1ywgx5a/accidentally_set_whatsapp_parental_controls_to/"/>
+    <published>2026-12-29T14:09:18.159000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1ywgwe0/whatsapp_keep_crash/</id>
+    <title>whatsApp keep crash</title>
+    <updated>2026-12-29T14:08:22.745000+00:00</updated>
+    <author>
+      <name>/u/whohan-g</name>
+    </author>
+    <content type="html">so i don&amp;#x27;t know how it happen, it just suddenly every time my parents open whatsapp it force close and after few time i get this error message &lt;br&gt;&lt;br&gt;android.database.sqlite.SQLiteDatabaseCorruptException: database disk image is malformed (code 11 SQLITE_CORRUPT) &lt;br&gt;&lt;br&gt;at android.database.sqlite.SQLiteConnection.nativeExecute(Native Method)&lt;br&gt;&lt;br&gt;at android.database.sqlite.SQLiteConnection.execute(SQLiteConnection.java:709)&lt;br&gt;&lt;br&gt;at android.database.sqlite.SQLiteSession.endTransactionUnchecked(SQLiteSession.java:439)&lt;br&gt;&lt;br&gt;at android.database.sqlite.SQLiteSession.endTransaction(SQLiteSession.java:403)&lt;br&gt;&lt;br&gt;at android.database.sqlite.SQLiteDatabase.endTransaction(SQLiteDatabase.java:589)&lt;br&gt;&lt;br&gt;at X.0Jj.A0H(:2)&lt;br&gt;&lt;br&gt;at X.Ei4.close(:15)&lt;br&gt;&lt;br&gt;at X.GKM.A07(:1301)&lt;br&gt;&lt;br&gt;at X.Gxn.run(:2412)&lt;br&gt;&lt;br&gt;at android.os.Handler.handleCallback(Handler.java:938)&lt;br&gt;&lt;br&gt;at android.os.Handler.dispatchMessage(Handler.java:99)&lt;br&gt;&lt;br&gt;at X.1AR.dispatchMessage(:15)&lt;br&gt;&lt;br&gt;at X.FG8.dispatchMessage(:6)&lt;br&gt;&lt;br&gt;at android.os.Looper.loopOnce(Looper.java:211)&lt;br&gt;&lt;br&gt;at android.os.Looper.loop(Looper.java:300)&lt;br&gt;&lt;br&gt;at android.os.HandlerThread.run(HandlerThread.java:67)&lt;br&gt;&lt;br&gt;how to fix this?</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1ywgwe0/whatsapp_keep_crash/"/>
+    <published>2026-12-29T14:08:22.745000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1ywfl9p/facebook_confirmation_but_my_account_is/</id>
     <title>Facebook confirmation but my account is deactivated?</title>
@@ -232,64 +289,5 @@
     <link href="https://www.reddit.com/r/whatsapp/comments/1yw2ccy/whatsapp_celebrates_2027_with_a_disco_ball_in_the/"/>
     <link href="https://external-preview.redd.it/KVHvL8J3hfQPpkCyzkRdZ1suDppW2j8ylPxJVW9c3ks.jpeg?width=140&amp;height=78&amp;auto=webp&amp;s=40834ef26461b92b4af8939f9fd830686485718a"/>
     <published>2026-12-29T01:00:05.674000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yw1gwa/se_necesita_consejo_urgente_error_no_se_encontró/</id>
-    <title>Se necesita consejo urgente: Error "No se encontró la clave de acceso" al intentar restaurar datos de WhatsApp o que me recomiendan hacer, estoy desesperada</title>
-    <updated>2026-12-29T00:19:23.386000+00:00</updated>
-    <author>
-      <name>/u/Born-Research-9389</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/sb36qo786eai1.jpeg" alt="Se necesita consejo urgente: Error &amp;quot;No se encontró la clave de acceso&amp;quot; al intentar restaurar datos de WhatsApp o que me recomiendan hacer, estoy desesperada" loading="lazy"&gt; &lt;a href="https://i.redd.it/sb36qo786eai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yw1gwa/se_necesita_consejo_urgente_error_no_se_encontró/"/>
-    <link href="https://i.redd.it/sb36qo786eai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-29T00:19:23.386000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yw19zh/can_not_restore_from_icloud_passkey_issue/</id>
-    <title>Can not restore from Icloud! Passkey Issue</title>
-    <updated>2026-12-29T00:10:52.657000+00:00</updated>
-    <author>
-      <name>/u/mekatron34</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/6a9xyq9y4eai1.png" alt="Can not restore from Icloud! Passkey Issue" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yw19zh"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yw19zh/can_not_restore_from_icloud_passkey_issue/"/>
-    <link href="https://i.redd.it/6a9xyq9y4eai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/0liy9q9y4eai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/ygvbtp9y4eai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-29T00:10:52.657000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yvzhfm/is_there_a_way_to_report_a_profile_photo/</id>
-    <title>Is there a way to report a profile photo?</title>
-    <updated>2026-12-28T22:56:12.631000+00:00</updated>
-    <author>
-      <name>/u/unfortunate-moth</name>
-    </author>
-    <content type="html">Hello! I’ve been going back and fourth with the whatsapp support AI and it seems there’s nothing that can be done? &lt;br&gt;&lt;br&gt;My MIL made her profile picture one of my infant daughter who’s dave we don’t put up on social media at all. My husband and I have asked her on the phone and in person to change the photo to one where my daughter’s face isn’t visible (back of head is fine! blur is fine!just not her whole face!) but she refuses. &lt;br&gt;&lt;br&gt;The problem: Whatsapp reports only send the last five messages - on the last phone call she said some really nasty things about me so my husband went no contact with her. This means we never actually sent messages asking her to remove the photo, or if we did it wasn’t 5 messages ago and it was probably about the facebook posts she had up (that i fended up having to report and take down). &lt;br&gt;&lt;br&gt;I can’t get in touch with anyone to try and tackle this. And I will not message her for a report that may or may not work. &lt;br&gt;&lt;br&gt;Any ideas?</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yvzhfm/is_there_a_way_to_report_a_profile_photo/"/>
-    <published>2026-12-28T22:56:12.631000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yvz61j/does_anyone_even_use_whatsapp_communities_lol/</id>
-    <title>does anyone even use whatsapp communities!? LOL</title>
-    <updated>2026-12-28T22:42:14.443000+00:00</updated>
-    <author>
-      <name>/u/MrWayne_11</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1yvz61j/does_anyone_even_use_whatsapp_communities_lol/"&gt;does anyone even use whatsapp communities!? LOL&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yvz61j/does_anyone_even_use_whatsapp_communities_lol/"/>
-    <published>2026-12-28T22:42:14.443000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yvywov/cannot_send_hd_photos_exported_from_lightroom/</id>
-    <title>Cannot send HD photos exported from Lightroom Mobile in Whatsapp</title>
-    <updated>2026-12-28T22:30:39.321000+00:00</updated>
-    <author>
-      <name>/u/Blestyr</name>
-    </author>
-    <content type="html">Context: my line of work requires me to edit photos in a mobile device (currently using the paid LR mobile app) and send them to a Whatsapp group. After a culling process I choose a selection of the photos and make sure to tap the HD option in Whatsapp before sending. &lt;br&gt;&lt;br&gt;A few days ago the HD option in Whatsapp appeared grayed out, as if the images don&amp;#x27;t have enough resolution for the HD option. I always make sure to export between 80-100% in JPG format and still don&amp;#x27;t get the HD option in Whatsapp. Whatsapp seems to be fully updated and is not missing permissions. Switching from Standard Quality to HD Quality in Whatsapp had no effect. LR mobile version is v12.1.03. &lt;br&gt;&lt;br&gt;At this point I don&amp;#x27;t know what to do.</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yvywov/cannot_send_hd_photos_exported_from_lightroom/"/>
-    <published>2026-12-28T22:30:39.321000+00:00</published>
   </entry>
 </feed>
