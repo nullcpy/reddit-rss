@@ -2,10 +2,106 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-29T12:28:36.555000+00:00</updated>
+  <updated>2026-12-29T13:57:03.773000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywgmto/zenbrowserlite_unofficial_lowmemory_zen_browser/</id>
+    <title>zen-browser-lite: unofficial low-memory Zen Browser fork with a zero-dependency Rust core linked into Gecko</title>
+    <updated>2026-12-29T13:57:03.773000+00:00</updated>
+    <author>
+      <name>/u/omerdeb</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/ooO64T0HQUBseWwxQMbPRyc1fkO8wwX2euK1YcgmC_4.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=a71863981c314b14cf03d09f9a4d0a8e5a491a38" alt="zen-browser-lite: unofficial low-memory Zen Browser fork with a zero-dependency Rust core linked into Gecko" loading="lazy"&gt; &lt;a href="https://github.com/omerdeb/zen-browser-lite"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywgmto/zenbrowserlite_unofficial_lowmemory_zen_browser/"/>
+    <link href="https://external-preview.redd.it/ooO64T0HQUBseWwxQMbPRyc1fkO8wwX2euK1YcgmC_4.png?width=140&amp;height=70&amp;auto=webp&amp;s=a71863981c314b14cf03d09f9a4d0a8e5a491a38"/>
+    <published>2026-12-29T13:57:03.773000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywghcr/looking_for_a_code_review_on_devbeacon_an/</id>
+    <title>Looking for a code review on DevBeacon — an open-source radar for discovering GitHub projects and issues</title>
+    <updated>2026-12-29T13:50:00.798000+00:00</updated>
+    <author>
+      <name>/u/CreditDue8861</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/-bjf4Xq34QyVLxzRnm6il-IYvaeoElJD2eHiqA6rpek.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=91390d57f87c3959cabd874dfdacdefb63435631" alt="Looking for a code review on DevBeacon — an open-source radar for discovering GitHub projects and issues" loading="lazy"&gt; &lt;a href="https://github.com/SaadRimeh/dev-beacon"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywghcr/looking_for_a_code_review_on_devbeacon_an/"/>
+    <link href="https://external-preview.redd.it/-bjf4Xq34QyVLxzRnm6il-IYvaeoElJD2eHiqA6rpek.png?width=140&amp;height=70&amp;auto=webp&amp;s=91390d57f87c3959cabd874dfdacdefb63435631"/>
+    <published>2026-12-29T13:50:00.798000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywg96l/librix_mail_a_desktop_email_client_in_rust_tauri/</id>
+    <title>Librix Mail: a desktop email client in Rust + Tauri, with every account in one inbox</title>
+    <updated>2026-12-29T13:39:08.716000+00:00</updated>
+    <author>
+      <name>/u/vidub2001</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/SCSkspFlLP1FIQMEDY08BWzIEISKNc3HY-FMeNhds0Q.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=08461b78dfa0a2cc72c961d9c8cdf47c1f27c568" alt="Librix Mail: a desktop email client in Rust + Tauri, with every account in one inbox" loading="lazy"&gt; &lt;a href="https://github.com/Vidub2001/Librix-Mail"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywg96l/librix_mail_a_desktop_email_client_in_rust_tauri/"/>
+    <link href="https://external-preview.redd.it/SCSkspFlLP1FIQMEDY08BWzIEISKNc3HY-FMeNhds0Q.png?width=140&amp;height=70&amp;auto=webp&amp;s=08461b78dfa0a2cc72c961d9c8cdf47c1f27c568"/>
+    <published>2026-12-29T13:39:08.716000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywg96d/factwarden_checks_that_the_numbers_and_versions/</id>
+    <title>factwarden: checks that the numbers and versions in your README are still true</title>
+    <updated>2026-12-29T13:39:08.216000+00:00</updated>
+    <author>
+      <name>/u/OmegaKavya</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/A4lD1NnoBdFIKuCbR0zosmAckpSq_L9ERV5tAP1uQ4k.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=03024f580a7c35735702b96da0c923bb000810db" alt="factwarden: checks that the numbers and versions in your README are still true" loading="lazy"&gt; &lt;a href="https://github.com/OmegaKavya/factwarden"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywg96d/factwarden_checks_that_the_numbers_and_versions/"/>
+    <link href="https://external-preview.redd.it/A4lD1NnoBdFIKuCbR0zosmAckpSq_L9ERV5tAP1uQ4k.png?width=140&amp;height=70&amp;auto=webp&amp;s=03024f580a7c35735702b96da0c923bb000810db"/>
+    <published>2026-12-29T13:39:08.216000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywg4bf/moonstepfont_python_script_that_generates_an/</id>
+    <title>moonstep-font — Python script that generates an 83-glyph installable TTF font + single-file HTML tester</title>
+    <updated>2026-12-29T13:32:38.530000+00:00</updated>
+    <author>
+      <name>/u/Master_Phase7499</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/jHbUzphpBhKeDO25bk1Ok3SQ1Y4OQqFPfVvLYabbY10.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=374dfb2ab39e6086766a3efd79afe0f7743975dd" alt="moonstep-font — Python script that generates an 83-glyph installable TTF font + single-file HTML tester" loading="lazy"&gt; &lt;a href="https://github.com/ED-dddddi-li/moonstep-font"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywg4bf/moonstepfont_python_script_that_generates_an/"/>
+    <link href="https://external-preview.redd.it/jHbUzphpBhKeDO25bk1Ok3SQ1Y4OQqFPfVvLYabbY10.png?width=140&amp;height=70&amp;auto=webp&amp;s=374dfb2ab39e6086766a3efd79afe0f7743975dd"/>
+    <published>2026-12-29T13:32:38.530000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywfsnz/libreghub_wip_lightweight_opensource_logitech_g/</id>
+    <title>LibreGHub (WIP): lightweight open-source Logitech G HUB replacement in Rust, looking for testers and contributors</title>
+    <updated>2026-12-29T13:16:33.390000+00:00</updated>
+    <author>
+      <name>/u/EuropeanDeft</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/46Ox8J6tWgZE9gEfOyoINFMCWKEkt2T7uqbMia1RZnY.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=eb9f6b7ccb042810ab4b6f8c2d6fb2760ad7ed7b" alt="LibreGHub (WIP): lightweight open-source Logitech G HUB replacement in Rust, looking for testers and contributors" loading="lazy"&gt; &lt;a href="https://github.com/mosmb/LibreGHub"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywfsnz/libreghub_wip_lightweight_opensource_logitech_g/"/>
+    <link href="https://external-preview.redd.it/46Ox8J6tWgZE9gEfOyoINFMCWKEkt2T7uqbMia1RZnY.png?width=140&amp;height=70&amp;auto=webp&amp;s=eb9f6b7ccb042810ab4b6f8c2d6fb2760ad7ed7b"/>
+    <published>2026-12-29T13:16:33.390000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywfpcx/my_ai_coding_agent_tried_to_install_a/</id>
+    <title>My AI coding agent tried to install a hallucinated package, so I built a pkgsniff to stop it (Hit 2900+ downloads in 2 weeks) 🚀</title>
+    <updated>2026-12-29T13:11:59.495000+00:00</updated>
+    <author>
+      <name>/u/DEVTHEOSin</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/5s-RGIwIUPLqemCidvIu6BPOGgr__IqenaKld09aYBM.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=78afa4dfb0a69619d9ba48a78cf1606fbac1dff3" alt="My AI coding agent tried to install a hallucinated package, so I built a pkgsniff to stop it (Hit 2900+ downloads in 2 weeks) 🚀" loading="lazy"&gt; &lt;a href="https://github.com/Djain912/pkgsniff"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywfpcx/my_ai_coding_agent_tried_to_install_a/"/>
+    <link href="https://external-preview.redd.it/5s-RGIwIUPLqemCidvIu6BPOGgr__IqenaKld09aYBM.png?width=140&amp;height=70&amp;auto=webp&amp;s=78afa4dfb0a69619d9ba48a78cf1606fbac1dff3"/>
+    <published>2026-12-29T13:11:59.495000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywfp5j/we_opensourced_cottoncandy_a_react_design_system/</id>
+    <title>We open-sourced CottonCandy - a React design system that goes from individual components to an entire application. 155 pieces, MIT licensed.</title>
+    <updated>2026-12-29T13:11:41.390000+00:00</updated>
+    <author>
+      <name>/u/shreyash-sampat</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/LvppD1wnaaOCRLfCk7VBGOBVdqo6zNiJ00uSkAeNB9A.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=81f23f5e4290ba0d1f627171abfad1d168ce310c" alt="We open-sourced CottonCandy - a React design system that goes from individual components to an entire application. 155 pieces, MIT licensed." loading="lazy"&gt; &lt;a href="https://github.com/stochastichimp/cottoncandy"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywfp5j/we_opensourced_cottoncandy_a_react_design_system/"/>
+    <link href="https://external-preview.redd.it/LvppD1wnaaOCRLfCk7VBGOBVdqo6zNiJ00uSkAeNB9A.png?width=140&amp;height=70&amp;auto=webp&amp;s=81f23f5e4290ba0d1f627171abfad1d168ce310c"/>
+    <published>2026-12-29T13:11:41.390000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywev1o/ozvyxscript_110_embeddable_scripting_language/</id>
     <title>OzvyxScript 1.1.0 – embeddable scripting language with a browser Canvas 2D game host and playable Snake (Node.js, MIT)</title>
@@ -174,18 +270,6 @@
     <published>2026-12-29T10:44:59.198000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywck1v/preflightsec_a_free_opensource_security_scanner/</id>
-    <title>Preflightsec : a free open-source security scanner for AI-built websites (made in Python)</title>
-    <updated>2026-12-29T10:15:23.983000+00:00</updated>
-    <author>
-      <name>/u/Roggzy</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/BcA18nSsknqf13-Gn35Gt4OppsfuSzELYPGC6LFj1zc.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=7fe1757edeabfa462f2d6ea71cbf135253582522" alt="Preflightsec : a free open-source security scanner for AI-built websites (made in Python)" loading="lazy"&gt; &lt;a href="https://github.com/roggzy/preflightsec"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywck1v/preflightsec_a_free_opensource_security_scanner/"/>
-    <link href="https://external-preview.redd.it/BcA18nSsknqf13-Gn35Gt4OppsfuSzELYPGC6LFj1zc.png?width=140&amp;height=70&amp;auto=webp&amp;s=7fe1757edeabfa462f2d6ea71cbf135253582522"/>
-    <published>2026-12-29T10:15:23.983000+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywcaip/godotsfxplayer_play_sound_effects_in_godot_4_by/</id>
     <title>godot-sfx-player: play sound effects in Godot 4 by file name, with 60 free sounds included</title>
     <updated>2026-12-29T09:59:24.490000+00:00</updated>
@@ -220,89 +304,5 @@
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywboth/github_fedonmansqwatch_a_terminal_ui_for_watching/"/>
     <link href="https://external-preview.redd.it/oe6J50osve65nV5cntqlLSA18PcYqWN3ZeMr3cWBuHM.png?width=140&amp;height=70&amp;auto=webp&amp;s=a1e273592b534224c5305c76d96533b453140c32"/>
     <published>2026-12-29T09:20:38.904000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywazi3/waqfah_an_open_source_android_app_that_shows_one/</id>
-    <title>Waqfah: an open source Android app that shows one Quran ayah before the apps you select</title>
-    <updated>2026-12-29T08:37:21.140000+00:00</updated>
-    <author>
-      <name>/u/ShrekBytes</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/UJBAowwZbL3vHGaRzyj91fGoVa2cKxVxF_z-GtJ9pic.png?width=140&amp;amp;height=68&amp;amp;auto=webp&amp;amp;s=a99c7468e9db604ef2037380e8cffb69a874e655" alt="Waqfah: an open source Android app that shows one Quran ayah before the apps you select" loading="lazy"&gt; &lt;a href="https://github.com/ShrekBytes/waqfah"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywazi3/waqfah_an_open_source_android_app_that_shows_one/"/>
-    <link href="https://external-preview.redd.it/UJBAowwZbL3vHGaRzyj91fGoVa2cKxVxF_z-GtJ9pic.png?width=140&amp;height=68&amp;auto=webp&amp;s=a99c7468e9db604ef2037380e8cffb69a874e655"/>
-    <published>2026-12-29T08:37:21.140000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywalff/python_repo_shopfront_linter_ci_checks_for_the/</id>
-    <title>[Python] Repo Shopfront Linter - CI checks for the README and metadata signals that make good code look abandoned</title>
-    <updated>2026-12-29T08:12:51.744000+00:00</updated>
-    <author>
-      <name>/u/Nightslash916</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/COWSIHd9B7c_bHCiL0mZmK1U9wbmQl1da9f3rWOxpS0.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=9863bc171ad474d7043e126ad89a95c08eadd1e2" alt="[Python] Repo Shopfront Linter - CI checks for the README and metadata signals that make good code look abandoned" loading="lazy"&gt; &lt;a href="https://github.com/t3hj/repo-shopfront-linter"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywalff/python_repo_shopfront_linter_ci_checks_for_the/"/>
-    <link href="https://external-preview.redd.it/COWSIHd9B7c_bHCiL0mZmK1U9wbmQl1da9f3rWOxpS0.png?width=140&amp;height=70&amp;auto=webp&amp;s=9863bc171ad474d7043e126ad89a95c08eadd1e2"/>
-    <published>2026-12-29T08:12:51.744000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywaklk/freez_frozen_parameter_memory_for_small_lms_via/</id>
-    <title>Freez - frozen parameter memory for small LMs via routed slice adapters (research artifact; v4 stable, v5 in progress)</title>
-    <updated>2026-12-29T08:11:24.047000+00:00</updated>
-    <author>
-      <name>/u/Nebulixlabs</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/AUiV2WBaT3a-0Dx_Nx0beNFDxLGH6HagSj4f2HNidGE.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=facd0cec9911612dd0a98f58ce8af902f5d2d591" alt="Freez - frozen parameter memory for small LMs via routed slice adapters (research artifact; v4 stable, v5 in progress)" loading="lazy"&gt; &lt;a href="https://github.com/NebulixLabs/Freez"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywaklk/freez_frozen_parameter_memory_for_small_lms_via/"/>
-    <link href="https://external-preview.redd.it/AUiV2WBaT3a-0Dx_Nx0beNFDxLGH6HagSj4f2HNidGE.png?width=140&amp;height=70&amp;auto=webp&amp;s=facd0cec9911612dd0a98f58ce8af902f5d2d591"/>
-    <published>2026-12-29T08:11:24.047000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywaj0h/fotarka_shrinks_raw_photos_jpegs_and_videos_then/</id>
-    <title>Fotarka: Shrinks RAW photos, JPEGs and videos, then restores them byte for byte when needed. Beats 7z, RAR and ZPAQ for photo compression</title>
-    <updated>2026-12-29T08:08:36.247000+00:00</updated>
-    <author>
-      <name>/u/MiniBlocs80</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/IHKmb2HZw-RTLlFYicSHHGexsg9LCy-tigq68Jgzfr8.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=5296eace54ae9a4746bf1632c830e8f17f8c8fbb" alt="Fotarka: Shrinks RAW photos, JPEGs and videos, then restores them byte for byte when needed. Beats 7z, RAR and ZPAQ for photo compression" loading="lazy"&gt; &lt;a href="https://github.com/fotarka-app/fotarka/"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywaj0h/fotarka_shrinks_raw_photos_jpegs_and_videos_then/"/>
-    <link href="https://external-preview.redd.it/IHKmb2HZw-RTLlFYicSHHGexsg9LCy-tigq68Jgzfr8.png?width=140&amp;height=70&amp;auto=webp&amp;s=5296eace54ae9a4746bf1632c830e8f17f8c8fbb"/>
-    <published>2026-12-29T08:08:36.247000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yw9cj5/working_on_aurelia_browser_no_copilotbloat/</id>
-    <title>Working on Aurelia Browser: no Copilot/bloat, built-in uBlock Origin, and live wallpaper colors on Windows</title>
-    <updated>2026-12-29T06:59:09.668000+00:00</updated>
-    <author>
-      <name>/u/One_Feeling_3282</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/631KISrUmrQNkiCa388oQvf_r-1mLa6xBTHvi1y6Imw.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=fa6bdbd1bf8d0971252fff3654c4cf1b2a03237f" alt="Working on Aurelia Browser: no Copilot/bloat, built-in uBlock Origin, and live wallpaper colors on Windows" loading="lazy"&gt; &lt;a href="https://github.com/limat3/aurelia-browser"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yw9cj5/working_on_aurelia_browser_no_copilotbloat/"/>
-    <link href="https://external-preview.redd.it/631KISrUmrQNkiCa388oQvf_r-1mLa6xBTHvi1y6Imw.png?width=140&amp;height=70&amp;auto=webp&amp;s=fa6bdbd1bf8d0971252fff3654c4cf1b2a03237f"/>
-    <published>2026-12-29T06:59:09.668000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yw5lpj/vitral_a_liquid_glass_desktop_for_windows_11_with/</id>
-    <title>Vitral: a liquid glass desktop for Windows 11 with a dock, floating islands, search and its own Task Manager (Rust, GPL-3.0)</title>
-    <updated>2026-12-29T03:39:31.561000+00:00</updated>
-    <author>
-      <name>/u/1iFabi</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/pj3lBdRLRHy5MbTE-5eP_7BNauN523g03fo8n7rJXac.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=6cf20e7818ce7d02a005064467304c7de86038ea" alt="Vitral: a liquid glass desktop for Windows 11 with a dock, floating islands, search and its own Task Manager (Rust, GPL-3.0)" loading="lazy"&gt; &lt;a href="https://github.com/1iFabi/vitral"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yw5lpj/vitral_a_liquid_glass_desktop_for_windows_11_with/"/>
-    <link href="https://external-preview.redd.it/pj3lBdRLRHy5MbTE-5eP_7BNauN523g03fo8n7rJXac.png?width=140&amp;height=70&amp;auto=webp&amp;s=6cf20e7818ce7d02a005064467304c7de86038ea"/>
-    <published>2026-12-29T03:39:31.561000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yw4gq2/python_flacscope_check_whether_flac_files_look/</id>
-    <title>[Python] FLACScope: check whether FLAC files look truly lossless or were converted from MP3/AAC</title>
-    <updated>2026-12-29T02:43:19.023000+00:00</updated>
-    <author>
-      <name>/u/Responsible-Cut-1953</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/fSk7_7rzn58evh_tayfAR8k65phyWpME_w_u9hv6K4U.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=9f6541cbec25af77024bfdea34488214fceed750" alt="[Python] FLACScope: check whether FLAC files look truly lossless or were converted from MP3/AAC" loading="lazy"&gt; &lt;a href="https://github.com/flacscope/flacscope"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yw4gq2/python_flacscope_check_whether_flac_files_look/"/>
-    <link href="https://external-preview.redd.it/fSk7_7rzn58evh_tayfAR8k65phyWpME_w_u9hv6K4U.png?width=140&amp;height=70&amp;auto=webp&amp;s=9f6541cbec25af77024bfdea34488214fceed750"/>
-    <published>2026-12-29T02:43:19.023000+00:00</published>
   </entry>
 </feed>

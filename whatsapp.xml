@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-29T12:57:11.732000+00:00</updated>
+  <updated>2026-12-29T13:06:24.956000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1ywfl9p/facebook_confirmation_but_my_account_is/</id>
+    <title>Facebook confirmation but my account is deactivated?</title>
+    <updated>2026-12-29T13:06:24.956000+00:00</updated>
+    <author>
+      <name>/u/Cautious-Ostrich8945</name>
+    </author>
+    <content type="html">I got a text from facebook, looks real, saying my facebook code to paste somewhere. But my facebook is not active since two years at least. Should I worry someone is trying to break into my account? My email got nothing</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1ywfl9p/facebook_confirmation_but_my_account_is/"/>
+    <published>2026-12-29T13:06:24.956000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1ywfe59/logged_out_of_whatsapp_after_i_updated_my_phone/</id>
     <title>Logged out of whatsapp after i updated my phone</title>
@@ -280,16 +291,5 @@
     <content type="html">Context: my line of work requires me to edit photos in a mobile device (currently using the paid LR mobile app) and send them to a Whatsapp group. After a culling process I choose a selection of the photos and make sure to tap the HD option in Whatsapp before sending. &lt;br&gt;&lt;br&gt;A few days ago the HD option in Whatsapp appeared grayed out, as if the images don&amp;#x27;t have enough resolution for the HD option. I always make sure to export between 80-100% in JPG format and still don&amp;#x27;t get the HD option in Whatsapp. Whatsapp seems to be fully updated and is not missing permissions. Switching from Standard Quality to HD Quality in Whatsapp had no effect. LR mobile version is v12.1.03. &lt;br&gt;&lt;br&gt;At this point I don&amp;#x27;t know what to do.</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yvywov/cannot_send_hd_photos_exported_from_lightroom/"/>
     <published>2026-12-28T22:30:39.321000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yvy3dg/why_is_there_a_sticker_search_bar_if_we_cant/</id>
-    <title>Why is there a sticker search bar if we can't actually tag our stickers?</title>
-    <updated>2026-12-28T21:55:42.354000+00:00</updated>
-    <author>
-      <name>/u/simon917</name>
-    </author>
-    <content type="html">It feels like a massive oversight that WhatsApp gives us a sticker search bar, yet there is no native way to add custom tags or keywords to the stickers we save or create. &lt;br&gt;&lt;br&gt;Right now, if you have hundreds of saved stickers from group chats or custom-made ones, the search bar is basically useless unless a third-party pack creator happened to bake metadata into it. Scrolling through endless recents or favorites just to find one specific reaction sticker defeats the whole purpose of having a search tool. &lt;br&gt;&lt;br&gt;Simply letting us long-press a sticker and add a few custom keywords (like &amp;quot;laugh,&amp;quot; &amp;quot;cat,&amp;quot; or &amp;quot;sarcasm&amp;quot;) would instantly fix this and make the search bar actually functional. &lt;br&gt;&lt;br&gt;Does anyone else find this frustrating, or has anyone found a clean workaround that doesn&amp;#x27;t rely on third-party sticker maker apps?</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yvy3dg/why_is_there_a_sticker_search_bar_if_we_cant/"/>
-    <published>2026-12-28T21:55:42.354000+00:00</published>
   </entry>
 </feed>
