@@ -2,10 +2,46 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-29T15:56:35.242000+00:00</updated>
+  <updated>2026-12-29T16:34:58.795000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywkfy8/student_agent_skills_5_plaintext_ai_agent_skills/</id>
+    <title>Student Agent Skills: 5 plain-text AI agent skills for students (MIT) — feedback welcome</title>
+    <updated>2026-12-29T16:34:58.795000+00:00</updated>
+    <author>
+      <name>/u/existsrarely</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/G9qBRVAt9y-PLVHejDNJY9E0ojEb0h125mvoAM8Aswk.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=30920f8cb5a57143883975152148b703afb1a94f" alt="Student Agent Skills: 5 plain-text AI agent skills for students (MIT) — feedback welcome" loading="lazy"&gt; &lt;a href="https://github.com/existsrarely/student-agent-skills"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywkfy8/student_agent_skills_5_plaintext_ai_agent_skills/"/>
+    <link href="https://external-preview.redd.it/G9qBRVAt9y-PLVHejDNJY9E0ojEb0h125mvoAM8Aswk.png?width=140&amp;height=70&amp;auto=webp&amp;s=30920f8cb5a57143883975152148b703afb1a94f"/>
+    <published>2026-12-29T16:34:58.795000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywkf5k/i_wrote_a_zerodependency_c20_gpu_ui_engine_for/</id>
+    <title>I wrote a zero-dependency C++20 GPU UI engine for Windows, Linux, macOS and Android (D3D, OpenGL, Vulkan, Metal, WebGL2)</title>
+    <updated>2026-12-29T16:34:02.795000+00:00</updated>
+    <author>
+      <name>/u/quatermeow</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/ALCCQ9q5KBy99vVQQehrK3etcLbVsObHD4FLm6AkjzU.png?width=140&amp;amp;height=52&amp;amp;auto=webp&amp;amp;s=6e7a0b08dadfa3b5bb18830b04687ad663e45993" alt="I wrote a zero-dependency C++20 GPU UI engine for Windows, Linux, macOS and Android (D3D, OpenGL, Vulkan, Metal, WebGL2)" loading="lazy"&gt; &lt;a href="https://github.com/quatermeow/Laque"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywkf5k/i_wrote_a_zerodependency_c20_gpu_ui_engine_for/"/>
+    <link href="https://external-preview.redd.it/ALCCQ9q5KBy99vVQQehrK3etcLbVsObHD4FLm6AkjzU.png?width=140&amp;height=52&amp;auto=webp&amp;s=6e7a0b08dadfa3b5bb18830b04687ad663e45993"/>
+    <published>2026-12-29T16:34:02.795000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywk1bo/ferroustv_mit_a_native_whatsapp_client_for/</id>
+    <title>FerrousTV (MIT) - a native WhatsApp client for Android TV built in Rust + Kotlin (zero WebView, ~40 MB RAM)</title>
+    <updated>2026-12-29T16:18:35.078000+00:00</updated>
+    <author>
+      <name>/u/ottakam123</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/GAQsCpCafiarJji8ZB5e_tKl1bow7bl7rX8ZdSrpjFo.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=2dab8ad990508f44083cd96b60a3a864f8b01bf0" alt="FerrousTV (MIT) - a native WhatsApp client for Android TV built in Rust + Kotlin (zero WebView, ~40 MB RAM)" loading="lazy"&gt; &lt;a href="https://github.com/rohan-js/FerrousTV"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywk1bo/ferroustv_mit_a_native_whatsapp_client_for/"/>
+    <link href="https://external-preview.redd.it/GAQsCpCafiarJji8ZB5e_tKl1bow7bl7rX8ZdSrpjFo.png?width=140&amp;height=70&amp;auto=webp&amp;s=2dab8ad990508f44083cd96b60a3a864f8b01bf0"/>
+    <published>2026-12-29T16:18:35.078000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywjhcq/trailerkit_an_open_source_agentic_video_editing/</id>
     <title>trailerkit: an open source agentic video editing harness that runs with a single command</title>
@@ -268,41 +304,5 @@
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywghcr/looking_for_a_code_review_on_devbeacon_an/"/>
     <link href="https://external-preview.redd.it/-bjf4Xq34QyVLxzRnm6il-IYvaeoElJD2eHiqA6rpek.png?width=140&amp;height=70&amp;auto=webp&amp;s=91390d57f87c3959cabd874dfdacdefb63435631"/>
     <published>2026-12-29T13:50:00.798000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywg96l/librix_mail_a_desktop_email_client_in_rust_tauri/</id>
-    <title>Librix Mail: a desktop email client in Rust + Tauri, with every account in one inbox</title>
-    <updated>2026-12-29T13:39:08.716000+00:00</updated>
-    <author>
-      <name>/u/vidub2001</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/SCSkspFlLP1FIQMEDY08BWzIEISKNc3HY-FMeNhds0Q.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=08461b78dfa0a2cc72c961d9c8cdf47c1f27c568" alt="Librix Mail: a desktop email client in Rust + Tauri, with every account in one inbox" loading="lazy"&gt; &lt;a href="https://github.com/Vidub2001/Librix-Mail"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywg96l/librix_mail_a_desktop_email_client_in_rust_tauri/"/>
-    <link href="https://external-preview.redd.it/SCSkspFlLP1FIQMEDY08BWzIEISKNc3HY-FMeNhds0Q.png?width=140&amp;height=70&amp;auto=webp&amp;s=08461b78dfa0a2cc72c961d9c8cdf47c1f27c568"/>
-    <published>2026-12-29T13:39:08.716000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywg96d/factwarden_checks_that_the_numbers_and_versions/</id>
-    <title>factwarden: checks that the numbers and versions in your README are still true</title>
-    <updated>2026-12-29T13:39:08.216000+00:00</updated>
-    <author>
-      <name>/u/OmegaKavya</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/A4lD1NnoBdFIKuCbR0zosmAckpSq_L9ERV5tAP1uQ4k.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=03024f580a7c35735702b96da0c923bb000810db" alt="factwarden: checks that the numbers and versions in your README are still true" loading="lazy"&gt; &lt;a href="https://github.com/OmegaKavya/factwarden"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywg96d/factwarden_checks_that_the_numbers_and_versions/"/>
-    <link href="https://external-preview.redd.it/A4lD1NnoBdFIKuCbR0zosmAckpSq_L9ERV5tAP1uQ4k.png?width=140&amp;height=70&amp;auto=webp&amp;s=03024f580a7c35735702b96da0c923bb000810db"/>
-    <published>2026-12-29T13:39:08.216000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywg4bf/moonstepfont_python_script_that_generates_an/</id>
-    <title>moonstep-font — Python script that generates an 83-glyph installable TTF font + single-file HTML tester</title>
-    <updated>2026-12-29T13:32:38.530000+00:00</updated>
-    <author>
-      <name>/u/Master_Phase7499</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/jHbUzphpBhKeDO25bk1Ok3SQ1Y4OQqFPfVvLYabbY10.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=374dfb2ab39e6086766a3efd79afe0f7743975dd" alt="moonstep-font — Python script that generates an 83-glyph installable TTF font + single-file HTML tester" loading="lazy"&gt; &lt;a href="https://github.com/ED-dddddi-li/moonstep-font"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywg4bf/moonstepfont_python_script_that_generates_an/"/>
-    <link href="https://external-preview.redd.it/jHbUzphpBhKeDO25bk1Ok3SQ1Y4OQqFPfVvLYabbY10.png?width=140&amp;height=70&amp;auto=webp&amp;s=374dfb2ab39e6086766a3efd79afe0f7743975dd"/>
-    <published>2026-12-29T13:32:38.530000+00:00</published>
   </entry>
 </feed>
