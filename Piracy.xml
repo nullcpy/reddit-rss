@@ -2,31 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-29T01:09:39.248000+00:00</updated>
+  <updated>2026-12-29T01:13:44.644000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yw2jw8/does_anyone_know_a_good_site_to_watch_rizin/</id>
-    <title>Does anyone know a good site to watch Rizin?</title>
-    <updated>2026-12-29T01:09:39.248000+00:00</updated>
+    <id>https://www.reddit.com/r/Piracy/comments/1yw2n05/pre_made_planner_pdf/</id>
+    <title>Pre made Planner pdf</title>
+    <updated>2026-12-29T01:13:44.644000+00:00</updated>
     <author>
-      <name>/u/Unfair_Jellyfish6958</name>
+      <name>/u/Aryja</name>
     </author>
-    <content type="html">I&amp;#x27;m hoping to catch Super Rizin 6 this week.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yw2jw8/does_anyone_know_a_good_site_to_watch_rizin/"/>
-    <published>2026-12-29T01:09:39.248000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yw2crs/what_are_some_good_movie_sites_im_trying_to_watch/</id>
-    <title>What are some good movie sites I’m trying to watch the. We hunger games movie?</title>
-    <updated>2026-12-29T01:00:33.054000+00:00</updated>
-    <author>
-      <name>/u/One-Disaster-6484</name>
-    </author>
-    <content type="html">Hello I am in search of a good movie site a that I can catch the new hunger games movie</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yw2crs/what_are_some_good_movie_sites_im_trying_to_watch/"/>
-    <published>2026-12-29T01:00:33.054000+00:00</published>
+    <content type="html">Is there anyone who knows where one could get pre made planner&amp;#x27;s like... Koko and Lynn? I&amp;#x27;m poor af and the stuff they have is too expensive. If not theirs I&amp;#x27;m just curious to find other related paid planner content. Thank you.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yw2n05/pre_made_planner_pdf/"/>
+    <published>2026-12-29T01:13:44.644000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yw26zw/laptop_no_longer_letting_me_access_russian/</id>
@@ -280,5 +269,16 @@
     <content type="html">Saw avengers doomsday a few days ago,a little disappointed so decided to watch secret wars(2015)✌🏿.need some website to read.</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yvqfwx/where_to_read_marvel_comics/"/>
     <published>2026-12-28T16:49:32.212000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yvoez0/is_filecr_is_safe_for_downloading_softwares/</id>
+    <title>Is Filecr is safe for downloading softwares ?</title>
+    <updated>2026-12-28T15:28:44.658000+00:00</updated>
+    <author>
+      <name>/u/Overall_Charge_773</name>
+    </author>
+    <content type="html">Am a student and i cant afford a editing softwares montly subscriptions , i have downloaded many times from filecr and nothing happend but in my previous pc and now i have new and i dont wanna take any risk ! &lt;br&gt;&lt;br&gt;If it is not safe, do you guys have alternatives for these softwares ?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yvoez0/is_filecr_is_safe_for_downloading_softwares/"/>
+    <published>2026-12-28T15:28:44.658000+00:00</published>
   </entry>
 </feed>

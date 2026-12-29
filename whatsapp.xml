@@ -2,10 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-29T01:00:05.674000+00:00</updated>
+  <updated>2026-12-29T01:52:03.015000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yw3enr/username_4_digits/</id>
+    <title>Username (4 Digits)</title>
+    <updated>2026-12-29T01:52:03.015000+00:00</updated>
+    <author>
+      <name>/u/HebelAzubi</name>
+    </author>
+    <content type="html">I found 2 Usernames be quick to get one:&lt;br&gt;XKZ7&lt;br&gt;XK15</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yw3enr/username_4_digits/"/>
+    <published>2026-12-29T01:52:03.015000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yw2mdr/liquid_glass_on_ios_18/</id>
+    <title>Liquid Glass on iOS 18</title>
+    <updated>2026-12-29T01:12:55.260000+00:00</updated>
+    <author>
+      <name>/u/ultraviolence_d</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/1wrrw6r0geai1.jpeg" alt="Liquid Glass on iOS 18" loading="lazy"&gt; &lt;a href="https://i.redd.it/1wrrw6r0geai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yw2mdr/liquid_glass_on_ios_18/"/>
+    <link href="https://i.redd.it/1wrrw6r0geai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-29T01:12:55.260000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yw2ccy/whatsapp_celebrates_2027_with_a_disco_ball_in_the/</id>
     <title>WhatsApp celebrates 2027 with a disco ball in the chat screen!</title>
@@ -271,27 +294,5 @@
     <link href="https://www.reddit.com/r/whatsapp/comments/1yvkr2g/it_keeps_logging_me_out_on_my_pc_i_reconnect_with/"/>
     <link href="https://i.redd.it/5p39nfy7qaai1.png" rel="enclosure" type="image/png"/>
     <published>2026-12-28T12:43:35.707000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yvknqq/is_there_a_way_to_talk_to_a_human_in_support/</id>
-    <title>Is there a way to talk to a HUMAN in support?!??!?</title>
-    <updated>2026-12-28T12:38:39.722000+00:00</updated>
-    <author>
-      <name>/u/No_Schedule1864</name>
-    </author>
-    <content type="html">My whatsapp keeps telling me I need to update to the latest ios version. I literally AM ON THE LATEST VERSION that apple has put out, yet they KEEP TELLING ME TO UPDATE or my account will get locked. Like. wtf. How do I explain that I can&amp;#x27;t update to something that doesn&amp;#x27;t exist??? &lt;br&gt;&lt;br&gt;I&amp;#x27;ve tried reaching out to support but just keep getting these stupid ai bots which don&amp;#x27;t understand anything. &lt;br&gt;&lt;br&gt;Whatsapp is my main form of communication I can&amp;#x27;t fucking lose it</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yvknqq/is_there_a_way_to_talk_to_a_human_in_support/"/>
-    <published>2026-12-28T12:38:39.722000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yvjh7o/whatsapp_group_runs_our_company_attendance_bills/</id>
-    <title>WhatsApp group runs our company: attendance, bills, documents, project updates, questions. How to organise automatically?</title>
-    <updated>2026-12-28T11:32:44.941000+00:00</updated>
-    <author>
-      <name>/u/IamAnAlphabet</name>
-    </author>
-    <content type="html">We run a lot of daily operations through one WhatsApp group. &lt;br&gt;&lt;br&gt;Team members post: &lt;br&gt;&lt;br&gt;- Attendance updates &lt;br&gt;&lt;br&gt;- Bills and reimbursement photos / PDFs &lt;br&gt;&lt;br&gt;- Project updates &lt;br&gt;&lt;br&gt;- Documents that need to be saved &lt;br&gt;&lt;br&gt;- Questions and approval requests for owner / manager &lt;br&gt;&lt;br&gt;Problem is, WhatsApp group is easy for team, but impossible to manage later. &lt;br&gt;&lt;br&gt;Attendance gets buried. Bills are difficult to search. Same bill can be submitted twice. Project documents stay in chat, not in proper folders. Questions get missed, nobody knows what is answered, pending, who owns it, or deadline. &lt;br&gt;&lt;br&gt;At month end, someone manually scrolls group, downloads bills, updates Excel sheets, and still misses things. &lt;br&gt;&lt;br&gt;What we actually need:&lt;br&gt;&lt;br&gt;When a bill or document is posted, copy/save it into respective Google Drive folder, project-wise or month-wise.&lt;br&gt;&lt;br&gt;For attendance messages, extract employee name, date, in/out time, location if mentioned, and update attendance Google Sheet.&lt;br&gt;&lt;br&gt;For reimbursement bills, extract employee name, date, amount, vendor, category, project, and update reimbursement sheet.&lt;br&gt;&lt;br&gt;Project updates should be saved / summarised project-wise, so owner can see latest status without scrolling 500 messages.&lt;br&gt;&lt;br&gt;Duplicate bill detection, missing amount/date flag, and approval status would be useful.&lt;br&gt;&lt;br&gt;Detect questions / approval requests and create task tracker: question, asked by, project, date/time, responsible person, status pending/answered, answer summary, due date.&lt;br&gt;&lt;br&gt;Daily pending summary to owner: unanswered questions, approvals waiting, overdue tasks, absent without intimation, duplicate bills, bill above limit.&lt;br&gt;&lt;br&gt;When owner replies, mark question answered and save decision project-wise, so same question is not asked again.&lt;br&gt;&lt;br&gt;What is practical solution people are using? &lt;br&gt;&lt;br&gt;- Dedicated WhatsApp Business number where team sends attendance/bills? &lt;br&gt;&lt;br&gt;- WhatsApp group agent / bot added to group? &lt;br&gt;&lt;br&gt;- Make / Zapier / n8n + Google Drive + Sheets? &lt;br&gt;&lt;br&gt;We do not want team to learn new app. WhatsApp is habit. &lt;br&gt;&lt;br&gt;Has anyone built this for manufacturing / construction / field team operations in India? What worked, what failed, cost, and privacy / number ban risk? &lt;br&gt;&lt;br&gt;Looking for a practical solution.</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yvjh7o/whatsapp_group_runs_our_company_attendance_bills/"/>
-    <published>2026-12-28T11:32:44.941000+00:00</published>
   </entry>
 </feed>

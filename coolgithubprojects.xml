@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-29T00:34:26.634000+00:00</updated>
+  <updated>2026-12-29T02:06:52.404000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yw3pw8/i_built_a_terminal_ui_for_github_pr_reviews/</id>
+    <title>I built a terminal UI for GitHub PR reviews (lazyhub, alpha)</title>
+    <updated>2026-12-29T02:06:52.404000+00:00</updated>
+    <author>
+      <name>/u/mrKeth</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/kBdlHPoj9biqg8HyCI5rOj2wHGPZXp1KA2YHW9beJLQ.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=d1ad518127712fc631bbe17d558e5e88222d5829" alt="I built a terminal UI for GitHub PR reviews (lazyhub, alpha)" loading="lazy"&gt; &lt;a href="https://github.com/saketh-kowtha/lazyhub"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yw3pw8/i_built_a_terminal_ui_for_github_pr_reviews/"/>
+    <link href="https://external-preview.redd.it/kBdlHPoj9biqg8HyCI5rOj2wHGPZXp1KA2YHW9beJLQ.png?width=140&amp;height=70&amp;auto=webp&amp;s=d1ad518127712fc631bbe17d558e5e88222d5829"/>
+    <published>2026-12-29T02:06:52.404000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yw3nbn/github_cyrisxdbloodtank_a_ps5_full_of_blood/</id>
+    <title>GitHub - CyrisXD/blood-tank: A PS5 full of blood. Physics, graphics and sound written in Blood.</title>
+    <updated>2026-12-29T02:03:24.242000+00:00</updated>
+    <author>
+      <name>/u/CyrisXD</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/8I8mxDs2KqLTDO8V3_VnR351GYSTU6pWkfFyPwktiak.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=893915d75a8264785f99585cfaedebc858b5056b" alt="GitHub - CyrisXD/blood-tank: A PS5 full of blood. Physics, graphics and sound written in Blood." loading="lazy"&gt; &lt;a href="https://github.com/CyrisXD/blood-tank"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yw3nbn/github_cyrisxdbloodtank_a_ps5_full_of_blood/"/>
+    <link href="https://external-preview.redd.it/8I8mxDs2KqLTDO8V3_VnR351GYSTU6pWkfFyPwktiak.png?width=140&amp;height=70&amp;auto=webp&amp;s=893915d75a8264785f99585cfaedebc858b5056b"/>
+    <published>2026-12-29T02:03:24.242000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yw1sty/key_rain_falling_notes_projected_onto_a_real/</id>
     <title>Key Rain: falling notes projected onto a real piano, with live MIDI and 33 animated looks</title>
@@ -280,29 +304,5 @@
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvwcc6/sentinel_an_opensource_mit_evidence_verifier_for/"/>
     <link href="https://external-preview.redd.it/_MNs24WEszYO9dayMQ64YhsZJekriQw3dujM2zSez2s.png?width=140&amp;height=70&amp;auto=webp&amp;s=0575b1c057358798dd11001679e88e744901916e"/>
     <published>2026-12-28T20:43:07.829000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvw608/four_offline_browser_tools_for_retro_tech_ipod/</id>
-    <title>Four offline browser tools for retro tech: iPod storage, CRT visuals and LED resistance (MIT)</title>
-    <updated>2026-12-28T20:35:55.362000+00:00</updated>
-    <author>
-      <name>/u/CerebroHibrido</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/ltlyFb_lzWL_ZzuiBCR_qiq_GtCXc0iUnJdscxdzST4.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=4ad3be6dc4544dcac5ac4eababf1fa3f80f24b80" alt="Four offline browser tools for retro tech: iPod storage, CRT visuals and LED resistance (MIT)" loading="lazy"&gt; &lt;a href="https://github.com/danielconstante8-cyber/cerebro-modding-toolkit"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvw608/four_offline_browser_tools_for_retro_tech_ipod/"/>
-    <link href="https://external-preview.redd.it/ltlyFb_lzWL_ZzuiBCR_qiq_GtCXc0iUnJdscxdzST4.png?width=140&amp;height=70&amp;auto=webp&amp;s=4ad3be6dc4544dcac5ac4eababf1fa3f80f24b80"/>
-    <published>2026-12-28T20:35:55.362000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvvyuf/added_a_3rd_character_to_my_open_source_companion/</id>
-    <title>added a 3rd character to my open source companion thing</title>
-    <updated>2026-12-28T20:27:43.929000+00:00</updated>
-    <author>
-      <name>/u/Chota_bheem_xd</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/a17w0IY7iOgExCnKA06RkMeClg3VqmCDDIGf1i1nZ1M.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=9f3bc96ec7ef847ffc460a206fd181207a4278f5" alt="added a 3rd character to my open source companion thing" loading="lazy"&gt; &lt;a href="https://github.com/Nikhil-Vzo/perch"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvvyuf/added_a_3rd_character_to_my_open_source_companion/"/>
-    <link href="https://external-preview.redd.it/a17w0IY7iOgExCnKA06RkMeClg3VqmCDDIGf1i1nZ1M.png?width=140&amp;height=70&amp;auto=webp&amp;s=9f3bc96ec7ef847ffc460a206fd181207a4278f5"/>
-    <published>2026-12-28T20:27:43.929000+00:00</published>
   </entry>
 </feed>
