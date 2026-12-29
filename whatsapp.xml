@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-29T00:10:52.657000+00:00</updated>
+  <updated>2026-12-29T00:19:23.386000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yw1gwa/se_necesita_consejo_urgente_error_no_se_encontró/</id>
+    <title>Se necesita consejo urgente: Error "No se encontró la clave de acceso" al intentar restaurar datos de WhatsApp o que me recomiendan hacer, estoy desesperada</title>
+    <updated>2026-12-29T00:19:23.386000+00:00</updated>
+    <author>
+      <name>/u/Born-Research-9389</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/sb36qo786eai1.jpeg" alt="Se necesita consejo urgente: Error &amp;quot;No se encontró la clave de acceso&amp;quot; al intentar restaurar datos de WhatsApp o que me recomiendan hacer, estoy desesperada" loading="lazy"&gt; &lt;a href="https://i.redd.it/sb36qo786eai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yw1gwa/se_necesita_consejo_urgente_error_no_se_encontró/"/>
+    <link href="https://i.redd.it/sb36qo786eai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-29T00:19:23.386000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yw19zh/can_not_restore_from_icloud_passkey_issue/</id>
     <title>Can not restore from Icloud! Passkey Issue</title>
@@ -281,16 +293,5 @@
     <link href="https://www.reddit.com/r/whatsapp/comments/1yvix4j/whatsapp_is_rolling_out_a_hub_to_find_recent/"/>
     <link href="https://external-preview.redd.it/WD1LRQhOXxlYBC33kN1FO3_sgqT0Tdo73btkTYHVtfw.jpeg?width=140&amp;height=78&amp;auto=webp&amp;s=9efd0313d41b4c47ec0ddfdd5dd29272a900076e"/>
     <published>2026-12-28T11:00:06.993000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yvit56/tech_support/</id>
-    <title>tech support?</title>
-    <updated>2026-12-28T10:53:30.537000+00:00</updated>
-    <author>
-      <name>/u/eticraxpeynirli</name>
-    </author>
-    <content type="html">has anyone been able to get past the AI and have a human respond to their issue? it&amp;#x27;s pissing me off real bad. &lt;br&gt;&lt;br&gt;i was having issues with whatsapp, so i backed up everything successfully (there&amp;#x27;s a backup on my google account) and did a clean reinstall. now for some reason i&amp;#x27;m not able to connect my google account to whatsapp and it keeps giving me the error &amp;quot;this account already exists on your device&amp;quot; - i&amp;#x27;ve exhausted all of the AI tech support, and no matter how many different ways i ask for IT&amp;#x27;s number, it keeps ignoring me. does anyone have a way to either solve this or email a human directly? this is so depressing...</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yvit56/tech_support/"/>
-    <published>2026-12-28T10:53:30.537000+00:00</published>
   </entry>
 </feed>

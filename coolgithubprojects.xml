@@ -2,10 +2,46 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-29T00:09:04.635000+00:00</updated>
+  <updated>2026-12-29T00:34:26.634000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yw1sty/key_rain_falling_notes_projected_onto_a_real/</id>
+    <title>Key Rain: falling notes projected onto a real piano, with live MIDI and 33 animated looks</title>
+    <updated>2026-12-29T00:34:26.634000+00:00</updated>
+    <author>
+      <name>/u/21Suspect</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/EINzEkwWFilb2oaOXs3yYRtIujUVmJG2z-3r_r_hMx4.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=2c053be679ee6946e1585642526e169ffc9f24c0" alt="Key Rain: falling notes projected onto a real piano, with live MIDI and 33 animated looks" loading="lazy"&gt; &lt;a href="https://github.com/21Suspect/key-rain"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yw1sty/key_rain_falling_notes_projected_onto_a_real/"/>
+    <link href="https://external-preview.redd.it/EINzEkwWFilb2oaOXs3yYRtIujUVmJG2z-3r_r_hMx4.png?width=140&amp;height=70&amp;auto=webp&amp;s=2c053be679ee6946e1585642526e169ffc9f24c0"/>
+    <published>2026-12-29T00:34:26.634000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yw1eqs/typescriptc_opensculpt_digital_sculpting_for_ai/</id>
+    <title>[TypeScript/C++] openSculpt - digital sculpting for AI agents (CLI + MCP server, GPL-3.0)</title>
+    <updated>2026-12-29T00:16:37.515000+00:00</updated>
+    <author>
+      <name>/u/Flaky-Mail-2889</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/G0di-3VIYUxnt_RqP6E4WxmDwWU77cXUWW6ras8ijZw.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=7728de2abe475c9981f649c6bf3323dad599c038" alt="[TypeScript/C++] openSculpt - digital sculpting for AI agents (CLI + MCP server, GPL-3.0)" loading="lazy"&gt; &lt;a href="https://github.com/ig-shadow-walker/openSculpt"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yw1eqs/typescriptc_opensculpt_digital_sculpting_for_ai/"/>
+    <link href="https://external-preview.redd.it/G0di-3VIYUxnt_RqP6E4WxmDwWU77cXUWW6ras8ijZw.png?width=140&amp;height=70&amp;auto=webp&amp;s=7728de2abe475c9981f649c6bf3323dad599c038"/>
+    <published>2026-12-29T00:16:37.515000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yw1dpg/wishai_create_your_own_aisimply_efficiently_and/</id>
+    <title>WishAI 🧠 - Create your own AI—simply, efficiently, and even with a crappy PC.</title>
+    <updated>2026-12-29T00:15:20.673000+00:00</updated>
+    <author>
+      <name>/u/Available-Camp3831</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/_5iXUTEwniQND43rXAD_S1_x6ntv0gV1lbuYuGChcTE.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=43a426ca2861cc40c9733fb30d1553fc0f75155b" alt="WishAI 🧠 - Create your own AI—simply, efficiently, and even with a crappy PC." loading="lazy"&gt; &lt;a href="https://github.com/DevLiamDb/WishAi"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yw1dpg/wishai_create_your_own_aisimply_efficiently_and/"/>
+    <link href="https://external-preview.redd.it/_5iXUTEwniQND43rXAD_S1_x6ntv0gV1lbuYuGChcTE.png?width=140&amp;height=70&amp;auto=webp&amp;s=43a426ca2861cc40c9733fb30d1553fc0f75155b"/>
+    <published>2026-12-29T00:15:20.673000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yw18jl/threatx_a_selfhosted_opensource_ai_penetration/</id>
     <title>ThreatX: a self-hosted, open-source AI penetration testing platform</title>
@@ -268,41 +304,5 @@
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvvyuf/added_a_3rd_character_to_my_open_source_companion/"/>
     <link href="https://external-preview.redd.it/a17w0IY7iOgExCnKA06RkMeClg3VqmCDDIGf1i1nZ1M.png?width=140&amp;height=70&amp;auto=webp&amp;s=9f3bc96ec7ef847ffc460a206fd181207a4278f5"/>
     <published>2026-12-28T20:27:43.929000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvvxqe/vesper_a_selfhosted_dashboard_built_in_rust_for/</id>
-    <title>Vesper: A self-hosted dashboard built in Rust for any screen, with a built-in MCP server, CLI, and low-vision-first design</title>
-    <updated>2026-12-28T20:26:24.371000+00:00</updated>
-    <author>
-      <name>/u/itsadefaultusername</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/6YnZttSSVNroLJlKQWGoe3GDLWJsj2cdZWNh1cd1PIc.png?width=140&amp;amp;height=78&amp;amp;auto=webp&amp;amp;s=9102d49983e6d133783392202fc3eb27ba72a0b4" alt="Vesper: A self-hosted dashboard built in Rust for any screen, with a built-in MCP server, CLI, and low-vision-first design" loading="lazy"&gt; &lt;a href="https://github.com/ibrahimroshdy/vesper/"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvvxqe/vesper_a_selfhosted_dashboard_built_in_rust_for/"/>
-    <link href="https://external-preview.redd.it/6YnZttSSVNroLJlKQWGoe3GDLWJsj2cdZWNh1cd1PIc.png?width=140&amp;height=78&amp;auto=webp&amp;s=9102d49983e6d133783392202fc3eb27ba72a0b4"/>
-    <published>2026-12-28T20:26:24.371000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvvuzh/tobbyinbox_a_selfhosted_ai_assistant_whose/</id>
-    <title>TobbyInbox: a self-hosted AI assistant whose browser you can watch and take over</title>
-    <updated>2026-12-28T20:23:16.844000+00:00</updated>
-    <author>
-      <name>/u/thinkeryzu</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/mpL7nl1FiOROGx4MJoDtyAeARkkb6O3L45m_19_SJSE.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=b6c7739afe221362fe6c80efbf538e02a43f38d7" alt="TobbyInbox: a self-hosted AI assistant whose browser you can watch and take over" loading="lazy"&gt; &lt;a href="https://github.com/ThinkerYzu/tobby-inbox"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvvuzh/tobbyinbox_a_selfhosted_ai_assistant_whose/"/>
-    <link href="https://external-preview.redd.it/mpL7nl1FiOROGx4MJoDtyAeARkkb6O3L45m_19_SJSE.png?width=140&amp;height=70&amp;auto=webp&amp;s=b6c7739afe221362fe6c80efbf538e02a43f38d7"/>
-    <published>2026-12-28T20:23:16.844000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvv2go/commits_control_over_your_commint_reviews_and/</id>
-    <title>Commits: control over your commint, reviews, and tracking AI agent work in real time</title>
-    <updated>2026-12-28T19:51:55.543000+00:00</updated>
-    <author>
-      <name>/u/agramakov</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/SvipnvT5yN23yeOC-bG_o9Rp6adVAaYgWthcRKhY7rE.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=babb3758dde72ded252a81bec80c574a339e18d4" alt="Commits: control over your commint, reviews, and tracking AI agent work in real time" loading="lazy"&gt; &lt;a href="https://github.com/an-dr/commits"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvv2go/commits_control_over_your_commint_reviews_and/"/>
-    <link href="https://external-preview.redd.it/SvipnvT5yN23yeOC-bG_o9Rp6adVAaYgWthcRKhY7rE.png?width=140&amp;height=70&amp;auto=webp&amp;s=babb3758dde72ded252a81bec80c574a339e18d4"/>
-    <published>2026-12-28T19:51:55.543000+00:00</published>
   </entry>
 </feed>

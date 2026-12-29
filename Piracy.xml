@@ -2,10 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-28T23:54:50.760000+00:00</updated>
+  <updated>2026-12-29T00:29:15.463000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yw1oqr/im_completely_lost_with_this_guide_can_someone/</id>
+    <title>I’m completely lost with this guide. Can someone explain it to me like I'm five? 😭</title>
+    <updated>2026-12-29T00:29:15.463000+00:00</updated>
+    <author>
+      <name>/u/Jonix300I</name>
+    </author>
+    <content type="html">Hi everyone! &lt;br&gt;&lt;br&gt;First of all, I apologize if this is a stupid question, but I&amp;#x27;m completely lost. &lt;br&gt;&lt;br&gt;I&amp;#x27;ve read this entire guide several times, and honestly, I still don&amp;#x27;t understand what I&amp;#x27;m supposed to download or where to start. &lt;br&gt;&lt;br&gt;There are so many different files, versions, releases and other things that I have absolutely no idea which ones I&amp;#x27;m supposed to choose. I don&amp;#x27;t even know exactly which files I need to download in the first place. &lt;br&gt;&lt;br&gt;I&amp;#x27;m Spanish and dyslexic, so understanding long technical instructions in English is quite difficult for me. I&amp;#x27;ve tried my best to follow the guide, but I&amp;#x27;m still very confused. &lt;br&gt;&lt;br&gt;Could someone please explain to me, step by step, which exact files I need to download and what I&amp;#x27;m supposed to do with them? &lt;br&gt;&lt;br&gt;Ideally, I&amp;#x27;d really appreciate it if someone could explain it as simply as possible, as if they were explaining it to someone who knows absolutely nothing about this. &lt;br&gt;&lt;br&gt;I&amp;#x27;d also appreciate it if someone could help me directly, although I understand if that&amp;#x27;s too much to ask. &lt;br&gt;&lt;br&gt;Sorry for the trouble, and thank you so much to anyone willing to help! ❤️</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yw1oqr/im_completely_lost_with_this_guide_can_someone/"/>
+    <published>2026-12-29T00:29:15.463000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yw1o2d/having_nad_luck_with_mkv_files_lately/</id>
+    <title>Having nad luck with .MKV files lately</title>
+    <updated>2026-12-29T00:28:22.388000+00:00</updated>
+    <author>
+      <name>/u/1992c-i</name>
+    </author>
+    <content type="html">Over the last month or so I keep getting .mkv files that will freeze at a certain point and sometimes vlc just dies. I thought maybe its my older computer, but it happens on multiple devices. Just curious if other people are finding this prevalent or if its just an error on my side.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yw1o2d/having_nad_luck_with_mkv_files_lately/"/>
+    <published>2026-12-29T00:28:22.388000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yw1edn/eztv_fixed/</id>
+    <title>EZTV fixed</title>
+    <updated>2026-12-29T00:16:11.574000+00:00</updated>
+    <author>
+      <name>/u/MaxJCat</name>
+    </author>
+    <content type="html">It appears EZTV is working correctly again as of at least a few hours ago. Video files are actually video files, not zipped malware. I generally use TorBox with EZTV and even they had purged most of their cached library from EZTV content for the past few days. Today much of EZTV&amp;#x27;s stuff is back on TorBox and are as they say they are. As always be careful with what you download though. 🏴‍☠️</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yw1edn/eztv_fixed/"/>
+    <published>2026-12-29T00:16:11.574000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yw0te1/where_should_i_upload_my_textbooks_and/</id>
     <title>Where should I upload my textbooks and supplementary materials?</title>
@@ -247,43 +280,5 @@
     <content type="html">Alright here we go. Is there any free alternative or jail broken version of Duolingo available anywhere? Like I wanna learn German badly.... Before u suggest video lessons online from YouTube, I mentioned Duolingo caz the interface is interactive. Like I literally have no German in me whatsoever. &lt;br&gt;&lt;br&gt;Tried Duolingo mods from telegram grp called getmodpc. Scanned the file on virustotal . It had trojan in that... &lt;br&gt;&lt;br&gt;Um help guys???</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yvoals/duolingo_alternative/"/>
     <published>2026-12-28T15:23:44.148000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yvnxbw/this_is_why_remains_the_best_choice/</id>
-    <title>This is why 🏴‍☠️ remains the best choice</title>
-    <updated>2026-12-28T15:08:43.616000+00:00</updated>
-    <author>
-      <name>/u/TotallySavageSzym</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/pekpnku7gbai1.jpeg" alt="This is why 🏴‍☠️ remains the best choice" loading="lazy"&gt; &lt;a href="https://i.redd.it/pekpnku7gbai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yvnxbw/this_is_why_remains_the_best_choice/"/>
-    <link href="https://i.redd.it/pekpnku7gbai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-28T15:08:43.616000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yvmx9f/need_help_with_torrenting_a_music_producing/</id>
-    <title>Need help with torrenting a music producing software</title>
-    <updated>2026-12-28T14:25:55.778000+00:00</updated>
-    <author>
-      <name>/u/disgustangx</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/tydxg0ik8bai1.jpeg" alt="Need help with torrenting a music producing software" loading="lazy"&gt; &lt;a href="https://i.redd.it/tydxg0ik8bai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yvmx9f/need_help_with_torrenting_a_music_producing/"/>
-    <link href="https://i.redd.it/tydxg0ik8bai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-28T14:25:55.778000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yvkm71/leakedcx_the_largest_music_leaking_platform_has/</id>
-    <title>Leaked.CX The largest music leaking platform has officially shut down</title>
-    <updated>2026-12-28T12:36:20.336000+00:00</updated>
-    <author>
-      <name>/u/GamingHax</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/iiwhyr9roaai1.png" alt="Leaked.CX The largest music leaking platform has officially shut down" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yvkm71"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yvkm71/leakedcx_the_largest_music_leaking_platform_has/"/>
-    <link href="https://i.redd.it/iiwhyr9roaai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/ugzhie2toaai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/i1ywfqqwoaai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-28T12:36:20.336000+00:00</published>
   </entry>
 </feed>
