@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-29T18:00:38.725000+00:00</updated>
+  <updated>2026-12-29T18:35:05.401000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywnhzr/need_help_pirating_this_bum_app_capcut_on_ios/</id>
+    <title>Need help pirating this bum app (CapCut) on ios.</title>
+    <updated>2026-12-29T18:35:05.401000+00:00</updated>
+    <author>
+      <name>/u/Choppedman6969</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/2qtbuk8yljai1.png" alt="Need help pirating this bum app (CapCut) on ios." loading="lazy"&gt; &lt;a href="https://i.redd.it/2qtbuk8yljai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywnhzr/need_help_pirating_this_bum_app_capcut_on_ios/"/>
+    <link href="https://i.redd.it/2qtbuk8yljai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-29T18:35:05.401000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1ywmm0h/planner_pdfs/</id>
     <title>Planner PDFs</title>
@@ -270,16 +282,5 @@
     <content type="html">Files coming from DLPS Game &lt;br&gt;&lt;br&gt;I’ve tried extracting through winrar, breezip, 7zip and mac unarchiver. &lt;br&gt;&lt;br&gt;I always get some form of data error corruption. &lt;br&gt;&lt;br&gt;I’ve tried Miami Simulator 6 and DMC5 &lt;br&gt;&lt;br&gt;I really don’t know what to do, akirabox or viki parts download super slow and fail often, even when using jdownloader2, chrome or Firefox downloader. &lt;br&gt;&lt;br&gt;What to do? Thanks</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yw91jv/extraction_keeps_corrupting/"/>
     <published>2026-12-29T06:41:38.201000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yw90f1/looking_for_a_site_where_i_can_pirate_books_in/</id>
-    <title>Looking for a site where I can pirate books in Serbian or Croatian.</title>
-    <updated>2026-12-29T06:39:45.750000+00:00</updated>
-    <author>
-      <name>/u/Ok_Astronomer_5320</name>
-    </author>
-    <content type="html">Hey everyone I need some help. My dad loves reading but we recently moved to another country and his English isn&amp;#x27;t good enough to read books, and ordering them would be too expensive. I&amp;#x27;ve been struggling to find any sites in our language. If anyone has any recommendations, I&amp;#x27;d be very grateful 🙏.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yw90f1/looking_for_a_site_where_i_can_pirate_books_in/"/>
-    <published>2026-12-29T06:39:45.750000+00:00</published>
   </entry>
 </feed>
