@@ -2,20 +2,110 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-29T10:39:45.186000+00:00</updated>
+  <updated>2026-12-29T12:31:15.541000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywcyq1/not_enough_storage/</id>
-    <title>not enough storage</title>
-    <updated>2026-12-29T10:39:45.186000+00:00</updated>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywewtl/first_timer_are_these_false_positives/</id>
+    <title>First timer, are these false positives?</title>
+    <updated>2026-12-29T12:31:15.541000+00:00</updated>
     <author>
-      <name>/u/Specific_Farmer_4582</name>
+      <name>/u/SkyeAnnelise</name>
     </author>
-    <content type="html">hi, &lt;br&gt;&lt;br&gt;so i wanted to play black myth wukong, but i have only 180gb storage free to use. so it has to download directly without zip data. i found something on rin, but some of the links are down so not an option. so my question is where can i get the game direcly without zip or is there some kind of program who unpacks while dirctly deleting unneeded data, because i dont have enough storage otherwise. &lt;br&gt;&lt;br&gt;thanks for the help in advance!</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywcyq1/not_enough_storage/"/>
-    <published>2026-12-29T10:39:45.186000+00:00</published>
+    <content type="html">&lt;a href="https://www.reddit.com/r/Piracy/comments/1ywewtl/first_timer_are_these_false_positives/"&gt;First timer, are these false positives?&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywewtl/first_timer_are_these_false_positives/"/>
+    <published>2026-12-29T12:31:15.541000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywesa2/whats_your_current_losslessbitperfect_music/</id>
+    <title>whats your current lossless(bit-perfect) music streaming android setup?</title>
+    <updated>2026-12-29T12:24:24.515000+00:00</updated>
+    <author>
+      <name>/u/Historical-Syrup7080</name>
+    </author>
+    <content type="html">not offline hiby or poweramp through mornye, i want setups with streaming directly</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywesa2/whats_your_current_losslessbitperfect_music/"/>
+    <published>2026-12-29T12:24:24.515000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywef5p/i_got_a_positive_ratio/</id>
+    <title>I GOT A POSITIVE RATIO!!!</title>
+    <updated>2026-12-29T12:04:32.829000+00:00</updated>
+    <author>
+      <name>/u/yo-moms-a-nice-lady</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/pbnsoi1aohai1.png" alt="I GOT A POSITIVE RATIO!!!" loading="lazy"&gt; &lt;a href="https://i.redd.it/pbnsoi1aohai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywef5p/i_got_a_positive_ratio/"/>
+    <link href="https://i.redd.it/pbnsoi1aohai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-29T12:04:32.829000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yweedi/im_a_pirate_unredacted_filing_details_metas/</id>
+    <title>'I'm a Pirate!' Unredacted Filing Details Meta's Torrenting of Millions of Books * TorrentFreak</title>
+    <updated>2026-12-29T12:03:21.575000+00:00</updated>
+    <author>
+      <name>/u/LighteningOneIN</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/Piracy/comments/1yweedi/im_a_pirate_unredacted_filing_details_metas/"&gt;&amp;#x27;I&amp;#x27;m a Pirate!&amp;#x27; Unredacted Filing Details Meta&amp;#x27;s Torrenting of Millions of Books * TorrentFreak&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yweedi/im_a_pirate_unredacted_filing_details_metas/"/>
+    <published>2026-12-29T12:03:21.575000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yweala/finding_rips_from_australian_broadcasting_corp/</id>
+    <title>Finding Rips from Australian Broadcasting Corp. Views App?</title>
+    <updated>2026-12-29T11:58:29.817000+00:00</updated>
+    <author>
+      <name>/u/FinleyGomez</name>
+    </author>
+    <content type="html">Currently trying to hunt down an episode of ABC&amp;#x27;s RAGE which was broadcast on 18 September 2025. Annoyingly, their site only shows content broadcast within the last 30 days. I have tried searching a few torrent sites, refered to the Wiki / FMHY but no luck! Anyone have any good suggestions for where I can find ripped content from Australian TV? Cheers!</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yweala/finding_rips_from_australian_broadcasting_corp/"/>
+    <published>2026-12-29T11:58:29.817000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywe9tn/which_site_is_the_best_or_your_favorite_for_music/</id>
+    <title>Which site is the best, or your favorite, for music in its original, raw, lossless bitrate?</title>
+    <updated>2026-12-29T11:57:14.036000+00:00</updated>
+    <author>
+      <name>/u/Hi7u7</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/gntnkd36mhai1.png" alt="Which site is the best, or your favorite, for music in its original, raw, lossless bitrate?" loading="lazy"&gt; &lt;a href="https://i.redd.it/gntnkd36mhai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywe9tn/which_site_is_the_best_or_your_favorite_for_music/"/>
+    <link href="https://i.redd.it/gntnkd36mhai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-29T11:57:14.036000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywe060/are_gta_vi_pc_ports_working_well_for_everyone_now/</id>
+    <title>Are GTA VI PC ports working well for everyone now ? And are they safe ?</title>
+    <updated>2026-12-29T11:41:28.439000+00:00</updated>
+    <author>
+      <name>/u/x313</name>
+    </author>
+    <content type="html">Hello, &lt;br&gt;&lt;br&gt;I&amp;#x27;m wondering if I have been waiting long enough to be able to play the game. &lt;br&gt;&lt;br&gt;I have a good PC for 1080p gaming, with an AMD RX6700XT graphic card. &lt;br&gt;&lt;br&gt;I&amp;#x27;m also wondering if the existing releases are safe enough to not worry about having a cryptominer or worse hidden in there. &lt;br&gt;&lt;br&gt;Are you all able to enjoy the game?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywe060/are_gta_vi_pc_ports_working_well_for_everyone_now/"/>
+    <published>2026-12-29T11:41:28.439000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywe05j/is_there_a_way_to_get_claude_or_chatgpt_premium/</id>
+    <title>Is there a way to get Claude or Chatgpt premium for free?</title>
+    <updated>2026-12-29T11:41:27.138000+00:00</updated>
+    <author>
+      <name>/u/NA_xyz</name>
+    </author>
+    <content type="html">So basically the title, im wondering if its possible to get AIs like Claude premium for free without having to pay a cent.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywe05j/is_there_a_way_to_get_claude_or_chatgpt_premium/"/>
+    <published>2026-12-29T11:41:27.138000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywd5dh/imd_tv_playlists/</id>
+    <title>IMD TV playlists?</title>
+    <updated>2026-12-29T10:51:06.220000+00:00</updated>
+    <author>
+      <name>/u/RemindTree</name>
+    </author>
+    <content type="html">Can I get recommendations for IMD TV playlists? Is there any free ones I can use which gives me a lot of channels? Using this app on firestick</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywd5dh/imd_tv_playlists/"/>
+    <published>2026-12-29T10:51:06.220000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1ywcgnq/is_there_any_way_ti_get_a_horizon_forbidden_west/</id>
@@ -46,7 +136,7 @@
     <author>
       <name>/u/Navdevil02</name>
     </author>
-    <content type="html">Till now I thought Anna was used by (evil) AI companies like Meta and Anthropic and others to hoard training data illegally but I found out today that they were actively selling their data too. I understand they needed to make money but to realize that something people cherished and which helped them save money and get knowledge was helping companies actively destorying the planet. Still sad that Anna&amp;#x27;s dead but ig she wasn&amp;#x27;t a Saint either.</content>
+    <content type="html">Till now I thought Anna was used by (evil) AI companies like Meta and Anthropic and others to hoard training data illegally but I found out today that they were actively selling their data too. I understand they needed to make money but to realize that something people cherished and which helped them save money and get knowledge was helping companies actively destorying the planet. Still sad that Anna&amp;#x27;s dead but ig she wasn&amp;#x27;t a Saint either. &lt;br&gt;&lt;br&gt;Edit: I thought most people already knew this but alas &lt;br&gt;&lt;br&gt;Source: https://m.youtube.com/watch?v=-7TJArk1-bc&amp;amp;pp=ygUNbWVudGFsIG91dGxhdw%3D%3D &lt;br&gt;&lt;br&gt;Around 10:00. Not sure why everyone&amp;#x27;s downvoting lol highspeed access to data was literally mentioned on Anna&amp;#x27;s website. See screenshot at 10:13 &lt;br&gt;&lt;br&gt;&amp;quot;How we can help &lt;br&gt;&lt;br&gt;We&amp;#x27;re able to provide high-speed access to our full collections, as well as to unreleased collections.&amp;quot;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1ywc33d/just_found_out_anna_actively_help_build_ai_models/"/>
     <published>2026-12-29T09:46:11.282000+00:00</published>
   </entry>
@@ -193,100 +283,5 @@
     <content type="html">I&amp;#x27;m just curious on what this subreddit thinks.</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yw732z/your_opinion_on_toonwaveto/"/>
     <published>2026-12-29T04:55:33.226000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yw6u0l/help_with_utorrent/</id>
-    <title>Help with utorrent</title>
-    <updated>2026-12-29T04:42:08.085000+00:00</updated>
-    <author>
-      <name>/u/UltraDanereal</name>
-    </author>
-    <content type="html">I have this one torrent that just won’t start that I got off the Pirate Bay. I have tried a lot to get it started but it just won’t. Any help would be great because I’m new to this. &lt;br&gt;&lt;br&gt;Peers: 0 of 4 connected (4 in swarm)</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yw6u0l/help_with_utorrent/"/>
-    <published>2026-12-29T04:42:08.085000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yw6rvh/i_would_deadass_snitch_on_that_shit_what_in_the/</id>
-    <title>I would deadass snitch on that shit, what in the fuck 💀🥀</title>
-    <updated>2026-12-29T04:38:53.463000+00:00</updated>
-    <author>
-      <name>/u/arctic_commander_</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/22vqr2negfai1.png" alt="I would deadass snitch on that shit, what in the fuck 💀🥀" loading="lazy"&gt; &lt;a href="https://i.redd.it/22vqr2negfai1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yw6rvh/i_would_deadass_snitch_on_that_shit_what_in_the/"/>
-    <link href="https://i.redd.it/22vqr2negfai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-29T04:38:53.463000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yw5xtb/8muses_is_done/</id>
-    <title>8Muses is done</title>
-    <updated>2026-12-29T03:56:17.867000+00:00</updated>
-    <author>
-      <name>/u/SubmissiveDinosaur</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/giwcmngu8fai1.png" alt="8Muses is done" loading="lazy"&gt; &lt;a href="https://i.redd.it/giwcmngu8fai1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yw5xtb/8muses_is_done/"/>
-    <link href="https://i.redd.it/giwcmngu8fai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-29T03:56:17.867000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yw51nw/why_arent_kino_tvxupermagis_tvtelelatino_like/</id>
-    <title>Why aren't Kino TV/Xuper/Magis TV/Telelatino like apps popular in the English speaking pirate community?</title>
-    <updated>2026-12-29T03:11:56.345000+00:00</updated>
-    <author>
-      <name>/u/novostranger</name>
-    </author>
-    <content type="html">In the case of Kino TV, it&amp;#x27;s a simple app that lets you add plugins to it with cable channels, movies and series. Very easy to use and comfortable. &lt;br&gt;&lt;br&gt;I&amp;#x27;m actually surprised that this model has never become popular on the English speaking internet, just in Spain and Latin America.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yw51nw/why_arent_kino_tvxupermagis_tvtelelatino_like/"/>
-    <published>2026-12-29T03:11:56.345000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yw4lpw/dodi_vs_fitgirl_what_ways_is_one_better_than_the/</id>
-    <title>DODI vs fitgirl? What ways is one better than the other</title>
-    <updated>2026-12-29T02:50:14.865000+00:00</updated>
-    <author>
-      <name>/u/Jackill202</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/mvdph6udxeai1.jpeg" alt="DODI vs fitgirl? What ways is one better than the other" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yw4lpw"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yw4lpw/dodi_vs_fitgirl_what_ways_is_one_better_than_the/"/>
-    <link href="https://i.redd.it/mvdph6udxeai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/cp561swdxeai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-29T02:50:14.865000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yw4kn8/not_a_lot_being_posted/</id>
-    <title>Not a lot being posted</title>
-    <updated>2026-12-29T02:48:43.511000+00:00</updated>
-    <author>
-      <name>/u/1999Falcons</name>
-    </author>
-    <content type="html">Have things tightened up or are uploaders have a bit of a Christmas break ? &lt;br&gt;&lt;br&gt;Some things I thought would be easy - Only Murders in London- for example are not available. &lt;br&gt;&lt;br&gt;I&amp;#x27;m strictly Pirate Bay so if anyone has news on them or alternatively suggestions of an other site I would be grateful.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yw4kn8/not_a_lot_being_posted/"/>
-    <published>2026-12-29T02:48:43.511000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yw47r1/used_chatgpt_to_make_me_an_app_for_the_firestick/</id>
-    <title>Used chatGPT to make me an app for the firestick</title>
-    <updated>2026-12-29T02:30:52.538000+00:00</updated>
-    <author>
-      <name>/u/MarcoD90</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/used-chatgpt-to-make-me-an-app-for-the-firestick-v0-NzF0MHYzYnh0ZWFpMeNdK8E7EwubWa9hxG7qqqx-TGmz6-2Vlb7QFlCZVm5x.jpeg?width=640&amp;amp;crop=smart&amp;amp;format=pjpg&amp;amp;auto=webp&amp;amp;s=b9b0116eac9b3d7e4f20adc5b675c56536852218" alt="Used chatGPT to make me an app for the firestick" loading="lazy"&gt; &lt;a href="https://v.redd.it/v47ssjdxteai1"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yw47r1/used_chatgpt_to_make_me_an_app_for_the_firestick/"/>
-    <link href="https://external-preview.redd.it/used-chatgpt-to-make-me-an-app-for-the-firestick-v0-NzF0MHYzYnh0ZWFpMeNdK8E7EwubWa9hxG7qqqx-TGmz6-2Vlb7QFlCZVm5x.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=b9b0116eac9b3d7e4f20adc5b675c56536852218"/>
-    <link href="https://v.redd.it/v47ssjdxteai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801133056%2CYzA0OTUzZGEwMjA1NWMzMzIzMDc1MDRlNmRlNzExOWY2YzVmZjFhODdmMGM1YzAwOWMzN2QyZTE2MWZkODNiMQ%3D%3D"/>
-    <published>2026-12-29T02:30:52.538000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yw4304/anyone_else_getting_blurred_out_comics_on/</id>
-    <title>Anyone else getting blurred out comics on Batcave.biz?</title>
-    <updated>2026-12-29T02:24:25.695000+00:00</updated>
-    <author>
-      <name>/u/Tanuk1ss</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/yg8j8u2sseai1.jpeg" alt="Anyone else getting blurred out comics on Batcave.biz?" loading="lazy"&gt; &lt;a href="https://i.redd.it/yg8j8u2sseai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yw4304/anyone_else_getting_blurred_out_comics_on/"/>
-    <link href="https://i.redd.it/yg8j8u2sseai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-29T02:24:25.695000+00:00</published>
   </entry>
 </feed>
