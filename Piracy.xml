@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-29T17:33:05.534000+00:00</updated>
+  <updated>2026-12-29T18:00:38.725000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywmm0h/planner_pdfs/</id>
+    <title>Planner PDFs</title>
+    <updated>2026-12-29T18:00:38.725000+00:00</updated>
+    <author>
+      <name>/u/Aryja</name>
+    </author>
+    <content type="html">I guess I wasn&amp;#x27;t quite specific. I&amp;#x27;m wondering where one would look for pirated versions of planners. They&amp;#x27;re not considered books, but I&amp;#x27;m hoping pdf versions exist I just need some direction on where to look, what type of pirated content should I be looking under?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywmm0h/planner_pdfs/"/>
+    <published>2026-12-29T18:00:38.725000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1ywlwuk/help_setup_tv_box/</id>
     <title>Help setup tv box</title>
@@ -93,17 +104,6 @@
     <content type="html">There is a website (not Reddit) has fingerprinting powered new account ban. You got your acc banned, you create a new acc, the website will ban you again swiftly. &lt;br&gt;&lt;br&gt;I’ve tried different ip, vpn, devices, browsers, fingerprinting obfuscation browser extensions etc didn’t work &lt;br&gt;&lt;br&gt;Until I used safari, activated all privacy features and I’m back no detection. &lt;br&gt;&lt;br&gt;Wondering if it is the best solution?</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1ywhpwe/is_safari_the_best_to_bypass_fingerprinting/"/>
     <published>2026-12-29T14:44:17.882000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywhmff/tonies_and_yotos/</id>
-    <title>Tonies and Yotos</title>
-    <updated>2026-12-29T14:40:09.753000+00:00</updated>
-    <author>
-      <name>/u/Lance2020x</name>
-    </author>
-    <content type="html">Hey all, &lt;br&gt;&lt;br&gt;My kids have used Tonies for years and they just got Yoto&amp;#x27;s for Christmas. I found it a lot more convenient to make custom Yoto playlists using blank NFC cards. In that process I wanted to make some Yoto card versions of a lot of the Tonies that they listen to (so that I can travel with the Yoto without having to worry about taking all the figures as well). &lt;br&gt;&lt;br&gt;But I&amp;#x27;m having a really hard time finding a lot of the Tony content for the figures that I already own, namely the Pokemon ones that recently came out. I know that I can manually record the audio through a 3.5 mm cable but figured somebody else had already done that and probably stored them somewhere. I thought I&amp;#x27;d ask if there&amp;#x27;s some place anybody knows of to get Tony content and Tony exclusive files to save me the work of manually doing that myself. I&amp;#x27;ve just been scouring all over the place and have not found Tony exclusive audio files anywhere.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywhmff/tonies_and_yotos/"/>
-    <published>2026-12-29T14:40:09.753000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1ywgc6r/there_are_so_many_websites_for_moviesweb_series/</id>

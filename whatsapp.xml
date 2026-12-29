@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-29T16:56:56.445000+00:00</updated>
+  <updated>2026-12-29T17:47:38.091000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1ywm9ww/incoming_calls_dont_work_as_intended/</id>
+    <title>Incoming calls dont work as intended</title>
+    <updated>2026-12-29T17:47:38.091000+00:00</updated>
+    <author>
+      <name>/u/Darkertrail</name>
+    </author>
+    <content type="html">Whenever someone calls me, there is nothing visible on screen. I only get vibrations and cant tell what is wrong without opening whatsapp. How do I fix it? I am on Xiaomi Redmi Note 9 Pro</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1ywm9ww/incoming_calls_dont_work_as_intended/"/>
+    <published>2026-12-29T17:47:38.091000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1ywkzoc/video_has_never_been_downloaded_still_available/</id>
     <title>Video has never been downloaded. Still available?</title>
@@ -277,16 +288,5 @@
     <content type="html">Alguém pode me ajudar com dicas reais</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yw8kpl/fui_banido_do_whatsapp/"/>
     <published>2026-12-29T06:15:03.778000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yw8aqn/i_cant_log_into_whatsapp_on_my_macbook_using_my/</id>
-    <title>I can’t log into WhatsApp on my MacBook using my iPhone</title>
-    <updated>2026-12-29T06:00:05.619000+00:00</updated>
-    <author>
-      <name>/u/GuidanceGreen7975</name>
-    </author>
-    <content type="html">I can’t log into WhatsApp on my MacBook using my iPhone because it requires a QR code, and in the new iPhone UI the only QR code available is for sharing contacts—there’s no option to link another device.</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yw8aqn/i_cant_log_into_whatsapp_on_my_macbook_using_my/"/>
-    <published>2026-12-29T06:00:05.619000+00:00</published>
   </entry>
 </feed>
