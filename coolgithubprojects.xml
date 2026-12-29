@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-29T21:46:39.791000+00:00</updated>
+  <updated>2026-12-29T22:04:49.363000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywsp24/pulse_a_native_dynamic_island_for_windows_11/</id>
+    <title>Pulse – a native Dynamic Island for Windows 11 (C#/WinUI 3, open source, portable)</title>
+    <updated>2026-12-29T22:04:49.363000+00:00</updated>
+    <author>
+      <name>/u/gucluyumhe</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywsp24/pulse_a_native_dynamic_island_for_windows_11/"&gt;Pulse – a native Dynamic Island for Windows 11 (C#/WinUI 3, open source, portable)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywsp24/pulse_a_native_dynamic_island_for_windows_11/"/>
+    <published>2026-12-29T22:04:49.363000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywsj4f/used_claude_to_make_myself_a_windows_pc/</id>
+    <title>Used claude to make myself a windows pc performance monitor. Free and oss, check it out if you'd like and leave feedback! &lt;3</title>
+    <updated>2026-12-29T21:57:57.079000+00:00</updated>
+    <author>
+      <name>/u/5ollys</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywsj4f/used_claude_to_make_myself_a_windows_pc/"&gt;Used claude to make myself a windows pc performance monitor. Free and oss, check it out if you&amp;#x27;d like and leave feedback! &amp;lt;3&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywsj4f/used_claude_to_make_myself_a_windows_pc/"/>
+    <published>2026-12-29T21:57:57.079000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yws9tl/meet_rustanything19k_stars_i_rewrote_apps_in_rust/</id>
     <title>Meet rust-anything(19k stars), I rewrote apps in Rust, got 20x faster, and didn't break a single thing</title>
@@ -258,27 +280,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywlskq/datacanary_catches_ai_agents_quietly_changing/"&gt;datacanary, catches AI agents quietly changing your data and lets you roll it back&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywlskq/datacanary_catches_ai_agents_quietly_changing/"/>
     <published>2026-12-29T17:28:19.670000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywlp3z/an_app_to_clear_and_change_the_looks_of_your_old/</id>
-    <title>An app to clear and change the looks of your old android tv only with ip address</title>
-    <updated>2026-12-29T17:24:30.705000+00:00</updated>
-    <author>
-      <name>/u/LodgedZero</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywlp3z/an_app_to_clear_and_change_the_looks_of_your_old/"&gt;An app to clear and change the looks of your old android tv only with ip address&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywlp3z/an_app_to_clear_and_change_the_looks_of_your_old/"/>
-    <published>2026-12-29T17:24:30.705000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywlodx/mcp_dryvn_pro_mcp_server_docs_connect_an_ai/</id>
-    <title>[MCP] Dryvn Pro MCP server docs - connect an AI assistant to a trades contractor's jobs, estimates and invoices</title>
-    <updated>2026-12-29T17:23:40.234000+00:00</updated>
-    <author>
-      <name>/u/DryvnAi</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywlodx/mcp_dryvn_pro_mcp_server_docs_connect_an_ai/"&gt;[MCP] Dryvn Pro MCP server docs - connect an AI assistant to a trades contractor&amp;#x27;s jobs, estimates and invoices&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywlodx/mcp_dryvn_pro_mcp_server_docs_connect_an_ai/"/>
-    <published>2026-12-29T17:23:40.234000+00:00</published>
   </entry>
 </feed>
