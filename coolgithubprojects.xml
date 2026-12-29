@@ -2,10 +2,58 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-29T08:12:51.744000+00:00</updated>
+  <updated>2026-12-29T09:59:24.490000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywcaip/godotsfxplayer_play_sound_effects_in_godot_4_by/</id>
+    <title>godot-sfx-player: play sound effects in Godot 4 by file name, with 60 free sounds included</title>
+    <updated>2026-12-29T09:59:24.490000+00:00</updated>
+    <author>
+      <name>/u/Grand_Muffin_6365</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/mThc1wTWiREdye5M2y9cvqRC4bRVilV2ZCzh22vacfU.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=7aa0e21f059c1c03da3db820ee25053a13b57624" alt="godot-sfx-player: play sound effects in Godot 4 by file name, with 60 free sounds included" loading="lazy"&gt; &lt;a href="https://github.com/Nogisbogis/godot-sfx-player"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywcaip/godotsfxplayer_play_sound_effects_in_godot_4_by/"/>
+    <link href="https://external-preview.redd.it/mThc1wTWiREdye5M2y9cvqRC4bRVilV2ZCzh22vacfU.png?width=140&amp;height=70&amp;auto=webp&amp;s=7aa0e21f059c1c03da3db820ee25053a13b57624"/>
+    <published>2026-12-29T09:59:24.490000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywboul/i_gave_my_claude_code_sessions_faces_and_now_i/</id>
+    <title>I gave my Claude Code sessions faces, and now I can watch them text each other</title>
+    <updated>2026-12-29T09:20:41.869000+00:00</updated>
+    <author>
+      <name>/u/Rhaast12</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/hdVvQYwFmTZZjJSKTig2_m1a1bevonOiM5LvXXXcIA4.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=fedbe2d7f35b07bf32233d8709c3eea369a1eb76" alt="I gave my Claude Code sessions faces, and now I can watch them text each other" loading="lazy"&gt; &lt;a href="https://github.com/SinanTufekci/tabmancer"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywboul/i_gave_my_claude_code_sessions_faces_and_now_i/"/>
+    <link href="https://external-preview.redd.it/hdVvQYwFmTZZjJSKTig2_m1a1bevonOiM5LvXXXcIA4.png?width=140&amp;height=70&amp;auto=webp&amp;s=fedbe2d7f35b07bf32233d8709c3eea369a1eb76"/>
+    <published>2026-12-29T09:20:41.869000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywboth/github_fedonmansqwatch_a_terminal_ui_for_watching/</id>
+    <title>GitHub - fedonman/sqwatch: A terminal UI for watching and managing SLURM job queues.</title>
+    <updated>2026-12-29T09:20:38.904000+00:00</updated>
+    <author>
+      <name>/u/fedonman</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/oe6J50osve65nV5cntqlLSA18PcYqWN3ZeMr3cWBuHM.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=a1e273592b534224c5305c76d96533b453140c32" alt="GitHub - fedonman/sqwatch: A terminal UI for watching and managing SLURM job queues." loading="lazy"&gt; &lt;a href="https://github.com/fedonman/sqwatch"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywboth/github_fedonmansqwatch_a_terminal_ui_for_watching/"/>
+    <link href="https://external-preview.redd.it/oe6J50osve65nV5cntqlLSA18PcYqWN3ZeMr3cWBuHM.png?width=140&amp;height=70&amp;auto=webp&amp;s=a1e273592b534224c5305c76d96533b453140c32"/>
+    <published>2026-12-29T09:20:38.904000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywazi3/waqfah_an_open_source_android_app_that_shows_one/</id>
+    <title>Waqfah: an open source Android app that shows one Quran ayah before the apps you select</title>
+    <updated>2026-12-29T08:37:21.140000+00:00</updated>
+    <author>
+      <name>/u/ShrekBytes</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/UJBAowwZbL3vHGaRzyj91fGoVa2cKxVxF_z-GtJ9pic.png?width=140&amp;amp;height=68&amp;amp;auto=webp&amp;amp;s=a99c7468e9db604ef2037380e8cffb69a874e655" alt="Waqfah: an open source Android app that shows one Quran ayah before the apps you select" loading="lazy"&gt; &lt;a href="https://github.com/ShrekBytes/waqfah"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywazi3/waqfah_an_open_source_android_app_that_shows_one/"/>
+    <link href="https://external-preview.redd.it/UJBAowwZbL3vHGaRzyj91fGoVa2cKxVxF_z-GtJ9pic.png?width=140&amp;height=68&amp;auto=webp&amp;s=a99c7468e9db604ef2037380e8cffb69a874e655"/>
+    <published>2026-12-29T08:37:21.140000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywalff/python_repo_shopfront_linter_ci_checks_for_the/</id>
     <title>[Python] Repo Shopfront Linter - CI checks for the README and metadata signals that make good code look abandoned</title>
@@ -256,53 +304,5 @@
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvz2jc/introducing_bloodcore_a_utility_library_for_blood/"/>
     <link href="https://external-preview.redd.it/xmjDPiK_cQ74SYi92r8PsG6jky9N_mGEFJ_R4g9AzeU.png?width=140&amp;height=70&amp;auto=webp&amp;s=588a760458cf1b5c7b891856a1abefb4c26de550"/>
     <published>2026-12-28T22:37:57.194000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvz1x2/krakken2048_my_opensource_cryptographic_research/</id>
-    <title>Krakken-2048 — My open-source cryptographic research project and cryptanalysis challenge</title>
-    <updated>2026-12-28T22:37:05.657000+00:00</updated>
-    <author>
-      <name>/u/Krakken-2048</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/eV8DT8eJaDbilqoe8wSKXaOx7nMuUQiw9Pgc6R-34LM.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=148aa369a5023c172f3d6311f7aa1d008adfd050" alt="Krakken-2048 — My open-source cryptographic research project and cryptanalysis challenge" loading="lazy"&gt; &lt;a href="https://github.com/effjy/krakken-cryptanalysis-challenge"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvz1x2/krakken2048_my_opensource_cryptographic_research/"/>
-    <link href="https://external-preview.redd.it/eV8DT8eJaDbilqoe8wSKXaOx7nMuUQiw9Pgc6R-34LM.png?width=140&amp;height=70&amp;auto=webp&amp;s=148aa369a5023c172f3d6311f7aa1d008adfd050"/>
-    <published>2026-12-28T22:37:05.657000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvylqq/mthreads_a_free_opensource_tool_that_turns_a/</id>
-    <title>mThreads: a free, open-source tool that turns a domain or email into a map of everything connected to it. Maltego but in Rust.</title>
-    <updated>2026-12-28T22:17:27.384000+00:00</updated>
-    <author>
-      <name>/u/Particular-Edge6468</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/LUw8ShtpTWUJUuHEQGOyGggOqirrnz3QcIEvRwZDoDM.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=804b5dae6e33b1a0642dc6471bed5bd70f336e6c" alt="mThreads: a free, open-source tool that turns a domain or email into a map of everything connected to it. Maltego but in Rust." loading="lazy"&gt; &lt;a href="https://github.com/dipanshwave/mThreads"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvylqq/mthreads_a_free_opensource_tool_that_turns_a/"/>
-    <link href="https://external-preview.redd.it/LUw8ShtpTWUJUuHEQGOyGggOqirrnz3QcIEvRwZDoDM.png?width=140&amp;height=70&amp;auto=webp&amp;s=804b5dae6e33b1a0642dc6471bed5bd70f336e6c"/>
-    <published>2026-12-28T22:17:27.384000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvy9v8/github_kajola1969radiofolders_a_simple_radio_app/</id>
-    <title>GitHub - kajola1969/RadioFolders: A Simple radio app</title>
-    <updated>2026-12-28T22:03:03.443000+00:00</updated>
-    <author>
-      <name>/u/kajola1969</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/3XSHkDXytsL_x2AS752JIeSJUslb3K8ohrYR7X1F8EY.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=bb8233cb8933959a25fb727add3c65b1d381424f" alt="GitHub - kajola1969/RadioFolders: A Simple radio app" loading="lazy"&gt; &lt;a href="https://github.com/kajola1969/RadioFolders"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvy9v8/github_kajola1969radiofolders_a_simple_radio_app/"/>
-    <link href="https://external-preview.redd.it/3XSHkDXytsL_x2AS752JIeSJUslb3K8ohrYR7X1F8EY.png?width=140&amp;height=70&amp;auto=webp&amp;s=bb8233cb8933959a25fb727add3c65b1d381424f"/>
-    <published>2026-12-28T22:03:03.443000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvxrea/renderium_my_modular_webgpuinspired_api_just/</id>
-    <title>Renderium, my modular WebGPU-inspired API, just rendered its first triangle!</title>
-    <updated>2026-12-28T21:41:31.199000+00:00</updated>
-    <author>
-      <name>/u/Nemenium_dev</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/Bwe_mOiV2RVEtXmUnM6PIyfNu52RmUVdm1gIRYnaIPc.png?width=140&amp;amp;height=140&amp;amp;auto=webp&amp;amp;s=f8ed7c258d341f1261d1d69b8c41ddc43b3606c0" alt="Renderium, my modular WebGPU-inspired API, just rendered its first triangle!" loading="lazy"&gt; &lt;a href="https://github.com/nemenium/Renderium"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvxrea/renderium_my_modular_webgpuinspired_api_just/"/>
-    <link href="https://external-preview.redd.it/Bwe_mOiV2RVEtXmUnM6PIyfNu52RmUVdm1gIRYnaIPc.png?width=140&amp;height=140&amp;auto=webp&amp;s=f8ed7c258d341f1261d1d69b8c41ddc43b3606c0"/>
-    <published>2026-12-28T21:41:31.199000+00:00</published>
   </entry>
 </feed>
