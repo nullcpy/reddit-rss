@@ -2,20 +2,31 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-29T20:41:54.306000+00:00</updated>
+  <updated>2026-12-29T21:22:34.940000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywqpw6/how_do_i_stop_companies_from_tracking_my_pirated/</id>
-    <title>How do I stop companies from tracking my pirated views as unlicensed viewership?</title>
-    <updated>2026-12-29T20:41:54.306000+00:00</updated>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywrpk2/recommendations_on_pictures_from_alamy/</id>
+    <title>Recommendations on pictures from Alamy?</title>
+    <updated>2026-12-29T21:22:34.940000+00:00</updated>
     <author>
-      <name>/u/santascoookies</name>
+      <name>/u/Majestic_Carry4178</name>
     </author>
-    <content type="html">A friend recently told me that streaming service companies track pirated views and count them as &amp;quot;unlicensed viewership&amp;quot; somehow. How does that happen? How do I prevent it from happening?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywqpw6/how_do_i_stop_companies_from_tracking_my_pirated/"/>
-    <published>2026-12-29T20:41:54.306000+00:00</published>
+    <content type="html">Any good ways to get pics from Alamy without the watermark? I checked several websites, but nothing really seems to work. Particularly interested in getting a good version of this painting by Winslow Homer: https://www.alamy.com/the-cotton-pickers-winslow-homer-1876-los-angeles-county-museum-of-art-california-usa-image491214356.html</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywrpk2/recommendations_on_pictures_from_alamy/"/>
+    <published>2026-12-29T21:22:34.940000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywroup/im_looking_for_a_pawchive_alternative/</id>
+    <title>I’m looking for a Pawchive alternative?</title>
+    <updated>2026-12-29T21:21:42.062000+00:00</updated>
+    <author>
+      <name>/u/EngelbirtDimpley</name>
+    </author>
+    <content type="html">I’ve been reading a book someone has been writing on their Patreon for a while now but Pawchive stopped updating, does anyone know an alternative to Pawchive?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywroup/im_looking_for_a_pawchive_alternative/"/>
+    <published>2026-12-29T21:21:42.062000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1ywq42w/whats_going_on_with_the_streaming_links/</id>
@@ -270,16 +281,5 @@
     <content type="html">Can I get recommendations for IMD TV playlists? Is there any free ones I can use which gives me a lot of channels? Using this app on firestick</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1ywd5dh/imd_tv_playlists/"/>
     <published>2026-12-29T10:51:06.220000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywcgnq/is_there_any_way_ti_get_a_horizon_forbidden_west/</id>
-    <title>Is there any way ti get a Horizon Forbidden West Savefile?</title>
-    <updated>2026-12-29T10:09:28.366000+00:00</updated>
-    <author>
-      <name>/u/Zealousideal_Mail133</name>
-    </author>
-    <content type="html">I have player all main story of HFW once and deleated the game i had locally, Is there any known Savefile editor/Is the save file easy to edit for a dumbass like me/someone has a Savefile? &lt;br&gt;&lt;br&gt;I only want the story completed, i wanted to get back to do collectibles, secondary stuff and take nature pics (so no 100% Savefile), anyone can help me? &lt;br&gt;&lt;br&gt;Mainly i want to know if its possible or if there Is anywhere to specifically get savefiles &lt;br&gt;&lt;br&gt;Im not sure this Is the right place but seemed the least worst, thanks die help</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywcgnq/is_there_any_way_ti_get_a_horizon_forbidden_west/"/>
-    <published>2026-12-29T10:09:28.366000+00:00</published>
   </entry>
 </feed>

@@ -2,10 +2,65 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-29T20:43:18.042000+00:00</updated>
+  <updated>2026-12-29T21:23:30.979000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywrqe3/native_apple_music_written_in_rust/</id>
+    <title>Native Apple Music Written in Rust!</title>
+    <updated>2026-12-29T21:23:30.979000+00:00</updated>
+    <author>
+      <name>/u/Motor-Kiwi-279</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywrqe3/native_apple_music_written_in_rust/"&gt;Native Apple Music Written in Rust!&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywrqe3/native_apple_music_written_in_rust/"/>
+    <published>2026-12-29T21:23:30.979000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywrm1p/trading_journal_a_free_local_trading_journal_with/</id>
+    <title>Trading Journal: a free, local trading journal with a futures bar replay (Python, Flask)</title>
+    <updated>2026-12-29T21:18:26.072000+00:00</updated>
+    <author>
+      <name>/u/Easy_Attention7938</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywrm1p/trading_journal_a_free_local_trading_journal_with/"&gt;Trading Journal: a free, local trading journal with a futures bar replay (Python, Flask)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywrm1p/trading_journal_a_free_local_trading_journal_with/"/>
+    <published>2026-12-29T21:18:26.072000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywrlat/hey_claude_a_swift_app_that_lets_you_sort_photos/</id>
+    <title>Hey Claude: a Swift app that lets you sort photos, control music and run tests by voice on a Mac</title>
+    <updated>2026-12-29T21:17:30.353000+00:00</updated>
+    <author>
+      <name>/u/Gloomy_Test_144</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywrlat/hey_claude_a_swift_app_that_lets_you_sort_photos/"&gt;Hey Claude: a Swift app that lets you sort photos, control music and run tests by voice on a Mac&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywrlat/hey_claude_a_swift_app_that_lets_you_sort_photos/"/>
+    <published>2026-12-29T21:17:30.353000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywrdd6/i_put_a_shark_in_charge_of_my_java_apps_garbage/</id>
+    <title>I put a shark in charge of my Java app's garbage collection</title>
+    <updated>2026-12-29T21:08:27.645000+00:00</updated>
+    <author>
+      <name>/u/Httplm213</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywrdd6/i_put_a_shark_in_charge_of_my_java_apps_garbage/"&gt;I put a shark in charge of my Java app&amp;#x27;s garbage collection&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywrdd6/i_put_a_shark_in_charge_of_my_java_apps_garbage/"/>
+    <published>2026-12-29T21:08:27.645000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywr003/i_created_a_repo_with_a_list_of_266_vision/</id>
+    <title>I created a repo with a list of 266 vision encoder papers, plus code and weights</title>
+    <updated>2026-12-29T20:53:24.480000+00:00</updated>
+    <author>
+      <name>/u/CyberAI1</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywr003/i_created_a_repo_with_a_list_of_266_vision/"&gt;I created a repo with a list of 266 vision encoder papers, plus code and weights&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywr003/i_created_a_repo_with_a_list_of_266_vision/"/>
+    <published>2026-12-29T20:53:24.480000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywqr4d/orox_v02_119_kb_zerocuda_gpu_compute_microsdk/</id>
     <title>OROX v0.2 — ~119 KB zero-CUDA GPU compute micro-SDK (Vulkan 1.2 + Metal 4) with a browser-based CUDA-to-Vulkan WebAssembly transpiler</title>
@@ -225,60 +280,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywl48r/i_built_an_opensource_library_of_verified/"&gt;I built an open-source library of verified migration skills for AI coding agents (Claude Code, Cursor, Codex, etc.)&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywl48r/i_built_an_opensource_library_of_verified/"/>
     <published>2026-12-29T17:01:44.250000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywkfy8/student_agent_skills_5_plaintext_ai_agent_skills/</id>
-    <title>Student Agent Skills: 5 plain-text AI agent skills for students (MIT) — feedback welcome</title>
-    <updated>2026-12-29T16:34:58.795000+00:00</updated>
-    <author>
-      <name>/u/existsrarely</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywkfy8/student_agent_skills_5_plaintext_ai_agent_skills/"&gt;Student Agent Skills: 5 plain-text AI agent skills for students (MIT) — feedback welcome&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywkfy8/student_agent_skills_5_plaintext_ai_agent_skills/"/>
-    <published>2026-12-29T16:34:58.795000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywkf5k/i_wrote_a_zerodependency_c20_gpu_ui_engine_for/</id>
-    <title>I wrote a zero-dependency C++20 GPU UI engine for Windows, Linux, macOS and Android (D3D, OpenGL, Vulkan, Metal, WebGL2)</title>
-    <updated>2026-12-29T16:34:02.795000+00:00</updated>
-    <author>
-      <name>/u/quatermeow</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywkf5k/i_wrote_a_zerodependency_c20_gpu_ui_engine_for/"&gt;I wrote a zero-dependency C++20 GPU UI engine for Windows, Linux, macOS and Android (D3D, OpenGL, Vulkan, Metal, WebGL2)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywkf5k/i_wrote_a_zerodependency_c20_gpu_ui_engine_for/"/>
-    <published>2026-12-29T16:34:02.795000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywk1bo/ferroustv_mit_a_native_whatsapp_client_for/</id>
-    <title>FerrousTV (MIT) - a native WhatsApp client for Android TV built in Rust + Kotlin (zero WebView, ~40 MB RAM)</title>
-    <updated>2026-12-29T16:18:35.078000+00:00</updated>
-    <author>
-      <name>/u/ottakam123</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywk1bo/ferroustv_mit_a_native_whatsapp_client_for/"&gt;FerrousTV (MIT) - a native WhatsApp client for Android TV built in Rust + Kotlin (zero WebView, ~40 MB RAM)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywk1bo/ferroustv_mit_a_native_whatsapp_client_for/"/>
-    <published>2026-12-29T16:18:35.078000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywjhcq/trailerkit_an_open_source_agentic_video_editing/</id>
-    <title>trailerkit: an open source agentic video editing harness that runs with a single command</title>
-    <updated>2026-12-29T15:56:35.242000+00:00</updated>
-    <author>
-      <name>/u/Reasonable_Chair_342</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywjhcq/trailerkit_an_open_source_agentic_video_editing/"&gt;trailerkit: an open source agentic video editing harness that runs with a single command&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywjhcq/trailerkit_an_open_source_agentic_video_editing/"/>
-    <published>2026-12-29T15:56:35.242000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywj9lt/why_does_converting_a_ppt_to_pdf_and_compressing/</id>
-    <title>Why does converting a PPT to PDF and compressing it still take more than one click in 2026?</title>
-    <updated>2026-12-29T15:47:42.158000+00:00</updated>
-    <author>
-      <name>/u/Regle0005</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywj9lt/why_does_converting_a_ppt_to_pdf_and_compressing/"&gt;Why does converting a PPT to PDF and compressing it still take more than one click in 2026?&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywj9lt/why_does_converting_a_ppt_to_pdf_and_compressing/"/>
-    <published>2026-12-29T15:47:42.158000+00:00</published>
   </entry>
 </feed>

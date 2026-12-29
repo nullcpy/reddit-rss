@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-29T20:19:24.640000+00:00</updated>
+  <updated>2026-12-29T21:08:47.951000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1ywrdns/necesito_su_ayuda_para_borrar_unas/</id>
+    <title>Necesito su ayuda para borrar unas fotos/conversaciones</title>
+    <updated>2026-12-29T21:08:47.951000+00:00</updated>
+    <author>
+      <name>/u/FewHomework4531</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1ywrdns/necesito_su_ayuda_para_borrar_unas/"&gt;Necesito su ayuda para borrar unas fotos/conversaciones&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1ywrdns/necesito_su_ayuda_para_borrar_unas/"/>
+    <published>2026-12-29T21:08:47.951000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1ywq5l5/small_business_one_whatsapp_business_app_number/</id>
     <title>Small business, one WhatsApp Business app number: what actually gets a number restricted?</title>
@@ -276,17 +287,5 @@
     <link href="https://www.reddit.com/r/whatsapp/comments/1ywcj5y/whatsapp_cloud_storage_when/"/>
     <link href="https://i.redd.it/wgtblili4hai1.png" rel="enclosure" type="image/png"/>
     <published>2026-12-29T10:13:47.284000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1ywacq6/unable_to_reinstall_whatsapp_facing_an/</id>
-    <title>Unable to Reinstall WhatsApp – Facing an Installation Error</title>
-    <updated>2026-12-29T07:58:38.548000+00:00</updated>
-    <author>
-      <name>/u/6footwaalalaunda</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/knvscyheggai1.png" alt="Unable to Reinstall WhatsApp – Facing an Installation Error" loading="lazy"&gt; &lt;a href="https://i.redd.it/knvscyheggai1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1ywacq6/unable_to_reinstall_whatsapp_facing_an/"/>
-    <link href="https://i.redd.it/knvscyheggai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-29T07:58:38.548000+00:00</published>
   </entry>
 </feed>
