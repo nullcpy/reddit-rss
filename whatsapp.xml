@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-29T00:19:23.386000+00:00</updated>
+  <updated>2026-12-29T01:00:05.674000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yw2ccy/whatsapp_celebrates_2027_with_a_disco_ball_in_the/</id>
+    <title>WhatsApp celebrates 2027 with a disco ball in the chat screen!</title>
+    <updated>2026-12-29T01:00:05.674000+00:00</updated>
+    <author>
+      <name>/u/WABetaInfo</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/KVHvL8J3hfQPpkCyzkRdZ1suDppW2j8ylPxJVW9c3ks.jpeg?width=140&amp;amp;height=78&amp;amp;auto=webp&amp;amp;s=40834ef26461b92b4af8939f9fd830686485718a" alt="WhatsApp celebrates 2027 with a disco ball in the chat screen!" loading="lazy"&gt; &lt;a href="https://wabetainfo.com/whatsapp-celebrates-2027-with-a-disco-ball-in-the-chat-screen/"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yw2ccy/whatsapp_celebrates_2027_with_a_disco_ball_in_the/"/>
+    <link href="https://external-preview.redd.it/KVHvL8J3hfQPpkCyzkRdZ1suDppW2j8ylPxJVW9c3ks.jpeg?width=140&amp;height=78&amp;auto=webp&amp;s=40834ef26461b92b4af8939f9fd830686485718a"/>
+    <published>2026-12-29T01:00:05.674000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yw1gwa/se_necesita_consejo_urgente_error_no_se_encontró/</id>
     <title>Se necesita consejo urgente: Error "No se encontró la clave de acceso" al intentar restaurar datos de WhatsApp o que me recomiendan hacer, estoy desesperada</title>
@@ -281,17 +293,5 @@
     <content type="html">We run a lot of daily operations through one WhatsApp group. &lt;br&gt;&lt;br&gt;Team members post: &lt;br&gt;&lt;br&gt;- Attendance updates &lt;br&gt;&lt;br&gt;- Bills and reimbursement photos / PDFs &lt;br&gt;&lt;br&gt;- Project updates &lt;br&gt;&lt;br&gt;- Documents that need to be saved &lt;br&gt;&lt;br&gt;- Questions and approval requests for owner / manager &lt;br&gt;&lt;br&gt;Problem is, WhatsApp group is easy for team, but impossible to manage later. &lt;br&gt;&lt;br&gt;Attendance gets buried. Bills are difficult to search. Same bill can be submitted twice. Project documents stay in chat, not in proper folders. Questions get missed, nobody knows what is answered, pending, who owns it, or deadline. &lt;br&gt;&lt;br&gt;At month end, someone manually scrolls group, downloads bills, updates Excel sheets, and still misses things. &lt;br&gt;&lt;br&gt;What we actually need:&lt;br&gt;&lt;br&gt;When a bill or document is posted, copy/save it into respective Google Drive folder, project-wise or month-wise.&lt;br&gt;&lt;br&gt;For attendance messages, extract employee name, date, in/out time, location if mentioned, and update attendance Google Sheet.&lt;br&gt;&lt;br&gt;For reimbursement bills, extract employee name, date, amount, vendor, category, project, and update reimbursement sheet.&lt;br&gt;&lt;br&gt;Project updates should be saved / summarised project-wise, so owner can see latest status without scrolling 500 messages.&lt;br&gt;&lt;br&gt;Duplicate bill detection, missing amount/date flag, and approval status would be useful.&lt;br&gt;&lt;br&gt;Detect questions / approval requests and create task tracker: question, asked by, project, date/time, responsible person, status pending/answered, answer summary, due date.&lt;br&gt;&lt;br&gt;Daily pending summary to owner: unanswered questions, approvals waiting, overdue tasks, absent without intimation, duplicate bills, bill above limit.&lt;br&gt;&lt;br&gt;When owner replies, mark question answered and save decision project-wise, so same question is not asked again.&lt;br&gt;&lt;br&gt;What is practical solution people are using? &lt;br&gt;&lt;br&gt;- Dedicated WhatsApp Business number where team sends attendance/bills? &lt;br&gt;&lt;br&gt;- WhatsApp group agent / bot added to group? &lt;br&gt;&lt;br&gt;- Make / Zapier / n8n + Google Drive + Sheets? &lt;br&gt;&lt;br&gt;We do not want team to learn new app. WhatsApp is habit. &lt;br&gt;&lt;br&gt;Has anyone built this for manufacturing / construction / field team operations in India? What worked, what failed, cost, and privacy / number ban risk? &lt;br&gt;&lt;br&gt;Looking for a practical solution.</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yvjh7o/whatsapp_group_runs_our_company_attendance_bills/"/>
     <published>2026-12-28T11:32:44.941000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yvix4j/whatsapp_is_rolling_out_a_hub_to_find_recent/</id>
-    <title>WhatsApp is rolling out a hub to find recent media files on iOS!</title>
-    <updated>2026-12-28T11:00:06.993000+00:00</updated>
-    <author>
-      <name>/u/WABetaInfo</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/WD1LRQhOXxlYBC33kN1FO3_sgqT0Tdo73btkTYHVtfw.jpeg?width=140&amp;amp;height=78&amp;amp;auto=webp&amp;amp;s=9efd0313d41b4c47ec0ddfdd5dd29272a900076e" alt="WhatsApp is rolling out a hub to find recent media files on iOS!" loading="lazy"&gt; &lt;a href="https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-to-find-recent-media-files-on-ios/"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yvix4j/whatsapp_is_rolling_out_a_hub_to_find_recent/"/>
-    <link href="https://external-preview.redd.it/WD1LRQhOXxlYBC33kN1FO3_sgqT0Tdo73btkTYHVtfw.jpeg?width=140&amp;height=78&amp;auto=webp&amp;s=9efd0313d41b4c47ec0ddfdd5dd29272a900076e"/>
-    <published>2026-12-28T11:00:06.993000+00:00</published>
   </entry>
 </feed>
