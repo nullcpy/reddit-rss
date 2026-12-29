@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-29T03:39:31.561000+00:00</updated>
+  <updated>2026-12-29T06:59:09.668000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yw9cj5/working_on_aurelia_browser_no_copilotbloat/</id>
+    <title>Working on Aurelia Browser: no Copilot/bloat, built-in uBlock Origin, and live wallpaper colors on Windows</title>
+    <updated>2026-12-29T06:59:09.668000+00:00</updated>
+    <author>
+      <name>/u/One_Feeling_3282</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/631KISrUmrQNkiCa388oQvf_r-1mLa6xBTHvi1y6Imw.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=fa6bdbd1bf8d0971252fff3654c4cf1b2a03237f" alt="Working on Aurelia Browser: no Copilot/bloat, built-in uBlock Origin, and live wallpaper colors on Windows" loading="lazy"&gt; &lt;a href="https://github.com/limat3/aurelia-browser"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yw9cj5/working_on_aurelia_browser_no_copilotbloat/"/>
+    <link href="https://external-preview.redd.it/631KISrUmrQNkiCa388oQvf_r-1mLa6xBTHvi1y6Imw.png?width=140&amp;height=70&amp;auto=webp&amp;s=fa6bdbd1bf8d0971252fff3654c4cf1b2a03237f"/>
+    <published>2026-12-29T06:59:09.668000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yw5lpj/vitral_a_liquid_glass_desktop_for_windows_11_with/</id>
     <title>Vitral: a liquid glass desktop for Windows 11 with a dock, floating islands, search and its own Task Manager (Rust, GPL-3.0)</title>
@@ -292,17 +304,5 @@
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvxe3a/ezgi_a_youtube_music_player_for_the_terminal/"/>
     <link href="https://external-preview.redd.it/vo6ODzux-sM1xGe0DkRhi3XSWG4WMGluzo0KaM3qQ7w.png?width=140&amp;height=70&amp;auto=webp&amp;s=ef9b2c9504f7a73843ec17be64466dd28fa2d502"/>
     <published>2026-12-28T21:25:48.642000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvxccy/task_control_a_calm_opensource_task_manager_for/</id>
-    <title>Task Control: a calm, open-source task manager for Windows 11 with per-app history, in Rust</title>
-    <updated>2026-12-28T21:23:50.256000+00:00</updated>
-    <author>
-      <name>/u/yokitorisama</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/WUN7qvymGijME30L3KXPcAZAAUuLzgG89u2EooK_vpM.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=be2746e18ee2ffc4a368516ead996426b981c39e" alt="Task Control: a calm, open-source task manager for Windows 11 with per-app history, in Rust" loading="lazy"&gt; &lt;a href="https://github.com/ahad-hossin/task-control"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvxccy/task_control_a_calm_opensource_task_manager_for/"/>
-    <link href="https://external-preview.redd.it/WUN7qvymGijME30L3KXPcAZAAUuLzgG89u2EooK_vpM.png?width=140&amp;height=70&amp;auto=webp&amp;s=be2746e18ee2ffc4a368516ead996426b981c39e"/>
-    <published>2026-12-28T21:23:50.256000+00:00</published>
   </entry>
 </feed>

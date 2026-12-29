@@ -2,10 +2,54 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-29T03:38:00.993000+00:00</updated>
+  <updated>2026-12-29T07:23:54.466000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yw9s3r/whatsapp_privacy_question_can_strangers_see_my/</id>
+    <title>WhatsApp Privacy Question: Can Strangers See My Display Name?</title>
+    <updated>2026-12-29T07:23:54.466000+00:00</updated>
+    <author>
+      <name>/u/Samuel18020</name>
+    </author>
+    <content type="html">I have a few questions about how WhatsApp displays my name to people who don&amp;#x27;t have me saved in their contacts:&lt;br&gt;&lt;br&gt;Accidental Video Call: I recently video-called someone by mistake, which left a &amp;quot;missed call&amp;quot; alert in the chat. I know deleting it on my end doesn&amp;#x27;t remove it from theirs, so what do they actually see? Just my phone number, or my WhatsApp display name as well?&lt;br&gt;&lt;br&gt;Sending Messages: Since my name appears under my profile (&amp;quot;You&amp;quot; tab), does that mean anyone I message or call can automatically see my display name?&lt;br&gt;&lt;br&gt;Receiving Messages (Without Replying): If someone has my phone number and messages me, can they see my display name if I never reply?&lt;br&gt;&lt;br&gt;The thing that has me confused is who only sees my phone number then and not my display name? So it would be better to change my display name to a nickname or just have it show my phone number for better privacy?</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yw9s3r/whatsapp_privacy_question_can_strangers_see_my/"/>
+    <published>2026-12-29T07:23:54.466000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yw992e/losing_access_to_whatsapp_phone_number/</id>
+    <title>Losing Access To Whatsapp Phone Number?</title>
+    <updated>2026-12-29T06:53:37.478000+00:00</updated>
+    <author>
+      <name>/u/Samuel18020</name>
+    </author>
+    <content type="html">I use WhatsApp on my iPhone, and the phone number linked to my account will be deactivated in a few days. I have a new number ready, and I know carriers eventually recycle old numbers to new customers. I have a few concerns about privacy and migrating my account: &lt;br&gt;&lt;br&gt;1. Recycled Number Privacy&lt;br&gt;&lt;br&gt;If someone gets my old number and sets up WhatsApp, can they see my old chats, profile, or contacts?&lt;br&gt;&lt;br&gt;To prevent them from seeing anything, do I need to manually delete every chat, or is there a faster way to wipe everything?&lt;br&gt;&lt;br&gt;2. Account Behavior After Deactivation&lt;br&gt;&lt;br&gt;Once my old number is deactivated, will people still be able to message or call me on WhatsApp, even if I can no longer use the number for regular SMS/calls? So I can&amp;#x27;t text people anymore?&lt;br&gt;&lt;br&gt;3. Backups (Chats &amp;amp; Contacts)&lt;br&gt;&lt;br&gt;Is there a way to back up all my chats offline on an iPhone? (Honestly, I’m fine losing the chat history as long as the next owner of my number can&amp;#x27;t see it.)&lt;br&gt;&lt;br&gt;How can I easily export or back up my WhatsApp contacts without manually typing them into Notes or Excel?&lt;br&gt;&lt;br&gt;4. Changing My Number vs. Starting Fresh&lt;br&gt;&lt;br&gt;If I use WhatsApp’s &amp;quot;Change Number&amp;quot; feature, can I keep my account as-is without notifying my contacts? Will they see my new phone number?&lt;br&gt;&lt;br&gt;If I can&amp;#x27;t hide my new number from my existing contacts, would it be better to just delete my current account and create a brand-new WhatsApp account with my new number? I would then manually add people on whatsapp that way.</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yw992e/losing_access_to_whatsapp_phone_number/"/>
+    <published>2026-12-29T06:53:37.478000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yw8kpl/fui_banido_do_whatsapp/</id>
+    <title>Fui banido do WhatsApp</title>
+    <updated>2026-12-29T06:15:03.778000+00:00</updated>
+    <author>
+      <name>/u/matheusvaleshow</name>
+    </author>
+    <content type="html">Alguém pode me ajudar com dicas reais</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yw8kpl/fui_banido_do_whatsapp/"/>
+    <published>2026-12-29T06:15:03.778000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yw8aqn/i_cant_log_into_whatsapp_on_my_macbook_using_my/</id>
+    <title>I can’t log into WhatsApp on my MacBook using my iPhone</title>
+    <updated>2026-12-29T06:00:05.619000+00:00</updated>
+    <author>
+      <name>/u/GuidanceGreen7975</name>
+    </author>
+    <content type="html">I can’t log into WhatsApp on my MacBook using my iPhone because it requires a QR code, and in the new iPhone UI the only QR code available is for sharing contacts—there’s no option to link another device.</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yw8aqn/i_cant_log_into_whatsapp_on_my_macbook_using_my/"/>
+    <published>2026-12-29T06:00:05.619000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yw5kl9/verifikasi_2_langkah_wa/</id>
     <title>Verifikasi 2 langkah wa</title>
@@ -18,17 +62,6 @@
     <published>2026-12-29T03:38:00.993000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yw5ap3/video_de_pornhub_error_404_video_no_encontrado/</id>
-    <title>video de pornhub "error 404 video no encontrado"</title>
-    <updated>2026-12-29T03:24:17.652000+00:00</updated>
-    <author>
-      <name>/u/WorldlyAd9405</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1yw5ap3/video_de_pornhub_error_404_video_no_encontrado/"&gt;video de pornhub &amp;quot;error 404 video no encontrado&amp;quot;&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yw5ap3/video_de_pornhub_error_404_video_no_encontrado/"/>
-    <published>2026-12-29T03:24:17.652000+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yw556q/is_there_any_way_to_make_stickers_with_sound_with/</id>
     <title>Is there any way to make stickers with sound with over 5 seconds of duration?</title>
     <updated>2026-12-29T03:16:43.273000+00:00</updated>
@@ -38,17 +71,6 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1yw556q/is_there_any_way_to_make_stickers_with_sound_with/"&gt;Is there any way to make stickers with sound with over 5 seconds of duration?&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yw556q/is_there_any_way_to_make_stickers_with_sound_with/"/>
     <published>2026-12-29T03:16:43.273000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yw3enr/username_4_digits/</id>
-    <title>Username (4 Digits)</title>
-    <updated>2026-12-29T01:52:03.015000+00:00</updated>
-    <author>
-      <name>/u/HebelAzubi</name>
-    </author>
-    <content type="html">I found 2 Usernames be quick to get one:&lt;br&gt;XKZ7&lt;br&gt;XK15</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yw3enr/username_4_digits/"/>
-    <published>2026-12-29T01:52:03.015000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yw2mdr/liquid_glass_on_ios_18/</id>
@@ -270,27 +292,5 @@
     <link href="https://www.reddit.com/r/whatsapp/comments/1yvo1mq/is_there_any_way_to_remove_an_unwanted_emoji_from/"/>
     <link href="https://i.redd.it/9gr5tw43hbai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-28T15:13:33.861000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yvnhd2/is_it_possible_to_recover_whatsapp_conversations/</id>
-    <title>Is it possible to recover WhatsApp conversations from a device where the mobile number has been changed and the previous number is no longer accessible?</title>
-    <updated>2026-12-28T14:50:29.325000+00:00</updated>
-    <author>
-      <name>/u/DeckManXX</name>
-    </author>
-    <content type="html">I would like to know if it is possible to recover conversations from a smartphone without having access to the previous phone number. &lt;br&gt;&lt;br&gt;Are they stored locally?</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yvnhd2/is_it_possible_to_recover_whatsapp_conversations/"/>
-    <published>2026-12-28T14:50:29.325000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yvmikf/tech_help_backup_stuck_on_not_enough_storage/</id>
-    <title>[Tech help] Backup stuck on "not enough storage"</title>
-    <updated>2026-12-28T14:07:45.127000+00:00</updated>
-    <author>
-      <name>/u/IntoTheMirage</name>
-    </author>
-    <content type="html">I&amp;#x27;m using an Android phone and trying to get my WhatsApp backup to start working again, but it&amp;#x27;s just not having it. I ran out of cloud storage at some point (using Google Drive for the backup) and it took a while for me to get to clearing it and backing up all my photos and videos on external harddrives instead. Today, I cleared my entire storage, there&amp;#x27;s 14GB of free space now and my phone system backup is working fine again, but WhatsApp is still displaying the error message and I cannot find a way to force it to manually check for storage again, there&amp;#x27;s no button for this. If I click on the error cloud storage message, WhatsApp redirects me to the correct Google Drive account displaying 14GB of free space. The problem doesn&amp;#x27;t seem to be uncommon, but none of the fixes I found online worked. Here&amp;#x27;s what I tried so far: &lt;br&gt;&lt;br&gt;- completely shutting off the phone and restarting it &lt;br&gt;&lt;br&gt;- clearing the WhatsApp cache (multiple times) &lt;br&gt;&lt;br&gt;- force shutting the app (also multiple times) &lt;br&gt;&lt;br&gt;- switching off WLAN and restarting it &lt;br&gt;&lt;br&gt;- switching on airplane mode and switching it off again &lt;br&gt;&lt;br&gt;- fully loading the phone &lt;br&gt;&lt;br&gt;- checked for WhatsApp updates (none) &lt;br&gt;&lt;br&gt;I&amp;#x27;m at my wit&amp;#x27;s end by now. Does anyone have any ideas how I can get WhatsApp to actually recheck for space?</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yvmikf/tech_help_backup_stuck_on_not_enough_storage/"/>
-    <published>2026-12-28T14:07:45.127000+00:00</published>
   </entry>
 </feed>
