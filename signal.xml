@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/signal/.rss</id>
   <title>r/signal</title>
-  <updated>2026-12-29T03:13:47.341000+00:00</updated>
+  <updated>2026-12-29T03:22:51.896000+00:00</updated>
   <link href="https://www.reddit.com/r/signal/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/signal</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/signal/comments/1yw59or/swiftuiappkit_or_rust_app/</id>
+    <title>SwiftUI/AppKit or Rust app?</title>
+    <updated>2026-12-29T03:22:51.896000+00:00</updated>
+    <author>
+      <name>/u/Sure-Guest1588</name>
+    </author>
+    <content type="html">Since current app are build on multi platform frameworks like electron, which is just a downsized chrome browser I wonder if there is any reason why not develop the core in rust and using a separate team for the apple ecosystem using swift and native elements. &lt;img src="https://emoji.redditmedia.com/hxrobn3pfax11_t5_2s9g5/speech" alt="SwiftUI/AppKit or Rust app?" loading="lazy"&gt;</content>
+    <link href="https://www.reddit.com/r/signal/comments/1yw59or/swiftuiappkit_or_rust_app/"/>
+    <link href="https://emoji.redditmedia.com/hxrobn3pfax11_t5_2s9g5/speech" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-29T03:22:51.896000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/signal/comments/1yw530d/numberless_for_iphone_when/</id>
     <title>Numberless for iPhone when?</title>
@@ -297,19 +309,5 @@
     <link href="https://www.reddit.com/r/signal/comments/1yprcbl/messages_immediately_marked_as_read_and_timer/"/>
     <link href="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-20T22:53:24.408000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/signal/comments/1ypjo8o/on_device_backups_are_so_frustrating/</id>
-    <title>On device backups are so frustrating</title>
-    <updated>2026-12-20T17:12:09.291000+00:00</updated>
-    <author>
-      <name>/u/flyingsolo07</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/lqqkeceyyq8i1.png" alt="On device backups are so frustrating" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1ypjo8o"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/signal/comments/1ypjo8o/on_device_backups_are_so_frustrating/"/>
-    <link href="https://i.redd.it/lqqkeceyyq8i1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/fo4g5wfyyq8i1.png" rel="enclosure" type="image/png"/>
-    <link href="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-20T17:12:09.291000+00:00</published>
   </entry>
 </feed>

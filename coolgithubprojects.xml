@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-29T02:43:19.023000+00:00</updated>
+  <updated>2026-12-29T03:39:31.561000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yw5lpj/vitral_a_liquid_glass_desktop_for_windows_11_with/</id>
+    <title>Vitral: a liquid glass desktop for Windows 11 with a dock, floating islands, search and its own Task Manager (Rust, GPL-3.0)</title>
+    <updated>2026-12-29T03:39:31.561000+00:00</updated>
+    <author>
+      <name>/u/1iFabi</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/pj3lBdRLRHy5MbTE-5eP_7BNauN523g03fo8n7rJXac.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=6cf20e7818ce7d02a005064467304c7de86038ea" alt="Vitral: a liquid glass desktop for Windows 11 with a dock, floating islands, search and its own Task Manager (Rust, GPL-3.0)" loading="lazy"&gt; &lt;a href="https://github.com/1iFabi/vitral"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yw5lpj/vitral_a_liquid_glass_desktop_for_windows_11_with/"/>
+    <link href="https://external-preview.redd.it/pj3lBdRLRHy5MbTE-5eP_7BNauN523g03fo8n7rJXac.png?width=140&amp;height=70&amp;auto=webp&amp;s=6cf20e7818ce7d02a005064467304c7de86038ea"/>
+    <published>2026-12-29T03:39:31.561000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yw4gq2/python_flacscope_check_whether_flac_files_look/</id>
     <title>[Python] FLACScope: check whether FLAC files look truly lossless or were converted from MP3/AAC</title>
@@ -292,17 +304,5 @@
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvxccy/task_control_a_calm_opensource_task_manager_for/"/>
     <link href="https://external-preview.redd.it/WUN7qvymGijME30L3KXPcAZAAUuLzgG89u2EooK_vpM.png?width=140&amp;height=70&amp;auto=webp&amp;s=be2746e18ee2ffc4a368516ead996426b981c39e"/>
     <published>2026-12-28T21:23:50.256000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvx84l/tally_a_notepad_calculator_for_when_excel_is_too/</id>
-    <title>Tally - a notepad calculator for when Excel is too much and a calculator isn't enough (TypeScript, GPLv3)</title>
-    <updated>2026-12-28T21:18:56.587000+00:00</updated>
-    <author>
-      <name>/u/Ecstatic_Moment_3932</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/nvcd1vmHY7BQOsyfMiHyzIrhNEgRk2Xx5Zi8MpHRNRY.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=01181b5b4cbecd3a16b5ee8224d62bf769469770" alt="Tally - a notepad calculator for when Excel is too much and a calculator isn&amp;#x27;t enough (TypeScript, GPLv3)" loading="lazy"&gt; &lt;a href="https://github.com/chrism-ai-labs/tally-web"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvx84l/tally_a_notepad_calculator_for_when_excel_is_too/"/>
-    <link href="https://external-preview.redd.it/nvcd1vmHY7BQOsyfMiHyzIrhNEgRk2Xx5Zi8MpHRNRY.png?width=140&amp;height=70&amp;auto=webp&amp;s=01181b5b4cbecd3a16b5ee8224d62bf769469770"/>
-    <published>2026-12-28T21:18:56.587000+00:00</published>
   </entry>
 </feed>

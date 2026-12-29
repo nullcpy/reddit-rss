@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-29T03:16:43.273000+00:00</updated>
+  <updated>2026-12-29T03:38:00.993000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yw5kl9/verifikasi_2_langkah_wa/</id>
+    <title>Verifikasi 2 langkah wa</title>
+    <updated>2026-12-29T03:38:00.993000+00:00</updated>
+    <author>
+      <name>/u/Zxytoo</name>
+    </author>
+    <content type="html">Minta tolong dong gimana caranya biar tau kode verifikasi 2 langkah, soalnya bapak saya baru ganti device tapi lupa berapa kode verifikasi nya, ada yang bisa kasih solusi? soalnya udah coba tutorial di yt masih belum bisa dan opsi nya untuk pemulihan cuma harus nunggu 6 hari pemulihan</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yw5kl9/verifikasi_2_langkah_wa/"/>
+    <published>2026-12-29T03:38:00.993000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yw5ap3/video_de_pornhub_error_404_video_no_encontrado/</id>
+    <title>video de pornhub "error 404 video no encontrado"</title>
+    <updated>2026-12-29T03:24:17.652000+00:00</updated>
+    <author>
+      <name>/u/WorldlyAd9405</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1yw5ap3/video_de_pornhub_error_404_video_no_encontrado/"&gt;video de pornhub &amp;quot;error 404 video no encontrado&amp;quot;&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yw5ap3/video_de_pornhub_error_404_video_no_encontrado/"/>
+    <published>2026-12-29T03:24:17.652000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yw556q/is_there_any_way_to_make_stickers_with_sound_with/</id>
     <title>Is there any way to make stickers with sound with over 5 seconds of duration?</title>
@@ -270,28 +292,5 @@
     <content type="html">I&amp;#x27;m using an Android phone and trying to get my WhatsApp backup to start working again, but it&amp;#x27;s just not having it. I ran out of cloud storage at some point (using Google Drive for the backup) and it took a while for me to get to clearing it and backing up all my photos and videos on external harddrives instead. Today, I cleared my entire storage, there&amp;#x27;s 14GB of free space now and my phone system backup is working fine again, but WhatsApp is still displaying the error message and I cannot find a way to force it to manually check for storage again, there&amp;#x27;s no button for this. If I click on the error cloud storage message, WhatsApp redirects me to the correct Google Drive account displaying 14GB of free space. The problem doesn&amp;#x27;t seem to be uncommon, but none of the fixes I found online worked. Here&amp;#x27;s what I tried so far: &lt;br&gt;&lt;br&gt;- completely shutting off the phone and restarting it &lt;br&gt;&lt;br&gt;- clearing the WhatsApp cache (multiple times) &lt;br&gt;&lt;br&gt;- force shutting the app (also multiple times) &lt;br&gt;&lt;br&gt;- switching off WLAN and restarting it &lt;br&gt;&lt;br&gt;- switching on airplane mode and switching it off again &lt;br&gt;&lt;br&gt;- fully loading the phone &lt;br&gt;&lt;br&gt;- checked for WhatsApp updates (none) &lt;br&gt;&lt;br&gt;I&amp;#x27;m at my wit&amp;#x27;s end by now. Does anyone have any ideas how I can get WhatsApp to actually recheck for space?</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yvmikf/tech_help_backup_stuck_on_not_enough_storage/"/>
     <published>2026-12-28T14:07:45.127000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yvmdmn/what_is_whatsapp_sending_automatically/</id>
-    <title>What is whatsapp sending automatically?</title>
-    <updated>2026-12-28T14:01:52.586000+00:00</updated>
-    <author>
-      <name>/u/TanCannon</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/rmnxw6ra4bai1.jpeg" alt="What is whatsapp sending automatically?" loading="lazy"&gt; &lt;a href="https://i.redd.it/rmnxw6ra4bai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yvmdmn/what_is_whatsapp_sending_automatically/"/>
-    <link href="https://i.redd.it/rmnxw6ra4bai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-28T14:01:52.586000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yvm5y0/my_1_week_chats_automatically_deleted/</id>
-    <title>My 1 week chats automatically deleted</title>
-    <updated>2026-12-28T13:52:37.557000+00:00</updated>
-    <author>
-      <name>/u/Clear-Internet-2529</name>
-    </author>
-    <content type="html">Hello everyone a very bad thing happened, i lost my 1 week chat suddenly when i opened my whatsapp today, so to recover that i had chats saved on my local database of chats in android-&amp;gt; media-&amp;gt;com.whatsapp-&amp;gt;database of 1 week and of lifetime chats also, so i cleared data of my whatsapp and now copied that database locally named &amp;quot;crypt14&amp;quot; in that databse folder but it stuck on &amp;quot;looking for backups&amp;quot; screen for a lot of hours can anyone help me how can i load my local databse folder i turned off internet while backing up so it cant connect with my google drive as it was of 5 sept and i dont want that kindly help me i am doing these things from morning and now its night i am very much frustrated as my chats are very important (india)</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yvm5y0/my_1_week_chats_automatically_deleted/"/>
-    <published>2026-12-28T13:52:37.557000+00:00</published>
   </entry>
 </feed>
