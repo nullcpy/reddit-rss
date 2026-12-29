@@ -144,11 +144,15 @@ def scrape_listing(page, subreddit):
             text: post.querySelector('[slot="text-body"]')?.innerText || '',
             images: Array.from(post.querySelectorAll('img, source, faceplate-image, shreddit-image'))
                 .filter(el => {
-                    // Skip avatars and decorative images.
+                    // Skip avatars, decorative images, and link preview thumbnails.
                     const alt = (el.getAttribute('alt') || '').toLowerCase();
                     const src = (el.getAttribute('src') || '').toLowerCase();
-                    return !alt.includes('avatar') && !src.includes('avatar')
-                        && !src.startsWith('data:');
+                    const slot = el.closest('[slot]')?.getAttribute('slot') || '';
+                    // Skip if in thumbnail slot (link preview) or avatar-related
+                    return slot !== 'thumbnail'
+                        && !alt.includes('avatar') && !src.includes('avatar')
+                        && !src.startsWith('data:')
+                        && !src.includes('external-preview.redd.it');
                 })
                 .map(el => {
                     // Prefer explicit src/data-src, then srcset last candidate.
