@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-29T15:45:18.457000+00:00</updated>
+  <updated>2026-12-29T17:33:05.534000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywlwuk/help_setup_tv_box/</id>
+    <title>Help setup tv box</title>
+    <updated>2026-12-29T17:33:05.534000+00:00</updated>
+    <author>
+      <name>/u/weeb_trash96</name>
+    </author>
+    <content type="html">I just got an old tv box called m8s. Runs really old android so I installed linux libreelec instead..... &lt;br&gt;&lt;br&gt;Now what? I&amp;#x27;m kinda blind when it comes to stuff like this. Do i just install some addons and watch stuff?? There&amp;#x27;s mention of real debrid or sth which I don&amp;#x27;t really get how it works. I mostly just want to watch movies, tvs as if you&amp;#x27;re on a phone/laptop/pc watching streamed content. Basically Netflix but I can also watch stuff from Amazon or Peacock. &lt;br&gt;&lt;br&gt;Would appreciate any help on this.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywlwuk/help_setup_tv_box/"/>
+    <published>2026-12-29T17:33:05.534000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywkwnm/any_alternatives_to_readarr_for_a_home_server/</id>
+    <title>Any alternatives to Readarr for a home server?</title>
+    <updated>2026-12-29T16:53:42.626000+00:00</updated>
+    <author>
+      <name>/u/smolpinkblob</name>
+    </author>
+    <content type="html">I&amp;#x27;ve recently been building a home media server that uses Radarr, Sonarr and Jellyfin for Movies, TV and Anime, Lidarr and Navidrome for Music, Romarr and RomM for Roms, Questarr and a synced folder on my PC for Games, and Komga for Books, Comics and Manga. I use Prowlarr for all my indexers, and I mostly just use the public ones, no private trackers yet. &lt;br&gt;&lt;br&gt;But since I heard Readarr was discontinued in 2025, I haven&amp;#x27;t been able to find an alternative to grab my books to feed into Komga, is there any out there that I haven&amp;#x27;t heard of? I know of Libgen, and also Anna&amp;#x27;s Archive that just got shut down, but I can&amp;#x27;t find a grabber. &lt;br&gt;&lt;br&gt;Thanks in advance!</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywkwnm/any_alternatives_to_readarr_for_a_home_server/"/>
+    <published>2026-12-29T16:53:42.626000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1ywj7cr/how_can_i_donate_to_team_r2r/</id>
     <title>How can I donate to Team R2R?</title>
@@ -259,27 +281,5 @@
     <content type="html">Hey everyone I need some help. My dad loves reading but we recently moved to another country and his English isn&amp;#x27;t good enough to read books, and ordering them would be too expensive. I&amp;#x27;ve been struggling to find any sites in our language. If anyone has any recommendations, I&amp;#x27;d be very grateful 🙏.</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yw90f1/looking_for_a_site_where_i_can_pirate_books_in/"/>
     <published>2026-12-29T06:39:45.750000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yw8w6g/music_green_app_is_detecting_my_vpn_tailcale/</id>
-    <title>Music green app is detecting my vpn (tailcale)</title>
-    <updated>2026-12-29T06:32:54.646000+00:00</updated>
-    <author>
-      <name>/u/Big_Race_8649</name>
-    </author>
-    <content type="html">I want to get a licence from another country (ARG) and I&amp;#x27;m using a taiscale to an VPS from there. When I try to subscribe to the green music app, it is detecting that I&amp;#x27;m using a VPN. Any way to step that? &lt;br&gt;&lt;br&gt;Thanks</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yw8w6g/music_green_app_is_detecting_my_vpn_tailcale/"/>
-    <published>2026-12-29T06:32:54.646000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yw82fr/unauthorized_activity_message_on_learning_platform/</id>
-    <title>Unauthorized activity message on learning platform</title>
-    <updated>2026-12-29T05:47:18.119000+00:00</updated>
-    <author>
-      <name>/u/ARClNGSS</name>
-    </author>
-    <content type="html">Sorry if these questions aren&amp;#x27;t allowed on this sub I just want to explain my situation and see if anyone can offer me some advice. I recently was using a subscription based learning account and my account was flagged for unauthorized activity. The reason why my account was terminated was because they claim materials were downloaded using a tool or method outside of the platforms own download options. &lt;br&gt;&lt;br&gt;I recieved an email questioning the method and what I was hoping to do with the downloads for context I have not distributed anything downloaded. &lt;br&gt;&lt;br&gt;Will something happen to me regarding the content I downloaded how real is the possibility that further action will be taken towards me.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yw82fr/unauthorized_activity_message_on_learning_platform/"/>
-    <published>2026-12-29T05:47:18.119000+00:00</published>
   </entry>
 </feed>

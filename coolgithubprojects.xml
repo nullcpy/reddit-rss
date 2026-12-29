@@ -2,10 +2,58 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-29T16:34:58.795000+00:00</updated>
+  <updated>2026-12-29T17:28:19.670000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywlskq/datacanary_catches_ai_agents_quietly_changing/</id>
+    <title>datacanary, catches AI agents quietly changing your data and lets you roll it back</title>
+    <updated>2026-12-29T17:28:19.670000+00:00</updated>
+    <author>
+      <name>/u/Extension-Ad5841</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/4LUxdQV2ctwbk6mD4pyvrzoE1nmrYP9LZULNPZJaluE.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=b75df03b488b3ce38aa5ebda889b7465b4d8ad75" alt="datacanary, catches AI agents quietly changing your data and lets you roll it back" loading="lazy"&gt; &lt;a href="https://github.com/Chahat05/datacanary"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywlskq/datacanary_catches_ai_agents_quietly_changing/"/>
+    <link href="https://external-preview.redd.it/4LUxdQV2ctwbk6mD4pyvrzoE1nmrYP9LZULNPZJaluE.png?width=140&amp;height=70&amp;auto=webp&amp;s=b75df03b488b3ce38aa5ebda889b7465b4d8ad75"/>
+    <published>2026-12-29T17:28:19.670000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywlp3z/an_app_to_clear_and_change_the_looks_of_your_old/</id>
+    <title>An app to clear and change the looks of your old android tv only with ip address</title>
+    <updated>2026-12-29T17:24:30.705000+00:00</updated>
+    <author>
+      <name>/u/LodgedZero</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/t7d6L_xDSa6MhoixECO_rrHPLoA07TPd2J1_330jAZU.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=913290667d4a585fd14897a886c0b0b873bb38d0" alt="An app to clear and change the looks of your old android tv only with ip address" loading="lazy"&gt; &lt;a href="https://github.com/LodgedZero/GlassTv"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywlp3z/an_app_to_clear_and_change_the_looks_of_your_old/"/>
+    <link href="https://external-preview.redd.it/t7d6L_xDSa6MhoixECO_rrHPLoA07TPd2J1_330jAZU.png?width=140&amp;height=70&amp;auto=webp&amp;s=913290667d4a585fd14897a886c0b0b873bb38d0"/>
+    <published>2026-12-29T17:24:30.705000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywlodx/mcp_dryvn_pro_mcp_server_docs_connect_an_ai/</id>
+    <title>[MCP] Dryvn Pro MCP server docs - connect an AI assistant to a trades contractor's jobs, estimates and invoices</title>
+    <updated>2026-12-29T17:23:40.234000+00:00</updated>
+    <author>
+      <name>/u/DryvnAi</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/5JIAhk5eHY5MzQHe8oyVt65-w4S3HeTjkxSJOYAXWdk.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=a4bd22ed939fd9aa7ec26b2c2d089e4ae6228023" alt="[MCP] Dryvn Pro MCP server docs - connect an AI assistant to a trades contractor&amp;#x27;s jobs, estimates and invoices" loading="lazy"&gt; &lt;a href="https://github.com/brentmelsom1005-max/dryvn-pro-mcp"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywlodx/mcp_dryvn_pro_mcp_server_docs_connect_an_ai/"/>
+    <link href="https://external-preview.redd.it/5JIAhk5eHY5MzQHe8oyVt65-w4S3HeTjkxSJOYAXWdk.png?width=140&amp;height=70&amp;auto=webp&amp;s=a4bd22ed939fd9aa7ec26b2c2d089e4ae6228023"/>
+    <published>2026-12-29T17:23:40.234000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywl48r/i_built_an_opensource_library_of_verified/</id>
+    <title>I built an open-source library of verified migration skills for AI coding agents (Claude Code, Cursor, Codex, etc.)</title>
+    <updated>2026-12-29T17:01:44.250000+00:00</updated>
+    <author>
+      <name>/u/SubstantialSelf8710</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/eZnTnmpDZavmPr4dBPmAt1dhIgb62MhswJP7ISjH9a4.jpeg?width=140&amp;amp;height=78&amp;amp;auto=webp&amp;amp;s=05d5cc63382b2556e9c6727c4e8d90b0a3a04afd" alt="I built an open-source library of verified migration skills for AI coding agents (Claude Code, Cursor, Codex, etc.)" loading="lazy"&gt; &lt;a href="https://github.com/AJambla/agent-migrations"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywl48r/i_built_an_opensource_library_of_verified/"/>
+    <link href="https://external-preview.redd.it/eZnTnmpDZavmPr4dBPmAt1dhIgb62MhswJP7ISjH9a4.jpeg?width=140&amp;height=78&amp;auto=webp&amp;s=05d5cc63382b2556e9c6727c4e8d90b0a3a04afd"/>
+    <published>2026-12-29T17:01:44.250000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywkfy8/student_agent_skills_5_plaintext_ai_agent_skills/</id>
     <title>Student Agent Skills: 5 plain-text AI agent skills for students (MIT) — feedback welcome</title>
@@ -256,53 +304,5 @@
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywh53e/tailtomy_browser_a_selfhosted_remote_browser_with/"/>
     <link href="https://external-preview.redd.it/fVZic82ybQeRhMZwYkKQN1NNGi_FZ2_dDi8QMXdQkx0.png?width=140&amp;height=70&amp;auto=webp&amp;s=d17c367240b71dbeddd134e9c58a624976d7c89c"/>
     <published>2026-12-29T14:18:56.644000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywh3yr/spozy_a_blazing_fast_vimfriendly_spotify_player/</id>
-    <title>spozy: a blazing fast, vim-friendly Spotify player for your terminal, powered by Spotify Soloist</title>
-    <updated>2026-12-29T14:17:34.390000+00:00</updated>
-    <author>
-      <name>/u/hawkaiimello</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/Q20_mquV-q3S7DOO3hS_IYVeCrrztZYsobiYRfRheVI.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=e05121294e95867fc0e8ad19feccb6711a57d785" alt="spozy: a blazing fast, vim-friendly Spotify player for your terminal, powered by Spotify Soloist" loading="lazy"&gt; &lt;a href="https://github.com/hawkaii/spozy"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywh3yr/spozy_a_blazing_fast_vimfriendly_spotify_player/"/>
-    <link href="https://external-preview.redd.it/Q20_mquV-q3S7DOO3hS_IYVeCrrztZYsobiYRfRheVI.png?width=140&amp;height=70&amp;auto=webp&amp;s=e05121294e95867fc0e8ad19feccb6711a57d785"/>
-    <published>2026-12-29T14:17:34.390000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywgzz4/screenshot_annotation_and_local_ocr_tool_for/</id>
-    <title>Screenshot, annotation and local OCR tool for Linux in Rust/GTK4 - Snipdraft</title>
-    <updated>2026-12-29T14:12:44.384000+00:00</updated>
-    <author>
-      <name>/u/kristianism</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/aUSWJK34OBW67Skv19lIzoWGMGkcAIu1k9-0Ru0dmK0.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=c922bce8dbc904a0553959077e6e84c13d54bee7" alt="Screenshot, annotation and local OCR tool for Linux in Rust/GTK4 - Snipdraft" loading="lazy"&gt; &lt;a href="https://github.com/kristianism/snipdraft"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywgzz4/screenshot_annotation_and_local_ocr_tool_for/"/>
-    <link href="https://external-preview.redd.it/aUSWJK34OBW67Skv19lIzoWGMGkcAIu1k9-0Ru0dmK0.png?width=140&amp;height=70&amp;auto=webp&amp;s=c922bce8dbc904a0553959077e6e84c13d54bee7"/>
-    <published>2026-12-29T14:12:44.384000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywgmto/zenbrowserlite_unofficial_lowmemory_zen_browser/</id>
-    <title>zen-browser-lite: unofficial low-memory Zen Browser fork with a zero-dependency Rust core linked into Gecko</title>
-    <updated>2026-12-29T13:57:03.773000+00:00</updated>
-    <author>
-      <name>/u/omerdeb</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/ooO64T0HQUBseWwxQMbPRyc1fkO8wwX2euK1YcgmC_4.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=a71863981c314b14cf03d09f9a4d0a8e5a491a38" alt="zen-browser-lite: unofficial low-memory Zen Browser fork with a zero-dependency Rust core linked into Gecko" loading="lazy"&gt; &lt;a href="https://github.com/omerdeb/zen-browser-lite"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywgmto/zenbrowserlite_unofficial_lowmemory_zen_browser/"/>
-    <link href="https://external-preview.redd.it/ooO64T0HQUBseWwxQMbPRyc1fkO8wwX2euK1YcgmC_4.png?width=140&amp;height=70&amp;auto=webp&amp;s=a71863981c314b14cf03d09f9a4d0a8e5a491a38"/>
-    <published>2026-12-29T13:57:03.773000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywghcr/looking_for_a_code_review_on_devbeacon_an/</id>
-    <title>Looking for a code review on DevBeacon — an open-source radar for discovering GitHub projects and issues</title>
-    <updated>2026-12-29T13:50:00.798000+00:00</updated>
-    <author>
-      <name>/u/CreditDue8861</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/-bjf4Xq34QyVLxzRnm6il-IYvaeoElJD2eHiqA6rpek.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=91390d57f87c3959cabd874dfdacdefb63435631" alt="Looking for a code review on DevBeacon — an open-source radar for discovering GitHub projects and issues" loading="lazy"&gt; &lt;a href="https://github.com/SaadRimeh/dev-beacon"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywghcr/looking_for_a_code_review_on_devbeacon_an/"/>
-    <link href="https://external-preview.redd.it/-bjf4Xq34QyVLxzRnm6il-IYvaeoElJD2eHiqA6rpek.png?width=140&amp;height=70&amp;auto=webp&amp;s=91390d57f87c3959cabd874dfdacdefb63435631"/>
-    <published>2026-12-29T13:50:00.798000+00:00</published>
   </entry>
 </feed>

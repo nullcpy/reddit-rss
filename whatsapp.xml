@@ -2,10 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-29T16:31:13.212000+00:00</updated>
+  <updated>2026-12-29T16:56:56.445000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1ywkzoc/video_has_never_been_downloaded_still_available/</id>
+    <title>Video has never been downloaded. Still available?</title>
+    <updated>2026-12-29T16:56:56.445000+00:00</updated>
+    <author>
+      <name>/u/MartiniusP</name>
+    </author>
+    <content type="html">Several months ago I have been sent several videos. I was not interested to watch them at the time, so I never tapped it for download.&lt;br&gt;Now due to certain circumstances I need to see them. When tapping it to start the download it doesn’t happen.&lt;br&gt;Is there any way to “restore” the files? Asking the sender is particularly NOT an option.</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1ywkzoc/video_has_never_been_downloaded_still_available/"/>
+    <published>2026-12-29T16:56:56.445000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1ywkxx8/hacked/</id>
+    <title>Hacked</title>
+    <updated>2026-12-29T16:55:06.842000+00:00</updated>
+    <author>
+      <name>/u/soph04</name>
+    </author>
+    <content type="html">Software had been updated too! Had issues with threads, instagram and then Facebook and changed everything over there- now WhatsApp! I am going to blame Meta for bundling them all into the same shit tip</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1ywkxx8/hacked/"/>
+    <published>2026-12-29T16:55:06.842000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1ywkr41/me_banearon_en_whatsap/</id>
+    <title>Me banearon en whatsap</title>
+    <updated>2026-12-29T16:47:28.506000+00:00</updated>
+    <author>
+      <name>/u/PrudentExample1644</name>
+    </author>
+    <content type="html">Quiero platicarles mi situación, hace una semana tuve hablando con una chica en whatsap, cuando nos dejamos creo que me subió a un grupo en donde me reportaron, después de pedí 4 revisiones y me bloquearon el teléfono, cambie de número con el mismo teléfono y me dejo usarlo unos 10 minutos, me solicitaron una revisión, ahora no me deja iniciar sesión y dice que intente después, realmente lo necesito para la universidad, envié un mensaje en contactarnos donde le escribí qué necesitaba para la universidad me escribió una IA y dijo que esperara y que intentara más tarde, sinceramente no se que hacer, creo que esperar intentarlo. Si me bloquean ese número creo que solo tendré que esperar los 60 días como dicen en reddit.💧</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1ywkr41/me_banearon_en_whatsap/"/>
+    <published>2026-12-29T16:47:28.506000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1ywkco6/não_paro_de_tomar_restrições_seguidas/</id>
     <title>Não paro de tomar restrições seguidas</title>
@@ -255,40 +288,5 @@
     <content type="html">I can’t log into WhatsApp on my MacBook using my iPhone because it requires a QR code, and in the new iPhone UI the only QR code available is for sharing contacts—there’s no option to link another device.</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yw8aqn/i_cant_log_into_whatsapp_on_my_macbook_using_my/"/>
     <published>2026-12-29T06:00:05.619000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yw5kl9/verifikasi_2_langkah_wa/</id>
-    <title>Verifikasi 2 langkah wa</title>
-    <updated>2026-12-29T03:38:00.993000+00:00</updated>
-    <author>
-      <name>/u/Zxytoo</name>
-    </author>
-    <content type="html">Minta tolong dong gimana caranya biar tau kode verifikasi 2 langkah, soalnya bapak saya baru ganti device tapi lupa berapa kode verifikasi nya, ada yang bisa kasih solusi? soalnya udah coba tutorial di yt masih belum bisa dan opsi nya untuk pemulihan cuma harus nunggu 6 hari pemulihan</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yw5kl9/verifikasi_2_langkah_wa/"/>
-    <published>2026-12-29T03:38:00.993000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yw2mdr/liquid_glass_on_ios_18/</id>
-    <title>Liquid Glass on iOS 18</title>
-    <updated>2026-12-29T01:12:55.260000+00:00</updated>
-    <author>
-      <name>/u/ultraviolence_d</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/1wrrw6r0geai1.jpeg" alt="Liquid Glass on iOS 18" loading="lazy"&gt; &lt;a href="https://i.redd.it/1wrrw6r0geai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yw2mdr/liquid_glass_on_ios_18/"/>
-    <link href="https://i.redd.it/1wrrw6r0geai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-29T01:12:55.260000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yw2ccy/whatsapp_celebrates_2027_with_a_disco_ball_in_the/</id>
-    <title>WhatsApp celebrates 2027 with a disco ball in the chat screen!</title>
-    <updated>2026-12-29T01:00:05.674000+00:00</updated>
-    <author>
-      <name>/u/WABetaInfo</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/KVHvL8J3hfQPpkCyzkRdZ1suDppW2j8ylPxJVW9c3ks.jpeg?width=140&amp;amp;height=78&amp;amp;auto=webp&amp;amp;s=40834ef26461b92b4af8939f9fd830686485718a" alt="WhatsApp celebrates 2027 with a disco ball in the chat screen!" loading="lazy"&gt; &lt;a href="https://wabetainfo.com/whatsapp-celebrates-2027-with-a-disco-ball-in-the-chat-screen/"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yw2ccy/whatsapp_celebrates_2027_with_a_disco_ball_in_the/"/>
-    <link href="https://external-preview.redd.it/KVHvL8J3hfQPpkCyzkRdZ1suDppW2j8ylPxJVW9c3ks.jpeg?width=140&amp;height=78&amp;auto=webp&amp;s=40834ef26461b92b4af8939f9fd830686485718a"/>
-    <published>2026-12-29T01:00:05.674000+00:00</published>
   </entry>
 </feed>
