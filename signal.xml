@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/signal/.rss</id>
   <title>r/signal</title>
-  <updated>2026-12-29T00:03:17.056000+00:00</updated>
+  <updated>2026-12-29T03:13:47.341000+00:00</updated>
   <link href="https://www.reddit.com/r/signal/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/signal</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/signal/comments/1yw530d/numberless_for_iphone_when/</id>
+    <title>Numberless for iPhone when?</title>
+    <updated>2026-12-29T03:13:47.341000+00:00</updated>
+    <author>
+      <name>/u/Abheber</name>
+    </author>
+    <content type="html">Currently just waiting for that feature to arrive and finally switch to signal. Any news or rumors when that feature will come to iOS too? &lt;img src="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" alt="Numberless for iPhone when?" loading="lazy"&gt;</content>
+    <link href="https://www.reddit.com/r/signal/comments/1yw530d/numberless_for_iphone_when/"/>
+    <link href="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-29T03:13:47.341000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/signal/comments/1yw130i/what_is_wrong_why_cant_i_join_this_group_i_was/</id>
     <title>what is wrong why can’t i join this group. i was part of the group before and left and now get an error when trying to re join</title>
@@ -299,17 +311,5 @@
     <link href="https://i.redd.it/fo4g5wfyyq8i1.png" rel="enclosure" type="image/png"/>
     <link href="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-20T17:12:09.291000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/signal/comments/1ypb9ek/how_to_fix_signal_not_sending_verfication_code/</id>
-    <title>how to fix signal not sending verfication code?</title>
-    <updated>2026-12-20T09:52:02.516000+00:00</updated>
-    <author>
-      <name>/u/Proud-Sir9511</name>
-    </author>
-    <content type="html">i did everything in the youtube tutorials: restarted the phone, deleted and installed the app, gave it access to everything and so on, yet it still doesnt send verfication. what to do? i use android &lt;img src="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" alt="how to fix signal not sending verfication code?" loading="lazy"&gt;</content>
-    <link href="https://www.reddit.com/r/signal/comments/1ypb9ek/how_to_fix_signal_not_sending_verfication_code/"/>
-    <link href="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-20T09:52:02.516000+00:00</published>
   </entry>
 </feed>

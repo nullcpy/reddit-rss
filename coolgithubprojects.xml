@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-29T02:06:52.404000+00:00</updated>
+  <updated>2026-12-29T02:43:19.023000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yw4gq2/python_flacscope_check_whether_flac_files_look/</id>
+    <title>[Python] FLACScope: check whether FLAC files look truly lossless or were converted from MP3/AAC</title>
+    <updated>2026-12-29T02:43:19.023000+00:00</updated>
+    <author>
+      <name>/u/Responsible-Cut-1953</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/fSk7_7rzn58evh_tayfAR8k65phyWpME_w_u9hv6K4U.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=9f6541cbec25af77024bfdea34488214fceed750" alt="[Python] FLACScope: check whether FLAC files look truly lossless or were converted from MP3/AAC" loading="lazy"&gt; &lt;a href="https://github.com/flacscope/flacscope"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yw4gq2/python_flacscope_check_whether_flac_files_look/"/>
+    <link href="https://external-preview.redd.it/fSk7_7rzn58evh_tayfAR8k65phyWpME_w_u9hv6K4U.png?width=140&amp;height=70&amp;auto=webp&amp;s=9f6541cbec25af77024bfdea34488214fceed750"/>
+    <published>2026-12-29T02:43:19.023000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yw3ylx/i_built_bytetrim_a_free_open_source_app_that/</id>
+    <title>I built ByteTrim: a free, open source app that compresses files to an exact size and strips hidden metadata Macos/linux/windows</title>
+    <updated>2026-12-29T02:18:32.693000+00:00</updated>
+    <author>
+      <name>/u/Due-Vermicelli-9679</name>
+    </author>
+    <content type="html">&lt;img src="https://external-preview.redd.it/jYvjf-_CRt-ilN84oi7Qt7N00kuaBLLZOp-cae3WWqU.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=e3f440b397b4d6b3f50b83ce2666b549aea33995" alt="I built ByteTrim: a free, open source app that compresses files to an exact size and strips hidden metadata Macos/linux/windows" loading="lazy"&gt; &lt;a href="https://github.com/Enderman9990/bytetrim"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yw3ylx/i_built_bytetrim_a_free_open_source_app_that/"/>
+    <link href="https://external-preview.redd.it/jYvjf-_CRt-ilN84oi7Qt7N00kuaBLLZOp-cae3WWqU.png?width=140&amp;height=70&amp;auto=webp&amp;s=e3f440b397b4d6b3f50b83ce2666b549aea33995"/>
+    <published>2026-12-29T02:18:32.693000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yw3pw8/i_built_a_terminal_ui_for_github_pr_reviews/</id>
     <title>I built a terminal UI for GitHub PR reviews (lazyhub, alpha)</title>
@@ -280,29 +304,5 @@
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvx84l/tally_a_notepad_calculator_for_when_excel_is_too/"/>
     <link href="https://external-preview.redd.it/nvcd1vmHY7BQOsyfMiHyzIrhNEgRk2Xx5Zi8MpHRNRY.png?width=140&amp;height=70&amp;auto=webp&amp;s=01181b5b4cbecd3a16b5ee8224d62bf769469770"/>
     <published>2026-12-28T21:18:56.587000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvwght/sight_new_github_repo/</id>
-    <title>Sight - New Github Repo</title>
-    <updated>2026-12-28T20:47:52.424000+00:00</updated>
-    <author>
-      <name>/u/Specialist-Reality43</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/Tir6shWFebBdMKpPgg5FlktfaFwoKYmgzuSrDHxPYJk.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=a7fc5cf9f1eb94e95dd7582a8847da491c72febb" alt="Sight - New Github Repo" loading="lazy"&gt; &lt;a href="https://github.com/sivi29y/sight"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvwght/sight_new_github_repo/"/>
-    <link href="https://external-preview.redd.it/Tir6shWFebBdMKpPgg5FlktfaFwoKYmgzuSrDHxPYJk.png?width=140&amp;height=70&amp;auto=webp&amp;s=a7fc5cf9f1eb94e95dd7582a8847da491c72febb"/>
-    <published>2026-12-28T20:47:52.424000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yvwcc6/sentinel_an_opensource_mit_evidence_verifier_for/</id>
-    <title>SENTINEL: an open-source (MIT) evidence verifier for what an AI agent actually did, plus an audit-record conformance suite for OWASP ACS</title>
-    <updated>2026-12-28T20:43:07.829000+00:00</updated>
-    <author>
-      <name>/u/Ok-Cellist2024</name>
-    </author>
-    <content type="html">&lt;img src="https://external-preview.redd.it/_MNs24WEszYO9dayMQ64YhsZJekriQw3dujM2zSez2s.png?width=140&amp;amp;height=70&amp;amp;auto=webp&amp;amp;s=0575b1c057358798dd11001679e88e744901916e" alt="SENTINEL: an open-source (MIT) evidence verifier for what an AI agent actually did, plus an audit-record conformance suite for OWASP ACS" loading="lazy"&gt; &lt;a href="https://github.com/zopair/SENTINEL"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yvwcc6/sentinel_an_opensource_mit_evidence_verifier_for/"/>
-    <link href="https://external-preview.redd.it/_MNs24WEszYO9dayMQ64YhsZJekriQw3dujM2zSez2s.png?width=140&amp;height=70&amp;auto=webp&amp;s=0575b1c057358798dd11001679e88e744901916e"/>
-    <published>2026-12-28T20:43:07.829000+00:00</published>
   </entry>
 </feed>
