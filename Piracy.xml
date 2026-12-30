@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-30T01:55:12.168000+00:00</updated>
+  <updated>2026-12-30T02:52:14.842000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywyze1/avoid_the_is_clone_domain_of_annas_archive/</id>
+    <title>Avoid the .is clone domain of Anna's Archive.</title>
+    <updated>2026-12-30T02:52:14.842000+00:00</updated>
+    <author>
+      <name>/u/TUD-13BarryAllen</name>
+    </author>
+    <content type="html">There is an .is clone domain that is currently still active at the time of this post. It was posted on Wikipedia during the 24 December hacks however it is not associated with Anna, there is no PGP signature. It is a scam/phishing site collecting personal information and likely spreading malware. Resort to Zlibrary or PDF Ocean for most of your needs. &lt;br&gt;&lt;br&gt;Stay safe.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywyze1/avoid_the_is_clone_domain_of_annas_archive/"/>
+    <published>2026-12-30T02:52:14.842000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywyag7/i_wish_you_could_pirate_an_offline_d2_if_only_so/</id>
+    <title>I wish you could pirate an offline D2. If only so I could play the original storylines they robbed us of</title>
+    <updated>2026-12-30T02:18:16.812000+00:00</updated>
+    <author>
+      <name>/u/Grazztjay</name>
+    </author>
+    <content type="html">I do enjoy the storylines. Removing those, especially the paid ones, was so shady.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywyag7/i_wish_you_could_pirate_an_offline_d2_if_only_so/"/>
+    <published>2026-12-30T02:18:16.812000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1ywxta1/please_share_your_weird_af_limewire_stories/</id>
     <title>Please share your weird af Limewire stories</title>
@@ -16,18 +38,6 @@
     <content type="html">Please share tales of weird shit that happened in the old days when using Limewire!</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1ywxta1/please_share_your_weird_af_limewire_stories/"/>
     <published>2026-12-30T01:55:12.168000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywxrtt/is_this_website_safe/</id>
-    <title>Is this website safe?</title>
-    <updated>2026-12-30T01:53:15.103000+00:00</updated>
-    <author>
-      <name>/u/twatriider</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/xrzsznc4slai1.png" alt="Is this website safe?" loading="lazy"&gt; &lt;a href="https://i.redd.it/xrzsznc4slai1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywxrtt/is_this_website_safe/"/>
-    <link href="https://i.redd.it/xrzsznc4slai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-30T01:53:15.103000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1ywxnrb/in_your_opinion_what_is_the_weirdest_thing_that/</id>
@@ -175,17 +185,6 @@
     <content type="html">I’ve been reading a book someone has been writing on their Patreon for a while now but Pawchive stopped updating, does anyone know an alternative to Pawchive?</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1ywroup/im_looking_for_a_pawchive_alternative/"/>
     <published>2026-12-29T21:21:42.062000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywrave/new_to_sailing_etiquette_of_magnet_vs_leech/</id>
-    <title>new to sailing: etiquette of magnet vs leech</title>
-    <updated>2026-12-29T21:05:43.781000+00:00</updated>
-    <author>
-      <name>/u/socialhangxiety</name>
-    </author>
-    <content type="html">still a newbie trying to figure this out and do it right. i&amp;#x27;ve been using magnet links after leeching once but i still leave that one open to seed for others. is there anything i&amp;#x27;m missing in order to just generally be a good pirate?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywrave/new_to_sailing_etiquette_of_magnet_vs_leech/"/>
-    <published>2026-12-29T21:05:43.781000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1ywq42w/whats_going_on_with_the_streaming_links/</id>

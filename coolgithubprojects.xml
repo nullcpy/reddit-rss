@@ -2,10 +2,65 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-30T01:42:16.703000+00:00</updated>
+  <updated>2026-12-30T02:56:57.683000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywz2wg/hzpackets_native_x64x86_windows_winsock2_enet/</id>
+    <title>HZPackets — Native x64/x86 Windows Winsock2 &amp; ENet packet interceptor with a custom Hex/LE analysis studio</title>
+    <updated>2026-12-30T02:56:57.683000+00:00</updated>
+    <author>
+      <name>/u/Prestigious-Head9590</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywz2wg/hzpackets_native_x64x86_windows_winsock2_enet/"&gt;HZPackets — Native x64/x86 Windows Winsock2 &amp;amp; ENet packet interceptor with a custom Hex/LE analysis studio&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywz2wg/hzpackets_native_x64x86_windows_winsock2_enet/"/>
+    <published>2026-12-30T02:56:57.683000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywyvwq/my_own_project_delivia_routematched_food_delivery/</id>
+    <title>[My own project] Delivia — route-matched food delivery for train and highway journeys, with safe station/pullover handovers</title>
+    <updated>2026-12-30T02:47:21.996000+00:00</updated>
+    <author>
+      <name>/u/existsrarely</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywyvwq/my_own_project_delivia_routematched_food_delivery/"&gt;[My own project] Delivia — route-matched food delivery for train and highway journeys, with safe station/pullover handovers&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywyvwq/my_own_project_delivia_routematched_food_delivery/"/>
+    <published>2026-12-30T02:47:21.996000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywyu9c/furl_a_new_efficient_archiver_better_than_7z/</id>
+    <title>Furl: A new efficient archiver. Better than 7z Ultra while being faster than zstd.</title>
+    <updated>2026-12-30T02:45:09.910000+00:00</updated>
+    <author>
+      <name>/u/Rockenrooster</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywyu9c/furl_a_new_efficient_archiver_better_than_7z/"&gt;Furl: A new efficient archiver. Better than 7z Ultra while being faster than zstd.&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywyu9c/furl_a_new_efficient_archiver_better_than_7z/"/>
+    <published>2026-12-30T02:45:09.910000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywyq1e/restoid_encrypted_deduplicated_android_backup/</id>
+    <title>Restoid - encrypted, deduplicated Android backup powered by restic</title>
+    <updated>2026-12-30T02:39:32.564000+00:00</updated>
+    <author>
+      <name>/u/aaqg</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywyq1e/restoid_encrypted_deduplicated_android_backup/"&gt;Restoid - encrypted, deduplicated Android backup powered by restic&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywyq1e/restoid_encrypted_deduplicated_android_backup/"/>
+    <published>2026-12-30T02:39:32.564000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywyian/lagtrace_a_windows_flight_recorder_for_the/</id>
+    <title>LagTrace, a Windows flight recorder for the minutes before a PC freeze</title>
+    <updated>2026-12-30T02:28:57.439000+00:00</updated>
+    <author>
+      <name>/u/Inevitable_Mess_356</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywyian/lagtrace_a_windows_flight_recorder_for_the/"&gt;LagTrace, a Windows flight recorder for the minutes before a PC freeze&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywyian/lagtrace_a_windows_flight_recorder_for_the/"/>
+    <published>2026-12-30T02:28:57.439000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywxjwh/freeyourtv/</id>
     <title>free-your-tv</title>
@@ -225,60 +280,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywqosw/ascii_eye_a_live_wallpaper_for_windows_an_eye/"&gt;ASCII Eye: a live wallpaper for Windows, an eye made of text characters that follows your cursor&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywqosw/ascii_eye_a_live_wallpaper_for_windows_an_eye/"/>
     <published>2026-12-29T20:40:38.464000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywqi9f/i_built_a_native_windows_tool_to_switch_google/</id>
-    <title>I built a native Windows tool to switch Google Antigravity accounts when quota runs out mid-task</title>
-    <updated>2026-12-29T20:33:20.501000+00:00</updated>
-    <author>
-      <name>/u/itsatnorz</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywqi9f/i_built_a_native_windows_tool_to_switch_google/"&gt;I built a native Windows tool to switch Google Antigravity accounts when quota runs out mid-task&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywqi9f/i_built_a_native_windows_tool_to_switch_google/"/>
-    <published>2026-12-29T20:33:20.501000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywq4b0/winshotx_a_free_open_source_screenshot_and_screen/</id>
-    <title>winshotx: a free, open source screenshot and screen recorder for Windows and Linux, with a pixel magnifier, GIF and MP4 recording and an editor, faster and better.</title>
-    <updated>2026-12-29T20:18:01.299000+00:00</updated>
-    <author>
-      <name>/u/Munito_O</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywq4b0/winshotx_a_free_open_source_screenshot_and_screen/"&gt;winshotx: a free, open source screenshot and screen recorder for Windows and Linux, with a pixel magnifier, GIF and MP4 recording and an editor, faster and better.&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywq4b0/winshotx_a_free_open_source_screenshot_and_screen/"/>
-    <published>2026-12-29T20:18:01.299000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywq1q5/github_v1rg1leetabspace_a_lightweight_native/</id>
-    <title>GitHub - V1rg1lee/TabSpace: A lightweight, native workspace manager for Windows, written in Rust.</title>
-    <updated>2026-12-29T20:15:05.529000+00:00</updated>
-    <author>
-      <name>/u/giloux2</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywq1q5/github_v1rg1leetabspace_a_lightweight_native/"&gt;GitHub - V1rg1lee/TabSpace: A lightweight, native workspace manager for Windows, written in Rust.&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywq1q5/github_v1rg1leetabspace_a_lightweight_native/"/>
-    <published>2026-12-29T20:15:05.529000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywp7gy/parrot_a_rust_cli_that_finds_tests_which_pass/</id>
-    <title>Parrot: a Rust CLI that finds tests which pass without testing anything</title>
-    <updated>2026-12-29T19:42:25.133000+00:00</updated>
-    <author>
-      <name>/u/Ghassan_G_2574</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywp7gy/parrot_a_rust_cli_that_finds_tests_which_pass/"&gt;Parrot: a Rust CLI that finds tests which pass without testing anything&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywp7gy/parrot_a_rust_cli_that_finds_tests_which_pass/"/>
-    <published>2026-12-29T19:42:25.133000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywo9ah/i_kept_messaging_myself_passwords_api_keys_and/</id>
-    <title>I kept messaging myself passwords, API keys and server IPs, so I built a hotkey vault for them (free, open source, Windows)</title>
-    <updated>2026-12-29T19:04:40.465000+00:00</updated>
-    <author>
-      <name>/u/New-Age-4472</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywo9ah/i_kept_messaging_myself_passwords_api_keys_and/"&gt;I kept messaging myself passwords, API keys and server IPs, so I built a hotkey vault for them (free, open source, Windows)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywo9ah/i_kept_messaging_myself_passwords_api_keys_and/"/>
-    <published>2026-12-29T19:04:40.465000+00:00</published>
   </entry>
 </feed>
