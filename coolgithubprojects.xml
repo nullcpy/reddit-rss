@@ -2,20 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-30T09:52:26.138000+00:00</updated>
+  <updated>2026-12-30T10:24:11.737000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx6dza/want_your_first_cve_or_want_to_find_the_hole_in/</id>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx6wj9/made_a_twoperson_video_call_with_no_account/</id>
+    <title>Made a two-person video call with no account: feedback on the connection step?</title>
+    <updated>2026-12-30T10:24:11.737000+00:00</updated>
+    <author>
+      <name>/u/LiveIndication1344</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx6wj9/made_a_twoperson_video_call_with_no_account/"&gt;Made a two-person video call with no account: feedback on the connection step?&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx6wj9/made_a_twoperson_video_call_with_no_account/"/>
+    <published>2026-12-30T10:24:11.737000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx6jr7/c_compiler_that_runs_on_gpus/</id>
+    <title>C compiler that runs on GPUs.</title>
+    <updated>2026-12-30T10:02:28.264000+00:00</updated>
+    <author>
+      <name>/u/sharanoth</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx6jr7/c_compiler_that_runs_on_gpus/"&gt;C compiler that runs on GPUs.&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx6jr7/c_compiler_that_runs_on_gpus/"/>
+    <published>2026-12-30T10:02:28.264000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx6hz2/want_your_first_cve_or_want_to_find_the_hole_in/</id>
     <title>Want your first CVE? Or want to find the hole in your repo before someone else does? Same tool</title>
-    <updated>2026-12-30T09:52:26.138000+00:00</updated>
+    <updated>2026-12-30T09:59:39.570000+00:00</updated>
     <author>
       <name>/u/Ok_Investigator_3059</name>
     </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx6dza/want_your_first_cve_or_want_to_find_the_hole_in/"&gt;Want your first CVE? Or want to find the hole in your repo before someone else does? Same tool&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx6dza/want_your_first_cve_or_want_to_find_the_hole_in/"/>
-    <published>2026-12-30T09:52:26.138000+00:00</published>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx6hz2/want_your_first_cve_or_want_to_find_the_hole_in/"&gt;Want your first CVE? Or want to find the hole in your repo before someone else does? Same tool&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx6hz2/want_your_first_cve_or_want_to_find_the_hole_in/"/>
+    <published>2026-12-30T09:59:39.570000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx69s5/github_swarmloopswarmloop_coding_agents_that_work/</id>
@@ -258,27 +280,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywz2wg/hzpackets_native_x64x86_windows_winsock2_enet/"&gt;HZPackets — Native x64/x86 Windows Winsock2 &amp;amp; ENet packet interceptor with a custom Hex/LE analysis studio&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywz2wg/hzpackets_native_x64x86_windows_winsock2_enet/"/>
     <published>2026-12-30T02:56:57.683000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywyvwq/my_own_project_delivia_routematched_food_delivery/</id>
-    <title>[My own project] Delivia — route-matched food delivery for train and highway journeys, with safe station/pullover handovers</title>
-    <updated>2026-12-30T02:47:21.996000+00:00</updated>
-    <author>
-      <name>/u/existsrarely</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywyvwq/my_own_project_delivia_routematched_food_delivery/"&gt;[My own project] Delivia — route-matched food delivery for train and highway journeys, with safe station/pullover handovers&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywyvwq/my_own_project_delivia_routematched_food_delivery/"/>
-    <published>2026-12-30T02:47:21.996000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywyu9c/furl_a_new_efficient_archiver_better_than_7z/</id>
-    <title>Furl: A new efficient archiver. Better than 7z Ultra while being faster than zstd.</title>
-    <updated>2026-12-30T02:45:09.910000+00:00</updated>
-    <author>
-      <name>/u/Rockenrooster</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywyu9c/furl_a_new_efficient_archiver_better_than_7z/"&gt;Furl: A new efficient archiver. Better than 7z Ultra while being faster than zstd.&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywyu9c/furl_a_new_efficient_archiver_better_than_7z/"/>
-    <published>2026-12-30T02:45:09.910000+00:00</published>
   </entry>
 </feed>

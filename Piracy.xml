@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-30T09:53:46.055000+00:00</updated>
+  <updated>2026-12-30T10:31:18.366000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yx70l3/has_anyone_tried_getting_claude_to_use_their_home/</id>
+    <title>Has anyone tried getting Claude to use their home server?</title>
+    <updated>2026-12-30T10:31:18.366000+00:00</updated>
+    <author>
+      <name>/u/indochris609</name>
+    </author>
+    <content type="html">I recently purchased Claude Pro. I run a plex server. With all the recent news about the new controls that Opus 5.6 comes with, I’m pretty nervous about asking it to automate / interact / help me with qBitTorrent / Usenet and other various activities on the server. Curious if anyone has any experience with this. &lt;br&gt;&lt;br&gt;It is helping me with the plex server. I’m sure it knows about other software on it too…</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yx70l3/has_anyone_tried_getting_claude_to_use_their_home/"/>
+    <published>2026-12-30T10:31:18.366000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yx6gjh/spicetify_streaming_on_android/</id>
+    <title>Spicetify streaming on android</title>
+    <updated>2026-12-30T09:57:09.088000+00:00</updated>
+    <author>
+      <name>/u/_0pirates0_</name>
+    </author>
+    <content type="html">I always wanted the ad free version without premium to exist for android so i thought why not steam the music from my laptop &lt;br&gt;&lt;br&gt;I used a rust script to process and stream it using tailscale so that i can listen while being outside without my laptop and to receive the stream i used the vlc android app, and to change songs i use my Spotify app &lt;br&gt;&lt;br&gt;However there&amp;#x27;s a slight delay in the stream but ig it&amp;#x27;s alright, idk if there&amp;#x27;s a better way to do it, I will put it up on GitHub soon to let you guys try it &lt;br&gt;&lt;br&gt;Let me know your thoughts :D</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yx6gjh/spicetify_streaming_on_android/"/>
+    <published>2026-12-30T09:57:09.088000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yx6enr/found_it_on_a_website_from_megathread_is_its_ok/</id>
     <title>Found it on a website from megathread? Is its ok to use or not worth the risk?</title>
@@ -261,28 +283,5 @@
     <content type="html">Nothing normal like TV shows or software or video games I&amp;#x27;m talking about unusual and weird stuff that you wouldn&amp;#x27;t expect people to pirate.</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1ywxnrb/in_your_opinion_what_is_the_weirdest_thing_that/"/>
     <published>2026-12-30T01:47:32.577000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywxlk8/how_can_i_develop_ios_apps_without_needing_to/</id>
-    <title>How can I develop iOS apps without needing to have a mac?</title>
-    <updated>2026-12-30T01:44:32.937000+00:00</updated>
-    <author>
-      <name>/u/MasterTheSoul</name>
-    </author>
-    <content type="html">Apple doesn&amp;#x27;t let developers test apple software on unofficial hardware. Aka, I need to buy a mac just to test the app I made. (Originally android, but has been ported over to iOS due to popular demand.) &lt;br&gt;&lt;br&gt;My natural instinct was just to run a virtual machine and have a pirated version of macOS. But apparently new versions of macOS (I will need a new version) detect if the hardware isn&amp;#x27;t official, and refuse to work. &lt;br&gt;&lt;br&gt;Does anyone have any experience getting around this? What is the best course of action? Trying to see if I can save myself a big headache before experimenting myself.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywxlk8/how_can_i_develop_ios_apps_without_needing_to/"/>
-    <published>2026-12-30T01:44:32.937000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yww5uw/went_to_order_a_new_fire_stick_to_sideload_a/</id>
-    <title>Went to order a new Fire Stick to side-load a bunch of apps for my mom.. so much for that</title>
-    <updated>2026-12-30T00:36:07.171000+00:00</updated>
-    <author>
-      <name>/u/coldowl</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/0jmcb39delai1.png" alt="Went to order a new Fire Stick to side-load a bunch of apps for my mom.. so much for that" loading="lazy"&gt; &lt;a href="https://i.redd.it/0jmcb39delai1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yww5uw/went_to_order_a_new_fire_stick_to_sideload_a/"/>
-    <link href="https://i.redd.it/0jmcb39delai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-30T00:36:07.171000+00:00</published>
   </entry>
 </feed>
