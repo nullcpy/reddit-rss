@@ -2,10 +2,44 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-30T17:09:54.823000+00:00</updated>
+  <updated>2026-12-30T17:55:26.100000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxgns6/you_can_never_win_with_spotify_can_you/</id>
+    <title>You can never win with Spotify can you</title>
+    <updated>2026-12-30T17:55:26.100000+00:00</updated>
+    <author>
+      <name>/u/nematjon_isthe1</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/0kvnhhisjqai1.png" alt="You can never win with Spotify can you" loading="lazy"&gt; &lt;a href="https://i.redd.it/0kvnhhisjqai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxgns6/you_can_never_win_with_spotify_can_you/"/>
+    <link href="https://i.redd.it/0kvnhhisjqai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-30T17:55:26.100000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxg29x/anybody_knows_how_to_rip_roblox_locked_game/</id>
+    <title>Anybody knows how to rip Roblox locked game models? &amp; Also Ninja Ripper how to get it? It's paid &amp; the old version rarely works</title>
+    <updated>2026-12-30T17:31:44.952000+00:00</updated>
+    <author>
+      <name>/u/Honest-Ad-4372</name>
+    </author>
+    <content type="html">Same as title</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxg29x/anybody_knows_how_to_rip_roblox_locked_game/"/>
+    <published>2026-12-30T17:31:44.952000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxfuub/ben_10/</id>
+    <title>Ben 10</title>
+    <updated>2026-12-30T17:23:32.025000+00:00</updated>
+    <author>
+      <name>/u/muaddib_sinha</name>
+    </author>
+    <content type="html">Hi so I live in India and growing up I used to watch a lot of Ben 10. It&amp;#x27;s my favourite cartoon. My brother wants to watch it too now, but Cartoon Network discontinued it and Ben 10 isn&amp;#x27;t available on any platform (OTT or cable). I checked some sites like 1337x and hianime site but couldn&amp;#x27;t find it there either. I lowkey wanna revisit the show myself too so could y&amp;#x27;all help please? &lt;br&gt;&lt;br&gt;Preferably the ultimate alien or omniverse series.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxfuub/ben_10/"/>
+    <published>2026-12-30T17:23:32.025000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yxfins/cant_find_steamloader_64exe/</id>
     <title>Can't find steamloader_64.exe</title>
@@ -259,39 +293,5 @@
     <content type="html">I recently purchased Claude Pro. I run a plex server. With all the recent news about the new controls that Opus 5.6 comes with, I’m pretty nervous about asking it to automate / interact / help me with qBitTorrent / Usenet and other various activities on the server. Curious if anyone has any experience with this. &lt;br&gt;&lt;br&gt;It is helping me with the plex server. I’m sure it knows about other software on it too…</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yx70l3/has_anyone_tried_getting_claude_to_use_their_home/"/>
     <published>2026-12-30T10:31:18.366000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yx6gjh/spicetify_streaming_on_android/</id>
-    <title>Spicetify streaming on android</title>
-    <updated>2026-12-30T09:57:09.088000+00:00</updated>
-    <author>
-      <name>/u/_0pirates0_</name>
-    </author>
-    <content type="html">I always wanted the ad free version without premium to exist for android so i thought why not steam the music from my laptop &lt;br&gt;&lt;br&gt;I used a rust script to process and stream it using tailscale so that i can listen while being outside without my laptop and to receive the stream i used the vlc android app, and to change songs i use my Spotify app &lt;br&gt;&lt;br&gt;However there&amp;#x27;s a slight delay in the stream but ig it&amp;#x27;s alright, idk if there&amp;#x27;s a better way to do it, I will put it up on GitHub soon to let you guys try it &lt;br&gt;&lt;br&gt;Let me know your thoughts :D</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yx6gjh/spicetify_streaming_on_android/"/>
-    <published>2026-12-30T09:57:09.088000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yx6enr/found_it_on_a_website_from_megathread_is_its_ok/</id>
-    <title>Found it on a website from megathread? Is its ok to use or not worth the risk?</title>
-    <updated>2026-12-30T09:53:46.055000+00:00</updated>
-    <author>
-      <name>/u/ClubReal4580</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/tyo4z6pu5oai1.jpeg" alt="Found it on a website from megathread? Is its ok to use or not worth the risk?" loading="lazy"&gt; &lt;a href="https://i.redd.it/tyo4z6pu5oai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yx6enr/found_it_on_a_website_from_megathread_is_its_ok/"/>
-    <link href="https://i.redd.it/tyo4z6pu5oai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-30T09:53:46.055000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yx5sjy/saw_a_few_unreleased_1080p_episodes_on_extto/</id>
-    <title>Saw a few unreleased 1080p episodes on EXT.to</title>
-    <updated>2026-12-30T09:13:50.409000+00:00</updated>
-    <author>
-      <name>/u/donotdmmee</name>
-    </author>
-    <content type="html">The user was ilju, each torrent had some 1300 seeders. He had some 10 uploads within the hour. &lt;br&gt;&lt;br&gt;Now, these torrent links have been deleted. How&amp;#x27;d he get to 1300 seeders, though? &lt;br&gt;&lt;br&gt;Alarm bells were going off but was curious, so downloaded - had mkv files (just .mkv, not .lnk or .exe at the end, as I always have show file extensions to ON) and a HTML file with the following source code - &lt;br&gt;&lt;br&gt;&amp;lt;!DOCTYPE html&amp;gt;&lt;br&gt;&amp;lt;html lang=&amp;quot;en&amp;quot;&amp;gt;&lt;br&gt;&amp;lt;head&amp;gt;&lt;br&gt;&amp;lt;meta charset=&amp;quot;utf-8&amp;quot;&amp;gt;&lt;br&gt;&amp;lt;meta name=&amp;quot;viewport&amp;quot; content=&amp;quot;width=device-width, initial-scale=1&amp;quot;&amp;gt;&lt;br&gt;&amp;lt;meta http-equiv=&amp;quot;refresh&amp;quot; content=&amp;quot;0;url=https://vlclauncher.com/&amp;quot;&amp;gt;&lt;br&gt;&amp;lt;title&amp;gt;Loading...&amp;lt;/title&amp;gt;&lt;br&gt;&amp;lt;script&amp;gt;location.replace(&amp;quot;https://vlclauncher.com/&amp;quot;);&amp;lt;/script&amp;gt;&lt;br&gt;&amp;lt;style&amp;gt;&lt;br&gt;html,body{margin:0;height:100%;background:#fff;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif;color:#666;font-size:14px}&lt;br&gt;a{color:#f6821f;text-decoration:none}&lt;br&gt;&amp;lt;/style&amp;gt;&lt;br&gt;&amp;lt;/head&amp;gt;&lt;br&gt;&amp;lt;body&amp;gt;&lt;br&gt;&amp;lt;p&amp;gt;Redirecting&amp;amp;hellip; &amp;lt;a href=&amp;quot;https://vlclauncher.com/&amp;quot;&amp;gt;continue&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;&lt;br&gt;&amp;lt;/body&amp;gt;&lt;br&gt;&amp;lt;/html&amp;gt; &lt;br&gt;&lt;br&gt;Deleted the HTML file, and tried to open the mkv file in VLC and MPC HC. Obviously didnt open. Did a malware bytes scan after deleting these files just to be safe. &lt;br&gt;&lt;br&gt;PSA - &lt;br&gt;&lt;br&gt;Add these to your qbittorrent &amp;gt; Downloads &amp;gt; Exclude File types just to be safe: &lt;br&gt;&lt;br&gt;*.mp4.lnk  &lt;br&gt;*.mp3.lnk  &lt;br&gt;*.mkv.lnk&lt;br&gt;*.torrent.lnk &lt;br&gt;*.zipx&lt;br&gt;*.scr&lt;br&gt;*.arj&lt;br&gt;*.lzh&lt;br&gt;*.uue</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yx5sjy/saw_a_few_unreleased_1080p_episodes_on_extto/"/>
-    <published>2026-12-30T09:13:50.409000+00:00</published>
   </entry>
 </feed>

@@ -2,10 +2,65 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-30T17:19:08.946000+00:00</updated>
+  <updated>2026-12-30T17:50:47.184000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxgjmj/cansei_de_reexplicar_tudo_pra_cada_ia_resolvi_e/</id>
+    <title>Cansei de reexplicar tudo pra cada IA. Resolvi — e liberei de graça.</title>
+    <updated>2026-12-30T17:50:47.184000+00:00</updated>
+    <author>
+      <name>/u/dinizdev</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxgjmj/cansei_de_reexplicar_tudo_pra_cada_ia_resolvi_e/"&gt;Cansei de reexplicar tudo pra cada IA. Resolvi — e liberei de graça.&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxgjmj/cansei_de_reexplicar_tudo_pra_cada_ia_resolvi_e/"/>
+    <published>2026-12-30T17:50:47.184000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxg9k8/ripple_windows_an_open_source_windows_maintenance/</id>
+    <title>Ripple Windows, an open source Windows maintenance and debloating utility</title>
+    <updated>2026-12-30T17:39:36.888000+00:00</updated>
+    <author>
+      <name>/u/Perfect_Stick_9778</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxg9k8/ripple_windows_an_open_source_windows_maintenance/"&gt;Ripple Windows, an open source Windows maintenance and debloating utility&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxg9k8/ripple_windows_an_open_source_windows_maintenance/"/>
+    <published>2026-12-30T17:39:36.888000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxg1o1/a_google_tvstyle_home_for_android_tv_at_a_third/</id>
+    <title>A Google TV-style Home for Android TV at a third of the memory - DisplayX (MIT)</title>
+    <updated>2026-12-30T17:31:05.424000+00:00</updated>
+    <author>
+      <name>/u/Taurus_47</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxg1o1/a_google_tvstyle_home_for_android_tv_at_a_third/"&gt;A Google TV-style Home for Android TV at a third of the memory - DisplayX (MIT)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxg1o1/a_google_tvstyle_home_for_android_tv_at_a_third/"/>
+    <published>2026-12-30T17:31:05.424000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxg0ss/skytrace_a_live_adsb_map_with_aircraft/</id>
+    <title>SkyTrace, a live ADS-B map with aircraft silhouettes by type</title>
+    <updated>2026-12-30T17:30:09.756000+00:00</updated>
+    <author>
+      <name>/u/RepresentativeNice61</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxg0ss/skytrace_a_live_adsb_map_with_aircraft/"&gt;SkyTrace, a live ADS-B map with aircraft silhouettes by type&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxg0ss/skytrace_a_live_adsb_map_with_aircraft/"/>
+    <published>2026-12-30T17:30:09.756000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxftuo/i_wrote_a_webassembly_sandbox_in_blood_can_your/</id>
+    <title>I wrote a WebAssembly sandbox in Blood. Can your agent escape it?</title>
+    <updated>2026-12-30T17:22:24.365000+00:00</updated>
+    <author>
+      <name>/u/Both-Inevitable-8750</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxftuo/i_wrote_a_webassembly_sandbox_in_blood_can_your/"&gt;I wrote a WebAssembly sandbox in Blood. Can your agent escape it?&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxftuo/i_wrote_a_webassembly_sandbox_in_blood_can_your/"/>
+    <published>2026-12-30T17:22:24.365000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxfqu1/openscrape_lightweight_web_scraping/</id>
     <title>OpenScrape – Lightweight Web Scraping Infrastructure for AI Agents with MCP Support | Open Source</title>
@@ -225,60 +280,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxbv75/yamaha_remote_control_musiccast_receivers_from/"&gt;Yamaha Remote: control MusicCast receivers from your browser, no account or cloud&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxbv75/yamaha_remote_control_musiccast_receivers_from/"/>
     <published>2026-12-30T14:43:05.881000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxbryb/interactive_math_demos_in_plain_webglcanvas_no/</id>
-    <title>[Interactive math demos in plain WebGL/Canvas, no framework] - Moving Math</title>
-    <updated>2026-12-30T14:39:09.889000+00:00</updated>
-    <author>
-      <name>/u/Honest-Inspection184</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxbryb/interactive_math_demos_in_plain_webglcanvas_no/"&gt;[Interactive math demos in plain WebGL/Canvas, no framework] - Moving Math&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxbryb/interactive_math_demos_in_plain_webglcanvas_no/"/>
-    <published>2026-12-30T14:39:09.889000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxbr6w/drag_a_slider_and_a_real_cad_gearbox_rebuilds_in/</id>
-    <title>Drag a slider and a real CAD gearbox rebuilds in your browser (open source)</title>
-    <updated>2026-12-30T14:38:14.674000+00:00</updated>
-    <author>
-      <name>/u/anerco</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxbr6w/drag_a_slider_and_a_real_cad_gearbox_rebuilds_in/"&gt;Drag a slider and a real CAD gearbox rebuilds in your browser (open source)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxbr6w/drag_a_slider_and_a_real_cad_gearbox_rebuilds_in/"/>
-    <published>2026-12-30T14:38:14.674000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxbn8q/llmman_run_any_agent_on_any_model_start_claude/</id>
-    <title>llmman - Run any agent on any model: start Claude Code, Codex or OpenCode on a model on your own machine with one command</title>
-    <updated>2026-12-30T14:33:19.489000+00:00</updated>
-    <author>
-      <name>/u/Dear-Communication20</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxbn8q/llmman_run_any_agent_on_any_model_start_claude/"&gt;llmman - Run any agent on any model: start Claude Code, Codex or OpenCode on a model on your own machine with one command&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxbn8q/llmman_run_any_agent_on_any_model_start_claude/"/>
-    <published>2026-12-30T14:33:19.489000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxb97x/i_built_herdrforeman_so_one_coding_agent_can/</id>
-    <title>I built herdr-foreman so one coding agent can split a task across popular harnesses</title>
-    <updated>2026-12-30T14:16:19.404000+00:00</updated>
-    <author>
-      <name>/u/Qubix73311</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxb97x/i_built_herdrforeman_so_one_coding_agent_can/"&gt;I built herdr-foreman so one coding agent can split a task across popular harnesses&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxb97x/i_built_herdrforeman_so_one_coding_agent_can/"/>
-    <published>2026-12-30T14:16:19.404000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxb7oa/github_tsvlgdglanceagent_see_what_your_ai_agents/</id>
-    <title>GitHub - tsvlgd/glanceagent: See what your AI Agents are doing, right in your top bar</title>
-    <updated>2026-12-30T14:14:23.410000+00:00</updated>
-    <author>
-      <name>/u/Head-Bug3449</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxb7oa/github_tsvlgdglanceagent_see_what_your_ai_agents/"&gt;GitHub - tsvlgd/glanceagent: See what your AI Agents are doing, right in your top bar&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxb7oa/github_tsvlgdglanceagent_see_what_your_ai_agents/"/>
-    <published>2026-12-30T14:14:23.410000+00:00</published>
   </entry>
 </feed>

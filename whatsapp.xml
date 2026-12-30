@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-30T16:39:23.172000+00:00</updated>
+  <updated>2026-12-30T17:52:12.812000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yxgkwm/is_this_the_optimization_for_foldables_they_talk/</id>
+    <title>Is this the optimization for foldables they talk about?</title>
+    <updated>2026-12-30T17:52:12.812000+00:00</updated>
+    <author>
+      <name>/u/Floji9411</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/5v48uus1jqai1.jpeg" alt="Is this the optimization for foldables they talk about?" loading="lazy"&gt; &lt;a href="https://www.reddit.com/r/GalaxyFold/comments/1yxgk38/is_this_the_optimization_for_foldables_they_talk/"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yxgkwm/is_this_the_optimization_for_foldables_they_talk/"/>
+    <link href="https://i.redd.it/5v48uus1jqai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-30T17:52:12.812000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yxg4ch/turning_off_the_syncing_is_complete_notification/</id>
+    <title>Turning off the syncing is complete notification</title>
+    <updated>2026-12-30T17:33:59.527000+00:00</updated>
+    <author>
+      <name>/u/Miles-tech</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/v2vyjndyfqai1.jpeg" alt="Turning off the syncing is complete notification" loading="lazy"&gt; &lt;a href="https://i.redd.it/v2vyjndyfqai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yxg4ch/turning_off_the_syncing_is_complete_notification/"/>
+    <link href="https://i.redd.it/v2vyjndyfqai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-30T17:33:59.527000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yxequi/cant_activate_a_second_whatsapp_account_via_text/</id>
     <title>Can't activate a second WhatsApp account via text</title>
@@ -265,27 +289,5 @@
     <content type="html">I had 2 numbers 1 on normal whatsapp and 1 on whatsapp business&lt;br&gt;One is personal the other for work. &lt;br&gt;&lt;br&gt;The business whatsapp freezes 2 seconds after going in and then kicks me out the app i deleted then re-installed the app it was normal until i logged into my number.&lt;br&gt;Then i deleted whatsapp business thinking it was the problem and i added account on normal whatsapp same thing happened.&lt;br&gt;I have 2 seconds to switch to my normal whatsapp or it freezes. So turns out the number/account was the problem. &lt;br&gt;&lt;br&gt;Whatsapp support is AI every fix they gave me didn’t work.&lt;br&gt;Has anyone experienced this its very weird its been like this for 2 days all my work chats are gone everything. &lt;br&gt;&lt;br&gt;If you know the fix i would really appreciate it even willing to pay.</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yws5x5/whatsapp_account_freezes/"/>
     <published>2026-12-29T21:41:59.726000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1ywm9ww/incoming_calls_dont_work_as_intended/</id>
-    <title>Incoming calls dont work as intended</title>
-    <updated>2026-12-29T17:47:38.091000+00:00</updated>
-    <author>
-      <name>/u/Darkertrail</name>
-    </author>
-    <content type="html">Whenever someone calls me, there is nothing visible on screen. I only get vibrations and cant tell what is wrong without opening whatsapp. How do I fix it? I am on Xiaomi Redmi Note 9 Pro</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1ywm9ww/incoming_calls_dont_work_as_intended/"/>
-    <published>2026-12-29T17:47:38.091000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1ywkzoc/video_has_never_been_downloaded_still_available/</id>
-    <title>Video has never been downloaded. Still available?</title>
-    <updated>2026-12-29T16:56:56.445000+00:00</updated>
-    <author>
-      <name>/u/MartiniusP</name>
-    </author>
-    <content type="html">Several months ago I have been sent several videos. I was not interested to watch them at the time, so I never tapped it for download.&lt;br&gt;Now due to certain circumstances I need to see them. When tapping it to start the download it doesn’t happen.&lt;br&gt;Is there any way to “restore” the files? Asking the sender is particularly NOT an option.</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1ywkzoc/video_has_never_been_downloaded_still_available/"/>
-    <published>2026-12-29T16:56:56.445000+00:00</published>
   </entry>
 </feed>
