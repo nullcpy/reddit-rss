@@ -2,10 +2,65 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-29T23:22:51.725000+00:00</updated>
+  <updated>2026-12-30T01:28:56.393000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywxa8w/didakt_search_millions_of_research_papers_and/</id>
+    <title>Didakt – Search millions of research papers and read PDFs without leaving your terminal</title>
+    <updated>2026-12-30T01:28:56.393000+00:00</updated>
+    <author>
+      <name>/u/hexaquark1</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywxa8w/didakt_search_millions_of_research_papers_and/"&gt;Didakt – Search millions of research papers and read PDFs without leaving your terminal&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywxa8w/didakt_search_millions_of_research_papers_and/"/>
+    <published>2026-12-30T01:28:56.393000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywx12e/gamekeepsake_minimalist_game_launcher_with_3d/</id>
+    <title>GameKeepsake - minimalist game launcher with 3D cases and discs (Electron + Three.js)</title>
+    <updated>2026-12-30T01:16:29.747000+00:00</updated>
+    <author>
+      <name>/u/Outrageous_Sky_3162</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywx12e/gamekeepsake_minimalist_game_launcher_with_3d/"&gt;GameKeepsake - minimalist game launcher with 3D cases and discs (Electron + Three.js)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywx12e/gamekeepsake_minimalist_game_launcher_with_3d/"/>
+    <published>2026-12-30T01:16:29.747000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywwkxy/im_building_agentshadow_persistent_isolated/</id>
+    <title>I’m building agent-shadow: persistent, isolated coding-agent workspaces for Mac and Linux</title>
+    <updated>2026-12-30T00:55:35.565000+00:00</updated>
+    <author>
+      <name>/u/hd-byte</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywwkxy/im_building_agentshadow_persistent_isolated/"&gt;I’m building agent-shadow: persistent, isolated coding-agent workspaces for Mac and Linux&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywwkxy/im_building_agentshadow_persistent_isolated/"/>
+    <published>2026-12-30T00:55:35.565000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywvyz5/friendo_launcher_all_your_pc_games_and_emulators/</id>
+    <title>Friendo Launcher: all your PC games and emulators in one console-style launcher (Rust + Tauri)</title>
+    <updated>2026-12-30T00:27:33.155000+00:00</updated>
+    <author>
+      <name>/u/binhoc</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywvyz5/friendo_launcher_all_your_pc_games_and_emulators/"&gt;Friendo Launcher: all your PC games and emulators in one console-style launcher (Rust + Tauri)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywvyz5/friendo_launcher_all_your_pc_games_and_emulators/"/>
+    <published>2026-12-30T00:27:33.155000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywvvep/i_made_a_skill_that_makes_your_ai_draw_how_stuff/</id>
+    <title>i made a skill that makes your AI draw how stuff works, like those cutaway books from when you were a kid. meet illustrate</title>
+    <updated>2026-12-30T00:23:00.040000+00:00</updated>
+    <author>
+      <name>/u/SurroundEfficient131</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywvvep/i_made_a_skill_that_makes_your_ai_draw_how_stuff/"&gt;i made a skill that makes your AI draw how stuff works, like those cutaway books from when you were a kid. meet illustrate&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywvvep/i_made_a_skill_that_makes_your_ai_draw_how_stuff/"/>
+    <published>2026-12-30T00:23:00.040000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywug9q/nodus_harmonia_free_opensource_altrnative_to/</id>
     <title>Nodus Harmonia, free &amp; open-source altrnative to Flowkey and Simply Piano</title>
@@ -139,17 +194,6 @@
     <published>2026-12-29T21:08:27.645000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywr003/i_created_a_repo_with_a_list_of_266_vision/</id>
-    <title>I created a repo with a list of 266 vision encoder papers, plus code and weights</title>
-    <updated>2026-12-29T20:53:24.480000+00:00</updated>
-    <author>
-      <name>/u/CyberAI1</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywr003/i_created_a_repo_with_a_list_of_266_vision/"&gt;I created a repo with a list of 266 vision encoder papers, plus code and weights&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywr003/i_created_a_repo_with_a_list_of_266_vision/"/>
-    <published>2026-12-29T20:53:24.480000+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywqr4d/orox_v02_119_kb_zerocuda_gpu_compute_microsdk/</id>
     <title>OROX v0.2 — ~119 KB zero-CUDA GPU compute micro-SDK (Vulkan 1.2 + Metal 4) with a browser-based CUDA-to-Vulkan WebAssembly transpiler</title>
     <updated>2026-12-29T20:43:18.042000+00:00</updated>
@@ -236,49 +280,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywo94p/prism_my_free_and_opensource_download_manager_is/"&gt;Prism, my free and open-source download manager, is coming to Android and iPhone (first beta planned for January 1)&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywo94p/prism_my_free_and_opensource_download_manager_is/"/>
     <published>2026-12-29T19:04:29.810000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywo8sr/verity_mit_ai_firewall_for_llm_apps_first/</id>
-    <title>Verity: MIT AI firewall for LLM apps, first external PR merged</title>
-    <updated>2026-12-29T19:04:07.723000+00:00</updated>
-    <author>
-      <name>/u/Marco-07-</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywo8sr/verity_mit_ai_firewall_for_llm_apps_first/"&gt;Verity: MIT AI firewall for LLM apps, first external PR merged&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywo8sr/verity_mit_ai_firewall_for_llm_apps_first/"/>
-    <published>2026-12-29T19:04:07.723000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywo819/i_made_a_onecommand_installer_that_rebrands/</id>
-    <title>I made a one-command installer that rebrands open-source voice AI platforms (Dograh, LiveKit) as your own product</title>
-    <updated>2026-12-29T19:03:19.499000+00:00</updated>
-    <author>
-      <name>/u/yashubhakt</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywo819/i_made_a_onecommand_installer_that_rebrands/"&gt;I made a one-command installer that rebrands open-source voice AI platforms (Dograh, LiveKit) as your own product&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywo819/i_made_a_onecommand_installer_that_rebrands/"/>
-    <published>2026-12-29T19:03:19.499000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywnu2x/i_built_omniscope_a_free_localfirst_osint_app/</id>
-    <title>I built OMNISCOPE, a free local-first OSINT app that merges username/email/phone checks into one simple UI</title>
-    <updated>2026-12-29T18:48:33.621000+00:00</updated>
-    <author>
-      <name>/u/Joudshali</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywnu2x/i_built_omniscope_a_free_localfirst_osint_app/"&gt;I built OMNISCOPE, a free local-first OSINT app that merges username/email/phone checks into one simple UI&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywnu2x/i_built_omniscope_a_free_localfirst_osint_app/"/>
-    <published>2026-12-29T18:48:33.621000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywmw2v/mitten_a_swift_mcp_server_that_runs_multistep_mac/</id>
-    <title>Mitten: a Swift MCP server that runs multi-step Mac workflows by control name</title>
-    <updated>2026-12-29T18:11:09.935000+00:00</updated>
-    <author>
-      <name>/u/Gloomy_Test_144</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywmw2v/mitten_a_swift_mcp_server_that_runs_multistep_mac/"&gt;Mitten: a Swift MCP server that runs multi-step Mac workflows by control name&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywmw2v/mitten_a_swift_mcp_server_that_runs_multistep_mac/"/>
-    <published>2026-12-29T18:11:09.935000+00:00</published>
   </entry>
 </feed>

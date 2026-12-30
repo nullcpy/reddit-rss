@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-29T23:04:58.521000+00:00</updated>
+  <updated>2026-12-30T00:36:07.171000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yww5uw/went_to_order_a_new_fire_stick_to_sideload_a/</id>
+    <title>Went to order a new Fire Stick to side-load a bunch of apps for my mom.. so much for that</title>
+    <updated>2026-12-30T00:36:07.171000+00:00</updated>
+    <author>
+      <name>/u/coldowl</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/0jmcb39delai1.png" alt="Went to order a new Fire Stick to side-load a bunch of apps for my mom.. so much for that" loading="lazy"&gt; &lt;a href="https://i.redd.it/0jmcb39delai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yww5uw/went_to_order_a_new_fire_stick_to_sideload_a/"/>
+    <link href="https://i.redd.it/0jmcb39delai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-30T00:36:07.171000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywvysx/trojan_found_downloading_from_kryoto/</id>
+    <title>Trojan found downloading from Kryoto?</title>
+    <updated>2026-12-30T00:27:19.759000+00:00</updated>
+    <author>
+      <name>/u/Dr_Lessco_Brandon</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/qanvrbrsclai1.jpeg" alt="Trojan found downloading from Kryoto?" loading="lazy"&gt; &lt;a href="https://i.redd.it/qanvrbrsclai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywvysx/trojan_found_downloading_from_kryoto/"/>
+    <link href="https://i.redd.it/qanvrbrsclai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-30T00:27:19.759000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1ywu212/l1_widevine_cdm/</id>
     <title>L1 Widevine CDM</title>
@@ -260,27 +284,5 @@
     <content type="html">Apologies if Im being ignorant but I refuse to believe that Hindi speaking Indians are the only people pirating movies and uploading them to torrent and streaming sites. Yet, somehow, Hindi audio seems to be included in almost every release I come across, even when the movie is originally in English or another language.</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1ywi4ft/why_does_almost_every_pirated_movie_or_tv_series/"/>
     <published>2026-12-29T15:01:09.531000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywhpwe/is_safari_the_best_to_bypass_fingerprinting/</id>
-    <title>Is safari the best to bypass fingerprinting powered website new account ban</title>
-    <updated>2026-12-29T14:44:17.882000+00:00</updated>
-    <author>
-      <name>/u/RonovaMiasmaGold</name>
-    </author>
-    <content type="html">There is a website (not Reddit) has fingerprinting powered new account ban. You got your acc banned, you create a new acc, the website will ban you again swiftly. &lt;br&gt;&lt;br&gt;I’ve tried different ip, vpn, devices, browsers, fingerprinting obfuscation browser extensions etc didn’t work &lt;br&gt;&lt;br&gt;Until I used safari, activated all privacy features and I’m back no detection. &lt;br&gt;&lt;br&gt;Wondering if it is the best solution?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywhpwe/is_safari_the_best_to_bypass_fingerprinting/"/>
-    <published>2026-12-29T14:44:17.882000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywgc6r/there_are_so_many_websites_for_moviesweb_series/</id>
-    <title>There are so many websites for movies,web series and anime but what about courses like any individual person course or udemy courses</title>
-    <updated>2026-12-29T13:43:09.922000+00:00</updated>
-    <author>
-      <name>/u/hello_friend_77</name>
-    </author>
-    <content type="html">okay there&amp;#x27;s a course that costs $260, but as a student I can&amp;#x27;t afford it</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywgc6r/there_are_so_many_websites_for_moviesweb_series/"/>
-    <published>2026-12-29T13:43:09.922000+00:00</published>
   </entry>
 </feed>
