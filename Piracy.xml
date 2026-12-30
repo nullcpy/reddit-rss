@@ -2,10 +2,57 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-30T18:10:36.818000+00:00</updated>
+  <updated>2026-12-30T20:04:43.318000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxjyog/hey_lets_give_credit_to_publishers_association/</id>
+    <title>Hey, let's give credit to Publisher's Association and it's CEO Dan Conway for their part in getting Anna's Archive shut down</title>
+    <updated>2026-12-30T20:04:43.318000+00:00</updated>
+    <author>
+      <name>/u/UnspeakableArchives</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/ux066mg86rai1.png" alt="Hey, let&amp;#x27;s give credit to Publisher&amp;#x27;s Association and it&amp;#x27;s CEO Dan Conway for their part in getting Anna&amp;#x27;s Archive shut down" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yxjyog"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxjyog/hey_lets_give_credit_to_publishers_association/"/>
+    <link href="https://i.redd.it/ux066mg86rai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/4f3qamg86rai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-30T20:04:43.318000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxjxwg/which_vpn_server_should_i_be_using_other_than/</id>
+    <title>Which VPN server should I be using other than Canada?</title>
+    <updated>2026-12-30T20:03:52.707000+00:00</updated>
+    <author>
+      <name>/u/redditt1984</name>
+    </author>
+    <content type="html">I currently use PIA and connect to Canada servers so I can utilize port forwarding. I recently saw that windscribe is leaving Canada and it kinda freaked me out. So I decided to read up on bill c-22, and yeah, I&amp;#x27;m not picking up what they&amp;#x27;re putting down. I&amp;#x27;m ok with the legal jurisdiction of the company PIA. I am mostly interested in choosing an optimal physical server jurisdiction that will not be subject to overly oppressive laws that involve the gag orders and metadata retention that the Canadian government seems to be so horny about. Mexican laws don&amp;#x27;t seem to be much better, so I&amp;#x27;m honestly not sure which server to choose. Please include a reasoning with your suggestions, thank you.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxjxwg/which_vpn_server_should_i_be_using_other_than/"/>
+    <published>2026-12-30T20:03:52.707000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxhqxl/wasted_my_time_for_an_exe_file/</id>
+    <title>Wasted my time for an .exe file</title>
+    <updated>2026-12-30T18:37:28.495000+00:00</updated>
+    <author>
+      <name>/u/JustANormalPerson238</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/dim0sgharqai1.jpeg" alt="Wasted my time for an .exe file" loading="lazy"&gt; &lt;a href="https://i.redd.it/dim0sgharqai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxhqxl/wasted_my_time_for_an_exe_file/"/>
+    <link href="https://i.redd.it/dim0sgharqai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-30T18:37:28.495000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxhpp5/a_friend_of_mine_doesnt_know_how_to_download_good/</id>
+    <title>A friend of mine doesn't know how to download good quality movies</title>
+    <updated>2026-12-30T18:36:02.667000+00:00</updated>
+    <author>
+      <name>/u/Key-Bluebird-1365</name>
+    </author>
+    <content type="html">Hello there! There&amp;#x27;s this friend of mine, he&amp;#x27;s been downloading movies and series from telegram bots and a certain channel with x265 HEVEC Kind of media (Though he doesn&amp;#x27;t really know what those words really mean, but they do look goood). &lt;br&gt;&lt;br&gt;Making his own personal library of classics, so he actually owns them forever, has been great, but download speed has gone down to about 1,3Mb/s. He didn&amp;#x27;t really mind leaving his old laptop running that program (TDL) for 13h, but he guesses there has to be a better way. He doesn&amp;#x27;t seem to want to deal with the whole torrent thing, since he isn&amp;#x27;t tech savvy enough to feel confident with that regarding legality and malware. &lt;br&gt;&lt;br&gt;So, does anybody have tips on how to improve his system? I&amp;#x27;ve been HE&amp;#x27;S BEEN looking into FMHY but doesn&amp;#x27;t really know where to find a safe space for what he&amp;#x27;s searching for</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxhpp5/a_friend_of_mine_doesnt_know_how_to_download_good/"/>
+    <published>2026-12-30T18:36:02.667000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yxh29l/how_to_download_audible_audiobooks/</id>
     <title>How to download Audible audiobooks?</title>
@@ -238,49 +285,5 @@
     <content type="html">Any suggestions for iOS and iPad OS would be appreciated</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yx9ptj/apps_to_watch_indian_and_international_movies_on/"/>
     <published>2026-12-30T13:04:18.918000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yx9ltz/whats_the_go_to_cracked_spotify/</id>
-    <title>whats the go to cracked spotify?</title>
-    <updated>2026-12-30T12:59:29.964000+00:00</updated>
-    <author>
-      <name>/u/ozisop12</name>
-    </author>
-    <content type="html">i want to get cracked or just ad free spotify. i tried a few, but i wonder if there&amp;#x27;s a go to.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yx9ltz/whats_the_go_to_cracked_spotify/"/>
-    <published>2026-12-30T12:59:29.964000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yx9k6p/looking_to_download_old_series/</id>
-    <title>Looking to download old series</title>
-    <updated>2026-12-30T12:57:04.088000+00:00</updated>
-    <author>
-      <name>/u/sadasi86</name>
-    </author>
-    <content type="html">I&amp;#x27;m trying to find a way to download (not stream) seasons from a show from 13 years ago. Preferably 720p or less because my internet isn&amp;#x27;t great. Torrents are useless due to age &amp;amp; I&amp;#x27;ve been through every site on the megathread &amp;amp; fymh. Most don&amp;#x27;t have it, or the links are dead. Pahe is useless &amp;amp; a.111477 is rate-limited(?) and the links do nothing. Vadapav is just gone. Anyone got any good solutions?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yx9k6p/looking_to_download_old_series/"/>
-    <published>2026-12-30T12:57:04.088000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yx8nqf/is_putting_pirated_ebooks_from_zlib_libgen_etc/</id>
-    <title>Is putting pirated ebooks from zlib, libgen, etc. inside gdrive risky, or is it ok?</title>
-    <updated>2026-12-30T12:08:30.207000+00:00</updated>
-    <author>
-      <name>/u/SomeComputerBoy</name>
-    </author>
-    <content type="html">context, i have tons of ebooks and i really need a online storage to make it easier for me to use on multiple platforms, im currently using an application that integrates gdrive and uses it as a storage, the only problem is that the books are pirated and fear that i may get my account terminated, is there anyone here with experience where they used their gdrive to store pirated pdf files (and epubs) inside gdrive, did you guys get terminated or nah?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yx8nqf/is_putting_pirated_ebooks_from_zlib_libgen_etc/"/>
-    <published>2026-12-30T12:08:30.207000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yx8m3t/asking_about_a_website_like_paheink/</id>
-    <title>asking about a website like pahe.ink</title>
-    <updated>2026-12-30T12:06:00.730000+00:00</updated>
-    <author>
-      <name>/u/JustANormalPerson238</name>
-    </author>
-    <content type="html">I use pahe.ink for almost all of my movies and series, I have limited internet and not many storage, so I use his encodes of the movies because they&amp;#x27;re small and they don&amp;#x27;t make me feel bad about the quality ( i usually download 720p x265 ), now I searched in the megathread and fmhy.net for other websites, because pahe doesn&amp;#x27;t always have this codec and sometimes doesn&amp;#x27;t have the movie at all, so I&amp;#x27;m asking if someone knows a good website like it, I tried some but none of them have a good quality compared to pahe</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yx8m3t/asking_about_a_website_like_paheink/"/>
-    <published>2026-12-30T12:06:00.730000+00:00</published>
   </entry>
 </feed>

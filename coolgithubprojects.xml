@@ -2,10 +2,153 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-30T17:50:47.184000+00:00</updated>
+  <updated>2026-12-30T19:47:32.853000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxjiw3/google_home_wouldnt_list_my_2013_chromecast_so_i/</id>
+    <title>Google Home wouldn't list my 2013 Chromecast, so I made a free Mac script that sets it up without the app</title>
+    <updated>2026-12-30T19:47:32.853000+00:00</updated>
+    <author>
+      <name>/u/fernandonjardim</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxjiw3/google_home_wouldnt_list_my_2013_chromecast_so_i/"&gt;Google Home wouldn&amp;#x27;t list my 2013 Chromecast, so I made a free Mac script that sets it up without the app&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxjiw3/google_home_wouldnt_list_my_2013_chromecast_so_i/"/>
+    <published>2026-12-30T19:47:32.853000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxjddn/garret_a_free_offline_writing_app_for_novels_for/</id>
+    <title>garret: a free offline writing app for novels, for linux, windows and macos (GPL-3.0, alpha)</title>
+    <updated>2026-12-30T19:41:20.616000+00:00</updated>
+    <author>
+      <name>/u/ChupacabraRaton</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxjddn/garret_a_free_offline_writing_app_for_novels_for/"&gt;garret: a free offline writing app for novels, for linux, windows and macos (GPL-3.0, alpha)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxjddn/garret_a_free_offline_writing_app_for_novels_for/"/>
+    <published>2026-12-30T19:41:20.616000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxiqpg/project_opensourceaid_volunteer_mutual_aid_for/</id>
+    <title>[Project] OpenSourceAid — volunteer mutual aid for stuck open-source projects</title>
+    <updated>2026-12-30T19:16:12.510000+00:00</updated>
+    <author>
+      <name>/u/NoBowl4578</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxiqpg/project_opensourceaid_volunteer_mutual_aid_for/"&gt;[Project] OpenSourceAid — volunteer mutual aid for stuck open-source projects&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxiqpg/project_opensourceaid_volunteer_mutual_aid_for/"/>
+    <published>2026-12-30T19:16:12.510000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxil85/kuromi_steam_switcher_v14_switch_between_your/</id>
+    <title>Kuromi Steam Switcher v1.4 – switch between your Steam accounts and launch their games in one click (free Windows app)</title>
+    <updated>2026-12-30T19:10:19.090000+00:00</updated>
+    <author>
+      <name>/u/foxxi1337</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxil85/kuromi_steam_switcher_v14_switch_between_your/"&gt;Kuromi Steam Switcher v1.4 – switch between your Steam accounts and launch their games in one click (free Windows app)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxil85/kuromi_steam_switcher_v14_switch_between_your/"/>
+    <published>2026-12-30T19:10:19.090000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxikn5/i_built_relaydeck_a_set_of_15_react_components/</id>
+    <title>I built Relaydeck, a set of 15 React components that look like audio gear</title>
+    <updated>2026-12-30T19:09:37.796000+00:00</updated>
+    <author>
+      <name>/u/ResponsibleShake2651</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxikn5/i_built_relaydeck_a_set_of_15_react_components/"&gt;I built Relaydeck, a set of 15 React components that look like audio gear&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxikn5/i_built_relaydeck_a_set_of_15_react_components/"/>
+    <published>2026-12-30T19:09:37.796000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxikls/kuromi_settings_v153_recommended_graphics/</id>
+    <title>Kuromi Settings v1.53 – recommended graphics settings for 559 games, matched to your hardware (free Windows app)</title>
+    <updated>2026-12-30T19:09:34.740000+00:00</updated>
+    <author>
+      <name>/u/foxxi1337</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxikls/kuromi_settings_v153_recommended_graphics/"&gt;Kuromi Settings v1.53 – recommended graphics settings for 559 games, matched to your hardware (free Windows app)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxikls/kuromi_settings_v153_recommended_graphics/"/>
+    <published>2026-12-30T19:09:34.740000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxigv9/i_made_a_free_textonly_launcher_that_makes_a/</id>
+    <title>I made a free, text-only launcher that makes a normal Android phone feel more like a dumbphone</title>
+    <updated>2026-12-30T19:05:35.908000+00:00</updated>
+    <author>
+      <name>/u/Zestyahh3805</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxigv9/i_made_a_free_textonly_launcher_that_makes_a/"&gt;I made a free, text-only launcher that makes a normal Android phone feel more like a dumbphone&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxigv9/i_made_a_free_textonly_launcher_that_makes_a/"/>
+    <published>2026-12-30T19:05:35.908000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxhyun/sharing_a_project_of_mine_for_the_first_time_i/</id>
+    <title>Sharing a project of mine for the first time, I built Swoop</title>
+    <updated>2026-12-30T18:45:55.506000+00:00</updated>
+    <author>
+      <name>/u/this_hacker</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxhyun/sharing_a_project_of_mine_for_the_first_time_i/"&gt;Sharing a project of mine for the first time, I built Swoop&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxhyun/sharing_a_project_of_mine_for_the_first_time_i/"/>
+    <published>2026-12-30T18:45:55.506000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxhxvr/typhiv_mit_offline_typst_desktop_editor_with_live/</id>
+    <title>Typhiv (MIT): Offline Typst desktop editor with live PDF preview, built-in Git, and Office import/export (Tauri/Rust)</title>
+    <updated>2026-12-30T18:44:56.439000+00:00</updated>
+    <author>
+      <name>/u/InsideOk9675</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxhxvr/typhiv_mit_offline_typst_desktop_editor_with_live/"&gt;Typhiv (MIT): Offline Typst desktop editor with live PDF preview, built-in Git, and Office import/export (Tauri/Rust)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxhxvr/typhiv_mit_offline_typst_desktop_editor_with_live/"/>
+    <published>2026-12-30T18:44:56.439000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxhtbn/kvdiff_i_built_a_local_debugger_that_caught_a/</id>
+    <title>kvdiff: I built a local debugger that caught a timestamp changing the first message sent to llama.cpp</title>
+    <updated>2026-12-30T18:40:09.885000+00:00</updated>
+    <author>
+      <name>/u/BringinItDirty</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxhtbn/kvdiff_i_built_a_local_debugger_that_caught_a/"&gt;kvdiff: I built a local debugger that caught a timestamp changing the first message sent to llama.cpp&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxhtbn/kvdiff_i_built_a_local_debugger_that_caught_a/"/>
+    <published>2026-12-30T18:40:09.885000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxhs3b/libre_arcade_about_80_old_opensource_and_freely/</id>
+    <title>Libre Arcade: about 80 old open-source and freely released games, playable in the browser</title>
+    <updated>2026-12-30T18:38:48.927000+00:00</updated>
+    <author>
+      <name>/u/Illustrious-Cell5129</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxhs3b/libre_arcade_about_80_old_opensource_and_freely/"&gt;Libre Arcade: about 80 old open-source and freely released games, playable in the browser&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxhs3b/libre_arcade_about_80_old_opensource_and_freely/"/>
+    <published>2026-12-30T18:38:48.927000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxhl0r/how_kite_my_705_kib_rust_launcher_tells_a_windows/</id>
+    <title>How Kite, my 705 KiB Rust launcher, tells a Windows key tap from the end of Win+E</title>
+    <updated>2026-12-30T18:30:47.883000+00:00</updated>
+    <author>
+      <name>/u/RabbitAntique4970</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxhl0r/how_kite_my_705_kib_rust_launcher_tells_a_windows/"&gt;How Kite, my 705 KiB Rust launcher, tells a Windows key tap from the end of Win+E&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxhl0r/how_kite_my_705_kib_rust_launcher_tells_a_windows/"/>
+    <published>2026-12-30T18:30:47.883000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxhj6u/videos_didnt_help_me_learn_and_build_so_i_vibe/</id>
+    <title>Videos didn't help me learn and build, so I vibe coded a plugin that does both at once</title>
+    <updated>2026-12-30T18:28:51.578000+00:00</updated>
+    <author>
+      <name>/u/Abde_Villiers17</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxhj6u/videos_didnt_help_me_learn_and_build_so_i_vibe/"&gt;Videos didn&amp;#x27;t help me learn and build, so I vibe coded a plugin that does both at once&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxhj6u/videos_didnt_help_me_learn_and_build_so_i_vibe/"/>
+    <published>2026-12-30T18:28:51.578000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxgjmj/cansei_de_reexplicar_tudo_pra_cada_ia_resolvi_e/</id>
     <title>Cansei de reexplicar tudo pra cada IA. Resolvi — e liberei de graça.</title>
@@ -137,148 +280,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxens3/any_agent_to_alexa_talk_to_claude_code_opencode/"&gt;Any Agent to Alexa: talk to Claude Code, OpenCode and Codex through an Echo&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxens3/any_agent_to_alexa_talk_to_claude_code_opencode/"/>
     <published>2026-12-30T16:36:01.933000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxef5e/one_todo_app_drawn_100_ways_with_css_only_each/</id>
-    <title>One to-do app drawn 100 ways with CSS only. Each look is also a DESIGN.md for coding agents</title>
-    <updated>2026-12-30T16:26:36.206000+00:00</updated>
-    <author>
-      <name>/u/ConfectionSpecific48</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxef5e/one_todo_app_drawn_100_ways_with_css_only_each/"&gt;One to-do app drawn 100 ways with CSS only. Each look is also a DESIGN.md for coding agents&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxef5e/one_todo_app_drawn_100_ways_with_css_only_each/"/>
-    <published>2026-12-30T16:26:36.206000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxed1f/i_built_woodbin_a_rust_cli_for_cleaning_up_git/</id>
-    <title>I built Woodbin, a Rust CLI for cleaning up Git worktrees</title>
-    <updated>2026-12-30T16:24:12.750000+00:00</updated>
-    <author>
-      <name>/u/Infinite_Weather_173</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxed1f/i_built_woodbin_a_rust_cli_for_cleaning_up_git/"&gt;I built Woodbin, a Rust CLI for cleaning up Git worktrees&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxed1f/i_built_woodbin_a_rust_cli_for_cleaning_up_git/"/>
-    <published>2026-12-30T16:24:12.750000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxdvk9/zepaskills_agent_skills_mcp_server_so_claude/</id>
-    <title>zepa-skills — Agent Skills + MCP server so Claude Code/Codex/Cursor stop inventing syntax for my language</title>
-    <updated>2026-12-30T16:04:40.487000+00:00</updated>
-    <author>
-      <name>/u/hidecard</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxdvk9/zepaskills_agent_skills_mcp_server_so_claude/"&gt;zepa-skills — Agent Skills + MCP server so Claude Code/Codex/Cursor stop inventing syntax for my language&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxdvk9/zepaskills_agent_skills_mcp_server_so_claude/"/>
-    <published>2026-12-30T16:04:40.487000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxdqe3/i_built_an_opensource_ai_agent_orchestrator_with/</id>
-    <title>I built an open-source AI agent orchestrator with zero runtime dependencies</title>
-    <updated>2026-12-30T15:59:21.033000+00:00</updated>
-    <author>
-      <name>/u/dipargu</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxdqe3/i_built_an_opensource_ai_agent_orchestrator_with/"&gt;I built an open-source AI agent orchestrator with zero runtime dependencies&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxdqe3/i_built_an_opensource_ai_agent_orchestrator_with/"/>
-    <published>2026-12-30T15:59:21.033000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxdfjs/zerodependency_go_cli_static_webpkipqc/</id>
-    <title>Zero-dependency Go CLI &amp; static WebPKI/PQC observatory (X25519MLKEM768, CCADB 2027 P-256 distrust, CycloneDX 1.7 CBOM)</title>
-    <updated>2026-12-30T15:47:24.690000+00:00</updated>
-    <author>
-      <name>/u/Useful-Ordinary-2697</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxdfjs/zerodependency_go_cli_static_webpkipqc/"&gt;Zero-dependency Go CLI &amp;amp; static WebPKI/PQC observatory (X25519MLKEM768, CCADB 2027 P-256 distrust, CycloneDX 1.7 CBOM)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxdfjs/zerodependency_go_cli_static_webpkipqc/"/>
-    <published>2026-12-30T15:47:24.690000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxd7nq/launch_an_agent_skill_that_films_your_repo_as_it/</id>
-    <title>Launch: an agent skill that films your repo as it really runs and tells you when the video is out of date</title>
-    <updated>2026-12-30T15:38:37.351000+00:00</updated>
-    <author>
-      <name>/u/Ill_Appeal4173</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxd7nq/launch_an_agent_skill_that_films_your_repo_as_it/"&gt;Launch: an agent skill that films your repo as it really runs and tells you when the video is out of date&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxd7nq/launch_an_agent_skill_that_films_your_repo_as_it/"/>
-    <published>2026-12-30T15:38:37.351000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxcxfs/windows_security_auditing_and_network_diagnostics/</id>
-    <title>Windows security auditing and network diagnostics in one tool (open-source)</title>
-    <updated>2026-12-30T15:27:06.133000+00:00</updated>
-    <author>
-      <name>/u/MennyLevinski</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxcxfs/windows_security_auditing_and_network_diagnostics/"&gt;Windows security auditing and network diagnostics in one tool (open-source)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxcxfs/windows_security_auditing_and_network_diagnostics/"/>
-    <published>2026-12-30T15:27:06.133000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxcm78/i_built_smart_compact_auto_a_lightweight/</id>
-    <title>I built Smart Compact Auto — a lightweight, open-source Windows app to automate NTFS game &amp; app compression (zero third-party dependencies)</title>
-    <updated>2026-12-30T15:14:19.931000+00:00</updated>
-    <author>
-      <name>/u/TechSpectrum23</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxcm78/i_built_smart_compact_auto_a_lightweight/"&gt;I built Smart Compact Auto — a lightweight, open-source Windows app to automate NTFS game &amp;amp; app compression (zero third-party dependencies)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxcm78/i_built_smart_compact_auto_a_lightweight/"/>
-    <published>2026-12-30T15:14:19.931000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxce4y/have_you_ever_wanted_to_connect_ideas_and/</id>
-    <title>Have you ever wanted to connect ideas and actually see how they fit together? I built an open source app that does just that. Try it out for just 30 seconds.</title>
-    <updated>2026-12-30T15:05:13.841000+00:00</updated>
-    <author>
-      <name>/u/seljuz</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxce4y/have_you_ever_wanted_to_connect_ideas_and/"&gt;Have you ever wanted to connect ideas and actually see how they fit together? I built an open source app that does just that. Try it out for just 30 seconds.&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxce4y/have_you_ever_wanted_to_connect_ideas_and/"/>
-    <published>2026-12-30T15:05:13.841000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxbyot/brakvo_a_programming_language_with_spanish_and/</id>
-    <title>Brakvo – a programming language with Spanish and English keywords (own interpreter in Go, made in Puerto Rico)</title>
-    <updated>2026-12-30T14:47:21.439000+00:00</updated>
-    <author>
-      <name>/u/brakvo</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxbyot/brakvo_a_programming_language_with_spanish_and/"&gt;Brakvo – a programming language with Spanish and English keywords (own interpreter in Go, made in Puerto Rico)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxbyot/brakvo_a_programming_language_with_spanish_and/"/>
-    <published>2026-12-30T14:47:21.439000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxbxe8/hydridaeneo/</id>
-    <title>hydridae-neo</title>
-    <updated>2026-12-30T14:45:43.776000+00:00</updated>
-    <author>
-      <name>/u/decaprox</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxbxe8/hydridaeneo/"&gt;hydridae-neo&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxbxe8/hydridaeneo/"/>
-    <published>2026-12-30T14:45:43.776000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxbwi4/i_built_an_ai_agent_to_automate_parts_of_my/</id>
-    <title>I built an AI agent to automate parts of my Kaggle workflow. Would love some feedback!</title>
-    <updated>2026-12-30T14:44:39.833000+00:00</updated>
-    <author>
-      <name>/u/rugveed</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxbwi4/i_built_an_ai_agent_to_automate_parts_of_my/"&gt;I built an AI agent to automate parts of my Kaggle workflow. Would love some feedback!&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxbwi4/i_built_an_ai_agent_to_automate_parts_of_my/"/>
-    <published>2026-12-30T14:44:39.833000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxbv75/yamaha_remote_control_musiccast_receivers_from/</id>
-    <title>Yamaha Remote: control MusicCast receivers from your browser, no account or cloud</title>
-    <updated>2026-12-30T14:43:05.881000+00:00</updated>
-    <author>
-      <name>/u/Ludoo02</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxbv75/yamaha_remote_control_musiccast_receivers_from/"&gt;Yamaha Remote: control MusicCast receivers from your browser, no account or cloud&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxbv75/yamaha_remote_control_musiccast_receivers_from/"/>
-    <published>2026-12-30T14:43:05.881000+00:00</published>
   </entry>
 </feed>

@@ -2,10 +2,44 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-30T17:52:12.812000+00:00</updated>
+  <updated>2026-12-30T19:13:54.232000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yxiol9/whatsapp_ignoring_global_vibration_length_on/</id>
+    <title>WhatsApp ignoring global vibration length on Android?</title>
+    <updated>2026-12-30T19:13:54.232000+00:00</updated>
+    <author>
+      <name>/u/WeOfferTheSun</name>
+    </author>
+    <content type="html">Changed Vibrate in WhatsApp&amp;#x27;s notification settings, but every chat still uses the default buzz. Resetting notification settings didn&amp;#x27;t fix it either, and I&amp;#x27;m not editing chats one by one.&lt;br&gt;&lt;br&gt;​Anyone found a real fix for this (ROM/HyperOS quirk, notification channel issue, or a clean workaround)?</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yxiol9/whatsapp_ignoring_global_vibration_length_on/"/>
+    <published>2026-12-30T19:13:54.232000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yxinaz/please_help_me/</id>
+    <title>please help me</title>
+    <updated>2026-12-30T19:12:30.857000+00:00</updated>
+    <author>
+      <name>/u/yeezus_1163</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/hwz28rjjxqai1.png" alt="please help me" loading="lazy"&gt; &lt;a href="https://i.redd.it/hwz28rjjxqai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yxinaz/please_help_me/"/>
+    <link href="https://i.redd.it/hwz28rjjxqai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-30T19:12:30.857000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yxhvkm/usernames/</id>
+    <title>Usernames</title>
+    <updated>2026-12-30T18:42:33.934000+00:00</updated>
+    <author>
+      <name>/u/ihatespurs4life</name>
+    </author>
+    <content type="html">So WhatsApp announced usernames in June earlier this year that they was coming at the end of year and here we are 2 days until the end of the year and still no usernames roll out worldwide &lt;br&gt;&lt;br&gt;Just curious what the hold up is and if there is why can’t WhatsApp make an announcement and say sorry there is a delay in a full usernames rollout ?</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yxhvkm/usernames/"/>
+    <published>2026-12-30T18:42:33.934000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yxgkwm/is_this_the_optimization_for_foldables_they_talk/</id>
     <title>Is this the optimization for foldables they talk about?</title>
@@ -256,38 +290,5 @@
     <content type="html">i have an ios and my friend has an android so findmy isnt available to have constant live location tracking, but i think when i have battery saver on my location will just not update in whatsapp? is there a way or do i just have to abandon battery saver forever? i tried google maps but it would drain my battery soooo fast... are there other apps also then? thank you!</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yx1g65/how_do_i_share_live_location_while_still_having/"/>
     <published>2026-12-30T04:57:42.380000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1ywwodg/whatsapp_is_testing_membership_questions_for/</id>
-    <title>WhatsApp is testing membership questions for groups on Android!</title>
-    <updated>2026-12-30T01:00:05.813000+00:00</updated>
-    <author>
-      <name>/u/WABetaInfo</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1ywwodg/whatsapp_is_testing_membership_questions_for/"&gt;WhatsApp is testing membership questions for groups on Android!&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1ywwodg/whatsapp_is_testing_membership_questions_for/"/>
-    <published>2026-12-30T01:00:05.813000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1ywtw6l/hey_how_many_reports_does_it_take_for_whatsapp_to/</id>
-    <title>hey how many reports does it take for whatsapp to ban someone?</title>
-    <updated>2026-12-29T22:57:43+00:00</updated>
-    <author>
-      <name>/u/Less-Ask-6600</name>
-    </author>
-    <content type="html">i jokingly reported someone for prank calling now i&amp;#x27;m worried he might actually get banned</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1ywtw6l/hey_how_many_reports_does_it_take_for_whatsapp_to/"/>
-    <published>2026-12-29T22:57:43+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yws5x5/whatsapp_account_freezes/</id>
-    <title>Whatsapp account freezes</title>
-    <updated>2026-12-29T21:41:59.726000+00:00</updated>
-    <author>
-      <name>/u/ZealousidealFee2925</name>
-    </author>
-    <content type="html">I had 2 numbers 1 on normal whatsapp and 1 on whatsapp business&lt;br&gt;One is personal the other for work. &lt;br&gt;&lt;br&gt;The business whatsapp freezes 2 seconds after going in and then kicks me out the app i deleted then re-installed the app it was normal until i logged into my number.&lt;br&gt;Then i deleted whatsapp business thinking it was the problem and i added account on normal whatsapp same thing happened.&lt;br&gt;I have 2 seconds to switch to my normal whatsapp or it freezes. So turns out the number/account was the problem. &lt;br&gt;&lt;br&gt;Whatsapp support is AI every fix they gave me didn’t work.&lt;br&gt;Has anyone experienced this its very weird its been like this for 2 days all my work chats are gone everything. &lt;br&gt;&lt;br&gt;If you know the fix i would really appreciate it even willing to pay.</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yws5x5/whatsapp_account_freezes/"/>
-    <published>2026-12-29T21:41:59.726000+00:00</published>
   </entry>
 </feed>
