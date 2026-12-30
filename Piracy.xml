@@ -2,10 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-30T15:25:21.295000+00:00</updated>
+  <updated>2026-12-30T15:57:24.094000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxdop0/if_you_record_music_from_spotify_web_player_using/</id>
+    <title>If you record music from Spotify web player using audacity, can Spotify detect this and suspend your account?</title>
+    <updated>2026-12-30T15:57:24.094000+00:00</updated>
+    <author>
+      <name>/u/RhubarbNo1760</name>
+    </author>
+    <content type="html">I’m technologically illiterate and have no idea how any of this stuff works. I’m hoping the more experienced people here can explain why or why not and ease my anxiety. &lt;br&gt;&lt;br&gt;I sampled a handful of songs straight from Spotify web yesterday and only realized a few hours afterwards that I may have made a mistake. Looking into it on Reddit, it seems like there are a handful of people using audacity to rip music who received emails from Spotify about copying being detected from outside of the application and having to pwomise they won’t steaw in order to get their account back. &lt;br&gt;&lt;br&gt;Well, I don’t use the app. I just use the web player. The programmers for programs built specifically for downloading your entire Spotify library insist that Spotify can’t actually tell when you’re recording music from it. But still, people say that they have been caught and have been banned for it. &lt;br&gt;&lt;br&gt;So… in a scenario where you record a song from Spotify by playing it in your web browser on the Spotify website with audacity set to record your computer audio, can Spotify tell you’re doing this?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxdop0/if_you_record_music_from_spotify_web_player_using/"/>
+    <published>2026-12-30T15:57:24.094000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxdho4/recommended_file_zip_virus_scanner/</id>
+    <title>Recommended file / zip Virus scanner</title>
+    <updated>2026-12-30T15:49:40.554000+00:00</updated>
+    <author>
+      <name>/u/le_box_o_treats</name>
+    </author>
+    <content type="html">So i only just recently started doing full torrenting. I&amp;#x27;ve downloaded plenty of rom files so I&amp;#x27;m not a super noob, but with all the news about vimms lair and other sites being compromised, I was wondering if there were any softwares you guys recommened to scan a zip file before extracting it to check for malware?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxdho4/recommended_file_zip_virus_scanner/"/>
+    <published>2026-12-30T15:49:40.554000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxd768/hello_there_mateys/</id>
+    <title>Hello there mateys!</title>
+    <updated>2026-12-30T15:38:05.608000+00:00</updated>
+    <author>
+      <name>/u/carrot_carrotson</name>
+    </author>
+    <content type="html">My brother has a laptop and I’m trying to convince him to hop on ship and sail the seven seas but it seems to frighten him a tad bit too much. &lt;br&gt;&lt;br&gt;He says that there could be malware or viruses that even a factory reset or a windows reinstall wouldn’t get rid of.&lt;br&gt;A Google search confirms that to be true but very rare.&lt;br&gt;I myself have acquired many zip files of games and I wanted to ask of the possibility of the zip files themselves containing malware and if we could test for them before transferring them over. &lt;br&gt;&lt;br&gt;By the way the reason for transferring my files is so we don’t go on any piracy websites on his own machine to avoid web viruses that could be instilled via redirects or unsafe websites. &lt;br&gt;&lt;br&gt;I mostly want reassurance for him and maybe a way to test the game files for malware. &lt;br&gt;&lt;br&gt;Thank you all for you time!</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxd768/hello_there_mateys/"/>
+    <published>2026-12-30T15:38:05.608000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yxcvv4/where_to_find_xbox360_title_updates/</id>
     <title>Where to find Xbox360 title updates?</title>
@@ -260,38 +293,5 @@
     <content type="html">Active IRCs?</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yx4im3/active_since_irc_and_chit_chatting_with_friends/"/>
     <published>2026-12-30T07:53:33.984000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yx3vk7/whats_going_to_be_future_proof/</id>
-    <title>What's going to be future proof?</title>
-    <updated>2026-12-30T07:14:00.284000+00:00</updated>
-    <author>
-      <name>/u/treideaaa</name>
-    </author>
-    <content type="html">I have a TCL android TV that I bought this year (it&amp;#x27;s a model from last year) and the most recent update was 6 months ago, now, I&amp;#x27;ve learned that they will brick it /slow it down with updates (happened to my sony android tv) so im refusing to update it. But, I have a feeling that is not going to last more than 10 years before aps won&amp;#x27;t run anymore. &lt;br&gt;&lt;br&gt;So, it got me thinking, what will be futureproof? &lt;br&gt;&lt;br&gt;Firesticks are getting locked and you won&amp;#x27;t be able to install whatever you want, and I feel that more will probably follow the example. &lt;br&gt;&lt;br&gt;I&amp;#x27;ve even tried android on a pi4 with 8gb and is quite laggy. &lt;br&gt;&lt;br&gt;And I feel like there&amp;#x27;s no good workaround other than a dumb TV and a specifically designated laptop to run grapheneos(or whatever flavour of android you prefer) on it. Or you can have like a streaming\seedbox and a designated player of choice.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yx3vk7/whats_going_to_be_future_proof/"/>
-    <published>2026-12-30T07:14:00.284000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yx36sf/is_there_any_ps5_websites_out_there_too/</id>
-    <title>Is there any Ps5 Websites out there too</title>
-    <updated>2026-12-30T06:33:20.697000+00:00</updated>
-    <author>
-      <name>/u/Different-Sky-6973</name>
-    </author>
-    <content type="html">Earlier I posted about asking for a good website for Nintendo roms I am currently wondering if there’s are also some for PlayStation 1-5 for my ps5 I have black box but It lacks certain games that I want but it would be best if it was on console but I’m ok if I need to use a USB</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yx36sf/is_there_any_ps5_websites_out_there_too/"/>
-    <published>2026-12-30T06:33:20.697000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yx349p/rugby_replays/</id>
-    <title>Rugby replays</title>
-    <updated>2026-12-30T06:29:13.190000+00:00</updated>
-    <author>
-      <name>/u/gramscisympathizer</name>
-    </author>
-    <content type="html">The site on FMHY rugby24 used to work but now i riddled with redirects I can’t get rid of on some divices. any alternatives?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yx349p/rugby_replays/"/>
-    <published>2026-12-30T06:29:13.190000+00:00</published>
   </entry>
 </feed>

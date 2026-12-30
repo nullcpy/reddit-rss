@@ -2,10 +2,54 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-30T15:27:06.133000+00:00</updated>
+  <updated>2026-12-30T16:04:40.487000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxdvk9/zepaskills_agent_skills_mcp_server_so_claude/</id>
+    <title>zepa-skills — Agent Skills + MCP server so Claude Code/Codex/Cursor stop inventing syntax for my language</title>
+    <updated>2026-12-30T16:04:40.487000+00:00</updated>
+    <author>
+      <name>/u/hidecard</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxdvk9/zepaskills_agent_skills_mcp_server_so_claude/"&gt;zepa-skills — Agent Skills + MCP server so Claude Code/Codex/Cursor stop inventing syntax for my language&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxdvk9/zepaskills_agent_skills_mcp_server_so_claude/"/>
+    <published>2026-12-30T16:04:40.487000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxdqe3/i_built_an_opensource_ai_agent_orchestrator_with/</id>
+    <title>I built an open-source AI agent orchestrator with zero runtime dependencies</title>
+    <updated>2026-12-30T15:59:21.033000+00:00</updated>
+    <author>
+      <name>/u/dipargu</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxdqe3/i_built_an_opensource_ai_agent_orchestrator_with/"&gt;I built an open-source AI agent orchestrator with zero runtime dependencies&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxdqe3/i_built_an_opensource_ai_agent_orchestrator_with/"/>
+    <published>2026-12-30T15:59:21.033000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxdfjs/zerodependency_go_cli_static_webpkipqc/</id>
+    <title>Zero-dependency Go CLI &amp; static WebPKI/PQC observatory (X25519MLKEM768, CCADB 2027 P-256 distrust, CycloneDX 1.7 CBOM)</title>
+    <updated>2026-12-30T15:47:24.690000+00:00</updated>
+    <author>
+      <name>/u/Useful-Ordinary-2697</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxdfjs/zerodependency_go_cli_static_webpkipqc/"&gt;Zero-dependency Go CLI &amp;amp; static WebPKI/PQC observatory (X25519MLKEM768, CCADB 2027 P-256 distrust, CycloneDX 1.7 CBOM)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxdfjs/zerodependency_go_cli_static_webpkipqc/"/>
+    <published>2026-12-30T15:47:24.690000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxd7nq/launch_an_agent_skill_that_films_your_repo_as_it/</id>
+    <title>Launch: an agent skill that films your repo as it really runs and tells you when the video is out of date</title>
+    <updated>2026-12-30T15:38:37.351000+00:00</updated>
+    <author>
+      <name>/u/Ill_Appeal4173</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxd7nq/launch_an_agent_skill_that_films_your_repo_as_it/"&gt;Launch: an agent skill that films your repo as it really runs and tells you when the video is out of date&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxd7nq/launch_an_agent_skill_that_films_your_repo_as_it/"/>
+    <published>2026-12-30T15:38:37.351000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxcxfs/windows_security_auditing_and_network_diagnostics/</id>
     <title>Windows security auditing and network diagnostics in one tool (open-source)</title>
@@ -236,49 +280,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx9jeg/meelin_a_coding_agent_that_remembers_your_project/"&gt;Meelin — a coding agent that remembers your project and builds its own tools (MIT, local models welcome)&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx9jeg/meelin_a_coding_agent_that_remembers_your_project/"/>
     <published>2026-12-30T12:55:56.606000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx8jgt/portforge_an_opensource_cybersecurity_learning/</id>
-    <title>PORTFORGE: An open-source cybersecurity learning project using controlled local environments</title>
-    <updated>2026-12-30T12:01:54.658000+00:00</updated>
-    <author>
-      <name>/u/VulnForge_Official</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx8jgt/portforge_an_opensource_cybersecurity_learning/"&gt;PORTFORGE: An open-source cybersecurity learning project using controlled local environments&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx8jgt/portforge_an_opensource_cybersecurity_learning/"/>
-    <published>2026-12-30T12:01:54.658000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx7xeh/lux_a_free_and_opensource_ssh_terminal_and/</id>
-    <title>Lux: a free and open-source SSH terminal and session manager for Windows, macOS and Linux.</title>
-    <updated>2026-12-30T11:26:45.823000+00:00</updated>
-    <author>
-      <name>/u/VIb0</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx7xeh/lux_a_free_and_opensource_ssh_terminal_and/"&gt;Lux: a free and open-source SSH terminal and session manager for Windows, macOS and Linux.&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx7xeh/lux_a_free_and_opensource_ssh_terminal_and/"/>
-    <published>2026-12-30T11:26:45.823000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx7tl1/showcase_upperflow_a_free_mit_claude_codecodex/</id>
-    <title>[Showcase] upper-flow: a free MIT Claude Code/Codex plugin that turns logged strong-model visual workflows into skills, with measured gains and limits</title>
-    <updated>2026-12-30T11:20:08.503000+00:00</updated>
-    <author>
-      <name>/u/FirmAstronaut9858</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx7tl1/showcase_upperflow_a_free_mit_claude_codecodex/"&gt;[Showcase] upper-flow: a free MIT Claude Code/Codex plugin that turns logged strong-model visual workflows into skills, with measured gains and limits&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx7tl1/showcase_upperflow_a_free_mit_claude_codecodex/"/>
-    <published>2026-12-30T11:20:08.503000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx7rp5/keyhole_zerodependency_go_cli_to_audit_and_scope/</id>
-    <title>keyhole - Zero-dependency Go CLI to audit and scope local AI agent credentials</title>
-    <updated>2026-12-30T11:17:00.582000+00:00</updated>
-    <author>
-      <name>/u/arnavghai19</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx7rp5/keyhole_zerodependency_go_cli_to_audit_and_scope/"&gt;keyhole - Zero-dependency Go CLI to audit and scope local AI agent credentials&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx7rp5/keyhole_zerodependency_go_cli_to_audit_and_scope/"/>
-    <published>2026-12-30T11:17:00.582000+00:00</published>
   </entry>
 </feed>

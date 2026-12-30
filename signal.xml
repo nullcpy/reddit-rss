@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/signal/.rss</id>
   <title>r/signal</title>
-  <updated>2026-12-29T03:22:51.896000+00:00</updated>
+  <updated>2026-12-30T15:40:49.970000+00:00</updated>
   <link href="https://www.reddit.com/r/signal/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/signal</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/signal/comments/1yxd9j6/numerical_pin_appearing_over_phone_screen_when/</id>
+    <title>Numerical pin appearing over phone screen when phone is locked?</title>
+    <updated>2026-12-30T15:40:49.970000+00:00</updated>
+    <author>
+      <name>/u/1choiceparalysis</name>
+    </author>
+    <content type="html">IOS, never happened before this update but think it could be to do with app switch or auto locking? Will appear even when phone is locked. &lt;img src="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" alt="Numerical pin appearing over phone screen when phone is locked?" loading="lazy"&gt;</content>
+    <link href="https://www.reddit.com/r/signal/comments/1yxd9j6/numerical_pin_appearing_over_phone_screen_when/"/>
+    <link href="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-30T15:40:49.970000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/signal/comments/1yw59or/swiftuiappkit_or_rust_app/</id>
     <title>SwiftUI/AppKit or Rust app?</title>
@@ -295,17 +307,5 @@
     <link href="https://www.reddit.com/r/signal/comments/1ypsxsg/is_there_a_workaround_for_location_sharing/"/>
     <link href="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-21T00:09:13.241000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/signal/comments/1yprcbl/messages_immediately_marked_as_read_and_timer/</id>
-    <title>Messages immediately marked as read and timer starts counting down on recipient device, but recipient has NOT opened the thread nor even unlocked their phone. Replicated this many times, and witnessed in person.</title>
-    <updated>2026-12-20T22:53:24.408000+00:00</updated>
-    <author>
-      <name>/u/Powerful-Process3355</name>
-    </author>
-    <content type="html">The following has been happening for months between me and one specific contact only, and happens EVERY time I message him. We have replicated it over and over:&lt;br&gt;&lt;br&gt;expiring messages are set to 1 hour.&lt;br&gt;&lt;br&gt;I send a message to this specific contact.&lt;br&gt;&lt;br&gt;I immediately get a read receipt (2 circles filled in) upon sending, as if he is currently in the thread…but my contact’s phone is locked and he has not read the message whatsoever.&lt;br&gt;&lt;br&gt;the timer begins to count down on his device, despite not having opened the message or even unlocked his phone.&lt;br&gt;&lt;br&gt;if he opens the thread after the 1 hour timer, he sees the messages for a split second then they disappear. If he opens the thread within the 1 hour, the timer has been counting down from the moment I sent the message.&lt;br&gt;&lt;br&gt;This is obviously concerning. &lt;br&gt;&lt;br&gt;We are both on iOS, latest version and latest version of Signal. He does not have any synced devices. I have one synced device (MacBook) but I’m not sure how that would impact his read receipts. &lt;br&gt;&lt;br&gt;Any ideas what could be going on? Is anyone else experiencing this? &lt;img src="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" alt="Messages immediately marked as read and timer starts counting down on recipient device, but recipient has NOT opened the thread nor even unlocked their phone. Replicated this many times, and witnessed in person." loading="lazy"&gt;</content>
-    <link href="https://www.reddit.com/r/signal/comments/1yprcbl/messages_immediately_marked_as_read_and_timer/"/>
-    <link href="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-20T22:53:24.408000+00:00</published>
   </entry>
 </feed>

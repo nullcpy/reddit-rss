@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/PiratingWebsites/.rss</id>
   <title>r/PiratingWebsites</title>
-  <updated>2026-12-30T15:32:31.258000+00:00</updated>
+  <updated>2026-12-30T16:13:11.250000+00:00</updated>
   <link href="https://www.reddit.com/r/PiratingWebsites/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/PiratingWebsites</subtitle>
@@ -17,6 +17,28 @@
     <link href="https://www.reddit.com/r/PiratingWebsites/comments/1xukk3d/welcome_to_rpiratingwebsites/"/>
     <link href="https://styles.redditmedia.com/t5_dr8nhf/styles/profileIcon_7nd7wya8gjai1.png?width=64&amp;height=64&amp;frame=1&amp;auto=webp&amp;crop=64%3A64%2Csmart&amp;s=0ed06e5774cefa83fe9d7b265316d07ab958f057"/>
     <published>2026-11-12T18:28:44.144000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiratingWebsites/comments/1yxe3ce/looking_for_an_invite_code_for_nflix_dot_eu/</id>
+    <title>Looking for an invite code for nflix (dot) eu</title>
+    <updated>2026-12-30T16:13:11.250000+00:00</updated>
+    <author>
+      <name>/u/ppldieandghost</name>
+    </author>
+    <content type="html">does anyone have a spare invitation code for nflix(dot)eu registration? would really appreciate it if you could share one via comment or DM. Thanks in advance!</content>
+    <link href="https://www.reddit.com/r/PiratingWebsites/comments/1yxe3ce/looking_for_an_invite_code_for_nflix_dot_eu/"/>
+    <published>2026-12-30T16:13:11.250000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiratingWebsites/comments/1yxd5e6/i_am_building_a_full_fledged_streaming_website/</id>
+    <title>I am building a full fledged streaming website? Need help with providers.</title>
+    <updated>2026-12-30T15:36:00.733000+00:00</updated>
+    <author>
+      <name>/u/Consistent_Car3383</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/PiratingWebsites/comments/1yxd5e6/i_am_building_a_full_fledged_streaming_website/"&gt;I am building a full fledged streaming website? Need help with providers.&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/PiratingWebsites/comments/1yxd5e6/i_am_building_a_full_fledged_streaming_website/"/>
+    <published>2026-12-30T15:36:00.733000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/PiratingWebsites/comments/1yxd28s/how_can_i_watch_the_harry_potter_show_without/</id>
@@ -241,17 +263,6 @@
     <published>2026-12-30T00:14:42.185000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/PiratingWebsites/comments/1ywv12r/code/</id>
-    <title>code</title>
-    <updated>2026-12-29T23:48:53.217000+00:00</updated>
-    <author>
-      <name>/u/Content-Lifeguard115</name>
-    </author>
-    <content type="html">does anyone have a nflixtv register code i could use? Please and thank you</content>
-    <link href="https://www.reddit.com/r/PiratingWebsites/comments/1ywv12r/code/"/>
-    <published>2026-12-29T23:48:53.217000+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.reddit.com/r/PiratingWebsites/comments/1ywumtr/no_more_eurydice_chapter_223/</id>
     <title>no more eurydice chapter 223</title>
     <updated>2026-12-29T23:30:51.739000+00:00</updated>
@@ -272,16 +283,5 @@
     <content type="html">Ive been trying to install it,but most of them are complicated OBB files or im not sure if they are safe,can anyone give me a site,or straight up link for where to download it? Ive been using apkvision but virustotal always flags the files so im uncertain</content>
     <link href="https://www.reddit.com/r/PiratingWebsites/comments/1ywu1wj/does_anyone_know_where_and_how_i_can_download/"/>
     <published>2026-12-29T23:04:49.495000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiratingWebsites/comments/1ywtt8x/anyone_got_a_free_streameast_alternative/</id>
-    <title>anyone got a free streameast alternative</title>
-    <updated>2026-12-29T22:54:02.853000+00:00</updated>
-    <author>
-      <name>/u/Scatman76</name>
-    </author>
-    <content type="html">yeah so im sure most are aware streameast is ceasing its free streams due to people using adblockers, and i will never pay for league pass or sunday ticket (or streameast) so if anyone has a reliable website they use to watch their sports pop it in the comments, thanks</content>
-    <link href="https://www.reddit.com/r/PiratingWebsites/comments/1ywtt8x/anyone_got_a_free_streameast_alternative/"/>
-    <published>2026-12-29T22:54:02.853000+00:00</published>
   </entry>
 </feed>

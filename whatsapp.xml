@@ -2,10 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-30T15:07:44.305000+00:00</updated>
+  <updated>2026-12-30T16:06:40.166000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yxdxfb/what_happened/</id>
+    <title>What happened???</title>
+    <updated>2026-12-30T16:06:40.166000+00:00</updated>
+    <author>
+      <name>/u/NoRabbit4793</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/6kwlvbwd0qai1.jpeg" alt="What happened???" loading="lazy"&gt; &lt;a href="https://i.redd.it/6kwlvbwd0qai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yxdxfb/what_happened/"/>
+    <link href="https://i.redd.it/6kwlvbwd0qai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-30T16:06:40.166000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yxdcp2/username_in_eu/</id>
+    <title>Username in EU ?</title>
+    <updated>2026-12-30T15:44:22.701000+00:00</updated>
+    <author>
+      <name>/u/HalfCenturyHero</name>
+    </author>
+    <content type="html">Anyone know when username option will be available in EU (Denmark) &lt;br&gt;&lt;br&gt;In the app it just says it on the way</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yxdcp2/username_in_eu/"/>
+    <published>2026-12-30T15:44:22.701000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yxcgdi/update_i_got_my_whatsapp_account_back_after_60/</id>
     <title>UPDATE: I GOT MY WHATSAPP ACCOUNT BACK AFTER 60 DAYS! 🎉</title>
@@ -265,28 +288,5 @@
     <link href="https://www.reddit.com/r/whatsapp/comments/1ywkco6/não_paro_de_tomar_restrições_seguidas/"/>
     <link href="https://i.redd.it/q5dq6ttjziai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-29T16:31:13.212000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1ywjf0s/now_isnt_whatsapp_also_free/</id>
-    <title>Now isn't WhatsApp also free?</title>
-    <updated>2026-12-29T15:53:57.830000+00:00</updated>
-    <author>
-      <name>/u/No-Arm1744</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/jt778jf7tiai1.jpeg" alt="Now isn&amp;#x27;t WhatsApp also free?" loading="lazy"&gt; &lt;a href="https://i.redd.it/jt778jf7tiai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1ywjf0s/now_isnt_whatsapp_also_free/"/>
-    <link href="https://i.redd.it/jt778jf7tiai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-29T15:53:57.830000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1ywhhvh/my_account_has_been_compromised/</id>
-    <title>My account has been compromised</title>
-    <updated>2026-12-29T14:34:38.781000+00:00</updated>
-    <author>
-      <name>/u/DefiantStudy4996</name>
-    </author>
-    <content type="html">Ive been getting these notifications that somebody’s trying to log into my account for a week now, kept ignoring them as i has 2 step verification, but today after waking up, it said my number was moved to a different phone and logged me out, i contacted WhatsApp support immediately and they said they logged everyone out, i tried logging in, received the code, but i cant seem to really remember my 2Fa, i remember my pin but the password not really, what are my options right now? Can the hacker still get into my account? How can i get my account back? This is so frustrating it’s happening on a big exam night and i really need whatsapp.</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1ywhhvh/my_account_has_been_compromised/"/>
-    <published>2026-12-29T14:34:38.781000+00:00</published>
   </entry>
 </feed>
