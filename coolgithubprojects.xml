@@ -2,10 +2,164 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-30T13:43:13.061000+00:00</updated>
+  <updated>2026-12-30T15:27:06.133000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxcxfs/windows_security_auditing_and_network_diagnostics/</id>
+    <title>Windows security auditing and network diagnostics in one tool (open-source)</title>
+    <updated>2026-12-30T15:27:06.133000+00:00</updated>
+    <author>
+      <name>/u/MennyLevinski</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxcxfs/windows_security_auditing_and_network_diagnostics/"&gt;Windows security auditing and network diagnostics in one tool (open-source)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxcxfs/windows_security_auditing_and_network_diagnostics/"/>
+    <published>2026-12-30T15:27:06.133000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxcm78/i_built_smart_compact_auto_a_lightweight/</id>
+    <title>I built Smart Compact Auto — a lightweight, open-source Windows app to automate NTFS game &amp; app compression (zero third-party dependencies)</title>
+    <updated>2026-12-30T15:14:19.931000+00:00</updated>
+    <author>
+      <name>/u/TechSpectrum23</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxcm78/i_built_smart_compact_auto_a_lightweight/"&gt;I built Smart Compact Auto — a lightweight, open-source Windows app to automate NTFS game &amp;amp; app compression (zero third-party dependencies)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxcm78/i_built_smart_compact_auto_a_lightweight/"/>
+    <published>2026-12-30T15:14:19.931000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxce4y/have_you_ever_wanted_to_connect_ideas_and/</id>
+    <title>Have you ever wanted to connect ideas and actually see how they fit together? I built an open source app that does just that. Try it out for just 30 seconds.</title>
+    <updated>2026-12-30T15:05:13.841000+00:00</updated>
+    <author>
+      <name>/u/seljuz</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxce4y/have_you_ever_wanted_to_connect_ideas_and/"&gt;Have you ever wanted to connect ideas and actually see how they fit together? I built an open source app that does just that. Try it out for just 30 seconds.&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxce4y/have_you_ever_wanted_to_connect_ideas_and/"/>
+    <published>2026-12-30T15:05:13.841000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxbyot/brakvo_a_programming_language_with_spanish_and/</id>
+    <title>Brakvo – a programming language with Spanish and English keywords (own interpreter in Go, made in Puerto Rico)</title>
+    <updated>2026-12-30T14:47:21.439000+00:00</updated>
+    <author>
+      <name>/u/brakvo</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxbyot/brakvo_a_programming_language_with_spanish_and/"&gt;Brakvo – a programming language with Spanish and English keywords (own interpreter in Go, made in Puerto Rico)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxbyot/brakvo_a_programming_language_with_spanish_and/"/>
+    <published>2026-12-30T14:47:21.439000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxbxe8/hydridaeneo/</id>
+    <title>hydridae-neo</title>
+    <updated>2026-12-30T14:45:43.776000+00:00</updated>
+    <author>
+      <name>/u/decaprox</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxbxe8/hydridaeneo/"&gt;hydridae-neo&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxbxe8/hydridaeneo/"/>
+    <published>2026-12-30T14:45:43.776000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxbwi4/i_built_an_ai_agent_to_automate_parts_of_my/</id>
+    <title>I built an AI agent to automate parts of my Kaggle workflow. Would love some feedback!</title>
+    <updated>2026-12-30T14:44:39.833000+00:00</updated>
+    <author>
+      <name>/u/rugveed</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxbwi4/i_built_an_ai_agent_to_automate_parts_of_my/"&gt;I built an AI agent to automate parts of my Kaggle workflow. Would love some feedback!&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxbwi4/i_built_an_ai_agent_to_automate_parts_of_my/"/>
+    <published>2026-12-30T14:44:39.833000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxbv75/yamaha_remote_control_musiccast_receivers_from/</id>
+    <title>Yamaha Remote: control MusicCast receivers from your browser, no account or cloud</title>
+    <updated>2026-12-30T14:43:05.881000+00:00</updated>
+    <author>
+      <name>/u/Ludoo02</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxbv75/yamaha_remote_control_musiccast_receivers_from/"&gt;Yamaha Remote: control MusicCast receivers from your browser, no account or cloud&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxbv75/yamaha_remote_control_musiccast_receivers_from/"/>
+    <published>2026-12-30T14:43:05.881000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxbryb/interactive_math_demos_in_plain_webglcanvas_no/</id>
+    <title>[Interactive math demos in plain WebGL/Canvas, no framework] - Moving Math</title>
+    <updated>2026-12-30T14:39:09.889000+00:00</updated>
+    <author>
+      <name>/u/Honest-Inspection184</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxbryb/interactive_math_demos_in_plain_webglcanvas_no/"&gt;[Interactive math demos in plain WebGL/Canvas, no framework] - Moving Math&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxbryb/interactive_math_demos_in_plain_webglcanvas_no/"/>
+    <published>2026-12-30T14:39:09.889000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxbr6w/drag_a_slider_and_a_real_cad_gearbox_rebuilds_in/</id>
+    <title>Drag a slider and a real CAD gearbox rebuilds in your browser (open source)</title>
+    <updated>2026-12-30T14:38:14.674000+00:00</updated>
+    <author>
+      <name>/u/anerco</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxbr6w/drag_a_slider_and_a_real_cad_gearbox_rebuilds_in/"&gt;Drag a slider and a real CAD gearbox rebuilds in your browser (open source)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxbr6w/drag_a_slider_and_a_real_cad_gearbox_rebuilds_in/"/>
+    <published>2026-12-30T14:38:14.674000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxbn8q/llmman_run_any_agent_on_any_model_start_claude/</id>
+    <title>llmman - Run any agent on any model: start Claude Code, Codex or OpenCode on a model on your own machine with one command</title>
+    <updated>2026-12-30T14:33:19.489000+00:00</updated>
+    <author>
+      <name>/u/Dear-Communication20</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxbn8q/llmman_run_any_agent_on_any_model_start_claude/"&gt;llmman - Run any agent on any model: start Claude Code, Codex or OpenCode on a model on your own machine with one command&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxbn8q/llmman_run_any_agent_on_any_model_start_claude/"/>
+    <published>2026-12-30T14:33:19.489000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxb97x/i_built_herdrforeman_so_one_coding_agent_can/</id>
+    <title>I built herdr-foreman so one coding agent can split a task across popular harnesses</title>
+    <updated>2026-12-30T14:16:19.404000+00:00</updated>
+    <author>
+      <name>/u/Qubix73311</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxb97x/i_built_herdrforeman_so_one_coding_agent_can/"&gt;I built herdr-foreman so one coding agent can split a task across popular harnesses&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxb97x/i_built_herdrforeman_so_one_coding_agent_can/"/>
+    <published>2026-12-30T14:16:19.404000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxb7oa/github_tsvlgdglanceagent_see_what_your_ai_agents/</id>
+    <title>GitHub - tsvlgd/glanceagent: See what your AI Agents are doing, right in your top bar</title>
+    <updated>2026-12-30T14:14:23.410000+00:00</updated>
+    <author>
+      <name>/u/Head-Bug3449</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxb7oa/github_tsvlgdglanceagent_see_what_your_ai_agents/"&gt;GitHub - tsvlgd/glanceagent: See what your AI Agents are doing, right in your top bar&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxb7oa/github_tsvlgdglanceagent_see_what_your_ai_agents/"/>
+    <published>2026-12-30T14:14:23.410000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxb3jt/hi_everyone_i_made_a_arm64_compiler_for_termux/</id>
+    <title>Hi everyone i made a Arm64 compiler for Termux</title>
+    <updated>2026-12-30T14:09:16.913000+00:00</updated>
+    <author>
+      <name>/u/Scripter123511_Git</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxb3jt/hi_everyone_i_made_a_arm64_compiler_for_termux/"&gt;Hi everyone i made a Arm64 compiler for Termux&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxb3jt/hi_everyone_i_made_a_arm64_compiler_for_termux/"/>
+    <published>2026-12-30T14:09:16.913000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxb22e/github_m0hassankicadterrarium_your_kicad_project/</id>
+    <title>GitHub - m0-hassan/kicad-terrarium: Your KiCad project, complete on any computer. A CLI and MCP server that verifies and seals PCB designs in one repository.</title>
+    <updated>2026-12-30T14:07:19.550000+00:00</updated>
+    <author>
+      <name>/u/pyxel_-</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxb22e/github_m0hassankicadterrarium_your_kicad_project/"&gt;GitHub - m0-hassan/kicad-terrarium: Your KiCad project, complete on any computer. A CLI and MCP server that verifies and seals PCB designs in one repository.&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxb22e/github_m0hassankicadterrarium_your_kicad_project/"/>
+    <published>2026-12-30T14:07:19.550000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxaiw0/i_wasnt_happy_with_the_ui_and_usage_of_any_agents/</id>
     <title>I wasn't happy with the UI and usage of any agents manager, so I wrote my own in Blood</title>
@@ -84,17 +238,6 @@
     <published>2026-12-30T12:55:56.606000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx8qib/flaredantic_your_agent_builds_it_you_open_it_on/</id>
-    <title>Flaredantic: Your agent builds it. You open it on your phone.</title>
-    <updated>2026-12-30T12:12:40.865000+00:00</updated>
-    <author>
-      <name>/u/river0069</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx8qib/flaredantic_your_agent_builds_it_you_open_it_on/"&gt;Flaredantic: Your agent builds it. You open it on your phone.&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx8qib/flaredantic_your_agent_builds_it_you_open_it_on/"/>
-    <published>2026-12-30T12:12:40.865000+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx8jgt/portforge_an_opensource_cybersecurity_learning/</id>
     <title>PORTFORGE: An open-source cybersecurity learning project using controlled local environments</title>
     <updated>2026-12-30T12:01:54.658000+00:00</updated>
@@ -137,148 +280,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx7rp5/keyhole_zerodependency_go_cli_to_audit_and_scope/"&gt;keyhole - Zero-dependency Go CLI to audit and scope local AI agent credentials&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx7rp5/keyhole_zerodependency_go_cli_to_audit_and_scope/"/>
     <published>2026-12-30T11:17:00.582000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx7qlb/tavilyd_selfhosted_tavily_exa_alternative_with/</id>
-    <title>Tavilyd – Self-hosted Tavily &amp; Exa alternative with streaming search, browser research and MCP</title>
-    <updated>2026-12-30T11:15:09.456000+00:00</updated>
-    <author>
-      <name>/u/Appropriate-Try-1998</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx7qlb/tavilyd_selfhosted_tavily_exa_alternative_with/"&gt;Tavilyd – Self-hosted Tavily &amp;amp; Exa alternative with streaming search, browser research and MCP&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx7qlb/tavilyd_selfhosted_tavily_exa_alternative_with/"/>
-    <published>2026-12-30T11:15:09.456000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx7oe2/epimetheus_v100_a_local_proxy_that_gates_and_undo/</id>
-    <title>Epimetheus v1.0.0 – A local proxy that gates and undo AI agent effects (no SDK)</title>
-    <updated>2026-12-30T11:11:28.427000+00:00</updated>
-    <author>
-      <name>/u/TONY140600</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx7oe2/epimetheus_v100_a_local_proxy_that_gates_and_undo/"&gt;Epimetheus v1.0.0 – A local proxy that gates and undo AI agent effects (no SDK)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx7oe2/epimetheus_v100_a_local_proxy_that_gates_and_undo/"/>
-    <published>2026-12-30T11:11:28.427000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx6wj9/made_a_twoperson_video_call_with_no_account/</id>
-    <title>Made a two-person video call with no account: feedback on the connection step?</title>
-    <updated>2026-12-30T10:24:11.737000+00:00</updated>
-    <author>
-      <name>/u/LiveIndication1344</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx6wj9/made_a_twoperson_video_call_with_no_account/"&gt;Made a two-person video call with no account: feedback on the connection step?&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx6wj9/made_a_twoperson_video_call_with_no_account/"/>
-    <published>2026-12-30T10:24:11.737000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx6jr7/c_compiler_that_runs_on_gpus/</id>
-    <title>C compiler that runs on GPUs.</title>
-    <updated>2026-12-30T10:02:28.264000+00:00</updated>
-    <author>
-      <name>/u/sharanoth</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx6jr7/c_compiler_that_runs_on_gpus/"&gt;C compiler that runs on GPUs.&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx6jr7/c_compiler_that_runs_on_gpus/"/>
-    <published>2026-12-30T10:02:28.264000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx6hz2/want_your_first_cve_or_want_to_find_the_hole_in/</id>
-    <title>Want your first CVE? Or want to find the hole in your repo before someone else does? Same tool</title>
-    <updated>2026-12-30T09:59:39.570000+00:00</updated>
-    <author>
-      <name>/u/Ok_Investigator_3059</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx6hz2/want_your_first_cve_or_want_to_find_the_hole_in/"&gt;Want your first CVE? Or want to find the hole in your repo before someone else does? Same tool&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx6hz2/want_your_first_cve_or_want_to_find_the_hole_in/"/>
-    <published>2026-12-30T09:59:39.570000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx69s5/github_swarmloopswarmloop_coding_agents_that_work/</id>
-    <title>GitHub - swarmloop/swarmloop: Coding agents that work through a whole milestone for days, and check every change before it merges. Self-hosted, for Claude Code, Codex and Cursor.</title>
-    <updated>2026-12-30T09:45:02.052000+00:00</updated>
-    <author>
-      <name>/u/inshopgroup</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx69s5/github_swarmloopswarmloop_coding_agents_that_work/"&gt;GitHub - swarmloop/swarmloop: Coding agents that work through a whole milestone for days, and check every change before it merges. Self-hosted, for Claude Code, Codex and Cursor.&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx69s5/github_swarmloopswarmloop_coding_agents_that_work/"/>
-    <published>2026-12-30T09:45:02.052000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx61yh/desktop_app_that_runs_several_coding_agents_in/</id>
-    <title>Desktop app that runs several coding agents in parallel, each in its own git worktree - Alraune</title>
-    <updated>2026-12-30T09:31:00.479000+00:00</updated>
-    <author>
-      <name>/u/Basic_Yesterday_8561</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx61yh/desktop_app_that_runs_several_coding_agents_in/"&gt;Desktop app that runs several coding agents in parallel, each in its own git worktree - Alraune&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx61yh/desktop_app_that_runs_several_coding_agents_in/"/>
-    <published>2026-12-30T09:31:00.479000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx5yfn/i_built_sweep_it_reclaims_the_disk_space_ai/</id>
-    <title>I built sweep: it reclaims the disk space AI coding agents leave behind (worktrees, build folders, caches) and checks git state before touching anything</title>
-    <updated>2026-12-30T09:24:33.260000+00:00</updated>
-    <author>
-      <name>/u/xDix_</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx5yfn/i_built_sweep_it_reclaims_the_disk_space_ai/"&gt;I built sweep: it reclaims the disk space AI coding agents leave behind (worktrees, build folders, caches) and checks git state before touching anything&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx5yfn/i_built_sweep_it_reclaims_the_disk_space_ai/"/>
-    <published>2026-12-30T09:24:33.260000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx5kzr/github_keven1024yaniko_a_nextgeneration_httpbin/</id>
-    <title>GitHub - keven1024/yaniko: A next-generation httpbin for API developers and teams debugging upstream providers in LLM gateways.</title>
-    <updated>2026-12-30T09:00:43.096000+00:00</updated>
-    <author>
-      <name>/u/fuckself</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx5kzr/github_keven1024yaniko_a_nextgeneration_httpbin/"&gt;GitHub - keven1024/yaniko: A next-generation httpbin for API developers and teams debugging upstream providers in LLM gateways.&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx5kzr/github_keven1024yaniko_a_nextgeneration_httpbin/"/>
-    <published>2026-12-30T09:00:43.096000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx565h/openai_erlang_sdk_020_run_a_local_llm_directly/</id>
-    <title>OpenAI Erlang SDK 0.2.0 - Run a local LLM directly from the Erlang shell with Ollama</title>
-    <updated>2026-12-30T08:34:22.619000+00:00</updated>
-    <author>
-      <name>/u/vkatsuba</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx565h/openai_erlang_sdk_020_run_a_local_llm_directly/"&gt;OpenAI Erlang SDK 0.2.0 - Run a local LLM directly from the Erlang shell with Ollama&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx565h/openai_erlang_sdk_020_run_a_local_llm_directly/"/>
-    <published>2026-12-30T08:34:22.619000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx35oa/rusty_settings_windows_settings_rebuilt_in_rust/</id>
-    <title>Rusty Settings - Windows Settings rebuilt in Rust, undo for every change, now audited by a contributor with 17 PRs</title>
-    <updated>2026-12-30T06:31:26.280000+00:00</updated>
-    <author>
-      <name>/u/Next-Air-5339</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx35oa/rusty_settings_windows_settings_rebuilt_in_rust/"&gt;Rusty Settings - Windows Settings rebuilt in Rust, undo for every change, now audited by a contributor with 17 PRs&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx35oa/rusty_settings_windows_settings_rebuilt_in_rust/"/>
-    <published>2026-12-30T06:31:26.280000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx2z16/github_cyrisxdair_see_warm_air_move_with_a_webcam/</id>
-    <title>GitHub - CyrisXD/Air: See warm air move, with a webcam and a screen of dots. Runs in the browser with WebGPU.</title>
-    <updated>2026-12-30T06:20:34.881000+00:00</updated>
-    <author>
-      <name>/u/CyrisXD</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx2z16/github_cyrisxdair_see_warm_air_move_with_a_webcam/"&gt;GitHub - CyrisXD/Air: See warm air move, with a webcam and a screen of dots. Runs in the browser with WebGPU.&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx2z16/github_cyrisxdair_see_warm_air_move_with_a_webcam/"/>
-    <published>2026-12-30T06:20:34.881000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx2vw3/cueproof_checks_srt_and_webvtt_files_in_a_browser/</id>
-    <title>CueProof checks SRT and WebVTT files in a browser or a Node.js build, with no dependencies</title>
-    <updated>2026-12-30T06:15:30.150000+00:00</updated>
-    <author>
-      <name>/u/Lower-Grab9447</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx2vw3/cueproof_checks_srt_and_webvtt_files_in_a_browser/"&gt;CueProof checks SRT and WebVTT files in a browser or a Node.js build, with no dependencies&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx2vw3/cueproof_checks_srt_and_webvtt_files_in_a_browser/"/>
-    <published>2026-12-30T06:15:30.150000+00:00</published>
   </entry>
 </feed>

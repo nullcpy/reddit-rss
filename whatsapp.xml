@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-30T14:00:53.267000+00:00</updated>
+  <updated>2026-12-30T15:07:44.305000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yxcgdi/update_i_got_my_whatsapp_account_back_after_60/</id>
+    <title>UPDATE: I GOT MY WHATSAPP ACCOUNT BACK AFTER 60 DAYS! 🎉</title>
+    <updated>2026-12-30T15:07:44.305000+00:00</updated>
+    <author>
+      <name>/u/Equivalent-Year-6967</name>
+    </author>
+    <content type="html">I just wanted to share my experience in case it can help someone who&amp;#x27;s going through the same situation. &lt;br&gt;&lt;br&gt;My WhatsApp account was permanently banned, and I honestly thought I had lost it for good. &lt;br&gt;&lt;br&gt;I had to wait around 60 days, and today, December 30th, I finally managed to recover my account! &lt;br&gt;&lt;br&gt;I had seen several people on Reddit talking about getting their accounts back after 60 days, so I kept hoping it would work for me too. &lt;br&gt;&lt;br&gt;And guess what? IT WORKED!! &lt;br&gt;&lt;br&gt;So if your account has been banned, don&amp;#x27;t lose hope. My account was eventually restored after 60 days. &lt;br&gt;&lt;br&gt;I hope this gives some hope to others waiting for their accounts to come back. &lt;br&gt;&lt;br&gt;Good luck everyone! ❤️ &lt;br&gt;&lt;br&gt;If un need help come in the comments or in m&amp;#x27;y prívate messages!!!</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yxcgdi/update_i_got_my_whatsapp_account_back_after_60/"/>
+    <published>2026-12-30T15:07:44.305000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yxbl1m/does_this_mean_someone_has_unblocked_me_on/</id>
+    <title>Does this mean someone has unblocked me on WhatsApp?</title>
+    <updated>2026-12-30T14:30:39.291000+00:00</updated>
+    <author>
+      <name>/u/second_clue</name>
+    </author>
+    <content type="html">Hey guys, someone blocked me on WhatsApp a while ago, and I couldn’t see their name under their profile number. However, a few days ago, their name suddenly started appearing as ~XXXX &lt;br&gt;&lt;br&gt;What’s interesting is that when I check their profile from my other WhatsApp Business account, I still can’t see their name. &lt;br&gt;&lt;br&gt;Does this mean they’ve unblocked me on my personal number and possibly still have my number saved? Or is there another explanation for this? &lt;br&gt;&lt;br&gt;Has anyone else experienced something similar?</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yxbl1m/does_this_mean_someone_has_unblocked_me_on/"/>
+    <published>2026-12-30T14:30:39.291000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yxawsa/took_a_new_sim_registered_on_whatsapp_and_now_i/</id>
     <title>Took a new Sim, registered on WhatsApp and now I am facing a new problem</title>
@@ -266,29 +288,5 @@
     <content type="html">Ive been getting these notifications that somebody’s trying to log into my account for a week now, kept ignoring them as i has 2 step verification, but today after waking up, it said my number was moved to a different phone and logged me out, i contacted WhatsApp support immediately and they said they logged everyone out, i tried logging in, received the code, but i cant seem to really remember my 2Fa, i remember my pin but the password not really, what are my options right now? Can the hacker still get into my account? How can i get my account back? This is so frustrating it’s happening on a big exam night and i really need whatsapp.</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1ywhhvh/my_account_has_been_compromised/"/>
     <published>2026-12-29T14:34:38.781000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1ywhgkf/me_bloquearon_por_culpa_de_una_estafa/</id>
-    <title>Me Bloquearon por culpa de una Estafa</title>
-    <updated>2026-12-29T14:33:03.663000+00:00</updated>
-    <author>
-      <name>/u/Impossible-Volume-31</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/witb58wreiai1.png" alt="Me Bloquearon por culpa de una Estafa" loading="lazy"&gt; &lt;a href="https://i.redd.it/witb58wreiai1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1ywhgkf/me_bloquearon_por_culpa_de_una_estafa/"/>
-    <link href="https://i.redd.it/witb58wreiai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-29T14:33:03.663000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1ywgz5y/just_why/</id>
-    <title>Just why</title>
-    <updated>2026-12-29T14:11:41.284000+00:00</updated>
-    <author>
-      <name>/u/You_idi</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/5uqhmkmyaiai1.jpeg" alt="Just why" loading="lazy"&gt; &lt;a href="https://i.redd.it/5uqhmkmyaiai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1ywgz5y/just_why/"/>
-    <link href="https://i.redd.it/5uqhmkmyaiai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-29T14:11:41.284000+00:00</published>
   </entry>
 </feed>

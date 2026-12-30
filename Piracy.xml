@@ -2,10 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-30T14:04:04.145000+00:00</updated>
+  <updated>2026-12-30T15:25:21.295000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxcvv4/where_to_find_xbox360_title_updates/</id>
+    <title>Where to find Xbox360 title updates?</title>
+    <updated>2026-12-30T15:25:21.295000+00:00</updated>
+    <author>
+      <name>/u/GloomyPomegranate151</name>
+    </author>
+    <content type="html">I&amp;#x27;ve been playing the Skylanders franchise via the Core of Light launcher and it&amp;#x27;s been great, except I got to Imaginators and of course the disc doesn&amp;#x27;t come with the 1.1.0 update for the game, so I&amp;#x27;m locked out of some content. I&amp;#x27;ve looked in a lot of places but it doesn&amp;#x27;t seem to be listed. Does anyone know where might I find updates for Xbox 360 titles so I can finish this franchise?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxcvv4/where_to_find_xbox360_title_updates/"/>
+    <published>2026-12-30T15:25:21.295000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxclms/annas_alternative/</id>
+    <title>Anna's Alternative</title>
+    <updated>2026-12-30T15:13:42.608000+00:00</updated>
+    <author>
+      <name>/u/IslayMcGregor</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/Piracy/comments/1yxclms/annas_alternative/"&gt;Anna&amp;#x27;s Alternative&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxclms/annas_alternative/"/>
+    <published>2026-12-30T15:13:42.608000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxbpqd/romheaven_csf_tampermonkey_script_safe/</id>
+    <title>romheaven csf tampermonkey script safe?</title>
+    <updated>2026-12-30T14:36:22.850000+00:00</updated>
+    <author>
+      <name>/u/ActualThrowaway7856</name>
+    </author>
+    <content type="html">romheaven is in the fmhy list of sites but it asks me to install a tampermonkey script? I can&amp;#x27;t find any other threads talking about the script. &lt;br&gt;&lt;br&gt;Is it safe?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxbpqd/romheaven_csf_tampermonkey_script_safe/"/>
+    <published>2026-12-30T14:36:22.850000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yxazi7/fitgirl_downloads_on_a_steam_deck/</id>
     <title>Fitgirl downloads on a Steam Deck?</title>
@@ -229,17 +262,6 @@
     <published>2026-12-30T07:53:33.984000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yx470x/is_there_a_site_to_dl_fantia_content/</id>
-    <title>Is there a site to DL fantia content?</title>
-    <updated>2026-12-30T07:33:17.283000+00:00</updated>
-    <author>
-      <name>/u/Jayoshiwa</name>
-    </author>
-    <content type="html">Specifically Sxxsyndrome works. Ive been looking through sukebei. I found some content but i cant find recent ones.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yx470x/is_there_a_site_to_dl_fantia_content/"/>
-    <published>2026-12-30T07:33:17.283000+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yx3vk7/whats_going_to_be_future_proof/</id>
     <title>What's going to be future proof?</title>
     <updated>2026-12-30T07:14:00.284000+00:00</updated>
@@ -271,27 +293,5 @@
     <content type="html">The site on FMHY rugby24 used to work but now i riddled with redirects I can’t get rid of on some divices. any alternatives?</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yx349p/rugby_replays/"/>
     <published>2026-12-30T06:29:13.190000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yx31br/90s_reality_check_network_emag/</id>
-    <title>90s Reality Check Network eMag</title>
-    <updated>2026-12-30T06:24:20.203000+00:00</updated>
-    <author>
-      <name>/u/Unhappy_Rutabaga1767</name>
-    </author>
-    <content type="html">Just throwing out a feeler here to see if anyone remembers the eMag from the 90s Reality Check Network? Curious if any of the original members from episode 1-24 are still kicking?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yx31br/90s_reality_check_network_emag/"/>
-    <published>2026-12-30T06:24:20.203000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yx296y/the_recent_takedown_of_annas_archive_has_been/</id>
-    <title>The recent takedown of Anna's Archive has been giving me visions of dystopia</title>
-    <updated>2026-12-30T05:40:48.019000+00:00</updated>
-    <author>
-      <name>/u/Wizard_warrior_dude</name>
-    </author>
-    <content type="html">Where I live, books are expensive due to my country&amp;#x27;s weak currency. A book might cost three or four good meals at a nice restaurant. The recent closure of AA has made me realize how much I take for granted shadow libraries, how feeble and fragile they are from destruction, and how persistent and valiant the people building and maintaining them are. &lt;br&gt;&lt;br&gt;Coupled with silicon valley&amp;#x27;s insatiable obsession with AI/LLMs, I worry everything is about to change for the worst. I worry of a future where we are constantly surveilled, where we are not allowed to share, where we are not allowed to own. It might feel like fear-mongering (I apologise), but I would once again like to remind everyone how community driven all of this is. Without each other, we have nothing. &lt;br&gt;&lt;br&gt;If you can seed, seed. If you can upload, upload. If you can donate, donate. If you can host, host. Let&amp;#x27;s not take any of this for granted. 🌻</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yx296y/the_recent_takedown_of_annas_archive_has_been/"/>
-    <published>2026-12-30T05:40:48.019000+00:00</published>
   </entry>
 </feed>
