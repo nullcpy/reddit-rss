@@ -2,10 +2,76 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-30T21:05:09.936000+00:00</updated>
+  <updated>2026-12-30T22:28:43.003000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxnbf8/rip_windows_taskbar/</id>
+    <title>RIP WINDOWS TASKBAR</title>
+    <updated>2026-12-30T22:28:43.003000+00:00</updated>
+    <author>
+      <name>/u/SheikhHamdaan</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxnbf8/rip_windows_taskbar/"&gt;RIP WINDOWS TASKBAR&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxnbf8/rip_windows_taskbar/"/>
+    <published>2026-12-30T22:28:43.003000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxn6yl/flimmer_about_60_streaming_services_in_one/</id>
+    <title>Flimmer - about 60 streaming services in one keyboard-controlled app for Windows and Mac</title>
+    <updated>2026-12-30T22:23:22.618000+00:00</updated>
+    <author>
+      <name>/u/wenzi1009</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxn6yl/flimmer_about_60_streaming_services_in_one/"&gt;Flimmer - about 60 streaming services in one keyboard-controlled app for Windows and Mac&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxn6yl/flimmer_about_60_streaming_services_in_one/"/>
+    <published>2026-12-30T22:23:22.618000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxn05b/havesomefactories_a_react_component_that_shows/</id>
+    <title>havesome-factories: a React component that shows your agents as animated team</title>
+    <updated>2026-12-30T22:15:04.421000+00:00</updated>
+    <author>
+      <name>/u/Muvayah</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxn05b/havesomefactories_a_react_component_that_shows/"&gt;havesome-factories: a React component that shows your agents as animated team&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxn05b/havesomefactories_a_react_component_that_shows/"/>
+    <published>2026-12-30T22:15:04.421000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxmgiu/submodulebranchhook_git_hook_that_makes/</id>
+    <title>submodule-branch-hook: Git hook that makes submodules more intuitive to work with</title>
+    <updated>2026-12-30T21:51:49.593000+00:00</updated>
+    <author>
+      <name>/u/XCido</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxmgiu/submodulebranchhook_git_hook_that_makes/"&gt;submodule-branch-hook: Git hook that makes submodules more intuitive to work with&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxmgiu/submodulebranchhook_git_hook_that_makes/"/>
+    <published>2026-12-30T21:51:49.593000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxlz6m/built_my_first_coding_project_trios_a_trilingual/</id>
+    <title>Built my first coding project: TRIOS, a trilingual (EN/FR/AR) rotating space station gravity simulator</title>
+    <updated>2026-12-30T21:30:27.725000+00:00</updated>
+    <author>
+      <name>/u/MotherAd7045</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxlz6m/built_my_first_coding_project_trios_a_trilingual/"&gt;Built my first coding project: TRIOS, a trilingual (EN/FR/AR) rotating space station gravity simulator&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxlz6m/built_my_first_coding_project_trios_a_trilingual/"/>
+    <published>2026-12-30T21:30:27.725000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxlw25/bandlock_opensource_android_app_to_lock_wifi_to/</id>
+    <title>BandLock: open-source Android app to lock Wi-Fi to 2.4/5/6 GHz per network</title>
+    <updated>2026-12-30T21:26:38.233000+00:00</updated>
+    <author>
+      <name>/u/nourddinak</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxlw25/bandlock_opensource_android_app_to_lock_wifi_to/"&gt;BandLock: open-source Android app to lock Wi-Fi to 2.4/5/6 GHz per network&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxlw25/bandlock_opensource_android_app_to_lock_wifi_to/"/>
+    <published>2026-12-30T21:26:38.233000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxldyz/openpost_an_opensource_social_scheduler_link/</id>
     <title>OpenPost: an open-source social scheduler, link tracker, and browser media studio</title>
@@ -214,71 +280,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxhl0r/how_kite_my_705_kib_rust_launcher_tells_a_windows/"&gt;How Kite, my 705 KiB Rust launcher, tells a Windows key tap from the end of Win+E&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxhl0r/how_kite_my_705_kib_rust_launcher_tells_a_windows/"/>
     <published>2026-12-30T18:30:47.883000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxhj6u/videos_didnt_help_me_learn_and_build_so_i_vibe/</id>
-    <title>Videos didn't help me learn and build, so I vibe coded a plugin that does both at once</title>
-    <updated>2026-12-30T18:28:51.578000+00:00</updated>
-    <author>
-      <name>/u/Abde_Villiers17</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxhj6u/videos_didnt_help_me_learn_and_build_so_i_vibe/"&gt;Videos didn&amp;#x27;t help me learn and build, so I vibe coded a plugin that does both at once&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxhj6u/videos_didnt_help_me_learn_and_build_so_i_vibe/"/>
-    <published>2026-12-30T18:28:51.578000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxgjmj/cansei_de_reexplicar_tudo_pra_cada_ia_resolvi_e/</id>
-    <title>Cansei de reexplicar tudo pra cada IA. Resolvi — e liberei de graça.</title>
-    <updated>2026-12-30T17:50:47.184000+00:00</updated>
-    <author>
-      <name>/u/dinizdev</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxgjmj/cansei_de_reexplicar_tudo_pra_cada_ia_resolvi_e/"&gt;Cansei de reexplicar tudo pra cada IA. Resolvi — e liberei de graça.&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxgjmj/cansei_de_reexplicar_tudo_pra_cada_ia_resolvi_e/"/>
-    <published>2026-12-30T17:50:47.184000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxg9k8/ripple_windows_an_open_source_windows_maintenance/</id>
-    <title>Ripple Windows, an open source Windows maintenance and debloating utility</title>
-    <updated>2026-12-30T17:39:36.888000+00:00</updated>
-    <author>
-      <name>/u/Perfect_Stick_9778</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxg9k8/ripple_windows_an_open_source_windows_maintenance/"&gt;Ripple Windows, an open source Windows maintenance and debloating utility&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxg9k8/ripple_windows_an_open_source_windows_maintenance/"/>
-    <published>2026-12-30T17:39:36.888000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxg1o1/a_google_tvstyle_home_for_android_tv_at_a_third/</id>
-    <title>A Google TV-style Home for Android TV at a third of the memory - DisplayX (MIT)</title>
-    <updated>2026-12-30T17:31:05.424000+00:00</updated>
-    <author>
-      <name>/u/Taurus_47</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxg1o1/a_google_tvstyle_home_for_android_tv_at_a_third/"&gt;A Google TV-style Home for Android TV at a third of the memory - DisplayX (MIT)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxg1o1/a_google_tvstyle_home_for_android_tv_at_a_third/"/>
-    <published>2026-12-30T17:31:05.424000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxftuo/i_wrote_a_webassembly_sandbox_in_blood_can_your/</id>
-    <title>I wrote a WebAssembly sandbox in Blood. Can your agent escape it?</title>
-    <updated>2026-12-30T17:22:24.365000+00:00</updated>
-    <author>
-      <name>/u/Both-Inevitable-8750</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxftuo/i_wrote_a_webassembly_sandbox_in_blood_can_your/"&gt;I wrote a WebAssembly sandbox in Blood. Can your agent escape it?&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxftuo/i_wrote_a_webassembly_sandbox_in_blood_can_your/"/>
-    <published>2026-12-30T17:22:24.365000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxfqu1/openscrape_lightweight_web_scraping/</id>
-    <title>OpenScrape – Lightweight Web Scraping Infrastructure for AI Agents with MCP Support | Open Source</title>
-    <updated>2026-12-30T17:19:08.946000+00:00</updated>
-    <author>
-      <name>/u/vardhan23v</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxfqu1/openscrape_lightweight_web_scraping/"&gt;OpenScrape – Lightweight Web Scraping Infrastructure for AI Agents with MCP Support | Open Source&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxfqu1/openscrape_lightweight_web_scraping/"/>
-    <published>2026-12-30T17:19:08.946000+00:00</published>
   </entry>
 </feed>

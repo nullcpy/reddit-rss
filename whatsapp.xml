@@ -2,10 +2,66 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-30T21:12:03.011000+00:00</updated>
+  <updated>2026-12-30T22:37:58.610000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yxniwy/papa_wemba/</id>
+    <title>Papa Wemba</title>
+    <updated>2026-12-30T22:37:58.610000+00:00</updated>
+    <author>
+      <name>/u/CardiologistSure5229</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1yxniwy/papa_wemba/"&gt;Papa Wemba&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yxniwy/papa_wemba/"/>
+    <published>2026-12-30T22:37:58.610000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yxni82/the_door_is_locked_but_whatsapp_is_standing_next/</id>
+    <title>the door is locked but whatsapp is standing next to it with a clipboard</title>
+    <updated>2026-12-30T22:37:04.732000+00:00</updated>
+    <author>
+      <name>/u/Mammoth_Profession66</name>
+    </author>
+    <content type="html">Symbolic Software reverse engineered WhatsApp for Mac (27.1.19) and found a daily “Chat Lock” analytics record for how many chats you locked, how often you opened the folder, whether you hid it and whether you set a secret code. The record does not contain the code, contact names or messages. This shows what the app can record, not what Meta has actually stored about you; the researchers found no break in end-to-end encryption. The tally marks are illustrative. &lt;br&gt;&lt;br&gt;Source: https://symbolic.software/blog/2026-12-30-whatsapp/#wa-locked</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yxni82/the_door_is_locked_but_whatsapp_is_standing_next/"/>
+    <published>2026-12-30T22:37:04.732000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yxndja/is_this_because_i_havent_updated_my_ios/</id>
+    <title>Is this because I haven't updated my iOS?</title>
+    <updated>2026-12-30T22:31:18.306000+00:00</updated>
+    <author>
+      <name>/u/Flat_Sun7393</name>
+    </author>
+    <content type="html">I got an alert that my iPhone might become incompatible with WhatsApp for security reasons, and that I should update. I programmed an update for tonight, but suddenly I couldn&amp;#x27;t use my account. I have appealed the ban, and updated to the last iOS (I was using iOS 18 previously), do you think this was the problem? I don&amp;#x27;t have any previous history of bans and I am worried I won&amp;#x27;t be able to recover my messages.</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yxndja/is_this_because_i_havent_updated_my_ios/"/>
+    <published>2026-12-30T22:31:18.306000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yxn76d/será_q_puedo_recuperar_mi_cuenta_de_whatsapp/</id>
+    <title>Será q puedo recuperar mi cuenta de WhatsApp</title>
+    <updated>2026-12-30T22:23:39.016000+00:00</updated>
+    <author>
+      <name>/u/alex5148</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/33mdf07nvrai1.jpeg" alt="Será q puedo recuperar mi cuenta de WhatsApp" loading="lazy"&gt; &lt;a href="https://i.redd.it/33mdf07nvrai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yxn76d/será_q_puedo_recuperar_mi_cuenta_de_whatsapp/"/>
+    <link href="https://i.redd.it/33mdf07nvrai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-30T22:23:39.016000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yxm5k5/coexistence_webhook_delivery_blocked_after/</id>
+    <title>Coexistence webhook delivery blocked after linking WhatsApp number to a Facebook Page in a different Business Portfolio — anyone dealt with this?</title>
+    <updated>2026-12-30T21:38:16.599000+00:00</updated>
+    <author>
+      <name>/u/Direct-Squash-7924</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1yxm5k5/coexistence_webhook_delivery_blocked_after/"&gt;Coexistence webhook delivery blocked after linking WhatsApp number to a Facebook Page in a different Business Portfolio — anyone dealt with this?&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yxm5k5/coexistence_webhook_delivery_blocked_after/"/>
+    <published>2026-12-30T21:38:16.599000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yxljrl/whatsapp_search_result_arrows_are_greyed_out/</id>
     <title>Whatsapp search result arrows are greyed out</title>
@@ -230,65 +286,5 @@
     <content type="html">Hallo, ich hab eine sehr wichtige Frage über Telegram. Leider kenne ich mich gar nicht damit aus. Über telegram hat mir jemand Fotos geschickt und Videos geschickt. Normalerweise wurden alle in meiner Fotogalerie automatisch abgespeichert, weil ich das so eingestellt hatte unter den Einstellungen. Es ist kein geheimer Chat, weil ich sehe kein Schloss neben seinem Namen. Allerdings hatte er mir danach ein Video geschickt und das wurde nicht in meiner Fotogalerie abgespeichert. Ich weiß leider nicht warum wenn ich jetzt auf das Video drauf gehe im Chat und unter die drei Punkte Videos in der Galerie speichern klicke, sieht die Person dann, dass ich es abgespeichert habe?? Ich würde mich wirklich sehr blamieren wenn die Person das irgendwo sehen kann bitte um Hilfe.</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yx5mqu/telegram_hilfe_video_speichern/"/>
     <published>2026-12-30T09:03:41.027000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yx56pm/transcript_language_wont_download/</id>
-    <title>Transcript language won’t download</title>
-    <updated>2026-12-30T08:35:22.518000+00:00</updated>
-    <author>
-      <name>/u/possessed1998furby</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/ujmunhdvrnai1.jpeg" alt="Transcript language won’t download" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yx56pm"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yx56pm/transcript_language_wont_download/"/>
-    <link href="https://i.redd.it/ujmunhdvrnai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/d7diajdvrnai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-30T08:35:22.518000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yx4auw/whatsapp_is_a_fucking_joke_at_this_point/</id>
-    <title>WhatsApp is a fucking joke at this point</title>
-    <updated>2026-12-30T07:39:48.210000+00:00</updated>
-    <author>
-      <name>/u/God_but_not_god</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/p1xvc7byhnai1.jpeg" alt="WhatsApp is a fucking joke at this point" loading="lazy"&gt; &lt;a href="https://i.redd.it/p1xvc7byhnai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yx4auw/whatsapp_is_a_fucking_joke_at_this_point/"/>
-    <link href="https://i.redd.it/p1xvc7byhnai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-30T07:39:48.210000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yx4a7j/whatsapp_icloud_backup_failed_on_iphone_check_if/</id>
-    <title>WhatsApp iCloud backup failed on iPhone? Check if your videos are over 100 GB</title>
-    <updated>2026-12-30T07:38:41.214000+00:00</updated>
-    <author>
-      <name>/u/DeanCorp</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/546vmx6rhnai1.jpeg" alt="WhatsApp iCloud backup failed on iPhone? Check if your videos are over 100 GB" loading="lazy"&gt; &lt;a href="https://i.redd.it/546vmx6rhnai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yx4a7j/whatsapp_icloud_backup_failed_on_iphone_check_if/"/>
-    <link href="https://i.redd.it/546vmx6rhnai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-30T07:38:41.214000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yx2e3w/sim_binding_is_real/</id>
-    <title>Sim binding is real</title>
-    <updated>2026-12-30T05:48:29.446000+00:00</updated>
-    <author>
-      <name>/u/forestlove1889</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/y43r28f3ymai1.jpeg" alt="Sim binding is real" loading="lazy"&gt; &lt;a href="https://i.redd.it/y43r28f3ymai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yx2e3w/sim_binding_is_real/"/>
-    <link href="https://i.redd.it/y43r28f3ymai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-30T05:48:29.446000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yx1rq1/whatsapp_username_real_name_or_nickname/</id>
-    <title>WhatsApp username real name or nickname?</title>
-    <updated>2026-12-30T05:14:22.502000+00:00</updated>
-    <author>
-      <name>/u/Sure-Guest1588</name>
-    </author>
-    <content type="html">I just got the opportunity to opt for a username but I’m really doubtful of just using my real name like I already do on Facebook and Instagram or be more privacy-minded and use a nickname.</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yx1rq1/whatsapp_username_real_name_or_nickname/"/>
-    <published>2026-12-30T05:14:22.502000+00:00</published>
   </entry>
 </feed>
