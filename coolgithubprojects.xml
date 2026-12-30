@@ -2,10 +2,76 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-30T06:31:26.280000+00:00</updated>
+  <updated>2026-12-30T09:52:26.138000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx6dza/want_your_first_cve_or_want_to_find_the_hole_in/</id>
+    <title>Want your first CVE? Or want to find the hole in your repo before someone else does? Same tool</title>
+    <updated>2026-12-30T09:52:26.138000+00:00</updated>
+    <author>
+      <name>/u/Ok_Investigator_3059</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx6dza/want_your_first_cve_or_want_to_find_the_hole_in/"&gt;Want your first CVE? Or want to find the hole in your repo before someone else does? Same tool&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx6dza/want_your_first_cve_or_want_to_find_the_hole_in/"/>
+    <published>2026-12-30T09:52:26.138000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx69s5/github_swarmloopswarmloop_coding_agents_that_work/</id>
+    <title>GitHub - swarmloop/swarmloop: Coding agents that work through a whole milestone for days, and check every change before it merges. Self-hosted, for Claude Code, Codex and Cursor.</title>
+    <updated>2026-12-30T09:45:02.052000+00:00</updated>
+    <author>
+      <name>/u/inshopgroup</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx69s5/github_swarmloopswarmloop_coding_agents_that_work/"&gt;GitHub - swarmloop/swarmloop: Coding agents that work through a whole milestone for days, and check every change before it merges. Self-hosted, for Claude Code, Codex and Cursor.&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx69s5/github_swarmloopswarmloop_coding_agents_that_work/"/>
+    <published>2026-12-30T09:45:02.052000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx61yh/desktop_app_that_runs_several_coding_agents_in/</id>
+    <title>Desktop app that runs several coding agents in parallel, each in its own git worktree - Alraune</title>
+    <updated>2026-12-30T09:31:00.479000+00:00</updated>
+    <author>
+      <name>/u/Basic_Yesterday_8561</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx61yh/desktop_app_that_runs_several_coding_agents_in/"&gt;Desktop app that runs several coding agents in parallel, each in its own git worktree - Alraune&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx61yh/desktop_app_that_runs_several_coding_agents_in/"/>
+    <published>2026-12-30T09:31:00.479000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx5yfn/i_built_sweep_it_reclaims_the_disk_space_ai/</id>
+    <title>I built sweep: it reclaims the disk space AI coding agents leave behind (worktrees, build folders, caches) and checks git state before touching anything</title>
+    <updated>2026-12-30T09:24:33.260000+00:00</updated>
+    <author>
+      <name>/u/xDix_</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx5yfn/i_built_sweep_it_reclaims_the_disk_space_ai/"&gt;I built sweep: it reclaims the disk space AI coding agents leave behind (worktrees, build folders, caches) and checks git state before touching anything&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx5yfn/i_built_sweep_it_reclaims_the_disk_space_ai/"/>
+    <published>2026-12-30T09:24:33.260000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx5kzr/github_keven1024yaniko_a_nextgeneration_httpbin/</id>
+    <title>GitHub - keven1024/yaniko: A next-generation httpbin for API developers and teams debugging upstream providers in LLM gateways.</title>
+    <updated>2026-12-30T09:00:43.096000+00:00</updated>
+    <author>
+      <name>/u/fuckself</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx5kzr/github_keven1024yaniko_a_nextgeneration_httpbin/"&gt;GitHub - keven1024/yaniko: A next-generation httpbin for API developers and teams debugging upstream providers in LLM gateways.&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx5kzr/github_keven1024yaniko_a_nextgeneration_httpbin/"/>
+    <published>2026-12-30T09:00:43.096000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx565h/openai_erlang_sdk_020_run_a_local_llm_directly/</id>
+    <title>OpenAI Erlang SDK 0.2.0 - Run a local LLM directly from the Erlang shell with Ollama</title>
+    <updated>2026-12-30T08:34:22.619000+00:00</updated>
+    <author>
+      <name>/u/vkatsuba</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx565h/openai_erlang_sdk_020_run_a_local_llm_directly/"&gt;OpenAI Erlang SDK 0.2.0 - Run a local LLM directly from the Erlang shell with Ollama&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx565h/openai_erlang_sdk_020_run_a_local_llm_directly/"/>
+    <published>2026-12-30T08:34:22.619000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx35oa/rusty_settings_windows_settings_rebuilt_in_rust/</id>
     <title>Rusty Settings - Windows Settings rebuilt in Rust, undo for every change, now audited by a contributor with 17 PRs</title>
@@ -214,71 +280,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywyu9c/furl_a_new_efficient_archiver_better_than_7z/"&gt;Furl: A new efficient archiver. Better than 7z Ultra while being faster than zstd.&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywyu9c/furl_a_new_efficient_archiver_better_than_7z/"/>
     <published>2026-12-30T02:45:09.910000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywyq1e/restoid_encrypted_deduplicated_android_backup/</id>
-    <title>Restoid - encrypted, deduplicated Android backup powered by restic</title>
-    <updated>2026-12-30T02:39:32.564000+00:00</updated>
-    <author>
-      <name>/u/aaqg</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywyq1e/restoid_encrypted_deduplicated_android_backup/"&gt;Restoid - encrypted, deduplicated Android backup powered by restic&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywyq1e/restoid_encrypted_deduplicated_android_backup/"/>
-    <published>2026-12-30T02:39:32.564000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywyian/lagtrace_a_windows_flight_recorder_for_the/</id>
-    <title>LagTrace, a Windows flight recorder for the minutes before a PC freeze</title>
-    <updated>2026-12-30T02:28:57.439000+00:00</updated>
-    <author>
-      <name>/u/Inevitable_Mess_356</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywyian/lagtrace_a_windows_flight_recorder_for_the/"&gt;LagTrace, a Windows flight recorder for the minutes before a PC freeze&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywyian/lagtrace_a_windows_flight_recorder_for_the/"/>
-    <published>2026-12-30T02:28:57.439000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywy1uf/screen_time_apps_show_you_charts_mine_gets_in/</id>
-    <title>screen time apps show you charts. mine gets in your way</title>
-    <updated>2026-12-30T02:06:42.040000+00:00</updated>
-    <author>
-      <name>/u/Left_Perception_4154</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywy1uf/screen_time_apps_show_you_charts_mine_gets_in/"&gt;screen time apps show you charts. mine gets in your way&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywy1uf/screen_time_apps_show_you_charts_mine_gets_in/"/>
-    <published>2026-12-30T02:06:42.040000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywxjwh/freeyourtv/</id>
-    <title>free-your-tv</title>
-    <updated>2026-12-30T01:42:16.703000+00:00</updated>
-    <author>
-      <name>/u/OtherwiseProcess4803</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywxjwh/freeyourtv/"&gt;free-your-tv&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywxjwh/freeyourtv/"/>
-    <published>2026-12-30T01:42:16.703000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywxa8w/didakt_search_millions_of_research_papers_and/</id>
-    <title>Didakt – Search millions of research papers and read PDFs without leaving your terminal</title>
-    <updated>2026-12-30T01:28:56.393000+00:00</updated>
-    <author>
-      <name>/u/hexaquark1</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywxa8w/didakt_search_millions_of_research_papers_and/"&gt;Didakt – Search millions of research papers and read PDFs without leaving your terminal&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywxa8w/didakt_search_millions_of_research_papers_and/"/>
-    <published>2026-12-30T01:28:56.393000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywx12e/gamekeepsake_minimalist_game_launcher_with_3d/</id>
-    <title>GameKeepsake - minimalist game launcher with 3D cases and discs (Electron + Three.js)</title>
-    <updated>2026-12-30T01:16:29.747000+00:00</updated>
-    <author>
-      <name>/u/Outrageous_Sky_3162</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywx12e/gamekeepsake_minimalist_game_launcher_with_3d/"&gt;GameKeepsake - minimalist game launcher with 3D cases and discs (Electron + Three.js)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywx12e/gamekeepsake_minimalist_game_launcher_with_3d/"/>
-    <published>2026-12-30T01:16:29.747000+00:00</published>
   </entry>
 </feed>

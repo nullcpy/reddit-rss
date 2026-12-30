@@ -2,10 +2,67 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-30T07:53:33.984000+00:00</updated>
+  <updated>2026-12-30T09:53:46.055000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yx6enr/found_it_on_a_website_from_megathread_is_its_ok/</id>
+    <title>Found it on a website from megathread? Is its ok to use or not worth the risk?</title>
+    <updated>2026-12-30T09:53:46.055000+00:00</updated>
+    <author>
+      <name>/u/ClubReal4580</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/tyo4z6pu5oai1.jpeg" alt="Found it on a website from megathread? Is its ok to use or not worth the risk?" loading="lazy"&gt; &lt;a href="https://i.redd.it/tyo4z6pu5oai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yx6enr/found_it_on_a_website_from_megathread_is_its_ok/"/>
+    <link href="https://i.redd.it/tyo4z6pu5oai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-30T09:53:46.055000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yx5ysp/frostwire_launches_bittorrent_client_for_ai/</id>
+    <title>FrostWire Launches BitTorrent Client for AI Agents * TorrentFreak</title>
+    <updated>2026-12-30T09:25:14.699000+00:00</updated>
+    <author>
+      <name>/u/LighteningOneIN</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/Piracy/comments/1yx5ysp/frostwire_launches_bittorrent_client_for_ai/"&gt;FrostWire Launches BitTorrent Client for AI Agents * TorrentFreak&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yx5ysp/frostwire_launches_bittorrent_client_for_ai/"/>
+    <published>2026-12-30T09:25:14.699000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yx5sjy/saw_a_few_unreleased_1080p_episodes_on_extto/</id>
+    <title>Saw a few unreleased 1080p episodes on EXT.to</title>
+    <updated>2026-12-30T09:13:50.409000+00:00</updated>
+    <author>
+      <name>/u/donotdmmee</name>
+    </author>
+    <content type="html">The user was ilju, each torrent had some 1300 seeders. He had some 10 uploads within the hour. &lt;br&gt;&lt;br&gt;Now, these torrent links have been deleted. How&amp;#x27;d he get to 1300 seeders, though? &lt;br&gt;&lt;br&gt;Alarm bells were going off but was curious, so downloaded - had mkv files (just .mkv, not .lnk or .exe at the end, as I always have show file extensions to ON) and a HTML file with the following source code - &lt;br&gt;&lt;br&gt;&amp;lt;!DOCTYPE html&amp;gt;&lt;br&gt;&amp;lt;html lang=&amp;quot;en&amp;quot;&amp;gt;&lt;br&gt;&amp;lt;head&amp;gt;&lt;br&gt;&amp;lt;meta charset=&amp;quot;utf-8&amp;quot;&amp;gt;&lt;br&gt;&amp;lt;meta name=&amp;quot;viewport&amp;quot; content=&amp;quot;width=device-width, initial-scale=1&amp;quot;&amp;gt;&lt;br&gt;&amp;lt;meta http-equiv=&amp;quot;refresh&amp;quot; content=&amp;quot;0;url=https://vlclauncher.com/&amp;quot;&amp;gt;&lt;br&gt;&amp;lt;title&amp;gt;Loading...&amp;lt;/title&amp;gt;&lt;br&gt;&amp;lt;script&amp;gt;location.replace(&amp;quot;https://vlclauncher.com/&amp;quot;);&amp;lt;/script&amp;gt;&lt;br&gt;&amp;lt;style&amp;gt;&lt;br&gt;html,body{margin:0;height:100%;background:#fff;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif;color:#666;font-size:14px}&lt;br&gt;a{color:#f6821f;text-decoration:none}&lt;br&gt;&amp;lt;/style&amp;gt;&lt;br&gt;&amp;lt;/head&amp;gt;&lt;br&gt;&amp;lt;body&amp;gt;&lt;br&gt;&amp;lt;p&amp;gt;Redirecting&amp;amp;hellip; &amp;lt;a href=&amp;quot;https://vlclauncher.com/&amp;quot;&amp;gt;continue&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;&lt;br&gt;&amp;lt;/body&amp;gt;&lt;br&gt;&amp;lt;/html&amp;gt; &lt;br&gt;&lt;br&gt;Deleted the HTML file, and tried to open the mkv file in VLC and MPC HC. Obviously didnt open. Did a malware bytes scan after deleting these files just to be safe. &lt;br&gt;&lt;br&gt;PSA - &lt;br&gt;&lt;br&gt;Add these to your qbittorrent &amp;gt; Downloads &amp;gt; Exclude File types just to be safe: &lt;br&gt;&lt;br&gt;*.mp4.lnk  &lt;br&gt;*.mp3.lnk  &lt;br&gt;*.mkv.lnk&lt;br&gt;*.torrent.lnk &lt;br&gt;*.zipx&lt;br&gt;*.scr&lt;br&gt;*.arj&lt;br&gt;*.lzh&lt;br&gt;*.uue</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yx5sjy/saw_a_few_unreleased_1080p_episodes_on_extto/"/>
+    <published>2026-12-30T09:13:50.409000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yx5prs/fmhy_not_working_even_though_it_worked_before/</id>
+    <title>FMHY not working even though it worked before???</title>
+    <updated>2026-12-30T09:08:49.149000+00:00</updated>
+    <author>
+      <name>/u/natsukitoobae</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/aogxiordxnai1.png" alt="FMHY not working even though it worked before???" loading="lazy"&gt; &lt;a href="https://i.redd.it/aogxiordxnai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yx5prs/fmhy_not_working_even_though_it_worked_before/"/>
+    <link href="https://i.redd.it/aogxiordxnai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-30T09:08:49.149000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yx5ecq/i_know_this_sounds_a_little_dumb/</id>
+    <title>I know this sounds a little dumb</title>
+    <updated>2026-12-30T08:49:19.636000+00:00</updated>
+    <author>
+      <name>/u/Suitable-Plant-625</name>
+    </author>
+    <content type="html">Do you guys have a rom for sonic cd (JP)? I can’t seem to find one from a website I can trust or they all just show apk’s.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yx5ecq/i_know_this_sounds_a_little_dumb/"/>
+    <published>2026-12-30T08:49:19.636000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yx4im3/active_since_irc_and_chit_chatting_with_friends/</id>
     <title>Active since IRC and chit chatting with friends. in 1998ish</title>
@@ -71,17 +128,6 @@
     <content type="html">Just throwing out a feeler here to see if anyone remembers the eMag from the 90s Reality Check Network? Curious if any of the original members from episode 1-24 are still kicking?</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yx31br/90s_reality_check_network_emag/"/>
     <published>2026-12-30T06:24:20.203000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yx2xfz/magnolia_a_gorgeous_opensource_torrent_streamer/</id>
-    <title>Magnolia, a gorgeous open-source torrent streamer</title>
-    <updated>2026-12-30T06:18:01.642000+00:00</updated>
-    <author>
-      <name>/u/thelazyguy001</name>
-    </author>
-    <content type="html">Stumbled on this on GitHub and it only has around 30 stars, so figured I&amp;#x27;d share. Not my project btw. &lt;br&gt;&lt;br&gt;Screenshot of the home page &lt;br&gt;&lt;br&gt;It streams torrents as they download, with a really nice UI on top:&lt;br&gt;&lt;br&gt;Built-in search across multiple providers&lt;br&gt;&lt;br&gt;mpv playback with HDR/Dolby Vision&lt;br&gt;&lt;br&gt;Auto-skips intros and outros&lt;br&gt;&lt;br&gt;Miniplayer&lt;br&gt;&lt;br&gt;Tracks what you&amp;#x27;ve watched&lt;br&gt;&lt;br&gt;Extensions for more providers, subtitles and debrid&lt;br&gt;&lt;br&gt;Free, and works on Windows, macOS and Linux. &lt;br&gt;&lt;br&gt;https://github.com/magnolia-org/magnolia</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yx2xfz/magnolia_a_gorgeous_opensource_torrent_streamer/"/>
-    <published>2026-12-30T06:18:01.642000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yx2rac/he_saved_80/</id>
@@ -238,50 +284,5 @@
     <link href="https://www.reddit.com/r/Piracy/comments/1yww5uw/went_to_order_a_new_fire_stick_to_sideload_a/"/>
     <link href="https://i.redd.it/0jmcb39delai1.png" rel="enclosure" type="image/png"/>
     <published>2026-12-30T00:36:07.171000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywvysx/trojan_found_downloading_from_kryoto/</id>
-    <title>Trojan found downloading from Kryoto?</title>
-    <updated>2026-12-30T00:27:19.759000+00:00</updated>
-    <author>
-      <name>/u/Dr_Lessco_Brandon</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/qanvrbrsclai1.jpeg" alt="Trojan found downloading from Kryoto?" loading="lazy"&gt; &lt;a href="https://i.redd.it/qanvrbrsclai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywvysx/trojan_found_downloading_from_kryoto/"/>
-    <link href="https://i.redd.it/qanvrbrsclai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-30T00:27:19.759000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywu212/l1_widevine_cdm/</id>
-    <title>L1 Widevine CDM</title>
-    <updated>2026-12-29T23:04:58.521000+00:00</updated>
-    <author>
-      <name>/u/Aggravating_Rate_571</name>
-    </author>
-    <content type="html">I would like to obtain a L1 WVD for certain project. I found a site or two selling one for about 200 smackaroos but who knows if they are complete scam or not. Very hesitant to try it out. &lt;br&gt;&lt;br&gt;There is no technical documentation for the streaming platform so I have no idea if they even support &amp;gt;720 for the streams I&amp;#x27;m after. &lt;br&gt;&lt;br&gt;Currently I can get 1080 (for some streams) and 720 for live streams with a L3 CDM. &lt;br&gt;&lt;br&gt;Any ideas how to proceed WITH TESTING?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywu212/l1_widevine_cdm/"/>
-    <published>2026-12-29T23:04:58.521000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywtcdq/tell_me_the_capabilities_of_onn/</id>
-    <title>Tell me the capabilities of Onn</title>
-    <updated>2026-12-29T22:33:15.536000+00:00</updated>
-    <author>
-      <name>/u/FeeVandJ</name>
-    </author>
-    <content type="html">I keep seeing people say in this sub that onn is a better ship than a firestick when it comes to sailing the seven seas. What can y&amp;#x27;all tell me about what that thing can do because most of my 3rd party streaming apps have been killed on firestick, most recently streamflix, and I&amp;#x27;m sad.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywtcdq/tell_me_the_capabilities_of_onn/"/>
-    <published>2026-12-29T22:33:15.536000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywt4c4/google_confirms_hackers_stole_gemini_4_ai_model/</id>
-    <title>Google confirms hackers stole Gemini 4 AI model code in breach</title>
-    <updated>2026-12-29T22:23:17.129000+00:00</updated>
-    <author>
-      <name>/u/yuritiger</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/Piracy/comments/1ywt4c4/google_confirms_hackers_stole_gemini_4_ai_model/"&gt;Google confirms hackers stole Gemini 4 AI model code in breach&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywt4c4/google_confirms_hackers_stole_gemini_4_ai_model/"/>
-    <published>2026-12-29T22:23:17.129000+00:00</published>
   </entry>
 </feed>

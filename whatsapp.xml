@@ -2,10 +2,45 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-30T07:39:48.210000+00:00</updated>
+  <updated>2026-12-30T09:03:41.027000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yx5mqu/telegram_hilfe_video_speichern/</id>
+    <title>Telegram Hilfe Video speichern</title>
+    <updated>2026-12-30T09:03:41.027000+00:00</updated>
+    <author>
+      <name>/u/OldDevelopment4389</name>
+    </author>
+    <content type="html">Hallo, ich hab eine sehr wichtige Frage über Telegram. Leider kenne ich mich gar nicht damit aus. Über telegram hat mir jemand Fotos geschickt und Videos geschickt. Normalerweise wurden alle in meiner Fotogalerie automatisch abgespeichert, weil ich das so eingestellt hatte unter den Einstellungen. Es ist kein geheimer Chat, weil ich sehe kein Schloss neben seinem Namen. Allerdings hatte er mir danach ein Video geschickt und das wurde nicht in meiner Fotogalerie abgespeichert. Ich weiß leider nicht warum wenn ich jetzt auf das Video drauf gehe im Chat und unter die drei Punkte Videos in der Galerie speichern klicke, sieht die Person dann, dass ich es abgespeichert habe?? Ich würde mich wirklich sehr blamieren wenn die Person das irgendwo sehen kann bitte um Hilfe.</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yx5mqu/telegram_hilfe_video_speichern/"/>
+    <published>2026-12-30T09:03:41.027000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yx56pm/transcript_language_wont_download/</id>
+    <title>Transcript language won’t download</title>
+    <updated>2026-12-30T08:35:22.518000+00:00</updated>
+    <author>
+      <name>/u/possessed1998furby</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/ujmunhdvrnai1.jpeg" alt="Transcript language won’t download" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yx56pm"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yx56pm/transcript_language_wont_download/"/>
+    <link href="https://i.redd.it/ujmunhdvrnai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/d7diajdvrnai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-30T08:35:22.518000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yx510z/how_many_days_should_i_wait_wothout_trying_to/</id>
+    <title>How many days should I wait wothout trying to verify a code or phone call to log in ?</title>
+    <updated>2026-12-30T08:25:14.266000+00:00</updated>
+    <author>
+      <name>/u/Maleficent-Use7191</name>
+    </author>
+    <content type="html">So Whatsapp isn&amp;#x27;t sending me a verification code or a phone call to get.the code , so I can&amp;#x27;t log in , many people said to wait , se say 3 days some say 7 &lt;br&gt;&lt;br&gt;How long should I wait ? And is.there a shortcut ?&lt;br&gt;If I log in using my meta account would my old chats disappear ? I</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yx510z/how_many_days_should_i_wait_wothout_trying_to/"/>
+    <published>2026-12-30T08:25:14.266000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yx4auw/whatsapp_is_a_fucking_joke_at_this_point/</id>
     <title>WhatsApp is a fucking joke at this point</title>
@@ -255,39 +290,5 @@
     <content type="html">I was sent an unsolicited nude on WhatsApp view once &lt;br&gt;&lt;br&gt;I’m trying to understand how WhatsApp handles View Once images from a technical perspective.&lt;br&gt;If someone sends a View Once photograph and the recipient opens it, but subsequently reports the message/account to WhatsApp, does WhatsApp retain or receive a copy of the original photograph for moderation purposes? &lt;br&gt;&lt;br&gt;Specifically:&lt;br&gt;Are View Once images temporarily stored on WhatsApp’s servers after delivery? &lt;br&gt;&lt;br&gt;If the recipient uses the in-app Report function, is the actual image included in the report? &lt;br&gt;&lt;br&gt;Could WhatsApp subsequently provide that image to law enforcement if requested? &lt;br&gt;&lt;br&gt;If the recipient simply blocks the sender without reporting them, is the image retained anywhere accessible to WhatsApp? &lt;br&gt;&lt;br&gt;I’m interested in official technical information or firsthand experiences, rather than speculation.</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yweije/does_whatsapp_retain_view_once_photos_on_its/"/>
     <published>2026-12-29T12:09:28.804000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yweemn/250_too_2000_limit_increase/</id>
-    <title>250 too 2000 limit increase</title>
-    <updated>2026-12-29T12:03:44.451000+00:00</updated>
-    <author>
-      <name>/u/Difficult_Bee_7801</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1yweemn/250_too_2000_limit_increase/"&gt;250 too 2000 limit increase&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yweemn/250_too_2000_limit_increase/"/>
-    <published>2026-12-29T12:03:44.451000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1ywe43y/scammers_and_groups/</id>
-    <title>Scammers and groups</title>
-    <updated>2026-12-29T11:47:51.113000+00:00</updated>
-    <author>
-      <name>/u/BestZucchini5995</name>
-    </author>
-    <content type="html">It happened to me lately when, shortly after joining legit Whatsapp groups by my choice, I&amp;#x27;ve started receiving invitations from foreign numbers, to join other groups, supposedly about trading tips, inside info - the same *modus operandi* &amp;quot;pig butcheries&amp;quot; employ. &lt;br&gt;&lt;br&gt;My question is: supposing there isn&amp;#x27;t any complicity between the legit groups admins and the scammers, how do they now almost instantly there&amp;#x27;s a new group member to be solicited and hauled towards the &amp;quot;butcher&amp;#x27;s&amp;quot; shop? Thank you.</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1ywe43y/scammers_and_groups/"/>
-    <published>2026-12-29T11:47:51.113000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1ywd1gm/cant_log_in_to_whatsapp_after_software_update_ios/</id>
-    <title>Can't log in to Whatsapp after software update (iOS)</title>
-    <updated>2026-12-29T10:44:29.563000+00:00</updated>
-    <author>
-      <name>/u/Maleficent-Use7191</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/ogdk89nz9hai1.png" alt="Can&amp;#x27;t log in to Whatsapp after software update (iOS)" loading="lazy"&gt; &lt;a href="https://i.redd.it/ogdk89nz9hai1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1ywd1gm/cant_log_in_to_whatsapp_after_software_update_ios/"/>
-    <link href="https://i.redd.it/ogdk89nz9hai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-29T10:44:29.563000+00:00</published>
   </entry>
 </feed>
