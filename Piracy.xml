@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-30T20:04:43.318000+00:00</updated>
+  <updated>2026-12-30T20:12:33.010000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxk5jb/i_want_to_see_dragon_ball_z_with_english_dubs/</id>
+    <title>I want to see Dragon Ball Z with English dubs</title>
+    <updated>2026-12-30T20:12:33.010000+00:00</updated>
+    <author>
+      <name>/u/Hot-Insect-7250</name>
+    </author>
+    <content type="html">Help, I have looked everywhere. All the streaming sites have the show but in Japanese.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxk5jb/i_want_to_see_dragon_ball_z_with_english_dubs/"/>
+    <published>2026-12-30T20:12:33.010000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yxjyog/hey_lets_give_credit_to_publishers_association/</id>
     <title>Hey, let's give credit to Publisher's Association and it's CEO Dan Conway for their part in getting Anna's Archive shut down</title>
@@ -274,16 +285,5 @@
     <content type="html">I would like to watch the new Harry Potter show, but I don&amp;#x27;t agree with JKR&amp;#x27;s views. &lt;br&gt;&lt;br&gt;So depending on these answers, i will make a decision. &lt;br&gt;&lt;br&gt;Much appreciated!</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yxa06q/does_piracy_stop_the_creatorsproducersactors_etc/"/>
     <published>2026-12-30T13:18:15.820000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yx9ptj/apps_to_watch_indian_and_international_movies_on/</id>
-    <title>Apps to watch Indian and international movies on iOS?</title>
-    <updated>2026-12-30T13:04:18.918000+00:00</updated>
-    <author>
-      <name>/u/toreadornotto</name>
-    </author>
-    <content type="html">Any suggestions for iOS and iPad OS would be appreciated</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yx9ptj/apps_to_watch_indian_and_international_movies_on/"/>
-    <published>2026-12-30T13:04:18.918000+00:00</published>
   </entry>
 </feed>

@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-30T19:47:32.853000+00:00</updated>
+  <updated>2026-12-30T20:15:04.657000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxk7pv/i_made_a_free_opensource_file_explorer_and_task/</id>
+    <title>I made a free, open-source file explorer and task manager for Windows in one 16 MB file</title>
+    <updated>2026-12-30T20:15:04.657000+00:00</updated>
+    <author>
+      <name>/u/Rover1218p</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxk7pv/i_made_a_free_opensource_file_explorer_and_task/"&gt;I made a free, open-source file explorer and task manager for Windows in one 16 MB file&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxk7pv/i_made_a_free_opensource_file_explorer_and_task/"/>
+    <published>2026-12-30T20:15:04.657000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxjiw3/google_home_wouldnt_list_my_2013_chromecast_so_i/</id>
     <title>Google Home wouldn't list my 2013 Chromecast, so I made a free Mac script that sets it up without the app</title>
@@ -181,17 +192,6 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxg1o1/a_google_tvstyle_home_for_android_tv_at_a_third/"&gt;A Google TV-style Home for Android TV at a third of the memory - DisplayX (MIT)&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxg1o1/a_google_tvstyle_home_for_android_tv_at_a_third/"/>
     <published>2026-12-30T17:31:05.424000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxg0ss/skytrace_a_live_adsb_map_with_aircraft/</id>
-    <title>SkyTrace, a live ADS-B map with aircraft silhouettes by type</title>
-    <updated>2026-12-30T17:30:09.756000+00:00</updated>
-    <author>
-      <name>/u/RepresentativeNice61</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxg0ss/skytrace_a_live_adsb_map_with_aircraft/"&gt;SkyTrace, a live ADS-B map with aircraft silhouettes by type&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxg0ss/skytrace_a_live_adsb_map_with_aircraft/"/>
-    <published>2026-12-30T17:30:09.756000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxftuo/i_wrote_a_webassembly_sandbox_in_blood_can_your/</id>
