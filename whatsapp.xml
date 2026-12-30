@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-30T09:03:41.027000+00:00</updated>
+  <updated>2026-12-30T12:06:23.770000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yx8mdq/ajuda_apaguei_minha_conversa_comigo_mesmo_no/</id>
+    <title>Ajuda! Apaguei minha conversa comigo mesmo no WhatsApp com coisas da escola e o backup sobrescreveu. Tem como recuperar?</title>
+    <updated>2026-12-30T12:06:23.770000+00:00</updated>
+    <author>
+      <name>/u/Professional_Toe3266</name>
+    </author>
+    <content type="html">Oi, pessoal. Estou desesperado e preciso muito da ajuda de vocês. &lt;br&gt;&lt;br&gt;Eu usava aquele chat &amp;quot;Você&amp;quot; (onde a gente manda mensagem para si mesmo) no WhatsApp como bloco de notas para guardar um monte de informações, resumos e links importantes da escola. &lt;br&gt;&lt;br&gt;Sem querer, acabei apagando essa conversa inteira. O pior é que, logo em seguida, o WhatsApp fez o backup automático e acabou salvando por cima (sem o chat). Foi a única conversa que eu apaguei, mas era justamente a que tinha tudo o que eu precisava. &lt;br&gt;&lt;br&gt;Alguém sabe se existe alguma forma de recuperar mensagens depois que o backup já foi sobrescrito? Tipo algum histórico de backups antigos no Google Drive/iCloud, arquivo local na memória do celular ou qualquer outro método? &lt;br&gt;&lt;br&gt;Uso Android. Qualquer dica já salva demais!</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yx8mdq/ajuda_apaguei_minha_conversa_comigo_mesmo_no/"/>
+    <published>2026-12-30T12:06:23.770000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yx7k5w/what_happens_to_the_chat_messages_when_i_delete/</id>
+    <title>What happens to the chat messages when I delete them in a group chat I am the only person in?</title>
+    <updated>2026-12-30T11:04:29.460000+00:00</updated>
+    <author>
+      <name>/u/Willibaldchad</name>
+    </author>
+    <content type="html">I have a group chat with me alone so I can send texts that I can then use on my laptop. And then I delete them a week later. Will this, if I embed someone to the chat by accident, will he be able to see those messages despite me deleting them? And does WhatsApp still have them? &lt;br&gt;&lt;br&gt;I think this is a pointless question, but I&amp;#x27;m curious what happens. As I do not permanently delete it for all. &lt;br&gt;&lt;br&gt;I assume WhatsApp does not store it, so if no member does have the local data, it will be gone after maybe a month or so. This is my assumption.</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yx7k5w/what_happens_to_the_chat_messages_when_i_delete/"/>
+    <published>2026-12-30T11:04:29.460000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yx5mqu/telegram_hilfe_video_speichern/</id>
     <title>Telegram Hilfe Video speichern</title>
@@ -268,27 +290,5 @@
     <content type="html">I&amp;#x27;ve read that they can last up to 10 seconds, but I can obly make stickers that last up to 5. Does anybody know how I can make one that lasts longer than 5?</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1ywf3fi/any_way_to_make_animated_stickers_longer_than_5/"/>
     <published>2026-12-29T12:41:18.460000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1ywemo0/is_there_any_way_to_contact_a_real_human_support/</id>
-    <title>Is there any way to contact a real human support?</title>
-    <updated>2026-12-29T12:15:52.581000+00:00</updated>
-    <author>
-      <name>/u/theguy6631</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1ywemo0/is_there_any_way_to_contact_a_real_human_support/"&gt;Is there any way to contact a real human support?&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1ywemo0/is_there_any_way_to_contact_a_real_human_support/"/>
-    <published>2026-12-29T12:15:52.581000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yweije/does_whatsapp_retain_view_once_photos_on_its/</id>
-    <title>Does WhatsApp retain View Once photos on its servers if someone reports them?</title>
-    <updated>2026-12-29T12:09:28.804000+00:00</updated>
-    <author>
-      <name>/u/TheBigHigs</name>
-    </author>
-    <content type="html">I was sent an unsolicited nude on WhatsApp view once &lt;br&gt;&lt;br&gt;I’m trying to understand how WhatsApp handles View Once images from a technical perspective.&lt;br&gt;If someone sends a View Once photograph and the recipient opens it, but subsequently reports the message/account to WhatsApp, does WhatsApp retain or receive a copy of the original photograph for moderation purposes? &lt;br&gt;&lt;br&gt;Specifically:&lt;br&gt;Are View Once images temporarily stored on WhatsApp’s servers after delivery? &lt;br&gt;&lt;br&gt;If the recipient uses the in-app Report function, is the actual image included in the report? &lt;br&gt;&lt;br&gt;Could WhatsApp subsequently provide that image to law enforcement if requested? &lt;br&gt;&lt;br&gt;If the recipient simply blocks the sender without reporting them, is the image retained anywhere accessible to WhatsApp? &lt;br&gt;&lt;br&gt;I’m interested in official technical information or firsthand experiences, rather than speculation.</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yweije/does_whatsapp_retain_view_once_photos_on_its/"/>
-    <published>2026-12-29T12:09:28.804000+00:00</published>
   </entry>
 </feed>

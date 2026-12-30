@@ -2,10 +2,66 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-30T10:31:18.366000+00:00</updated>
+  <updated>2026-12-30T12:06:00.730000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yx8m3t/asking_about_a_website_like_paheink/</id>
+    <title>asking about a website like pahe.ink</title>
+    <updated>2026-12-30T12:06:00.730000+00:00</updated>
+    <author>
+      <name>/u/JustANormalPerson238</name>
+    </author>
+    <content type="html">I use pahe.ink for almost all of my movies and series, I have limited internet and not many storage, so I use his encodes of the movies because they&amp;#x27;re small and they don&amp;#x27;t make me feel bad about the quality ( i usually download 720p x265 ), now I searched in the megathread and fmhy.net for other websites, because pahe doesn&amp;#x27;t always have this codec and sometimes doesn&amp;#x27;t have the movie at all, so I&amp;#x27;m asking if someone knows a good website like it, I tried some but none of them have a good quality compared to pahe</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yx8m3t/asking_about_a_website_like_paheink/"/>
+    <published>2026-12-30T12:06:00.730000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yx86fv/does_anyone_know_the_best_dune_3_rip/</id>
+    <title>Does anyone know the best dune 3 rip?</title>
+    <updated>2026-12-30T11:41:36.651000+00:00</updated>
+    <author>
+      <name>/u/Fardel0_</name>
+    </author>
+    <content type="html">Would prefer not testing multiple. Thanks</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yx86fv/does_anyone_know_the_best_dune_3_rip/"/>
+    <published>2026-12-30T11:41:36.651000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yx82qw/amutorrent_a_mobilefriendly_unified/</id>
+    <title>aMuTorrent: a mobile-friendly unified aMule+Bittorrent download manager</title>
+    <updated>2026-12-30T11:35:31.634000+00:00</updated>
+    <author>
+      <name>/u/TaurusBit</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/upj7g34gnoai1.jpeg" alt="aMuTorrent: a mobile-friendly unified aMule+Bittorrent download manager" loading="lazy"&gt; &lt;a href="https://i.redd.it/upj7g34gnoai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yx82qw/amutorrent_a_mobilefriendly_unified/"/>
+    <link href="https://i.redd.it/upj7g34gnoai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-30T11:35:31.634000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yx7kl4/hypeanime_lowad_anime_streaming_tracking_site/</id>
+    <title>HypeAnime – Low-ad anime streaming &amp; tracking site (Multi-server, custom appearance, English, Hindi/Spanish support &amp; more!)</title>
+    <updated>2026-12-30T11:05:13.942000+00:00</updated>
+    <author>
+      <name>/u/Straight_Way7798</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/i4hoq93ahoai1.jpeg" alt="HypeAnime – Low-ad anime streaming &amp;amp; tracking site (Multi-server, custom appearance, English, Hindi/Spanish support &amp;amp; more!)" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yx7kl4"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yx7kl4/hypeanime_lowad_anime_streaming_tracking_site/"/>
+    <link href="https://i.redd.it/i4hoq93ahoai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/djpx4ymchoai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/6corn69hhoai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/iaefkaxihoai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/bvyvkmvkhoai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/wz8zx6pqhoai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/72ci54cshoai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/k1as1z2ghoai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/r0m0ky9ehoai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/uto4d3rphoai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/bu6u7ejrhoai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-30T11:05:13.942000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yx70l3/has_anyone_tried_getting_claude_to_use_their_home/</id>
     <title>Has anyone tried getting Claude to use their home server?</title>
@@ -152,18 +208,6 @@
     <published>2026-12-30T06:24:20.203000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yx2rac/he_saved_80/</id>
-    <title>He saved $80</title>
-    <updated>2026-12-30T06:08:29.263000+00:00</updated>
-    <author>
-      <name>/u/-Flying_Potato</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/ri8h1bzi1nai1.png" alt="He saved $80" loading="lazy"&gt; &lt;a href="https://i.redd.it/ri8h1bzi1nai1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yx2rac/he_saved_80/"/>
-    <link href="https://i.redd.it/ri8h1bzi1nai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-30T06:08:29.263000+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yx296y/the_recent_takedown_of_annas_archive_has_been/</id>
     <title>The recent takedown of Anna's Archive has been giving me visions of dystopia</title>
     <updated>2026-12-30T05:40:48.019000+00:00</updated>
@@ -250,38 +294,5 @@
     <content type="html">There is an .is clone domain that is currently still active at the time of this post. It was posted on Wikipedia during the 24 December hacks however it is not associated with Anna, there is no PGP signature. It is a scam/phishing site collecting personal information and likely spreading malware. Resort to Zlibrary or PDF Ocean for most of your needs. &lt;br&gt;&lt;br&gt;Stay safe.</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1ywyze1/avoid_the_is_clone_domain_of_annas_archive/"/>
     <published>2026-12-30T02:52:14.842000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywyag7/i_wish_you_could_pirate_an_offline_d2_if_only_so/</id>
-    <title>I wish you could pirate an offline D2. If only so I could play the original storylines they robbed us of</title>
-    <updated>2026-12-30T02:18:16.812000+00:00</updated>
-    <author>
-      <name>/u/Grazztjay</name>
-    </author>
-    <content type="html">I do enjoy the storylines. Removing those, especially the paid ones, was so shady.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywyag7/i_wish_you_could_pirate_an_offline_d2_if_only_so/"/>
-    <published>2026-12-30T02:18:16.812000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywxta1/please_share_your_weird_af_limewire_stories/</id>
-    <title>Please share your weird af Limewire stories</title>
-    <updated>2026-12-30T01:55:12.168000+00:00</updated>
-    <author>
-      <name>/u/badpie99</name>
-    </author>
-    <content type="html">Please share tales of weird shit that happened in the old days when using Limewire!</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywxta1/please_share_your_weird_af_limewire_stories/"/>
-    <published>2026-12-30T01:55:12.168000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywxnrb/in_your_opinion_what_is_the_weirdest_thing_that/</id>
-    <title>In your opinion, what is the weirdest thing that you have ever pirated?</title>
-    <updated>2026-12-30T01:47:32.577000+00:00</updated>
-    <author>
-      <name>/u/ProjectiveSakura</name>
-    </author>
-    <content type="html">Nothing normal like TV shows or software or video games I&amp;#x27;m talking about unusual and weird stuff that you wouldn&amp;#x27;t expect people to pirate.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywxnrb/in_your_opinion_what_is_the_weirdest_thing_that/"/>
-    <published>2026-12-30T01:47:32.577000+00:00</published>
   </entry>
 </feed>
