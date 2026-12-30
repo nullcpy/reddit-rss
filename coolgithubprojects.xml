@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-30T01:28:56.393000+00:00</updated>
+  <updated>2026-12-30T01:42:16.703000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywxjwh/freeyourtv/</id>
+    <title>free-your-tv</title>
+    <updated>2026-12-30T01:42:16.703000+00:00</updated>
+    <author>
+      <name>/u/OtherwiseProcess4803</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywxjwh/freeyourtv/"&gt;free-your-tv&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywxjwh/freeyourtv/"/>
+    <published>2026-12-30T01:42:16.703000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywxa8w/didakt_search_millions_of_research_papers_and/</id>
     <title>Didakt – Search millions of research papers and read PDFs without leaving your terminal</title>
@@ -269,16 +280,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywo9ah/i_kept_messaging_myself_passwords_api_keys_and/"&gt;I kept messaging myself passwords, API keys and server IPs, so I built a hotkey vault for them (free, open source, Windows)&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywo9ah/i_kept_messaging_myself_passwords_api_keys_and/"/>
     <published>2026-12-29T19:04:40.465000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywo94p/prism_my_free_and_opensource_download_manager_is/</id>
-    <title>Prism, my free and open-source download manager, is coming to Android and iPhone (first beta planned for January 1)</title>
-    <updated>2026-12-29T19:04:29.810000+00:00</updated>
-    <author>
-      <name>/u/Secho32</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywo94p/prism_my_free_and_opensource_download_manager_is/"&gt;Prism, my free and open-source download manager, is coming to Android and iPhone (first beta planned for January 1)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywo94p/prism_my_free_and_opensource_download_manager_is/"/>
-    <published>2026-12-29T19:04:29.810000+00:00</published>
   </entry>
 </feed>

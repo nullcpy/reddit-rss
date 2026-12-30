@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-30T01:00:05.813000+00:00</updated>
+  <updated>2026-12-30T01:47:30.631000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1ywxnqc/waiting_for_this_message_this_may_take_a_while/</id>
+    <title>"Waiting for this message.  This may take a while."</title>
+    <updated>2026-12-30T01:47:30.631000+00:00</updated>
+    <author>
+      <name>/u/Fragrant-Key6963</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1ywxnqc/waiting_for_this_message_this_may_take_a_while/"&gt;&amp;quot;Waiting for this message.  This may take a while.&amp;quot;&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1ywxnqc/waiting_for_this_message_this_may_take_a_while/"/>
+    <published>2026-12-30T01:47:30.631000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1ywwodg/whatsapp_is_testing_membership_questions_for/</id>
     <title>WhatsApp is testing membership questions for groups on Android!</title>
@@ -277,16 +288,5 @@
     <link href="https://www.reddit.com/r/whatsapp/comments/1ywacq6/unable_to_reinstall_whatsapp_facing_an/"/>
     <link href="https://i.redd.it/knvscyheggai1.png" rel="enclosure" type="image/png"/>
     <published>2026-12-29T07:58:38.548000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yw9s3r/whatsapp_privacy_question_can_strangers_see_my/</id>
-    <title>WhatsApp Privacy Question: Can Strangers See My Display Name?</title>
-    <updated>2026-12-29T07:23:54.466000+00:00</updated>
-    <author>
-      <name>/u/Samuel18020</name>
-    </author>
-    <content type="html">I have a few questions about how WhatsApp displays my name to people who don&amp;#x27;t have me saved in their contacts:&lt;br&gt;&lt;br&gt;Accidental Video Call: I recently video-called someone by mistake, which left a &amp;quot;missed call&amp;quot; alert in the chat. I know deleting it on my end doesn&amp;#x27;t remove it from theirs, so what do they actually see? Just my phone number, or my WhatsApp display name as well?&lt;br&gt;&lt;br&gt;Sending Messages: Since my name appears under my profile (&amp;quot;You&amp;quot; tab), does that mean anyone I message or call can automatically see my display name?&lt;br&gt;&lt;br&gt;Receiving Messages (Without Replying): If someone has my phone number and messages me, can they see my display name if I never reply?&lt;br&gt;&lt;br&gt;The thing that has me confused is who only sees my phone number then and not my display name? So it would be better to change my display name to a nickname or just have it show my phone number for better privacy?</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yw9s3r/whatsapp_privacy_question_can_strangers_see_my/"/>
-    <published>2026-12-29T07:23:54.466000+00:00</published>
   </entry>
 </feed>

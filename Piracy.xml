@@ -2,10 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-30T00:36:07.171000+00:00</updated>
+  <updated>2026-12-30T01:55:12.168000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywxta1/please_share_your_weird_af_limewire_stories/</id>
+    <title>Please share your weird af Limewire stories</title>
+    <updated>2026-12-30T01:55:12.168000+00:00</updated>
+    <author>
+      <name>/u/badpie99</name>
+    </author>
+    <content type="html">Please share tales of weird shit that happened in the old days when using Limewire!</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywxta1/please_share_your_weird_af_limewire_stories/"/>
+    <published>2026-12-30T01:55:12.168000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywxrtt/is_this_website_safe/</id>
+    <title>Is this website safe?</title>
+    <updated>2026-12-30T01:53:15.103000+00:00</updated>
+    <author>
+      <name>/u/twatriider</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/xrzsznc4slai1.png" alt="Is this website safe?" loading="lazy"&gt; &lt;a href="https://i.redd.it/xrzsznc4slai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywxrtt/is_this_website_safe/"/>
+    <link href="https://i.redd.it/xrzsznc4slai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-30T01:53:15.103000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywxnrb/in_your_opinion_what_is_the_weirdest_thing_that/</id>
+    <title>In your opinion, what is the weirdest thing that you have ever pirated?</title>
+    <updated>2026-12-30T01:47:32.577000+00:00</updated>
+    <author>
+      <name>/u/ProjectiveSakura</name>
+    </author>
+    <content type="html">Nothing normal like TV shows or software or video games I&amp;#x27;m talking about unusual and weird stuff that you wouldn&amp;#x27;t expect people to pirate.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywxnrb/in_your_opinion_what_is_the_weirdest_thing_that/"/>
+    <published>2026-12-30T01:47:32.577000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywxlk8/how_can_i_develop_ios_apps_without_needing_to/</id>
+    <title>How can I develop iOS apps without needing to have a mac?</title>
+    <updated>2026-12-30T01:44:32.937000+00:00</updated>
+    <author>
+      <name>/u/MasterTheSoul</name>
+    </author>
+    <content type="html">Apple doesn&amp;#x27;t let developers test apple software on unofficial hardware. Aka, I need to buy a mac just to test the app I made. (Originally android, but has been ported over to iOS due to popular demand.) &lt;br&gt;&lt;br&gt;My natural instinct was just to run a virtual machine and have a pirated version of macOS. But apparently new versions of macOS (I will need a new version) detect if the hardware isn&amp;#x27;t official, and refuse to work. &lt;br&gt;&lt;br&gt;Does anyone have any experience getting around this? What is the best course of action? Trying to see if I can save myself a big headache before experimenting myself.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywxlk8/how_can_i_develop_ios_apps_without_needing_to/"/>
+    <published>2026-12-30T01:44:32.937000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yww5uw/went_to_order_a_new_fire_stick_to_sideload_a/</id>
     <title>Went to order a new Fire Stick to side-load a bunch of apps for my mom.. so much for that</title>
@@ -240,49 +285,5 @@
     <content type="html">Title. &lt;br&gt;&lt;br&gt;No amount of search led me to any official website or donation link.</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1ywj7cr/how_can_i_donate_to_team_r2r/"/>
     <published>2026-12-29T15:45:18.457000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywixst/oc_happened_3_times_already/</id>
-    <title>(OC) happened 3 times already</title>
-    <updated>2026-12-29T15:34:16.183000+00:00</updated>
-    <author>
-      <name>/u/This_Tear_6551</name>
-    </author>
-    <content type="html">doesnt help that i live in a hellhole with bad wifi</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywixst/oc_happened_3_times_already/"/>
-    <published>2026-12-29T15:34:16.183000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywipxw/how_to_make_an_online_fix_for_a_game/</id>
-    <title>How to make an online fix for a game?</title>
-    <updated>2026-12-29T15:25:20.195000+00:00</updated>
-    <author>
-      <name>/u/Acceptable-Debt-294</name>
-    </author>
-    <content type="html">So there&amp;#x27;s a new, lesser-known game. The game is on piracy sites, but online.fix.me doesn&amp;#x27;t have it. Can&amp;#x27;t I make an online fix myself without having to wait for online.fix.me to release it?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywipxw/how_to_make_an_online_fix_for_a_game/"/>
-    <published>2026-12-29T15:25:20.195000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywie0o/help_settle_a_debate_ai_camrips/</id>
-    <title>Help settle a debate: AI CamRips?</title>
-    <updated>2026-12-29T15:11:43.914000+00:00</updated>
-    <author>
-      <name>/u/Rogpog777</name>
-    </author>
-    <content type="html">I’m having a discussion with my partner and I had the thought: is anyone feeding camrips to the AI programs that are making “alternate scenes or endings” to create a higher quality rip? &lt;br&gt;&lt;br&gt;If folks have the means to create all the slop and silliness out there, can they not use the same methods to essentially make your own digital release? &lt;br&gt;&lt;br&gt;EDIT: I’m not saying make your own movie, I&amp;#x27;m saying taking a movie that’s in theatres with a bunch of camrips and creating a 4K digital release with that.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywie0o/help_settle_a_debate_ai_camrips/"/>
-    <published>2026-12-29T15:11:43.914000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywi4ft/why_does_almost_every_pirated_movie_or_tv_series/</id>
-    <title>Why does almost every pirated movie or TV series I come across seem to have dual audio - the original language and a Hindi dub?</title>
-    <updated>2026-12-29T15:01:09.531000+00:00</updated>
-    <author>
-      <name>/u/whatShowsThatImGae</name>
-    </author>
-    <content type="html">Apologies if Im being ignorant but I refuse to believe that Hindi speaking Indians are the only people pirating movies and uploading them to torrent and streaming sites. Yet, somehow, Hindi audio seems to be included in almost every release I come across, even when the movie is originally in English or another language.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywi4ft/why_does_almost_every_pirated_movie_or_tv_series/"/>
-    <published>2026-12-29T15:01:09.531000+00:00</published>
   </entry>
 </feed>
