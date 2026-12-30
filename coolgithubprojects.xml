@@ -2,10 +2,153 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-30T03:48:17.561000+00:00</updated>
+  <updated>2026-12-30T06:31:26.280000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx35oa/rusty_settings_windows_settings_rebuilt_in_rust/</id>
+    <title>Rusty Settings - Windows Settings rebuilt in Rust, undo for every change, now audited by a contributor with 17 PRs</title>
+    <updated>2026-12-30T06:31:26.280000+00:00</updated>
+    <author>
+      <name>/u/Next-Air-5339</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx35oa/rusty_settings_windows_settings_rebuilt_in_rust/"&gt;Rusty Settings - Windows Settings rebuilt in Rust, undo for every change, now audited by a contributor with 17 PRs&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx35oa/rusty_settings_windows_settings_rebuilt_in_rust/"/>
+    <published>2026-12-30T06:31:26.280000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx2z16/github_cyrisxdair_see_warm_air_move_with_a_webcam/</id>
+    <title>GitHub - CyrisXD/Air: See warm air move, with a webcam and a screen of dots. Runs in the browser with WebGPU.</title>
+    <updated>2026-12-30T06:20:34.881000+00:00</updated>
+    <author>
+      <name>/u/CyrisXD</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx2z16/github_cyrisxdair_see_warm_air_move_with_a_webcam/"&gt;GitHub - CyrisXD/Air: See warm air move, with a webcam and a screen of dots. Runs in the browser with WebGPU.&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx2z16/github_cyrisxdair_see_warm_air_move_with_a_webcam/"/>
+    <published>2026-12-30T06:20:34.881000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx2vw3/cueproof_checks_srt_and_webvtt_files_in_a_browser/</id>
+    <title>CueProof checks SRT and WebVTT files in a browser or a Node.js build, with no dependencies</title>
+    <updated>2026-12-30T06:15:30.150000+00:00</updated>
+    <author>
+      <name>/u/Lower-Grab9447</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx2vw3/cueproof_checks_srt_and_webvtt_files_in_a_browser/"&gt;CueProof checks SRT and WebVTT files in a browser or a Node.js build, with no dependencies&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx2vw3/cueproof_checks_srt_and_webvtt_files_in_a_browser/"/>
+    <published>2026-12-30T06:15:30.150000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx2uw5/not_sure_if_my_project_is_cool_enough_for_this/</id>
+    <title>Not sure if my project is cool enough for this sub, but I built a Windows app that explains whatever text you highlight, completely offline.</title>
+    <updated>2026-12-30T06:13:59.962000+00:00</updated>
+    <author>
+      <name>/u/Strange_Baby_6114</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx2uw5/not_sure_if_my_project_is_cool_enough_for_this/"&gt;Not sure if my project is cool enough for this sub, but I built a Windows app that explains whatever text you highlight, completely offline.&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx2uw5/not_sure_if_my_project_is_cool_enough_for_this/"/>
+    <published>2026-12-30T06:13:59.962000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx2lde/calco_trace_the_guitar_sound_of_a_song_in_your/</id>
+    <title>Calco: trace the guitar sound of a song in your browser (TypeScript, Preact, Web Audio)</title>
+    <updated>2026-12-30T05:59:56.980000+00:00</updated>
+    <author>
+      <name>/u/Ill_Appeal4173</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx2lde/calco_trace_the_guitar_sound_of_a_song_in_your/"&gt;Calco: trace the guitar sound of a song in your browser (TypeScript, Preact, Web Audio)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx2lde/calco_trace_the_guitar_sound_of_a_song_in_your/"/>
+    <published>2026-12-30T05:59:56.980000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx25a2/veyra_a_free_opensource_windows_app_for_tracking/</id>
+    <title>VEYRA - A free, open-source Windows app for tracking your studies, gym workouts and daily activities</title>
+    <updated>2026-12-30T05:34:37.425000+00:00</updated>
+    <author>
+      <name>/u/Puzzleheaded_Ice_477</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx25a2/veyra_a_free_opensource_windows_app_for_tracking/"&gt;VEYRA - A free, open-source Windows app for tracking your studies, gym workouts and daily activities&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx25a2/veyra_a_free_opensource_windows_app_for_tracking/"/>
+    <published>2026-12-30T05:34:37.425000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx225o/one_billion_rows_in_blood_a_14language/</id>
+    <title>One Billion Rows in Blood: A 14-language performance experiment</title>
+    <updated>2026-12-30T05:29:55.720000+00:00</updated>
+    <author>
+      <name>/u/Pair-Bubbly</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx225o/one_billion_rows_in_blood_a_14language/"&gt;One Billion Rows in Blood: A 14-language performance experiment&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx225o/one_billion_rows_in_blood_a_14language/"/>
+    <published>2026-12-30T05:29:55.720000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx1niq/macbar_macstyle_menu_bar_dock_and_control_center/</id>
+    <title>MacBar: Mac-style menu bar, Dock and Control Center for Windows 11, built with Claude by someone who can't code</title>
+    <updated>2026-12-30T05:08:06.359000+00:00</updated>
+    <author>
+      <name>/u/UnlikelyPotential402</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx1niq/macbar_macstyle_menu_bar_dock_and_control_center/"&gt;MacBar: Mac-style menu bar, Dock and Control Center for Windows 11, built with Claude by someone who can&amp;#x27;t code&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx1niq/macbar_macstyle_menu_bar_dock_and_control_center/"/>
+    <published>2026-12-30T05:08:06.359000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx1jw4/local_fake_stripe_slack_and_hubspot_apis_that/</id>
+    <title>Local fake Stripe, Slack and HubSpot APIs that throw real faults and check what your agent actually did</title>
+    <updated>2026-12-30T05:02:49.257000+00:00</updated>
+    <author>
+      <name>/u/Common_Dream9420</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx1jw4/local_fake_stripe_slack_and_hubspot_apis_that/"&gt;Local fake Stripe, Slack and HubSpot APIs that throw real faults and check what your agent actually did&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx1jw4/local_fake_stripe_slack_and_hubspot_apis_that/"/>
+    <published>2026-12-30T05:02:49.257000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx1esi/selfhosting_language_lyn_compiles_to_machine_code/</id>
+    <title>[self-hosting language] - Lyn compiles to machine code and builds itself</title>
+    <updated>2026-12-30T04:55:38.194000+00:00</updated>
+    <author>
+      <name>/u/TOBBIKZ</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx1esi/selfhosting_language_lyn_compiles_to_machine_code/"&gt;[self-hosting language] - Lyn compiles to machine code and builds itself&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx1esi/selfhosting_language_lyn_compiles_to_machine_code/"/>
+    <published>2026-12-30T04:55:38.194000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx15rl/new_year_lights_a_drone_show_in_your_browser_that/</id>
+    <title>New Year Lights: a drone show in your browser that you can ride in (WebGL2, no libraries)</title>
+    <updated>2026-12-30T04:42:10.208000+00:00</updated>
+    <author>
+      <name>/u/Proud_Prior_6406</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx15rl/new_year_lights_a_drone_show_in_your_browser_that/"&gt;New Year Lights: a drone show in your browser that you can ride in (WebGL2, no libraries)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx15rl/new_year_lights_a_drone_show_in_your_browser_that/"/>
+    <published>2026-12-30T04:42:10.208000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx0m5d/qtask_i_turned_an_old_laptop_into_a_second_screen/</id>
+    <title>qtask: I turned an old laptop into a second screen for my tasks, focus timer and PC stats (Rust, Ratatui)</title>
+    <updated>2026-12-30T04:13:52.843000+00:00</updated>
+    <author>
+      <name>/u/Ill_Appeal4173</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx0m5d/qtask_i_turned_an_old_laptop_into_a_second_screen/"&gt;qtask: I turned an old laptop into a second screen for my tasks, focus timer and PC stats (Rust, Ratatui)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx0m5d/qtask_i_turned_an_old_laptop_into_a_second_screen/"/>
+    <published>2026-12-30T04:13:52.843000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx0b4p/i_opensourced_dronelite_a_browserbased_3d_drone/</id>
+    <title>I open-sourced DroneLite, a browser-based 3D drone training simulator (React + Three.js)</title>
+    <updated>2026-12-30T03:59:11.993000+00:00</updated>
+    <author>
+      <name>/u/TywinZhang2023</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx0b4p/i_opensourced_dronelite_a_browserbased_3d_drone/"&gt;I open-sourced DroneLite, a browser-based 3D drone training simulator (React + Three.js)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx0b4p/i_opensourced_dronelite_a_browserbased_3d_drone/"/>
+    <published>2026-12-30T03:59:11.993000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx03mu/stream_music_movies_books_and_live_tv_from/</id>
     <title>stream music, movies, books, and live TV from torrents and IPTV sources</title>
@@ -27,17 +170,6 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywzyrp/bloodtrail_session_replay_that_runs_inside_your/"&gt;bloodtrail: session replay that runs inside your own app and keeps recordings in your own storage&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywzyrp/bloodtrail_session_replay_that_runs_inside_your/"/>
     <published>2026-12-30T03:41:25.852000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywzqg9/i_opensourced_dronelite_a_browserbased_3d_drone/</id>
-    <title>I open-sourced DroneLite, a browser-based 3D drone training simulator (React + Three.js)</title>
-    <updated>2026-12-30T03:29:29.176000+00:00</updated>
-    <author>
-      <name>/u/TywinZhang2023</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywzqg9/i_opensourced_dronelite_a_browserbased_3d_drone/"&gt;I open-sourced DroneLite, a browser-based 3D drone training simulator (React + Three.js)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywzqg9/i_opensourced_dronelite_a_browserbased_3d_drone/"/>
-    <published>2026-12-30T03:29:29.176000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywzfsp/i_made_archy_a_free_fast_opensource_game_clipper/</id>
@@ -106,6 +238,17 @@
     <published>2026-12-30T02:28:57.439000+00:00</published>
   </entry>
   <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywy1uf/screen_time_apps_show_you_charts_mine_gets_in/</id>
+    <title>screen time apps show you charts. mine gets in your way</title>
+    <updated>2026-12-30T02:06:42.040000+00:00</updated>
+    <author>
+      <name>/u/Left_Perception_4154</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywy1uf/screen_time_apps_show_you_charts_mine_gets_in/"&gt;screen time apps show you charts. mine gets in your way&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywy1uf/screen_time_apps_show_you_charts_mine_gets_in/"/>
+    <published>2026-12-30T02:06:42.040000+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywxjwh/freeyourtv/</id>
     <title>free-your-tv</title>
     <updated>2026-12-30T01:42:16.703000+00:00</updated>
@@ -137,148 +280,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywx12e/gamekeepsake_minimalist_game_launcher_with_3d/"&gt;GameKeepsake - minimalist game launcher with 3D cases and discs (Electron + Three.js)&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywx12e/gamekeepsake_minimalist_game_launcher_with_3d/"/>
     <published>2026-12-30T01:16:29.747000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywwkxy/im_building_agentshadow_persistent_isolated/</id>
-    <title>I’m building agent-shadow: persistent, isolated coding-agent workspaces for Mac and Linux</title>
-    <updated>2026-12-30T00:55:35.565000+00:00</updated>
-    <author>
-      <name>/u/hd-byte</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywwkxy/im_building_agentshadow_persistent_isolated/"&gt;I’m building agent-shadow: persistent, isolated coding-agent workspaces for Mac and Linux&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywwkxy/im_building_agentshadow_persistent_isolated/"/>
-    <published>2026-12-30T00:55:35.565000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywvyz5/friendo_launcher_all_your_pc_games_and_emulators/</id>
-    <title>Friendo Launcher: all your PC games and emulators in one console-style launcher (Rust + Tauri)</title>
-    <updated>2026-12-30T00:27:33.155000+00:00</updated>
-    <author>
-      <name>/u/binhoc</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywvyz5/friendo_launcher_all_your_pc_games_and_emulators/"&gt;Friendo Launcher: all your PC games and emulators in one console-style launcher (Rust + Tauri)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywvyz5/friendo_launcher_all_your_pc_games_and_emulators/"/>
-    <published>2026-12-30T00:27:33.155000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywvvep/i_made_a_skill_that_makes_your_ai_draw_how_stuff/</id>
-    <title>i made a skill that makes your AI draw how stuff works, like those cutaway books from when you were a kid. meet illustrate</title>
-    <updated>2026-12-30T00:23:00.040000+00:00</updated>
-    <author>
-      <name>/u/SurroundEfficient131</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywvvep/i_made_a_skill_that_makes_your_ai_draw_how_stuff/"&gt;i made a skill that makes your AI draw how stuff works, like those cutaway books from when you were a kid. meet illustrate&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywvvep/i_made_a_skill_that_makes_your_ai_draw_how_stuff/"/>
-    <published>2026-12-30T00:23:00.040000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywug9q/nodus_harmonia_free_opensource_altrnative_to/</id>
-    <title>Nodus Harmonia, free &amp; open-source altrnative to Flowkey and Simply Piano</title>
-    <updated>2026-12-29T23:22:51.725000+00:00</updated>
-    <author>
-      <name>/u/Drakonis96</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywug9q/nodus_harmonia_free_opensource_altrnative_to/"&gt;Nodus Harmonia, free &amp;amp; open-source altrnative to Flowkey and Simply Piano&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywug9q/nodus_harmonia_free_opensource_altrnative_to/"/>
-    <published>2026-12-29T23:22:51.725000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywu8v3/crypto_payments_escrow_web_wallets_for_humans_and/</id>
-    <title>Crypto Payments, Escrow &amp; Web Wallets for Humans and AI Agents</title>
-    <updated>2026-12-29T23:13:21.632000+00:00</updated>
-    <author>
-      <name>/u/Minimum_Hour519</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywu8v3/crypto_payments_escrow_web_wallets_for_humans_and/"&gt;Crypto Payments, Escrow &amp;amp; Web Wallets for Humans and AI Agents&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywu8v3/crypto_payments_escrow_web_wallets_for_humans_and/"/>
-    <published>2026-12-29T23:13:21.632000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywu40f/moneylyzer_opensource_selfhosted_portfolio/</id>
-    <title>Moneylyzer - Open-source, self-hosted portfolio dashboard with an AI analyst you connect yourself</title>
-    <updated>2026-12-29T23:07:24.565000+00:00</updated>
-    <author>
-      <name>/u/West_Gate3076</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywu40f/moneylyzer_opensource_selfhosted_portfolio/"&gt;Moneylyzer - Open-source, self-hosted portfolio dashboard with an AI analyst you connect yourself&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywu40f/moneylyzer_opensource_selfhosted_portfolio/"/>
-    <published>2026-12-29T23:07:24.565000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywu2bj/gigaputty_a_foss_modernized_putty/</id>
-    <title>GigaPuTTY - a FOSS, modernized PuTTY</title>
-    <updated>2026-12-29T23:05:18.859000+00:00</updated>
-    <author>
-      <name>/u/xeroxedforsomereason</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywu2bj/gigaputty_a_foss_modernized_putty/"&gt;GigaPuTTY - a FOSS, modernized PuTTY&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywu2bj/gigaputty_a_foss_modernized_putty/"/>
-    <published>2026-12-29T23:05:18.859000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywtpjy/ployrix_gateway_a_reverse_proxy_and_api_gateway/</id>
-    <title>Ployrix Gateway: a reverse proxy and API gateway with automatic HTTPS that I wrote in Rust (beta)</title>
-    <updated>2026-12-29T22:49:27.658000+00:00</updated>
-    <author>
-      <name>/u/caglayantolga_</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywtpjy/ployrix_gateway_a_reverse_proxy_and_api_gateway/"&gt;Ployrix Gateway: a reverse proxy and API gateway with automatic HTTPS that I wrote in Rust (beta)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywtpjy/ployrix_gateway_a_reverse_proxy_and_api_gateway/"/>
-    <published>2026-12-29T22:49:27.658000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywsp24/pulse_a_native_dynamic_island_for_windows_11/</id>
-    <title>Pulse – a native Dynamic Island for Windows 11 (C#/WinUI 3, open source, portable)</title>
-    <updated>2026-12-29T22:04:49.363000+00:00</updated>
-    <author>
-      <name>/u/gucluyumhe</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywsp24/pulse_a_native_dynamic_island_for_windows_11/"&gt;Pulse – a native Dynamic Island for Windows 11 (C#/WinUI 3, open source, portable)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywsp24/pulse_a_native_dynamic_island_for_windows_11/"/>
-    <published>2026-12-29T22:04:49.363000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywsj4f/used_claude_to_make_myself_a_windows_pc/</id>
-    <title>Used claude to make myself a windows pc performance monitor. Free and oss, check it out if you'd like and leave feedback! &lt;3</title>
-    <updated>2026-12-29T21:57:57.079000+00:00</updated>
-    <author>
-      <name>/u/5ollys</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywsj4f/used_claude_to_make_myself_a_windows_pc/"&gt;Used claude to make myself a windows pc performance monitor. Free and oss, check it out if you&amp;#x27;d like and leave feedback! &amp;lt;3&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywsj4f/used_claude_to_make_myself_a_windows_pc/"/>
-    <published>2026-12-29T21:57:57.079000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yws9tl/meet_rustanything19k_stars_i_rewrote_apps_in_rust/</id>
-    <title>Meet rust-anything(19k stars), I rewrote apps in Rust, got 20x faster, and didn't break a single thing</title>
-    <updated>2026-12-29T21:46:39.791000+00:00</updated>
-    <author>
-      <name>/u/erkamyaman</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yws9tl/meet_rustanything19k_stars_i_rewrote_apps_in_rust/"&gt;Meet rust-anything(19k stars), I rewrote apps in Rust, got 20x faster, and didn&amp;#x27;t break a single thing&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yws9tl/meet_rustanything19k_stars_i_rewrote_apps_in_rust/"/>
-    <published>2026-12-29T21:46:39.791000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywrqe3/native_apple_music_written_in_rust/</id>
-    <title>Native Apple Music Written in Rust!</title>
-    <updated>2026-12-29T21:23:30.979000+00:00</updated>
-    <author>
-      <name>/u/Motor-Kiwi-279</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywrqe3/native_apple_music_written_in_rust/"&gt;Native Apple Music Written in Rust!&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywrqe3/native_apple_music_written_in_rust/"/>
-    <published>2026-12-29T21:23:30.979000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywrm1p/trading_journal_a_free_local_trading_journal_with/</id>
-    <title>Trading Journal: a free, local trading journal with a futures bar replay (Python, Flask)</title>
-    <updated>2026-12-29T21:18:26.072000+00:00</updated>
-    <author>
-      <name>/u/Easy_Attention7938</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywrm1p/trading_journal_a_free_local_trading_journal_with/"&gt;Trading Journal: a free, local trading journal with a futures bar replay (Python, Flask)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywrm1p/trading_journal_a_free_local_trading_journal_with/"/>
-    <published>2026-12-29T21:18:26.072000+00:00</published>
   </entry>
 </feed>

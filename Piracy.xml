@@ -2,10 +2,143 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-30T03:27:15.917000+00:00</updated>
+  <updated>2026-12-30T07:14:00.284000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yx3vk7/whats_going_to_be_future_proof/</id>
+    <title>What's going to be future proof?</title>
+    <updated>2026-12-30T07:14:00.284000+00:00</updated>
+    <author>
+      <name>/u/treideaaa</name>
+    </author>
+    <content type="html">I have a TCL android TV that I bought this year (it&amp;#x27;s a model from last year) and the most recent update was 6 months ago, now, I&amp;#x27;ve learned that they will brick it /slow it down with updates (happened to my sony android tv) so im refusing to update it. But, I have a feeling that is not going to last more than 10 years before aps won&amp;#x27;t run anymore. &lt;br&gt;&lt;br&gt;So, it got me thinking, what will be futureproof? &lt;br&gt;&lt;br&gt;Firesticks are getting locked and you won&amp;#x27;t be able to install whatever you want, and I feel that more will probably follow the example. &lt;br&gt;&lt;br&gt;I&amp;#x27;ve even tried android on a pi4 with 8gb and is quite laggy. &lt;br&gt;&lt;br&gt;And I feel like there&amp;#x27;s no good workaround other than a dumb TV and a specifically designated laptop to run grapheneos(or whatever flavour of android you prefer) on it. Or you can have like a streaming\seedbox and a designated player of choice.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yx3vk7/whats_going_to_be_future_proof/"/>
+    <published>2026-12-30T07:14:00.284000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yx36sf/is_there_any_ps5_websites_out_there_too/</id>
+    <title>Is there any Ps5 Websites out there too</title>
+    <updated>2026-12-30T06:33:20.697000+00:00</updated>
+    <author>
+      <name>/u/Different-Sky-6973</name>
+    </author>
+    <content type="html">Earlier I posted about asking for a good website for Nintendo roms I am currently wondering if there’s are also some for PlayStation 1-5 for my ps5 I have black box but It lacks certain games that I want but it would be best if it was on console but I’m ok if I need to use a USB</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yx36sf/is_there_any_ps5_websites_out_there_too/"/>
+    <published>2026-12-30T06:33:20.697000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yx349p/rugby_replays/</id>
+    <title>Rugby replays</title>
+    <updated>2026-12-30T06:29:13.190000+00:00</updated>
+    <author>
+      <name>/u/gramscisympathizer</name>
+    </author>
+    <content type="html">The site on FMHY rugby24 used to work but now i riddled with redirects I can’t get rid of on some divices. any alternatives?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yx349p/rugby_replays/"/>
+    <published>2026-12-30T06:29:13.190000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yx31br/90s_reality_check_network_emag/</id>
+    <title>90s Reality Check Network eMag</title>
+    <updated>2026-12-30T06:24:20.203000+00:00</updated>
+    <author>
+      <name>/u/Unhappy_Rutabaga1767</name>
+    </author>
+    <content type="html">Just throwing out a feeler here to see if anyone remembers the eMag from the 90s Reality Check Network? Curious if any of the original members from episode 1-24 are still kicking?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yx31br/90s_reality_check_network_emag/"/>
+    <published>2026-12-30T06:24:20.203000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yx2xfz/magnolia_a_gorgeous_opensource_torrent_streamer/</id>
+    <title>Magnolia, a gorgeous open-source torrent streamer</title>
+    <updated>2026-12-30T06:18:01.642000+00:00</updated>
+    <author>
+      <name>/u/thelazyguy001</name>
+    </author>
+    <content type="html">Stumbled on this on GitHub and it only has around 30 stars, so figured I&amp;#x27;d share. Not my project btw. &lt;br&gt;&lt;br&gt;Screenshot of the home page &lt;br&gt;&lt;br&gt;It streams torrents as they download, with a really nice UI on top:&lt;br&gt;&lt;br&gt;Built-in search across multiple providers&lt;br&gt;&lt;br&gt;mpv playback with HDR/Dolby Vision&lt;br&gt;&lt;br&gt;Auto-skips intros and outros&lt;br&gt;&lt;br&gt;Miniplayer&lt;br&gt;&lt;br&gt;Tracks what you&amp;#x27;ve watched&lt;br&gt;&lt;br&gt;Extensions for more providers, subtitles and debrid&lt;br&gt;&lt;br&gt;Free, and works on Windows, macOS and Linux. &lt;br&gt;&lt;br&gt;https://github.com/magnolia-org/magnolia</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yx2xfz/magnolia_a_gorgeous_opensource_torrent_streamer/"/>
+    <published>2026-12-30T06:18:01.642000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yx2rac/he_saved_80/</id>
+    <title>He saved $80</title>
+    <updated>2026-12-30T06:08:29.263000+00:00</updated>
+    <author>
+      <name>/u/-Flying_Potato</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/ri8h1bzi1nai1.png" alt="He saved $80" loading="lazy"&gt; &lt;a href="https://i.redd.it/ri8h1bzi1nai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yx2rac/he_saved_80/"/>
+    <link href="https://i.redd.it/ri8h1bzi1nai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-30T06:08:29.263000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yx296y/the_recent_takedown_of_annas_archive_has_been/</id>
+    <title>The recent takedown of Anna's Archive has been giving me visions of dystopia</title>
+    <updated>2026-12-30T05:40:48.019000+00:00</updated>
+    <author>
+      <name>/u/Wizard_warrior_dude</name>
+    </author>
+    <content type="html">Where I live, books are expensive due to my country&amp;#x27;s weak currency. A book might cost three or four good meals at a nice restaurant. The recent closure of AA has made me realize how much I take for granted shadow libraries, how feeble and fragile they are from destruction, and how persistent and valiant the people building and maintaining them are. &lt;br&gt;&lt;br&gt;Coupled with silicon valley&amp;#x27;s insatiable obsession with AI/LLMs, I worry everything is about to change for the worst. I worry of a future where we are constantly surveilled, where we are not allowed to share, where we are not allowed to own. It might feel like fear-mongering (I apologise), but I would once again like to remind everyone how community driven all of this is. Without each other, we have nothing. &lt;br&gt;&lt;br&gt;If you can seed, seed. If you can upload, upload. If you can donate, donate. If you can host, host. Let&amp;#x27;s not take any of this for granted. 🌻</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yx296y/the_recent_takedown_of_annas_archive_has_been/"/>
+    <published>2026-12-30T05:40:48.019000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yx226m/esper_your_local_library_made_cinematic/</id>
+    <title>Esper – Your local library, made cinematic.</title>
+    <updated>2026-12-30T05:29:57.485000+00:00</updated>
+    <author>
+      <name>/u/ThePsychof</name>
+    </author>
+    <content type="html">Esper is a free, open-source Android media player that turns your own movie and TV collection into a personal streaming library. I&amp;#x27;m the developer, and I&amp;#x27;d love your feedback.&lt;br&gt;What it offers:&lt;br&gt;&lt;br&gt;🎬 Automatic movie and TV library organization&lt;br&gt;&lt;br&gt;🎨 Metadata and artwork through TMDB&lt;br&gt;&lt;br&gt;▶️ Playback powered by Media3 and a bundled FFmpeg engine&lt;br&gt;&lt;br&gt;🗄️ NAS and home server support (SMB, NFS, SFTP, FTP/FTPS, WebDAV, DLNA)&lt;br&gt;&lt;br&gt;🌐 Stream HTTP/HTTPS links and keep them in your library&lt;br&gt;&lt;br&gt;📺 Watch parties with chat over local Wi-Fi, no central server&lt;br&gt;&lt;br&gt;📡 Mirror to your TV with Smart View / Miracast (supported phones)&lt;br&gt;&lt;br&gt;💬 Online (SubDL) and external subtitles&lt;br&gt;&lt;br&gt;⏩ Gestures, 0.25×–4× speed, PiP, A–B repeat and sleep timer&lt;br&gt;&lt;br&gt;🔊 Voice boost and volume beyond 100%&lt;br&gt;&lt;br&gt;🔄 Manual sync to Trakt, Simkl and FlickList, plus Letterboxd CSV export&lt;br&gt;&lt;br&gt;🌃 Cyberpunk theme, or the Legacy look&lt;br&gt;&lt;br&gt;No ads. No subscriptions. No Esper account. No cloud library.&lt;br&gt;&lt;br&gt;Your media collection stays yours. &lt;br&gt;&lt;br&gt;Completely free and open-source under GPL-3.0. &lt;br&gt;&lt;br&gt;🌐 Website: https://thepsychof.github.io/Esper</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yx226m/esper_your_local_library_made_cinematic/"/>
+    <published>2026-12-30T05:29:57.485000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yx1y9a/grokbot_now_refusing_to_start_downloads_via/</id>
+    <title>Grokbot now refusing to start downloads via Sonarr/Radar</title>
+    <updated>2026-12-30T05:24:04.353000+00:00</updated>
+    <author>
+      <name>/u/Dylansm8</name>
+    </author>
+    <content type="html">Grokbot used to be able to pull content from Sonarr/radar and start downloads. Is now refusing.&lt;br&gt;Honestly surprised it worked for as long as it did. Not a big deal to do it manually but it was pretty cool and I miss it.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yx1y9a/grokbot_now_refusing_to_start_downloads_via/"/>
+    <published>2026-12-30T05:24:04.353000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yx1k9e/looking_for_anyone_who_has_a_reliable_switch_xci/</id>
+    <title>Looking for anyone who has a reliable switch xci website</title>
+    <updated>2026-12-30T05:03:23.781000+00:00</updated>
+    <author>
+      <name>/u/Different-Sky-6973</name>
+    </author>
+    <content type="html">I want to know if there’s a reliable website because recently I’ve been deciding I was going to mod my switch 1 and I’ve also been trying to get some Roms for my Ps5 for native ports but so far all I’ve seen are trying to get me to install something malicious or just downright don’t work</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yx1k9e/looking_for_anyone_who_has_a_reliable_switch_xci/"/>
+    <published>2026-12-30T05:03:23.781000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yx1jwo/is_pirating_movies_a_sin_when_i_can_easily_afford/</id>
+    <title>Is pirating movies a sin when I can easily afford to pay for them? Is it unethical?</title>
+    <updated>2026-12-30T05:02:50.075000+00:00</updated>
+    <author>
+      <name>/u/Law-Mission</name>
+    </author>
+    <content type="html">I understand that not everyone can afford subscriptions or movie tickets, but if I have the money and choose to pirate instead of paying, am I doing something morally wrong?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yx1jwo/is_pirating_movies_a_sin_when_i_can_easily_afford/"/>
+    <published>2026-12-30T05:02:50.075000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yx0aok/abema_downloader/</id>
+    <title>ABEMA downloader?</title>
+    <updated>2026-12-30T03:58:30.986000+00:00</updated>
+    <author>
+      <name>/u/RealMenDontNeed</name>
+    </author>
+    <content type="html">Ok so I wanted to watch an anime in good quality (other commonly available sources are vhs rips) the only site that had it in wafchible form is ABEMA. Now it happens to be a subscription service Japanese exclusive. so I can’t watch it here, service or not. &lt;br&gt;&lt;br&gt;I checked the wiki and no torrents are for the show are available for what I’m looking for. Only torrents for the available free version that’s on internet archive (vhs rips) &lt;br&gt;&lt;br&gt;Now I’m wondering, is there a tool to download the videos from the site and not pay the fee to sign up for premium? So if any of you could help me it’d be greatly appreciated</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yx0aok/abema_downloader/"/>
+    <published>2026-12-30T03:58:30.986000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1ywzoyr/is_better_download_torrents_from_fmhy_or_pirate/</id>
     <title>Is better download torrents from Fmhy or Pirate Bay? (Movies)</title>
@@ -16,17 +149,6 @@
     <content type="html">Im newbie in this. I have pirate before but not safely. Now I want to do it safe</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1ywzoyr/is_better_download_torrents_from_fmhy_or_pirate/"/>
     <published>2026-12-30T03:27:15.917000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywzb3o/whos_actually_happy_to_see_the_internet_burn_alive/</id>
-    <title>Who's actually happy to see the Internet burn alive?</title>
-    <updated>2026-12-30T03:08:07.478000+00:00</updated>
-    <author>
-      <name>/u/Potential_Formal_818</name>
-    </author>
-    <content type="html">They want to strip out all the gold out of the Internet and want us to read brain rot Internet grown authors with no morality, who are extremely radicalized, unscientific, non religious, angry young people with no philosophical depth. It definitely looks like a propaganda to make us even more unconscious of the rotting society we&amp;#x27;re getting into. Thank You America, you&amp;#x27;re starting to show your true colours &lt;br&gt;&lt;br&gt;RIP AA</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywzb3o/whos_actually_happy_to_see_the_internet_burn_alive/"/>
-    <published>2026-12-30T03:08:07.478000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1ywyze1/avoid_the_is_clone_domain_of_annas_archive/</id>
@@ -161,128 +283,5 @@
     <content type="html">I understand the Megathread and have used 1337 the most in the past myself, however it&amp;#x27;s been under attack for a while now. &lt;br&gt;&lt;br&gt;So what is everyone&amp;#x27;s current go-to?</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1ywss00/what_is_your_personal_favorite_site_for_moviestv/"/>
     <published>2026-12-29T22:08:23.885000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywsr8l/what_does_this_mean_and_how_do_i_fix_it/</id>
-    <title>What does this mean and how do I fix it</title>
-    <updated>2026-12-29T22:07:24.026000+00:00</updated>
-    <author>
-      <name>/u/Bubbly-Flight-3998</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/oszt5t1unkai1.png" alt="What does this mean and how do I fix it" loading="lazy"&gt; &lt;a href="https://i.redd.it/oszt5t1unkai1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywsr8l/what_does_this_mean_and_how_do_i_fix_it/"/>
-    <link href="https://i.redd.it/oszt5t1unkai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-29T22:07:24.026000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywshgg/i_just_thought_they_put_it_up_on_youtube_cause/</id>
-    <title>I just thought they put it up on YouTube cause they were being nice</title>
-    <updated>2026-12-29T21:55:51.001000+00:00</updated>
-    <author>
-      <name>/u/DreadDiana</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/1atitpnplkai1.jpeg" alt="I just thought they put it up on YouTube cause they were being nice" loading="lazy"&gt; &lt;a href="https://i.redd.it/1atitpnplkai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywshgg/i_just_thought_they_put_it_up_on_youtube_cause/"/>
-    <link href="https://i.redd.it/1atitpnplkai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-29T21:55:51.001000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywrpk2/recommendations_on_pictures_from_alamy/</id>
-    <title>Recommendations on pictures from Alamy?</title>
-    <updated>2026-12-29T21:22:34.940000+00:00</updated>
-    <author>
-      <name>/u/Majestic_Carry4178</name>
-    </author>
-    <content type="html">Any good ways to get pics from Alamy without the watermark? I checked several websites, but nothing really seems to work. Particularly interested in getting a good version of this painting by Winslow Homer: https://www.alamy.com/the-cotton-pickers-winslow-homer-1876-los-angeles-county-museum-of-art-california-usa-image491214356.html</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywrpk2/recommendations_on_pictures_from_alamy/"/>
-    <published>2026-12-29T21:22:34.940000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywroup/im_looking_for_a_pawchive_alternative/</id>
-    <title>I’m looking for a Pawchive alternative?</title>
-    <updated>2026-12-29T21:21:42.062000+00:00</updated>
-    <author>
-      <name>/u/EngelbirtDimpley</name>
-    </author>
-    <content type="html">I’ve been reading a book someone has been writing on their Patreon for a while now but Pawchive stopped updating, does anyone know an alternative to Pawchive?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywroup/im_looking_for_a_pawchive_alternative/"/>
-    <published>2026-12-29T21:21:42.062000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywq42w/whats_going_on_with_the_streaming_links/</id>
-    <title>What’s going on with the streaming links?</title>
-    <updated>2026-12-29T20:17:46.188000+00:00</updated>
-    <author>
-      <name>/u/ActuatorOutside5256</name>
-    </author>
-    <content type="html">Aether always lags, and Hydra has desynchronized audio. What alternative besides paying for streaming services do I have?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywq42w/whats_going_on_with_the_streaming_links/"/>
-    <published>2026-12-29T20:17:46.188000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywpajg/fire_stick_piracy/</id>
-    <title>Fire stick Piracy</title>
-    <updated>2026-12-29T19:45:43.144000+00:00</updated>
-    <author>
-      <name>/u/DaBasicDev</name>
-    </author>
-    <content type="html">I was trying to mod streamio onto my fire stick but it seems that downloader has been removed, is there any other way to install stremio or just any form of streaming movies/tv shows?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywpajg/fire_stick_piracy/"/>
-    <published>2026-12-29T19:45:43.144000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywp5ne/my_android_says_that_it_cant_download_apks/</id>
-    <title>My android says that it can't download apk's.</title>
-    <updated>2026-12-29T19:40:23.147000+00:00</updated>
-    <author>
-      <name>/u/ice_cream_pizza901</name>
-    </author>
-    <content type="html">Hi mates. I&amp;#x27;ve been trying to get angry birds go on my phone, classic game from my childhood that I desperately want back (especially in a more legal form). I&amp;#x27;ve been finding a good few apks, and gave permission to download them. But when I try to download it, it shows me the progress bar, and then confusingly a popup shows up saying &amp;quot;would you like to install this app?&amp;quot;. I press yes, and a black box at the bottom of the screen says &amp;quot;you can&amp;#x27;t download this app on your device&amp;quot;. &lt;br&gt;&lt;br&gt;I&amp;#x27;m using a TLC Ui 90 I believe, it runs on android mainly. It&amp;#x27;s really starting to annoy me, has this happened to anyone else. I&amp;#x27;ve tried several different sites, but no apk I can find works. And, even more confusingly, I managed to download another apk (bluestacks, which I couldn&amp;#x27;t get working for other reasons) completely successfully. &lt;br&gt;&lt;br&gt;Hope someone can help.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywp5ne/my_android_says_that_it_cant_download_apks/"/>
-    <published>2026-12-29T19:40:23.147000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywp1r0/is_this_file_safe_tips_or_a_guide_on_how_to/</id>
-    <title>Is this file safe? Tips or a guide on how to determine that?</title>
-    <updated>2026-12-29T19:36:03.061000+00:00</updated>
-    <author>
-      <name>/u/Similar_Stop6194</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/Piracy/comments/1ywp1r0/is_this_file_safe_tips_or_a_guide_on_how_to/"&gt;Is this file safe? Tips or a guide on how to determine that?&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywp1r0/is_this_file_safe_tips_or_a_guide_on_how_to/"/>
-    <published>2026-12-29T19:36:03.061000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywokuz/intmusic/</id>
-    <title>Intmusic</title>
-    <updated>2026-12-29T19:17:15.619000+00:00</updated>
-    <author>
-      <name>/u/No_Elevator9464</name>
-    </author>
-    <content type="html">Anybody know what happened to Intmusic??? Been down for awhile??</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywokuz/intmusic/"/>
-    <published>2026-12-29T19:17:15.619000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywmm0h/planner_pdfs/</id>
-    <title>Planner PDFs</title>
-    <updated>2026-12-29T18:00:38.725000+00:00</updated>
-    <author>
-      <name>/u/Aryja</name>
-    </author>
-    <content type="html">I guess I wasn&amp;#x27;t quite specific. I&amp;#x27;m wondering where one would look for pirated versions of planners. They&amp;#x27;re not considered books, but I&amp;#x27;m hoping pdf versions exist I just need some direction on where to look, what type of pirated content should I be looking under?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywmm0h/planner_pdfs/"/>
-    <published>2026-12-29T18:00:38.725000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywlwuk/help_setup_tv_box/</id>
-    <title>Help setup tv box</title>
-    <updated>2026-12-29T17:33:05.534000+00:00</updated>
-    <author>
-      <name>/u/weeb_trash96</name>
-    </author>
-    <content type="html">I just got an old tv box called m8s. Runs really old android so I installed linux libreelec instead..... &lt;br&gt;&lt;br&gt;Now what? I&amp;#x27;m kinda blind when it comes to stuff like this. Do i just install some addons and watch stuff?? There&amp;#x27;s mention of real debrid or sth which I don&amp;#x27;t really get how it works. I mostly just want to watch movies, tvs as if you&amp;#x27;re on a phone/laptop/pc watching streamed content. Basically Netflix but I can also watch stuff from Amazon or Peacock. &lt;br&gt;&lt;br&gt;Would appreciate any help on this.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywlwuk/help_setup_tv_box/"/>
-    <published>2026-12-29T17:33:05.534000+00:00</published>
   </entry>
 </feed>

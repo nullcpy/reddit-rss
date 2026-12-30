@@ -2,20 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-30T01:47:30.631000+00:00</updated>
+  <updated>2026-12-30T05:48:29.446000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1ywxnqc/waiting_for_this_message_this_may_take_a_while/</id>
-    <title>"Waiting for this message.  This may take a while."</title>
-    <updated>2026-12-30T01:47:30.631000+00:00</updated>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yx2e3w/sim_binding_is_real/</id>
+    <title>Sim binding is real</title>
+    <updated>2026-12-30T05:48:29.446000+00:00</updated>
     <author>
-      <name>/u/Fragrant-Key6963</name>
+      <name>/u/forestlove1889</name>
     </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1ywxnqc/waiting_for_this_message_this_may_take_a_while/"&gt;&amp;quot;Waiting for this message.  This may take a while.&amp;quot;&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1ywxnqc/waiting_for_this_message_this_may_take_a_while/"/>
-    <published>2026-12-30T01:47:30.631000+00:00</published>
+    <content type="html">&lt;img src="https://i.redd.it/y43r28f3ymai1.jpeg" alt="Sim binding is real" loading="lazy"&gt; &lt;a href="https://i.redd.it/y43r28f3ymai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yx2e3w/sim_binding_is_real/"/>
+    <link href="https://i.redd.it/y43r28f3ymai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-30T05:48:29.446000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yx1rq1/whatsapp_username_real_name_or_nickname/</id>
+    <title>WhatsApp username real name or nickname?</title>
+    <updated>2026-12-30T05:14:22.502000+00:00</updated>
+    <author>
+      <name>/u/Sure-Guest1588</name>
+    </author>
+    <content type="html">I just got the opportunity to opt for a username but I’m really doubtful of just using my real name like I already do on Facebook and Instagram or be more privacy-minded and use a nickname.</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yx1rq1/whatsapp_username_real_name_or_nickname/"/>
+    <published>2026-12-30T05:14:22.502000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yx1g65/how_do_i_share_live_location_while_still_having/</id>
+    <title>how do i share live location while still having battery saver on?</title>
+    <updated>2026-12-30T04:57:42.380000+00:00</updated>
+    <author>
+      <name>/u/ryebreadlime</name>
+    </author>
+    <content type="html">i have an ios and my friend has an android so findmy isnt available to have constant live location tracking, but i think when i have battery saver on my location will just not update in whatsapp? is there a way or do i just have to abandon battery saver forever? i tried google maps but it would drain my battery soooo fast... are there other apps also then? thank you!</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yx1g65/how_do_i_share_live_location_while_still_having/"/>
+    <published>2026-12-30T04:57:42.380000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1ywwodg/whatsapp_is_testing_membership_questions_for/</id>
@@ -264,29 +287,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1ywcjkn/facebook_disabled_with_whatsapp_connected_to_it/"&gt;Facebook disabled with Whatsapp connected to it! Help!&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1ywcjkn/facebook_disabled_with_whatsapp_connected_to_it/"/>
     <published>2026-12-29T10:14:29.780000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1ywcj5y/whatsapp_cloud_storage_when/</id>
-    <title>WhatsApp cloud storage, when ????</title>
-    <updated>2026-12-29T10:13:47.284000+00:00</updated>
-    <author>
-      <name>/u/Human_History01</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/wgtblili4hai1.png" alt="WhatsApp cloud storage, when ????" loading="lazy"&gt; &lt;a href="https://i.redd.it/wgtblili4hai1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1ywcj5y/whatsapp_cloud_storage_when/"/>
-    <link href="https://i.redd.it/wgtblili4hai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-29T10:13:47.284000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1ywacq6/unable_to_reinstall_whatsapp_facing_an/</id>
-    <title>Unable to Reinstall WhatsApp – Facing an Installation Error</title>
-    <updated>2026-12-29T07:58:38.548000+00:00</updated>
-    <author>
-      <name>/u/6footwaalalaunda</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/knvscyheggai1.png" alt="Unable to Reinstall WhatsApp – Facing an Installation Error" loading="lazy"&gt; &lt;a href="https://i.redd.it/knvscyheggai1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1ywacq6/unable_to_reinstall_whatsapp_facing_an/"/>
-    <link href="https://i.redd.it/knvscyheggai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-29T07:58:38.548000+00:00</published>
   </entry>
 </feed>
