@@ -2,10 +2,44 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-30T20:44:02.391000+00:00</updated>
+  <updated>2026-12-30T21:04:42.016000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxldll/help_with_installing_ps54_pkgs_via_usb_on_latest/</id>
+    <title>Help with installing PS5/4 PKGs via usb on latest firmware?</title>
+    <updated>2026-12-30T21:04:42.016000+00:00</updated>
+    <author>
+      <name>/u/jojilion</name>
+    </author>
+    <content type="html">Hi there! First time PS5 jailbreaker here. &lt;br&gt;&lt;br&gt;Whenever I try to install a game (for the PS4, Persona 3 Reload and PS5, SH2 remake) it gives me the error that it’s corrupted for persona 3 and just…doesn’t install for silent hill 2, no error at all. I’m running on the latest jailbreak able firmware and using etaHEN’s package installer with a default cluster size 900+ GB USB formatted in EXFAT. &lt;br&gt;&lt;br&gt;With P3R, the error occurs at 2% and with Silent Hill 2, it’s instant &lt;br&gt;&lt;br&gt;I got the games from Super-PSX, so if that’s an issue I apologise for being oblivious lmao, but any help would be very much appreciated! &lt;br&gt;&lt;br&gt;I just wanna play SH2 for the first time, man.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxldll/help_with_installing_ps54_pkgs_via_usb_on_latest/"/>
+    <published>2026-12-30T21:04:42.016000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxl70v/how_it_mustve_felt_using_keygens/</id>
+    <title>How it must've felt using keygens</title>
+    <updated>2026-12-30T20:56:59.661000+00:00</updated>
+    <author>
+      <name>/u/ajbjc</name>
+    </author>
+    <content type="html">&lt;img src="https://v.redd.it/eza7r7l6grai1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder%2Cvp9%2ChlsMatchRes&amp;amp;v=1&amp;amp;a=1801257625%2CNjZkOTlmYTE3YWZmMTVlZTBmZGZlZDQzN2I5NTg5ZGQxYjFmMjEzNjYzMmE5ZTE0OTRlZGY5YmFkZTY3NjViYg%3D%3D" alt="How it must&amp;#x27;ve felt using keygens" loading="lazy"&gt; &lt;a href="https://v.redd.it/eza7r7l6grai1"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxl70v/how_it_mustve_felt_using_keygens/"/>
+    <link href="https://v.redd.it/eza7r7l6grai1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder%2Cvp9%2ChlsMatchRes&amp;v=1&amp;a=1801257625%2CNjZkOTlmYTE3YWZmMTVlZTBmZGZlZDQzN2I5NTg5ZGQxYjFmMjEzNjYzMmE5ZTE0OTRlZGY5YmFkZTY3NjViYg%3D%3D"/>
+    <published>2026-12-30T20:56:59.661000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxl4ou/best_way_to_selfhost_to_stream_audiobooks_on_web/</id>
+    <title>Best way to self-host to *stream* audiobooks on web browser?</title>
+    <updated>2026-12-30T20:54:12.664000+00:00</updated>
+    <author>
+      <name>/u/noellekin</name>
+    </author>
+    <content type="html">Hey all. &lt;br&gt;&lt;br&gt;I have a situation where I want to stream audiobooks at work but I can&amp;#x27;t download anything to that computer. It&amp;#x27;s a setup where I don&amp;#x27;t have access to my phone, just an internet browser. How would I go about this? I know about InkShelf (books.tbm.tool s) and was planning to go that route self-hosting but unsure if there&amp;#x27;s a better way. &lt;br&gt;&lt;br&gt;Thanks!</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxl4ou/best_way_to_selfhost_to_stream_audiobooks_on_web/"/>
+    <published>2026-12-30T20:54:12.664000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yxkw9j/bill_hartman_physiotherapy_courses/</id>
     <title>Bill Hartman physiotherapy courses</title>
@@ -252,38 +286,5 @@
     <content type="html">My Pop has got one for Christmas, and I have a good Steam library i already am sharing with him, but he and I both know how I play the other games on my PC (Thx Vodka!) &lt;br&gt;&lt;br&gt;Just want to see if I can help hook him up on the official hardware or if it would need to be homebrew? First time using one myself</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yxazi7/fitgirl_downloads_on_a_steam_deck/"/>
     <published>2026-12-30T14:04:04.145000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yxant8/is_there_a_search_engine_that_doesnt_remove/</id>
-    <title>Is there a search engine that doesn't remove piracy sites upon legal requests?</title>
-    <updated>2026-12-30T13:49:36.584000+00:00</updated>
-    <author>
-      <name>/u/Qwert-4</name>
-    </author>
-    <content type="html">Google admits they have to remove websites by legal request from search results, linking to the Lumen database for a reason. DuckDuckGo gets less requests as they are less noticeable, but still complies when asked. Is there a search engine that does not honor DMCA requests? I&amp;#x27;ve heard of .onion-first crawlers that also scan the normal web that theoretically should be more unaccountable to the law?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yxant8/is_there_a_search_engine_that_doesnt_remove/"/>
-    <published>2026-12-30T13:49:36.584000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yxa6y4/moving_from_android_to_iphone_17_how_screwed_am_i/</id>
-    <title>Moving from Android to iPhone 17. How screwed am I?</title>
-    <updated>2026-12-30T13:27:25.532000+00:00</updated>
-    <author>
-      <name>/u/truepurple1</name>
-    </author>
-    <content type="html">Hey guys, &lt;br&gt;&lt;br&gt;I&amp;#x27;m thinking about switching from my Redmi Note 12 Pro to an iPhone 17, but I&amp;#x27;m curious how much I&amp;#x27;ll be giving up when it comes to the freedom Android offers. &lt;br&gt;&lt;br&gt;I&amp;#x27;ve been using ReVanced YouTube, ReVanced YouTube Music and Firefox with uBlock for years, so I&amp;#x27;m pretty used to having an ad-free experience without paying for subscriptions. &lt;br&gt;&lt;br&gt;For those of you using iPhones: &lt;br&gt;&lt;br&gt;- What&amp;#x27;s the best way to get ad-free YouTube? &lt;br&gt;&lt;br&gt;- Any alternatives for YouTube Music? &lt;br&gt;&lt;br&gt;- Can I still get decent ad blocking? &lt;br&gt;&lt;br&gt;- Is sideloading with AltStore or SideStore worth it? Do I need to jailbreak? &lt;br&gt;&lt;br&gt;Just looking for some basic tips and things I should know before making the switch. &lt;br&gt;&lt;br&gt;Thanks!</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yxa6y4/moving_from_android_to_iphone_17_how_screwed_am_i/"/>
-    <published>2026-12-30T13:27:25.532000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yxa5zb/any_homelab_software/</id>
-    <title>Any Homelab software?</title>
-    <updated>2026-12-30T13:26:06.998000+00:00</updated>
-    <author>
-      <name>/u/naitisk</name>
-    </author>
-    <content type="html">I recently saw Caye ( https://usecaye.com/ ) from the maker of Seanime. But unfortunately this is under closed alpha... &lt;br&gt;&lt;br&gt;Is there any other open source software u guys know that I can host on my homelab? &lt;br&gt;&lt;br&gt;My requirements : Anime and Hollywood Shows &lt;br&gt;&lt;br&gt;No torrent or debrid... Just want streaming...</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yxa5zb/any_homelab_software/"/>
-    <published>2026-12-30T13:26:06.998000+00:00</published>
   </entry>
 </feed>

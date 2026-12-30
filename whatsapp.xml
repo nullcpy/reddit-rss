@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-30T19:13:54.232000+00:00</updated>
+  <updated>2026-12-30T21:12:03.011000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yxljrl/whatsapp_search_result_arrows_are_greyed_out/</id>
+    <title>Whatsapp search result arrows are greyed out</title>
+    <updated>2026-12-30T21:12:03.011000+00:00</updated>
+    <author>
+      <name>/u/Financial-Bag-623</name>
+    </author>
+    <content type="html">I hope someone can help me with the following issue which has been driving me nuts. I have no problem using a keyword and the search button within my whatsapp texts. The problem is that when the search returns and says something like “25 matches”, the up and down arrows are greyed out and useless. It’s been this way for months and I have tried all the recommended suggestions to reset the app, to no avail. Any ideas? Thanks in advance.</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yxljrl/whatsapp_search_result_arrows_are_greyed_out/"/>
+    <published>2026-12-30T21:12:03.011000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yxiol9/whatsapp_ignoring_global_vibration_length_on/</id>
     <title>WhatsApp ignoring global vibration length on Android?</title>
@@ -279,16 +290,5 @@
     <content type="html">I just got the opportunity to opt for a username but I’m really doubtful of just using my real name like I already do on Facebook and Instagram or be more privacy-minded and use a nickname.</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yx1rq1/whatsapp_username_real_name_or_nickname/"/>
     <published>2026-12-30T05:14:22.502000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yx1g65/how_do_i_share_live_location_while_still_having/</id>
-    <title>how do i share live location while still having battery saver on?</title>
-    <updated>2026-12-30T04:57:42.380000+00:00</updated>
-    <author>
-      <name>/u/ryebreadlime</name>
-    </author>
-    <content type="html">i have an ios and my friend has an android so findmy isnt available to have constant live location tracking, but i think when i have battery saver on my location will just not update in whatsapp? is there a way or do i just have to abandon battery saver forever? i tried google maps but it would drain my battery soooo fast... are there other apps also then? thank you!</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yx1g65/how_do_i_share_live_location_while_still_having/"/>
-    <published>2026-12-30T04:57:42.380000+00:00</published>
   </entry>
 </feed>
