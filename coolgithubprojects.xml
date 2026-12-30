@@ -2,10 +2,54 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-30T02:56:57.683000+00:00</updated>
+  <updated>2026-12-30T03:48:17.561000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx03mu/stream_music_movies_books_and_live_tv_from/</id>
+    <title>stream music, movies, books, and live TV from torrents and IPTV sources</title>
+    <updated>2026-12-30T03:48:17.561000+00:00</updated>
+    <author>
+      <name>/u/Minimum_Hour519</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx03mu/stream_music_movies_books_and_live_tv_from/"&gt;stream music, movies, books, and live TV from torrents and IPTV sources&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx03mu/stream_music_movies_books_and_live_tv_from/"/>
+    <published>2026-12-30T03:48:17.561000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywzyrp/bloodtrail_session_replay_that_runs_inside_your/</id>
+    <title>bloodtrail: session replay that runs inside your own app and keeps recordings in your own storage</title>
+    <updated>2026-12-30T03:41:25.852000+00:00</updated>
+    <author>
+      <name>/u/Ancient_Weight_4406</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywzyrp/bloodtrail_session_replay_that_runs_inside_your/"&gt;bloodtrail: session replay that runs inside your own app and keeps recordings in your own storage&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywzyrp/bloodtrail_session_replay_that_runs_inside_your/"/>
+    <published>2026-12-30T03:41:25.852000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywzqg9/i_opensourced_dronelite_a_browserbased_3d_drone/</id>
+    <title>I open-sourced DroneLite, a browser-based 3D drone training simulator (React + Three.js)</title>
+    <updated>2026-12-30T03:29:29.176000+00:00</updated>
+    <author>
+      <name>/u/TywinZhang2023</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywzqg9/i_opensourced_dronelite_a_browserbased_3d_drone/"&gt;I open-sourced DroneLite, a browser-based 3D drone training simulator (React + Three.js)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywzqg9/i_opensourced_dronelite_a_browserbased_3d_drone/"/>
+    <published>2026-12-30T03:29:29.176000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywzfsp/i_made_archy_a_free_fast_opensource_game_clipper/</id>
+    <title>I made Archy, a free, fast open-source game clipper for Windows. No account, no uploads (Apache-2.0)</title>
+    <updated>2026-12-30T03:14:18.807000+00:00</updated>
+    <author>
+      <name>/u/True_Ask_6660</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywzfsp/i_made_archy_a_free_fast_opensource_game_clipper/"&gt;I made Archy, a free, fast open-source game clipper for Windows. No account, no uploads (Apache-2.0)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywzfsp/i_made_archy_a_free_fast_opensource_game_clipper/"/>
+    <published>2026-12-30T03:14:18.807000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywz2wg/hzpackets_native_x64x86_windows_winsock2_enet/</id>
     <title>HZPackets — Native x64/x86 Windows Winsock2 &amp; ENet packet interceptor with a custom Hex/LE analysis studio</title>
@@ -236,49 +280,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywrm1p/trading_journal_a_free_local_trading_journal_with/"&gt;Trading Journal: a free, local trading journal with a futures bar replay (Python, Flask)&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywrm1p/trading_journal_a_free_local_trading_journal_with/"/>
     <published>2026-12-29T21:18:26.072000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywrlat/hey_claude_a_swift_app_that_lets_you_sort_photos/</id>
-    <title>Hey Claude: a Swift app that lets you sort photos, control music and run tests by voice on a Mac</title>
-    <updated>2026-12-29T21:17:30.353000+00:00</updated>
-    <author>
-      <name>/u/Gloomy_Test_144</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywrlat/hey_claude_a_swift_app_that_lets_you_sort_photos/"&gt;Hey Claude: a Swift app that lets you sort photos, control music and run tests by voice on a Mac&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywrlat/hey_claude_a_swift_app_that_lets_you_sort_photos/"/>
-    <published>2026-12-29T21:17:30.353000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywrdd6/i_put_a_shark_in_charge_of_my_java_apps_garbage/</id>
-    <title>I put a shark in charge of my Java app's garbage collection</title>
-    <updated>2026-12-29T21:08:27.645000+00:00</updated>
-    <author>
-      <name>/u/Httplm213</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywrdd6/i_put_a_shark_in_charge_of_my_java_apps_garbage/"&gt;I put a shark in charge of my Java app&amp;#x27;s garbage collection&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywrdd6/i_put_a_shark_in_charge_of_my_java_apps_garbage/"/>
-    <published>2026-12-29T21:08:27.645000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywqr4d/orox_v02_119_kb_zerocuda_gpu_compute_microsdk/</id>
-    <title>OROX v0.2 — ~119 KB zero-CUDA GPU compute micro-SDK (Vulkan 1.2 + Metal 4) with a browser-based CUDA-to-Vulkan WebAssembly transpiler</title>
-    <updated>2026-12-29T20:43:18.042000+00:00</updated>
-    <author>
-      <name>/u/Mission-Sir-1614</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywqr4d/orox_v02_119_kb_zerocuda_gpu_compute_microsdk/"&gt;OROX v0.2 — ~119 KB zero-CUDA GPU compute micro-SDK (Vulkan 1.2 + Metal 4) with a browser-based CUDA-to-Vulkan WebAssembly transpiler&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywqr4d/orox_v02_119_kb_zerocuda_gpu_compute_microsdk/"/>
-    <published>2026-12-29T20:43:18.042000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1ywqosw/ascii_eye_a_live_wallpaper_for_windows_an_eye/</id>
-    <title>ASCII Eye: a live wallpaper for Windows, an eye made of text characters that follows your cursor</title>
-    <updated>2026-12-29T20:40:38.464000+00:00</updated>
-    <author>
-      <name>/u/Spoonles123</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1ywqosw/ascii_eye_a_live_wallpaper_for_windows_an_eye/"&gt;ASCII Eye: a live wallpaper for Windows, an eye made of text characters that follows your cursor&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1ywqosw/ascii_eye_a_live_wallpaper_for_windows_an_eye/"/>
-    <published>2026-12-29T20:40:38.464000+00:00</published>
   </entry>
 </feed>
