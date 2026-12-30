@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-30T07:14:00.284000+00:00</updated>
+  <updated>2026-12-30T07:53:33.984000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yx4im3/active_since_irc_and_chit_chatting_with_friends/</id>
+    <title>Active since IRC and chit chatting with friends. in 1998ish</title>
+    <updated>2026-12-30T07:53:33.984000+00:00</updated>
+    <author>
+      <name>/u/kyree2</name>
+    </author>
+    <content type="html">Active IRCs?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yx4im3/active_since_irc_and_chit_chatting_with_friends/"/>
+    <published>2026-12-30T07:53:33.984000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yx470x/is_there_a_site_to_dl_fantia_content/</id>
+    <title>Is there a site to DL fantia content?</title>
+    <updated>2026-12-30T07:33:17.283000+00:00</updated>
+    <author>
+      <name>/u/Jayoshiwa</name>
+    </author>
+    <content type="html">Specifically Sxxsyndrome works. Ive been looking through sukebei. I found some content but i cant find recent ones.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yx470x/is_there_a_site_to_dl_fantia_content/"/>
+    <published>2026-12-30T07:33:17.283000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yx3vk7/whats_going_to_be_future_proof/</id>
     <title>What's going to be future proof?</title>
@@ -261,27 +283,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/Piracy/comments/1ywt4c4/google_confirms_hackers_stole_gemini_4_ai_model/"&gt;Google confirms hackers stole Gemini 4 AI model code in breach&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1ywt4c4/google_confirms_hackers_stole_gemini_4_ai_model/"/>
     <published>2026-12-29T22:23:17.129000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywsueu/piracy_wiki_megathread_of_pirate_sites_apps_tools/</id>
-    <title>Piracy Wiki - Megathread of pirate sites / apps / tools / FAQ / guides (and RULES)</title>
-    <updated>2026-12-29T22:11:19.822000+00:00</updated>
-    <author>
-      <name>/u/Dissmarr</name>
-    </author>
-    <content type="html">r/Piracy Wiki Index&lt;br&gt;► Megathread - Pirate sites, apps/tools, and other resources► FAQ - Frequently asked questions► Guides► /r/Piracy rules► Notes on /r/Piracy possibly being banned► /r/Piracy community discord server</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywsueu/piracy_wiki_megathread_of_pirate_sites_apps_tools/"/>
-    <published>2026-12-29T22:11:19.822000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywss00/what_is_your_personal_favorite_site_for_moviestv/</id>
-    <title>What is your personal favorite site for movies/TV?</title>
-    <updated>2026-12-29T22:08:23.885000+00:00</updated>
-    <author>
-      <name>/u/coconutgobbler</name>
-    </author>
-    <content type="html">I understand the Megathread and have used 1337 the most in the past myself, however it&amp;#x27;s been under attack for a while now. &lt;br&gt;&lt;br&gt;So what is everyone&amp;#x27;s current go-to?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywss00/what_is_your_personal_favorite_site_for_moviestv/"/>
-    <published>2026-12-29T22:08:23.885000+00:00</published>
   </entry>
 </feed>

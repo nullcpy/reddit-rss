@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-30T05:48:29.446000+00:00</updated>
+  <updated>2026-12-30T07:39:48.210000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yx4auw/whatsapp_is_a_fucking_joke_at_this_point/</id>
+    <title>WhatsApp is a fucking joke at this point</title>
+    <updated>2026-12-30T07:39:48.210000+00:00</updated>
+    <author>
+      <name>/u/God_but_not_god</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/p1xvc7byhnai1.jpeg" alt="WhatsApp is a fucking joke at this point" loading="lazy"&gt; &lt;a href="https://i.redd.it/p1xvc7byhnai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yx4auw/whatsapp_is_a_fucking_joke_at_this_point/"/>
+    <link href="https://i.redd.it/p1xvc7byhnai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-30T07:39:48.210000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yx4a7j/whatsapp_icloud_backup_failed_on_iphone_check_if/</id>
+    <title>WhatsApp iCloud backup failed on iPhone? Check if your videos are over 100 GB</title>
+    <updated>2026-12-30T07:38:41.214000+00:00</updated>
+    <author>
+      <name>/u/DeanCorp</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/546vmx6rhnai1.jpeg" alt="WhatsApp iCloud backup failed on iPhone? Check if your videos are over 100 GB" loading="lazy"&gt; &lt;a href="https://i.redd.it/546vmx6rhnai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yx4a7j/whatsapp_icloud_backup_failed_on_iphone_check_if/"/>
+    <link href="https://i.redd.it/546vmx6rhnai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-30T07:38:41.214000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yx2e3w/sim_binding_is_real/</id>
     <title>Sim binding is real</title>
@@ -265,27 +289,5 @@
     <link href="https://www.reddit.com/r/whatsapp/comments/1ywd1gm/cant_log_in_to_whatsapp_after_software_update_ios/"/>
     <link href="https://i.redd.it/ogdk89nz9hai1.png" rel="enclosure" type="image/png"/>
     <published>2026-12-29T10:44:29.563000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1ywcjrm/help_to_recover_my_account/</id>
-    <title>Help to recover my account</title>
-    <updated>2026-12-29T10:14:51.176000+00:00</updated>
-    <author>
-      <name>/u/Equivalent-Year-6967</name>
-    </author>
-    <content type="html">I&amp;#x27;m about to reach day 60 of my ban. For those who have recovered their accounts, how did you do it?</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1ywcjrm/help_to_recover_my_account/"/>
-    <published>2026-12-29T10:14:51.176000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1ywcjkn/facebook_disabled_with_whatsapp_connected_to_it/</id>
-    <title>Facebook disabled with Whatsapp connected to it! Help!</title>
-    <updated>2026-12-29T10:14:29.780000+00:00</updated>
-    <author>
-      <name>/u/True-Newspaper9301</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1ywcjkn/facebook_disabled_with_whatsapp_connected_to_it/"&gt;Facebook disabled with Whatsapp connected to it! Help!&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1ywcjkn/facebook_disabled_with_whatsapp_connected_to_it/"/>
-    <published>2026-12-29T10:14:29.780000+00:00</published>
   </entry>
 </feed>
