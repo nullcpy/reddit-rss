@@ -2,10 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-30T17:55:26.100000+00:00</updated>
+  <updated>2026-12-30T18:10:36.818000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxh29l/how_to_download_audible_audiobooks/</id>
+    <title>How to download Audible audiobooks?</title>
+    <updated>2026-12-30T18:10:36.818000+00:00</updated>
+    <author>
+      <name>/u/Legitimate_Gazelle76</name>
+    </author>
+    <content type="html">I usually download easy stuff like movies and series by torrent but I really would like to get the new full-cast Harry Potter audiobooks from Audible but have no idea on how to. Can anyone help?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxh29l/how_to_download_audible_audiobooks/"/>
+    <published>2026-12-30T18:10:36.818000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxh0d6/certain_website/</id>
+    <title>Certain website.</title>
+    <updated>2026-12-30T18:08:38.472000+00:00</updated>
+    <author>
+      <name>/u/ShAdOw_PaNtHeR1212</name>
+    </author>
+    <content type="html">I have checked and looked around, especially on FMHY and I want a website that looks 2000s. All of these look like Netflix and boring minimalist. If anyone could recommend a website, that would be greatly appreciated.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxh0d6/certain_website/"/>
+    <published>2026-12-30T18:08:38.472000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxgx32/gta_vi_pc_port_should_i_upgrade_my_gpu_or_wait/</id>
+    <title>GTA VI PC port : should I upgrade my GPU or wait?</title>
+    <updated>2026-12-30T18:05:11.179000+00:00</updated>
+    <author>
+      <name>/u/COUPOSANTO</name>
+    </author>
+    <content type="html">So I&amp;#x27;ve been following the progress on the port, which is stunning given how fast it happened. However, when I estimate my FPS rate on Portwatch, I&amp;#x27;m expected to be under 20 FPS. &lt;br&gt;&lt;br&gt;I have a GeForce RTX 2060, and an AMD Ryzen 5 5600X CPU, with 24Gb of RAM. Can I expect the ports to progress more and be optimised for lower configs, or should I just upgrade it and if so, what would you advise me to get?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxgx32/gta_vi_pc_port_should_i_upgrade_my_gpu_or_wait/"/>
+    <published>2026-12-30T18:05:11.179000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yxgns6/you_can_never_win_with_spotify_can_you/</id>
     <title>You can never win with Spotify can you</title>
@@ -17,17 +50,6 @@
     <link href="https://www.reddit.com/r/Piracy/comments/1yxgns6/you_can_never_win_with_spotify_can_you/"/>
     <link href="https://i.redd.it/0kvnhhisjqai1.png" rel="enclosure" type="image/png"/>
     <published>2026-12-30T17:55:26.100000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yxg29x/anybody_knows_how_to_rip_roblox_locked_game/</id>
-    <title>Anybody knows how to rip Roblox locked game models? &amp; Also Ninja Ripper how to get it? It's paid &amp; the old version rarely works</title>
-    <updated>2026-12-30T17:31:44.952000+00:00</updated>
-    <author>
-      <name>/u/Honest-Ad-4372</name>
-    </author>
-    <content type="html">Same as title</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yxg29x/anybody_knows_how_to_rip_roblox_locked_game/"/>
-    <published>2026-12-30T17:31:44.952000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yxfuub/ben_10/</id>
@@ -260,38 +282,5 @@
     <content type="html">I use pahe.ink for almost all of my movies and series, I have limited internet and not many storage, so I use his encodes of the movies because they&amp;#x27;re small and they don&amp;#x27;t make me feel bad about the quality ( i usually download 720p x265 ), now I searched in the megathread and fmhy.net for other websites, because pahe doesn&amp;#x27;t always have this codec and sometimes doesn&amp;#x27;t have the movie at all, so I&amp;#x27;m asking if someone knows a good website like it, I tried some but none of them have a good quality compared to pahe</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yx8m3t/asking_about_a_website_like_paheink/"/>
     <published>2026-12-30T12:06:00.730000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yx7kl4/hypeanime_lowad_anime_streaming_tracking_site/</id>
-    <title>HypeAnime – Low-ad anime streaming &amp; tracking site (Multi-server, custom appearance, English, Hindi/Spanish support &amp; more!)</title>
-    <updated>2026-12-30T11:05:13.942000+00:00</updated>
-    <author>
-      <name>/u/Straight_Way7798</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/i4hoq93ahoai1.jpeg" alt="HypeAnime – Low-ad anime streaming &amp;amp; tracking site (Multi-server, custom appearance, English, Hindi/Spanish support &amp;amp; more!)" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yx7kl4"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yx7kl4/hypeanime_lowad_anime_streaming_tracking_site/"/>
-    <link href="https://i.redd.it/i4hoq93ahoai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/djpx4ymchoai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/6corn69hhoai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/iaefkaxihoai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/bvyvkmvkhoai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/wz8zx6pqhoai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/72ci54cshoai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/k1as1z2ghoai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/r0m0ky9ehoai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/uto4d3rphoai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/bu6u7ejrhoai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-30T11:05:13.942000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yx70l3/has_anyone_tried_getting_claude_to_use_their_home/</id>
-    <title>Has anyone tried getting Claude to use their home server?</title>
-    <updated>2026-12-30T10:31:18.366000+00:00</updated>
-    <author>
-      <name>/u/indochris609</name>
-    </author>
-    <content type="html">I recently purchased Claude Pro. I run a plex server. With all the recent news about the new controls that Opus 5.6 comes with, I’m pretty nervous about asking it to automate / interact / help me with qBitTorrent / Usenet and other various activities on the server. Curious if anyone has any experience with this. &lt;br&gt;&lt;br&gt;It is helping me with the plex server. I’m sure it knows about other software on it too…</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yx70l3/has_anyone_tried_getting_claude_to_use_their_home/"/>
-    <published>2026-12-30T10:31:18.366000+00:00</published>
   </entry>
 </feed>
