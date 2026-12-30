@@ -2,10 +2,76 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-30T13:04:18.918000+00:00</updated>
+  <updated>2026-12-30T14:04:04.145000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxazi7/fitgirl_downloads_on_a_steam_deck/</id>
+    <title>Fitgirl downloads on a Steam Deck?</title>
+    <updated>2026-12-30T14:04:04.145000+00:00</updated>
+    <author>
+      <name>/u/ThatGameVet</name>
+    </author>
+    <content type="html">My Pop has got one for Christmas, and I have a good Steam library i already am sharing with him, but he and I both know how I play the other games on my PC (Thx Vodka!) &lt;br&gt;&lt;br&gt;Just want to see if I can help hook him up on the official hardware or if it would need to be homebrew? First time using one myself</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxazi7/fitgirl_downloads_on_a_steam_deck/"/>
+    <published>2026-12-30T14:04:04.145000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxant8/is_there_a_search_engine_that_doesnt_remove/</id>
+    <title>Is there a search engine that doesn't remove piracy sites upon legal requests?</title>
+    <updated>2026-12-30T13:49:36.584000+00:00</updated>
+    <author>
+      <name>/u/Qwert-4</name>
+    </author>
+    <content type="html">Google admits they have to remove websites by legal request from search results, linking to the Lumen database for a reason. DuckDuckGo gets less requests as they are less noticeable, but still complies when asked. Is there a search engine that does not honor DMCA requests? I&amp;#x27;ve heard of .onion-first crawlers that also scan the normal web that theoretically should be more unaccountable to the law?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxant8/is_there_a_search_engine_that_doesnt_remove/"/>
+    <published>2026-12-30T13:49:36.584000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxa6y4/moving_from_android_to_iphone_17_how_screwed_am_i/</id>
+    <title>Moving from Android to iPhone 17. How screwed am I?</title>
+    <updated>2026-12-30T13:27:25.532000+00:00</updated>
+    <author>
+      <name>/u/truepurple1</name>
+    </author>
+    <content type="html">Hey guys, &lt;br&gt;&lt;br&gt;I&amp;#x27;m thinking about switching from my Redmi Note 12 Pro to an iPhone 17, but I&amp;#x27;m curious how much I&amp;#x27;ll be giving up when it comes to the freedom Android offers. &lt;br&gt;&lt;br&gt;I&amp;#x27;ve been using ReVanced YouTube, ReVanced YouTube Music and Firefox with uBlock for years, so I&amp;#x27;m pretty used to having an ad-free experience without paying for subscriptions. &lt;br&gt;&lt;br&gt;For those of you using iPhones: &lt;br&gt;&lt;br&gt;- What&amp;#x27;s the best way to get ad-free YouTube? &lt;br&gt;&lt;br&gt;- Any alternatives for YouTube Music? &lt;br&gt;&lt;br&gt;- Can I still get decent ad blocking? &lt;br&gt;&lt;br&gt;- Is sideloading with AltStore or SideStore worth it? Do I need to jailbreak? &lt;br&gt;&lt;br&gt;Just looking for some basic tips and things I should know before making the switch. &lt;br&gt;&lt;br&gt;Thanks!</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxa6y4/moving_from_android_to_iphone_17_how_screwed_am_i/"/>
+    <published>2026-12-30T13:27:25.532000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxa5zb/any_homelab_software/</id>
+    <title>Any Homelab software?</title>
+    <updated>2026-12-30T13:26:06.998000+00:00</updated>
+    <author>
+      <name>/u/naitisk</name>
+    </author>
+    <content type="html">I recently saw Caye ( https://usecaye.com/ ) from the maker of Seanime. But unfortunately this is under closed alpha... &lt;br&gt;&lt;br&gt;Is there any other open source software u guys know that I can host on my homelab? &lt;br&gt;&lt;br&gt;My requirements : Anime and Hollywood Shows &lt;br&gt;&lt;br&gt;No torrent or debrid... Just want streaming...</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxa5zb/any_homelab_software/"/>
+    <published>2026-12-30T13:26:06.998000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxa0zl/the_death_of_digital_ownership_is_making_piracy/</id>
+    <title>The death of digital ownership is making piracy more appealing than ever.</title>
+    <updated>2026-12-30T13:19:21.503000+00:00</updated>
+    <author>
+      <name>/u/International-Past31</name>
+    </author>
+    <content type="html">We&amp;#x27;ve gone from owning everything to renting absolutely everything. &lt;br&gt;&lt;br&gt;Music, movies, software, games. Everything seems to require a monthly subscription now. Even when you legitimately purchase something digitally, there&amp;#x27;s no guarantee you&amp;#x27;ll still have access to it in 10 years. &lt;br&gt;&lt;br&gt;I&amp;#x27;ve been building my own media archive and running a Jellyfin server at home. Having complete control over my own library again is genuinely refreshing. No rotating catalogues, no disappearing content and no juggling five different streaming services. &lt;br&gt;&lt;br&gt;Streaming was supposed to make everything more convenient, but somewhere along the way it became expensive, fragmented and restrictive. &lt;br&gt;&lt;br&gt;The only downside is that since making my Jellyfin server accessible remotely over HTTPS, my family now treats me like their personal Netflix administrator. The requests never stop. 😂 &lt;br&gt;&lt;br&gt;Anyone else gone down this rabbit hole and never looked back?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxa0zl/the_death_of_digital_ownership_is_making_piracy/"/>
+    <published>2026-12-30T13:19:21.503000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxa06q/does_piracy_stop_the_creatorsproducersactors_etc/</id>
+    <title>Does Piracy stop the creators/producers/actors etc being paid?</title>
+    <updated>2026-12-30T13:18:15.820000+00:00</updated>
+    <author>
+      <name>/u/BigBoyBarm</name>
+    </author>
+    <content type="html">I would like to watch the new Harry Potter show, but I don&amp;#x27;t agree with JKR&amp;#x27;s views. &lt;br&gt;&lt;br&gt;So depending on these answers, i will make a decision. &lt;br&gt;&lt;br&gt;Much appreciated!</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxa06q/does_piracy_stop_the_creatorsproducersactors_etc/"/>
+    <published>2026-12-30T13:18:15.820000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yx9ptj/apps_to_watch_indian_and_international_movies_on/</id>
     <title>Apps to watch Indian and international movies on iOS?</title>
@@ -227,71 +293,5 @@
     <content type="html">Where I live, books are expensive due to my country&amp;#x27;s weak currency. A book might cost three or four good meals at a nice restaurant. The recent closure of AA has made me realize how much I take for granted shadow libraries, how feeble and fragile they are from destruction, and how persistent and valiant the people building and maintaining them are. &lt;br&gt;&lt;br&gt;Coupled with silicon valley&amp;#x27;s insatiable obsession with AI/LLMs, I worry everything is about to change for the worst. I worry of a future where we are constantly surveilled, where we are not allowed to share, where we are not allowed to own. It might feel like fear-mongering (I apologise), but I would once again like to remind everyone how community driven all of this is. Without each other, we have nothing. &lt;br&gt;&lt;br&gt;If you can seed, seed. If you can upload, upload. If you can donate, donate. If you can host, host. Let&amp;#x27;s not take any of this for granted. 🌻</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yx296y/the_recent_takedown_of_annas_archive_has_been/"/>
     <published>2026-12-30T05:40:48.019000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yx226m/esper_your_local_library_made_cinematic/</id>
-    <title>Esper – Your local library, made cinematic.</title>
-    <updated>2026-12-30T05:29:57.485000+00:00</updated>
-    <author>
-      <name>/u/ThePsychof</name>
-    </author>
-    <content type="html">Esper is a free, open-source Android media player that turns your own movie and TV collection into a personal streaming library. I&amp;#x27;m the developer, and I&amp;#x27;d love your feedback.&lt;br&gt;What it offers:&lt;br&gt;&lt;br&gt;🎬 Automatic movie and TV library organization&lt;br&gt;&lt;br&gt;🎨 Metadata and artwork through TMDB&lt;br&gt;&lt;br&gt;▶️ Playback powered by Media3 and a bundled FFmpeg engine&lt;br&gt;&lt;br&gt;🗄️ NAS and home server support (SMB, NFS, SFTP, FTP/FTPS, WebDAV, DLNA)&lt;br&gt;&lt;br&gt;🌐 Stream HTTP/HTTPS links and keep them in your library&lt;br&gt;&lt;br&gt;📺 Watch parties with chat over local Wi-Fi, no central server&lt;br&gt;&lt;br&gt;📡 Mirror to your TV with Smart View / Miracast (supported phones)&lt;br&gt;&lt;br&gt;💬 Online (SubDL) and external subtitles&lt;br&gt;&lt;br&gt;⏩ Gestures, 0.25×–4× speed, PiP, A–B repeat and sleep timer&lt;br&gt;&lt;br&gt;🔊 Voice boost and volume beyond 100%&lt;br&gt;&lt;br&gt;🔄 Manual sync to Trakt, Simkl and FlickList, plus Letterboxd CSV export&lt;br&gt;&lt;br&gt;🌃 Cyberpunk theme, or the Legacy look&lt;br&gt;&lt;br&gt;No ads. No subscriptions. No Esper account. No cloud library.&lt;br&gt;&lt;br&gt;Your media collection stays yours. &lt;br&gt;&lt;br&gt;Completely free and open-source under GPL-3.0. &lt;br&gt;&lt;br&gt;🌐 Website: https://thepsychof.github.io/Esper</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yx226m/esper_your_local_library_made_cinematic/"/>
-    <published>2026-12-30T05:29:57.485000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yx1y9a/grokbot_now_refusing_to_start_downloads_via/</id>
-    <title>Grokbot now refusing to start downloads via Sonarr/Radar</title>
-    <updated>2026-12-30T05:24:04.353000+00:00</updated>
-    <author>
-      <name>/u/Dylansm8</name>
-    </author>
-    <content type="html">Grokbot used to be able to pull content from Sonarr/radar and start downloads. Is now refusing.&lt;br&gt;Honestly surprised it worked for as long as it did. Not a big deal to do it manually but it was pretty cool and I miss it.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yx1y9a/grokbot_now_refusing_to_start_downloads_via/"/>
-    <published>2026-12-30T05:24:04.353000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yx1k9e/looking_for_anyone_who_has_a_reliable_switch_xci/</id>
-    <title>Looking for anyone who has a reliable switch xci website</title>
-    <updated>2026-12-30T05:03:23.781000+00:00</updated>
-    <author>
-      <name>/u/Different-Sky-6973</name>
-    </author>
-    <content type="html">I want to know if there’s a reliable website because recently I’ve been deciding I was going to mod my switch 1 and I’ve also been trying to get some Roms for my Ps5 for native ports but so far all I’ve seen are trying to get me to install something malicious or just downright don’t work</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yx1k9e/looking_for_anyone_who_has_a_reliable_switch_xci/"/>
-    <published>2026-12-30T05:03:23.781000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yx1jwo/is_pirating_movies_a_sin_when_i_can_easily_afford/</id>
-    <title>Is pirating movies a sin when I can easily afford to pay for them? Is it unethical?</title>
-    <updated>2026-12-30T05:02:50.075000+00:00</updated>
-    <author>
-      <name>/u/Law-Mission</name>
-    </author>
-    <content type="html">I understand that not everyone can afford subscriptions or movie tickets, but if I have the money and choose to pirate instead of paying, am I doing something morally wrong?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yx1jwo/is_pirating_movies_a_sin_when_i_can_easily_afford/"/>
-    <published>2026-12-30T05:02:50.075000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yx0aok/abema_downloader/</id>
-    <title>ABEMA downloader?</title>
-    <updated>2026-12-30T03:58:30.986000+00:00</updated>
-    <author>
-      <name>/u/RealMenDontNeed</name>
-    </author>
-    <content type="html">Ok so I wanted to watch an anime in good quality (other commonly available sources are vhs rips) the only site that had it in wafchible form is ABEMA. Now it happens to be a subscription service Japanese exclusive. so I can’t watch it here, service or not. &lt;br&gt;&lt;br&gt;I checked the wiki and no torrents are for the show are available for what I’m looking for. Only torrents for the available free version that’s on internet archive (vhs rips) &lt;br&gt;&lt;br&gt;Now I’m wondering, is there a tool to download the videos from the site and not pay the fee to sign up for premium? So if any of you could help me it’d be greatly appreciated</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yx0aok/abema_downloader/"/>
-    <published>2026-12-30T03:58:30.986000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywzoyr/is_better_download_torrents_from_fmhy_or_pirate/</id>
-    <title>Is better download torrents from Fmhy or Pirate Bay? (Movies)</title>
-    <updated>2026-12-30T03:27:15.917000+00:00</updated>
-    <author>
-      <name>/u/Ok--1303</name>
-    </author>
-    <content type="html">Im newbie in this. I have pirate before but not safely. Now I want to do it safe</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywzoyr/is_better_download_torrents_from_fmhy_or_pirate/"/>
-    <published>2026-12-30T03:27:15.917000+00:00</published>
   </entry>
 </feed>
