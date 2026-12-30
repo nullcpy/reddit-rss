@@ -2,10 +2,54 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-30T12:06:00.730000+00:00</updated>
+  <updated>2026-12-30T13:04:18.918000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yx9ptj/apps_to_watch_indian_and_international_movies_on/</id>
+    <title>Apps to watch Indian and international movies on iOS?</title>
+    <updated>2026-12-30T13:04:18.918000+00:00</updated>
+    <author>
+      <name>/u/toreadornotto</name>
+    </author>
+    <content type="html">Any suggestions for iOS and iPad OS would be appreciated</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yx9ptj/apps_to_watch_indian_and_international_movies_on/"/>
+    <published>2026-12-30T13:04:18.918000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yx9ltz/whats_the_go_to_cracked_spotify/</id>
+    <title>whats the go to cracked spotify?</title>
+    <updated>2026-12-30T12:59:29.964000+00:00</updated>
+    <author>
+      <name>/u/ozisop12</name>
+    </author>
+    <content type="html">i want to get cracked or just ad free spotify. i tried a few, but i wonder if there&amp;#x27;s a go to.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yx9ltz/whats_the_go_to_cracked_spotify/"/>
+    <published>2026-12-30T12:59:29.964000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yx9k6p/looking_to_download_old_series/</id>
+    <title>Looking to download old series</title>
+    <updated>2026-12-30T12:57:04.088000+00:00</updated>
+    <author>
+      <name>/u/sadasi86</name>
+    </author>
+    <content type="html">I&amp;#x27;m trying to find a way to download (not stream) seasons from a show from 13 years ago. Preferably 720p or less because my internet isn&amp;#x27;t great. Torrents are useless due to age &amp;amp; I&amp;#x27;ve been through every site on the megathread &amp;amp; fymh. Most don&amp;#x27;t have it, or the links are dead. Pahe is useless &amp;amp; a.111477 is rate-limited(?) and the links do nothing. Vadapav is just gone. Anyone got any good solutions?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yx9k6p/looking_to_download_old_series/"/>
+    <published>2026-12-30T12:57:04.088000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yx8nqf/is_putting_pirated_ebooks_from_zlib_libgen_etc/</id>
+    <title>Is putting pirated ebooks from zlib, libgen, etc. inside gdrive risky, or is it ok?</title>
+    <updated>2026-12-30T12:08:30.207000+00:00</updated>
+    <author>
+      <name>/u/SomeComputerBoy</name>
+    </author>
+    <content type="html">context, i have tons of ebooks and i really need a online storage to make it easier for me to use on multiple platforms, im currently using an application that integrates gdrive and uses it as a storage, the only problem is that the books are pirated and fear that i may get my account terminated, is there anyone here with experience where they used their gdrive to store pirated pdf files (and epubs) inside gdrive, did you guys get terminated or nah?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yx8nqf/is_putting_pirated_ebooks_from_zlib_libgen_etc/"/>
+    <published>2026-12-30T12:08:30.207000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yx8m3t/asking_about_a_website_like_paheink/</id>
     <title>asking about a website like pahe.ink</title>
@@ -16,29 +60,6 @@
     <content type="html">I use pahe.ink for almost all of my movies and series, I have limited internet and not many storage, so I use his encodes of the movies because they&amp;#x27;re small and they don&amp;#x27;t make me feel bad about the quality ( i usually download 720p x265 ), now I searched in the megathread and fmhy.net for other websites, because pahe doesn&amp;#x27;t always have this codec and sometimes doesn&amp;#x27;t have the movie at all, so I&amp;#x27;m asking if someone knows a good website like it, I tried some but none of them have a good quality compared to pahe</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yx8m3t/asking_about_a_website_like_paheink/"/>
     <published>2026-12-30T12:06:00.730000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yx86fv/does_anyone_know_the_best_dune_3_rip/</id>
-    <title>Does anyone know the best dune 3 rip?</title>
-    <updated>2026-12-30T11:41:36.651000+00:00</updated>
-    <author>
-      <name>/u/Fardel0_</name>
-    </author>
-    <content type="html">Would prefer not testing multiple. Thanks</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yx86fv/does_anyone_know_the_best_dune_3_rip/"/>
-    <published>2026-12-30T11:41:36.651000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yx82qw/amutorrent_a_mobilefriendly_unified/</id>
-    <title>aMuTorrent: a mobile-friendly unified aMule+Bittorrent download manager</title>
-    <updated>2026-12-30T11:35:31.634000+00:00</updated>
-    <author>
-      <name>/u/TaurusBit</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/upj7g34gnoai1.jpeg" alt="aMuTorrent: a mobile-friendly unified aMule+Bittorrent download manager" loading="lazy"&gt; &lt;a href="https://i.redd.it/upj7g34gnoai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yx82qw/amutorrent_a_mobilefriendly_unified/"/>
-    <link href="https://i.redd.it/upj7g34gnoai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-30T11:35:31.634000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yx7kl4/hypeanime_lowad_anime_streaming_tracking_site/</id>
@@ -129,17 +150,6 @@
     <link href="https://www.reddit.com/r/Piracy/comments/1yx5prs/fmhy_not_working_even_though_it_worked_before/"/>
     <link href="https://i.redd.it/aogxiordxnai1.png" rel="enclosure" type="image/png"/>
     <published>2026-12-30T09:08:49.149000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yx5ecq/i_know_this_sounds_a_little_dumb/</id>
-    <title>I know this sounds a little dumb</title>
-    <updated>2026-12-30T08:49:19.636000+00:00</updated>
-    <author>
-      <name>/u/Suitable-Plant-625</name>
-    </author>
-    <content type="html">Do you guys have a rom for sonic cd (JP)? I can’t seem to find one from a website I can trust or they all just show apk’s.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yx5ecq/i_know_this_sounds_a_little_dumb/"/>
-    <published>2026-12-30T08:49:19.636000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yx4im3/active_since_irc_and_chit_chatting_with_friends/</id>
@@ -283,16 +293,5 @@
     <content type="html">Im newbie in this. I have pirate before but not safely. Now I want to do it safe</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1ywzoyr/is_better_download_torrents_from_fmhy_or_pirate/"/>
     <published>2026-12-30T03:27:15.917000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywyze1/avoid_the_is_clone_domain_of_annas_archive/</id>
-    <title>Avoid the .is clone domain of Anna's Archive.</title>
-    <updated>2026-12-30T02:52:14.842000+00:00</updated>
-    <author>
-      <name>/u/TUD-13BarryAllen</name>
-    </author>
-    <content type="html">There is an .is clone domain that is currently still active at the time of this post. It was posted on Wikipedia during the 24 December hacks however it is not associated with Anna, there is no PGP signature. It is a scam/phishing site collecting personal information and likely spreading malware. Resort to Zlibrary or PDF Ocean for most of your needs. &lt;br&gt;&lt;br&gt;Stay safe.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywyze1/avoid_the_is_clone_domain_of_annas_archive/"/>
-    <published>2026-12-30T02:52:14.842000+00:00</published>
   </entry>
 </feed>

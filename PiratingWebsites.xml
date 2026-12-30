@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/PiratingWebsites/.rss</id>
   <title>r/PiratingWebsites</title>
-  <updated>2026-12-30T11:08:07.896000+00:00</updated>
+  <updated>2026-12-30T13:04:01.572000+00:00</updated>
   <link href="https://www.reddit.com/r/PiratingWebsites/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/PiratingWebsites</subtitle>
@@ -17,6 +17,17 @@
     <link href="https://www.reddit.com/r/PiratingWebsites/comments/1xukk3d/welcome_to_rpiratingwebsites/"/>
     <link href="https://styles.redditmedia.com/t5_dr8nhf/styles/profileIcon_7nd7wya8gjai1.png?width=64&amp;height=64&amp;frame=1&amp;auto=webp&amp;crop=64%3A64%2Csmart&amp;s=0ed06e5774cefa83fe9d7b265316d07ab958f057"/>
     <published>2026-11-12T18:28:44.144000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiratingWebsites/comments/1yx9plo/im_clueless_lol/</id>
+    <title>Im clueless lol</title>
+    <updated>2026-12-30T13:04:01.572000+00:00</updated>
+    <author>
+      <name>/u/Bright_Highlight_760</name>
+    </author>
+    <content type="html">Can someone plz help me i need find a free stream site i dont know any so I can watch the odyssey plz peeps help me out thanks in advance</content>
+    <link href="https://www.reddit.com/r/PiratingWebsites/comments/1yx9plo/im_clueless_lol/"/>
+    <published>2026-12-30T13:04:01.572000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/PiratingWebsites/comments/1yx7mcw/has_anyone_watched_this_japnese_movie_the_last_10/</id>
@@ -272,16 +283,5 @@
     <content type="html">hello, i cannot find a book &amp;quot;Le guide de la plongée en Recycleur&amp;quot; for free, can someone help me please? thank you</content>
     <link href="https://www.reddit.com/r/PiratingWebsites/comments/1ywmpz0/livre_gratuit/"/>
     <published>2026-12-29T18:04:41.544000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiratingWebsites/comments/1ywmczn/i_want_to_read_forensic_psychology_fact_and/</id>
-    <title>I Want to read Forensic Psychology: Fact and Fiction - Thomas Davis</title>
-    <updated>2026-12-29T17:51:03.472000+00:00</updated>
-    <author>
-      <name>/u/inTroVerted__me</name>
-    </author>
-    <content type="html">Please suggest</content>
-    <link href="https://www.reddit.com/r/PiratingWebsites/comments/1ywmczn/i_want_to_read_forensic_psychology_fact_and/"/>
-    <published>2026-12-29T17:51:03.472000+00:00</published>
   </entry>
 </feed>

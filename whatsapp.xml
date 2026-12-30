@@ -2,10 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-30T12:06:23.770000+00:00</updated>
+  <updated>2026-12-30T13:02:30.614000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yx9oiq/my_whatsapp_deleted_all_my_chats/</id>
+    <title>My WhatsApp deleted all my chats!!</title>
+    <updated>2026-12-30T13:02:30.614000+00:00</updated>
+    <author>
+      <name>/u/Some_Wind_157</name>
+    </author>
+    <content type="html">I have a serious problem with WhatsApp. All of my chats suddenly disappeared on their own, without me doing anything. &lt;br&gt;&lt;br&gt;I didn&amp;#x27;t update WhatsApp, reinstall it, clear its data, or change any settings. I didn&amp;#x27;t give any command to delete my chats. &lt;br&gt;&lt;br&gt;All my conversations are now completely empty, and I don&amp;#x27;t know what caused this to happen and I have a backup but it&amp;#x27;s says it&amp;#x27;s not found. &lt;br&gt;&lt;br&gt;Has anyone experienced the same issue? Is there any way to recover all my deleted chats, including old messages?</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yx9oiq/my_whatsapp_deleted_all_my_chats/"/>
+    <published>2026-12-30T13:02:30.614000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yx9jpf/is_there_a_way_to_automatically_filter_or_delete/</id>
+    <title>Is there a way to automatically filter or delete WhatsApp messages based on custom rules? (iPhone)</title>
+    <updated>2026-12-30T12:56:22.829000+00:00</updated>
+    <author>
+      <name>/u/Atlas0635</name>
+    </author>
+    <content type="html">My mom keeps sending (spamming me with) YouTube and ShareChat links. I&amp;#x27;ve told her multiple times to stop, but she doesn&amp;#x27;t. I&amp;#x27;ve had her notifications muted for a while now. &lt;br&gt;&lt;br&gt;The problem is that sometimes we need to share important files, but they get buried in the sea of spam she sends. &lt;br&gt;&lt;br&gt;I&amp;#x27;m wondering if there&amp;#x27;s a way to automatically delete messages based on custom rules, such as messages containing links to certain websites. &lt;br&gt;&lt;br&gt;AFAIK, WhatsApp doesn&amp;#x27;t support custom message filters. I&amp;#x27;m wondering if there&amp;#x27;s any workaround or way to build something like this. I&amp;#x27;m on an iPhone.</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yx9jpf/is_there_a_way_to_automatically_filter_or_delete/"/>
+    <published>2026-12-30T12:56:22.829000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yx9agq/phone_display_is_completely_damaged_and_there_is/</id>
+    <title>Phone display is completely damaged, and there is no Whatsapp backup. How do I get chat history on a new phone ?</title>
+    <updated>2026-12-30T12:42:41.226000+00:00</updated>
+    <author>
+      <name>/u/DreamLoveHope14</name>
+    </author>
+    <content type="html">Phone display is completely damaged, and there is no Whatsapp backup. How do I get chat history on a new phone ? Please help there are important stuff in there.</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yx9agq/phone_display_is_completely_damaged_and_there_is/"/>
+    <published>2026-12-30T12:42:41.226000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yx8vmq/assistente_virtual_da_claro_parec3_estar_com_bug/</id>
+    <title>Assistente virtual da Claro parec3 estar com bug.</title>
+    <updated>2026-12-30T12:20:24.530000+00:00</updated>
+    <author>
+      <name>/u/Big_Trifle_6405</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/pl36v762voai1.jpeg" alt="Assistente virtual da Claro parec3 estar com bug." loading="lazy"&gt; &lt;a href="https://i.redd.it/pl36v762voai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yx8vmq/assistente_virtual_da_claro_parec3_estar_com_bug/"/>
+    <link href="https://i.redd.it/pl36v762voai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-30T12:20:24.530000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yx8mdq/ajuda_apaguei_minha_conversa_comigo_mesmo_no/</id>
     <title>Ajuda! Apaguei minha conversa comigo mesmo no WhatsApp com coisas da escola e o backup sobrescreveu. Tem como recuperar?</title>
@@ -245,50 +290,5 @@
     <link href="https://www.reddit.com/r/whatsapp/comments/1ywgz5y/just_why/"/>
     <link href="https://i.redd.it/5uqhmkmyaiai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-29T14:11:41.284000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1ywgwe0/whatsapp_keep_crash/</id>
-    <title>whatsApp keep crash</title>
-    <updated>2026-12-29T14:08:22.745000+00:00</updated>
-    <author>
-      <name>/u/whohan-g</name>
-    </author>
-    <content type="html">so i don&amp;#x27;t know how it happen, it just suddenly every time my parents open whatsapp it force close and after few time i get this error message &lt;br&gt;&lt;br&gt;android.database.sqlite.SQLiteDatabaseCorruptException: database disk image is malformed (code 11 SQLITE_CORRUPT) &lt;br&gt;&lt;br&gt;at android.database.sqlite.SQLiteConnection.nativeExecute(Native Method)&lt;br&gt;&lt;br&gt;at android.database.sqlite.SQLiteConnection.execute(SQLiteConnection.java:709)&lt;br&gt;&lt;br&gt;at android.database.sqlite.SQLiteSession.endTransactionUnchecked(SQLiteSession.java:439)&lt;br&gt;&lt;br&gt;at android.database.sqlite.SQLiteSession.endTransaction(SQLiteSession.java:403)&lt;br&gt;&lt;br&gt;at android.database.sqlite.SQLiteDatabase.endTransaction(SQLiteDatabase.java:589)&lt;br&gt;&lt;br&gt;at X.0Jj.A0H(:2)&lt;br&gt;&lt;br&gt;at X.Ei4.close(:15)&lt;br&gt;&lt;br&gt;at X.GKM.A07(:1301)&lt;br&gt;&lt;br&gt;at X.Gxn.run(:2412)&lt;br&gt;&lt;br&gt;at android.os.Handler.handleCallback(Handler.java:938)&lt;br&gt;&lt;br&gt;at android.os.Handler.dispatchMessage(Handler.java:99)&lt;br&gt;&lt;br&gt;at X.1AR.dispatchMessage(:15)&lt;br&gt;&lt;br&gt;at X.FG8.dispatchMessage(:6)&lt;br&gt;&lt;br&gt;at android.os.Looper.loopOnce(Looper.java:211)&lt;br&gt;&lt;br&gt;at android.os.Looper.loop(Looper.java:300)&lt;br&gt;&lt;br&gt;at android.os.HandlerThread.run(HandlerThread.java:67)&lt;br&gt;&lt;br&gt;how to fix this?</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1ywgwe0/whatsapp_keep_crash/"/>
-    <published>2026-12-29T14:08:22.745000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1ywfl9p/facebook_confirmation_but_my_account_is/</id>
-    <title>Facebook confirmation but my account is deactivated?</title>
-    <updated>2026-12-29T13:06:24.956000+00:00</updated>
-    <author>
-      <name>/u/Cautious-Ostrich8945</name>
-    </author>
-    <content type="html">I got a text from facebook, looks real, saying my facebook code to paste somewhere. But my facebook is not active since two years at least. Should I worry someone is trying to break into my account? My email got nothing</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1ywfl9p/facebook_confirmation_but_my_account_is/"/>
-    <published>2026-12-29T13:06:24.956000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1ywfe59/logged_out_of_whatsapp_after_i_updated_my_phone/</id>
-    <title>Logged out of whatsapp after i updated my phone</title>
-    <updated>2026-12-29T12:57:11.732000+00:00</updated>
-    <author>
-      <name>/u/Swifx7</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/ps6vq17oxhai1.png" alt="Logged out of whatsapp after i updated my phone" loading="lazy"&gt; &lt;a href="https://i.redd.it/ps6vq17oxhai1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1ywfe59/logged_out_of_whatsapp_after_i_updated_my_phone/"/>
-    <link href="https://i.redd.it/ps6vq17oxhai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-29T12:57:11.732000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1ywf3fi/any_way_to_make_animated_stickers_longer_than_5/</id>
-    <title>Any way to make animated stickers longer than 5 seconds?</title>
-    <updated>2026-12-29T12:41:18.460000+00:00</updated>
-    <author>
-      <name>/u/vaiprokrlredit</name>
-    </author>
-    <content type="html">I&amp;#x27;ve read that they can last up to 10 seconds, but I can obly make stickers that last up to 5. Does anybody know how I can make one that lasts longer than 5?</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1ywf3fi/any_way_to_make_animated_stickers_longer_than_5/"/>
-    <published>2026-12-29T12:41:18.460000+00:00</published>
   </entry>
 </feed>

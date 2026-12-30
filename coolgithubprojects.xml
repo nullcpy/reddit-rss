@@ -2,10 +2,54 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-30T12:01:54.658000+00:00</updated>
+  <updated>2026-12-30T13:09:18.935000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx9tka/awesomelangauth_in_44s_zero_auth_lockin/</id>
+    <title>awesome-${lang}-auth in 44s: zero auth lock-in</title>
+    <updated>2026-12-30T13:09:18.935000+00:00</updated>
+    <author>
+      <name>/u/National-Ad221</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx9tka/awesomelangauth_in_44s_zero_auth_lockin/"&gt;awesome-${lang}-auth in 44s: zero auth lock-in&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx9tka/awesomelangauth_in_44s_zero_auth_lockin/"/>
+    <published>2026-12-30T13:09:18.935000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx9n5a/i_built_an_open_source_alternative_to_memory/</id>
+    <title>I built an open source alternative to Memory Cleaner for the Mac menu bar (100% Swift, 0 dependencies)</title>
+    <updated>2026-12-30T13:00:52.376000+00:00</updated>
+    <author>
+      <name>/u/amphibian-9002</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx9n5a/i_built_an_open_source_alternative_to_memory/"&gt;I built an open source alternative to Memory Cleaner for the Mac menu bar (100% Swift, 0 dependencies)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx9n5a/i_built_an_open_source_alternative_to_memory/"/>
+    <published>2026-12-30T13:00:52.376000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx9jeg/meelin_a_coding_agent_that_remembers_your_project/</id>
+    <title>Meelin — a coding agent that remembers your project and builds its own tools (MIT, local models welcome)</title>
+    <updated>2026-12-30T12:55:56.606000+00:00</updated>
+    <author>
+      <name>/u/According_Wheel_8243</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx9jeg/meelin_a_coding_agent_that_remembers_your_project/"&gt;Meelin — a coding agent that remembers your project and builds its own tools (MIT, local models welcome)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx9jeg/meelin_a_coding_agent_that_remembers_your_project/"/>
+    <published>2026-12-30T12:55:56.606000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx8qib/flaredantic_your_agent_builds_it_you_open_it_on/</id>
+    <title>Flaredantic: Your agent builds it. You open it on your phone.</title>
+    <updated>2026-12-30T12:12:40.865000+00:00</updated>
+    <author>
+      <name>/u/river0069</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx8qib/flaredantic_your_agent_builds_it_you_open_it_on/"&gt;Flaredantic: Your agent builds it. You open it on your phone.&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx8qib/flaredantic_your_agent_builds_it_you_open_it_on/"/>
+    <published>2026-12-30T12:12:40.865000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx8jgt/portforge_an_opensource_cybersecurity_learning/</id>
     <title>PORTFORGE: An open-source cybersecurity learning project using controlled local environments</title>
@@ -236,49 +280,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx225o/one_billion_rows_in_blood_a_14language/"&gt;One Billion Rows in Blood: A 14-language performance experiment&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx225o/one_billion_rows_in_blood_a_14language/"/>
     <published>2026-12-30T05:29:55.720000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx1niq/macbar_macstyle_menu_bar_dock_and_control_center/</id>
-    <title>MacBar: Mac-style menu bar, Dock and Control Center for Windows 11, built with Claude by someone who can't code</title>
-    <updated>2026-12-30T05:08:06.359000+00:00</updated>
-    <author>
-      <name>/u/UnlikelyPotential402</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx1niq/macbar_macstyle_menu_bar_dock_and_control_center/"&gt;MacBar: Mac-style menu bar, Dock and Control Center for Windows 11, built with Claude by someone who can&amp;#x27;t code&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx1niq/macbar_macstyle_menu_bar_dock_and_control_center/"/>
-    <published>2026-12-30T05:08:06.359000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx1jw4/local_fake_stripe_slack_and_hubspot_apis_that/</id>
-    <title>Local fake Stripe, Slack and HubSpot APIs that throw real faults and check what your agent actually did</title>
-    <updated>2026-12-30T05:02:49.257000+00:00</updated>
-    <author>
-      <name>/u/Common_Dream9420</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx1jw4/local_fake_stripe_slack_and_hubspot_apis_that/"&gt;Local fake Stripe, Slack and HubSpot APIs that throw real faults and check what your agent actually did&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx1jw4/local_fake_stripe_slack_and_hubspot_apis_that/"/>
-    <published>2026-12-30T05:02:49.257000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx1esi/selfhosting_language_lyn_compiles_to_machine_code/</id>
-    <title>[self-hosting language] - Lyn compiles to machine code and builds itself</title>
-    <updated>2026-12-30T04:55:38.194000+00:00</updated>
-    <author>
-      <name>/u/TOBBIKZ</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx1esi/selfhosting_language_lyn_compiles_to_machine_code/"&gt;[self-hosting language] - Lyn compiles to machine code and builds itself&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx1esi/selfhosting_language_lyn_compiles_to_machine_code/"/>
-    <published>2026-12-30T04:55:38.194000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx15rl/new_year_lights_a_drone_show_in_your_browser_that/</id>
-    <title>New Year Lights: a drone show in your browser that you can ride in (WebGL2, no libraries)</title>
-    <updated>2026-12-30T04:42:10.208000+00:00</updated>
-    <author>
-      <name>/u/Proud_Prior_6406</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx15rl/new_year_lights_a_drone_show_in_your_browser_that/"&gt;New Year Lights: a drone show in your browser that you can ride in (WebGL2, no libraries)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx15rl/new_year_lights_a_drone_show_in_your_browser_that/"/>
-    <published>2026-12-30T04:42:10.208000+00:00</published>
   </entry>
 </feed>
