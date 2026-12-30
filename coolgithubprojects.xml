@@ -2,10 +2,109 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-30T16:04:40.487000+00:00</updated>
+  <updated>2026-12-30T17:19:08.946000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxfqu1/openscrape_lightweight_web_scraping/</id>
+    <title>OpenScrape – Lightweight Web Scraping Infrastructure for AI Agents with MCP Support | Open Source</title>
+    <updated>2026-12-30T17:19:08.946000+00:00</updated>
+    <author>
+      <name>/u/vardhan23v</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxfqu1/openscrape_lightweight_web_scraping/"&gt;OpenScrape – Lightweight Web Scraping Infrastructure for AI Agents with MCP Support | Open Source&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxfqu1/openscrape_lightweight_web_scraping/"/>
+    <published>2026-12-30T17:19:08.946000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxfl7m/safe_shop_agent_ask_first_a_shoppingagent/</id>
+    <title>Safe Shop Agent — Ask First: a shopping-agent prototype that compares options and waits for your approval</title>
+    <updated>2026-12-30T17:12:48.100000+00:00</updated>
+    <author>
+      <name>/u/existsrarely</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxfl7m/safe_shop_agent_ask_first_a_shoppingagent/"&gt;Safe Shop Agent — Ask First: a shopping-agent prototype that compares options and waits for your approval&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxfl7m/safe_shop_agent_ask_first_a_shoppingagent/"/>
+    <published>2026-12-30T17:12:48.100000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxfc1j/unimem_causal_evidence_for_ai_agent_memory/</id>
+    <title>UniMem: causal evidence for AI agent memory. Randomized holdout trials per memory, harmful memories withdrawn with signed audit receipts. MCP server included.</title>
+    <updated>2026-12-30T17:02:48.727000+00:00</updated>
+    <author>
+      <name>/u/PuzzleheadedClock211</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxfc1j/unimem_causal_evidence_for_ai_agent_memory/"&gt;UniMem: causal evidence for AI agent memory. Randomized holdout trials per memory, harmful memories withdrawn with signed audit receipts. MCP server included.&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxfc1j/unimem_causal_evidence_for_ai_agent_memory/"/>
+    <published>2026-12-30T17:02:48.727000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxf1ka/free_vector_graphics_editor_built_with_godot_for/</id>
+    <title>Free vector graphics editor built with Godot, for Windows, macOS and Linux (MIT) - Vectopen</title>
+    <updated>2026-12-30T16:51:30.510000+00:00</updated>
+    <author>
+      <name>/u/Critical_Carpet6832</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxf1ka/free_vector_graphics_editor_built_with_godot_for/"&gt;Free vector graphics editor built with Godot, for Windows, macOS and Linux (MIT) - Vectopen&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxf1ka/free_vector_graphics_editor_built_with_godot_for/"/>
+    <published>2026-12-30T16:51:30.510000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxezuq/github_sunqdxxdishus_use_your_android_phone_as/</id>
+    <title>GitHub - SunqdXX/dishus: Use your Android phone as the screen, keyboard and mouse of your Linux or Windows PC. Peer-to-peer, no account, nothing in the cloud.</title>
+    <updated>2026-12-30T16:49:36.786000+00:00</updated>
+    <author>
+      <name>/u/Individual-Hawk-1590</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxezuq/github_sunqdxxdishus_use_your_android_phone_as/"&gt;GitHub - SunqdXX/dishus: Use your Android phone as the screen, keyboard and mouse of your Linux or Windows PC. Peer-to-peer, no account, nothing in the cloud.&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxezuq/github_sunqdxxdishus_use_your_android_phone_as/"/>
+    <published>2026-12-30T16:49:36.786000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxeyz8/witchcraft_a_brush_that_paints_onto_the_surfaces/</id>
+    <title>WitchCraft: a brush that paints onto the surfaces in a photo, built on PhotoCraft</title>
+    <updated>2026-12-30T16:48:37.101000+00:00</updated>
+    <author>
+      <name>/u/Arunlikestocode</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxeyz8/witchcraft_a_brush_that_paints_onto_the_surfaces/"&gt;WitchCraft: a brush that paints onto the surfaces in a photo, built on PhotoCraft&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxeyz8/witchcraft_a_brush_that_paints_onto_the_surfaces/"/>
+    <published>2026-12-30T16:48:37.101000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxens3/any_agent_to_alexa_talk_to_claude_code_opencode/</id>
+    <title>Any Agent to Alexa: talk to Claude Code, OpenCode and Codex through an Echo</title>
+    <updated>2026-12-30T16:36:01.933000+00:00</updated>
+    <author>
+      <name>/u/maiki_12</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxens3/any_agent_to_alexa_talk_to_claude_code_opencode/"&gt;Any Agent to Alexa: talk to Claude Code, OpenCode and Codex through an Echo&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxens3/any_agent_to_alexa_talk_to_claude_code_opencode/"/>
+    <published>2026-12-30T16:36:01.933000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxef5e/one_todo_app_drawn_100_ways_with_css_only_each/</id>
+    <title>One to-do app drawn 100 ways with CSS only. Each look is also a DESIGN.md for coding agents</title>
+    <updated>2026-12-30T16:26:36.206000+00:00</updated>
+    <author>
+      <name>/u/ConfectionSpecific48</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxef5e/one_todo_app_drawn_100_ways_with_css_only_each/"&gt;One to-do app drawn 100 ways with CSS only. Each look is also a DESIGN.md for coding agents&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxef5e/one_todo_app_drawn_100_ways_with_css_only_each/"/>
+    <published>2026-12-30T16:26:36.206000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxed1f/i_built_woodbin_a_rust_cli_for_cleaning_up_git/</id>
+    <title>I built Woodbin, a Rust CLI for cleaning up Git worktrees</title>
+    <updated>2026-12-30T16:24:12.750000+00:00</updated>
+    <author>
+      <name>/u/Infinite_Weather_173</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxed1f/i_built_woodbin_a_rust_cli_for_cleaning_up_git/"&gt;I built Woodbin, a Rust CLI for cleaning up Git worktrees&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxed1f/i_built_woodbin_a_rust_cli_for_cleaning_up_git/"/>
+    <published>2026-12-30T16:24:12.750000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxdvk9/zepaskills_agent_skills_mcp_server_so_claude/</id>
     <title>zepa-skills — Agent Skills + MCP server so Claude Code/Codex/Cursor stop inventing syntax for my language</title>
@@ -181,104 +280,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxb7oa/github_tsvlgdglanceagent_see_what_your_ai_agents/"&gt;GitHub - tsvlgd/glanceagent: See what your AI Agents are doing, right in your top bar&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxb7oa/github_tsvlgdglanceagent_see_what_your_ai_agents/"/>
     <published>2026-12-30T14:14:23.410000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxb3jt/hi_everyone_i_made_a_arm64_compiler_for_termux/</id>
-    <title>Hi everyone i made a Arm64 compiler for Termux</title>
-    <updated>2026-12-30T14:09:16.913000+00:00</updated>
-    <author>
-      <name>/u/Scripter123511_Git</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxb3jt/hi_everyone_i_made_a_arm64_compiler_for_termux/"&gt;Hi everyone i made a Arm64 compiler for Termux&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxb3jt/hi_everyone_i_made_a_arm64_compiler_for_termux/"/>
-    <published>2026-12-30T14:09:16.913000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxb22e/github_m0hassankicadterrarium_your_kicad_project/</id>
-    <title>GitHub - m0-hassan/kicad-terrarium: Your KiCad project, complete on any computer. A CLI and MCP server that verifies and seals PCB designs in one repository.</title>
-    <updated>2026-12-30T14:07:19.550000+00:00</updated>
-    <author>
-      <name>/u/pyxel_-</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxb22e/github_m0hassankicadterrarium_your_kicad_project/"&gt;GitHub - m0-hassan/kicad-terrarium: Your KiCad project, complete on any computer. A CLI and MCP server that verifies and seals PCB designs in one repository.&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxb22e/github_m0hassankicadterrarium_your_kicad_project/"/>
-    <published>2026-12-30T14:07:19.550000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxaiw0/i_wasnt_happy_with_the_ui_and_usage_of_any_agents/</id>
-    <title>I wasn't happy with the UI and usage of any agents manager, so I wrote my own in Blood</title>
-    <updated>2026-12-30T13:43:13.061000+00:00</updated>
-    <author>
-      <name>/u/CandyAshamed4540</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxaiw0/i_wasnt_happy_with_the_ui_and_usage_of_any_agents/"&gt;I wasn&amp;#x27;t happy with the UI and usage of any agents manager, so I wrote my own in Blood&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxaiw0/i_wasnt_happy_with_the_ui_and_usage_of_any_agents/"/>
-    <published>2026-12-30T13:43:13.061000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxaie4/static_page_robot_tests_more_than_10_free_chat/</id>
-    <title>Static page + robot: tests more than 10 free chat models every day &amp; rewrites its own list</title>
-    <updated>2026-12-30T13:42:33.596000+00:00</updated>
-    <author>
-      <name>/u/Arshit-Malik</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxaie4/static_page_robot_tests_more_than_10_free_chat/"&gt;Static page + robot: tests more than 10 free chat models every day &amp;amp; rewrites its own list&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxaie4/static_page_robot_tests_more_than_10_free_chat/"/>
-    <published>2026-12-30T13:42:33.596000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxah25/python_shorts_builder_opensource_aipowered/</id>
-    <title>[Python] Shorts Builder – Open-Source AI-Powered YouTube Shorts Creator</title>
-    <updated>2026-12-30T13:40:47.204000+00:00</updated>
-    <author>
-      <name>/u/DrNoooob</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxah25/python_shorts_builder_opensource_aipowered/"&gt;[Python] Shorts Builder – Open-Source AI-Powered YouTube Shorts Creator&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxah25/python_shorts_builder_opensource_aipowered/"/>
-    <published>2026-12-30T13:40:47.204000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxa1b8/konix_an_opensource_trading_terminal_with_its_own/</id>
-    <title>Konix: an open-source trading terminal with its own Canvas2D chart engine (Paper)</title>
-    <updated>2026-12-30T13:19:47.955000+00:00</updated>
-    <author>
-      <name>/u/Legitimate_Smile1853</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxa1b8/konix_an_opensource_trading_terminal_with_its_own/"&gt;Konix: an open-source trading terminal with its own Canvas2D chart engine (Paper)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxa1b8/konix_an_opensource_trading_terminal_with_its_own/"/>
-    <published>2026-12-30T13:19:47.955000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx9tka/awesomelangauth_in_44s_zero_auth_lockin/</id>
-    <title>awesome-${lang}-auth in 44s: zero auth lock-in</title>
-    <updated>2026-12-30T13:09:18.935000+00:00</updated>
-    <author>
-      <name>/u/National-Ad221</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx9tka/awesomelangauth_in_44s_zero_auth_lockin/"&gt;awesome-${lang}-auth in 44s: zero auth lock-in&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx9tka/awesomelangauth_in_44s_zero_auth_lockin/"/>
-    <published>2026-12-30T13:09:18.935000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx9n5a/i_built_an_open_source_alternative_to_memory/</id>
-    <title>I built an open source alternative to Memory Cleaner for the Mac menu bar (100% Swift, 0 dependencies)</title>
-    <updated>2026-12-30T13:00:52.376000+00:00</updated>
-    <author>
-      <name>/u/amphibian-9002</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx9n5a/i_built_an_open_source_alternative_to_memory/"&gt;I built an open source alternative to Memory Cleaner for the Mac menu bar (100% Swift, 0 dependencies)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx9n5a/i_built_an_open_source_alternative_to_memory/"/>
-    <published>2026-12-30T13:00:52.376000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yx9jeg/meelin_a_coding_agent_that_remembers_your_project/</id>
-    <title>Meelin — a coding agent that remembers your project and builds its own tools (MIT, local models welcome)</title>
-    <updated>2026-12-30T12:55:56.606000+00:00</updated>
-    <author>
-      <name>/u/According_Wheel_8243</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yx9jeg/meelin_a_coding_agent_that_remembers_your_project/"&gt;Meelin — a coding agent that remembers your project and builds its own tools (MIT, local models welcome)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yx9jeg/meelin_a_coding_agent_that_remembers_your_project/"/>
-    <published>2026-12-30T12:55:56.606000+00:00</published>
   </entry>
 </feed>

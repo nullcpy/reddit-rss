@@ -2,10 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-30T15:57:24.094000+00:00</updated>
+  <updated>2026-12-30T17:09:54.823000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxfins/cant_find_steamloader_64exe/</id>
+    <title>Can't find steamloader_64.exe</title>
+    <updated>2026-12-30T17:09:54.823000+00:00</updated>
+    <author>
+      <name>/u/fetus_deletus183</name>
+    </author>
+    <content type="html">downloaded monster hunter wilds, completed setup.exe but can&amp;#x27;t find any .exe to start the game with. when i search monster hunter wilds on my taskbar it pops up but just tells me the steps to bypass hypervisor (wich i&amp;#x27;ve done), site tells me to run steamloader_64.exe wich isn&amp;#x27;t in the folder and can&amp;#x27;t find it anywhere in antivirus quarantine</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxfins/cant_find_steamloader_64exe/"/>
+    <published>2026-12-30T17:09:54.823000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxfc1s/offline_install_steam/</id>
+    <title>Offline Install Steam</title>
+    <updated>2026-12-30T17:02:48.969000+00:00</updated>
+    <author>
+      <name>/u/random_cable_guy</name>
+    </author>
+    <content type="html">Is there a way to download a game you officially bought from steam and install it anytime you want on a device that&amp;#x27;s is offline. I&amp;#x27;m aware of cracked games, and steam emulators. Is there a known best practice to go about this and actually buy the game but have the offline flexibility.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxfc1s/offline_install_steam/"/>
+    <published>2026-12-30T17:02:48.969000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxf6dp/anyone_facing_difficulty_downloading_stuff_from/</id>
+    <title>Anyone facing difficulty downloading stuff from moviesmod?</title>
+    <updated>2026-12-30T16:56:55.190000+00:00</updated>
+    <author>
+      <name>/u/jimhalpert224</name>
+    </author>
+    <content type="html">I am not getting speed while download</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxf6dp/anyone_facing_difficulty_downloading_stuff_from/"/>
+    <published>2026-12-30T16:56:55.190000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxeyy6/my_bro_uploaded_100_terabytes_of_gta_vi_i_love/</id>
+    <title>My bro uploaded 100 Terabytes of GTA VI. I love this community</title>
+    <updated>2026-12-30T16:48:34.632000+00:00</updated>
+    <author>
+      <name>/u/TurboFlipper73</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/db8o0z2v7qai1.png" alt="My bro uploaded 100 Terabytes of GTA VI. I love this community" loading="lazy"&gt; &lt;a href="https://i.redd.it/db8o0z2v7qai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxeyy6/my_bro_uploaded_100_terabytes_of_gta_vi_i_love/"/>
+    <link href="https://i.redd.it/db8o0z2v7qai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-30T16:48:34.632000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yxdop0/if_you_record_music_from_spotify_web_player_using/</id>
     <title>If you record music from Spotify web player using audacity, can Spotify detect this and suspend your account?</title>
@@ -49,17 +94,6 @@
     <content type="html">I&amp;#x27;ve been playing the Skylanders franchise via the Core of Light launcher and it&amp;#x27;s been great, except I got to Imaginators and of course the disc doesn&amp;#x27;t come with the 1.1.0 update for the game, so I&amp;#x27;m locked out of some content. I&amp;#x27;ve looked in a lot of places but it doesn&amp;#x27;t seem to be listed. Does anyone know where might I find updates for Xbox 360 titles so I can finish this franchise?</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yxcvv4/where_to_find_xbox360_title_updates/"/>
     <published>2026-12-30T15:25:21.295000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yxclms/annas_alternative/</id>
-    <title>Anna's Alternative</title>
-    <updated>2026-12-30T15:13:42.608000+00:00</updated>
-    <author>
-      <name>/u/IslayMcGregor</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/Piracy/comments/1yxclms/annas_alternative/"&gt;Anna&amp;#x27;s Alternative&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yxclms/annas_alternative/"/>
-    <published>2026-12-30T15:13:42.608000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yxbpqd/romheaven_csf_tampermonkey_script_safe/</id>
@@ -250,17 +284,6 @@
     <published>2026-12-30T09:53:46.055000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yx5ysp/frostwire_launches_bittorrent_client_for_ai/</id>
-    <title>FrostWire Launches BitTorrent Client for AI Agents * TorrentFreak</title>
-    <updated>2026-12-30T09:25:14.699000+00:00</updated>
-    <author>
-      <name>/u/LighteningOneIN</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/Piracy/comments/1yx5ysp/frostwire_launches_bittorrent_client_for_ai/"&gt;FrostWire Launches BitTorrent Client for AI Agents * TorrentFreak&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yx5ysp/frostwire_launches_bittorrent_client_for_ai/"/>
-    <published>2026-12-30T09:25:14.699000+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yx5sjy/saw_a_few_unreleased_1080p_episodes_on_extto/</id>
     <title>Saw a few unreleased 1080p episodes on EXT.to</title>
     <updated>2026-12-30T09:13:50.409000+00:00</updated>
@@ -270,28 +293,5 @@
     <content type="html">The user was ilju, each torrent had some 1300 seeders. He had some 10 uploads within the hour. &lt;br&gt;&lt;br&gt;Now, these torrent links have been deleted. How&amp;#x27;d he get to 1300 seeders, though? &lt;br&gt;&lt;br&gt;Alarm bells were going off but was curious, so downloaded - had mkv files (just .mkv, not .lnk or .exe at the end, as I always have show file extensions to ON) and a HTML file with the following source code - &lt;br&gt;&lt;br&gt;&amp;lt;!DOCTYPE html&amp;gt;&lt;br&gt;&amp;lt;html lang=&amp;quot;en&amp;quot;&amp;gt;&lt;br&gt;&amp;lt;head&amp;gt;&lt;br&gt;&amp;lt;meta charset=&amp;quot;utf-8&amp;quot;&amp;gt;&lt;br&gt;&amp;lt;meta name=&amp;quot;viewport&amp;quot; content=&amp;quot;width=device-width, initial-scale=1&amp;quot;&amp;gt;&lt;br&gt;&amp;lt;meta http-equiv=&amp;quot;refresh&amp;quot; content=&amp;quot;0;url=https://vlclauncher.com/&amp;quot;&amp;gt;&lt;br&gt;&amp;lt;title&amp;gt;Loading...&amp;lt;/title&amp;gt;&lt;br&gt;&amp;lt;script&amp;gt;location.replace(&amp;quot;https://vlclauncher.com/&amp;quot;);&amp;lt;/script&amp;gt;&lt;br&gt;&amp;lt;style&amp;gt;&lt;br&gt;html,body{margin:0;height:100%;background:#fff;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif;color:#666;font-size:14px}&lt;br&gt;a{color:#f6821f;text-decoration:none}&lt;br&gt;&amp;lt;/style&amp;gt;&lt;br&gt;&amp;lt;/head&amp;gt;&lt;br&gt;&amp;lt;body&amp;gt;&lt;br&gt;&amp;lt;p&amp;gt;Redirecting&amp;amp;hellip; &amp;lt;a href=&amp;quot;https://vlclauncher.com/&amp;quot;&amp;gt;continue&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;&lt;br&gt;&amp;lt;/body&amp;gt;&lt;br&gt;&amp;lt;/html&amp;gt; &lt;br&gt;&lt;br&gt;Deleted the HTML file, and tried to open the mkv file in VLC and MPC HC. Obviously didnt open. Did a malware bytes scan after deleting these files just to be safe. &lt;br&gt;&lt;br&gt;PSA - &lt;br&gt;&lt;br&gt;Add these to your qbittorrent &amp;gt; Downloads &amp;gt; Exclude File types just to be safe: &lt;br&gt;&lt;br&gt;*.mp4.lnk  &lt;br&gt;*.mp3.lnk  &lt;br&gt;*.mkv.lnk&lt;br&gt;*.torrent.lnk &lt;br&gt;*.zipx&lt;br&gt;*.scr&lt;br&gt;*.arj&lt;br&gt;*.lzh&lt;br&gt;*.uue</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yx5sjy/saw_a_few_unreleased_1080p_episodes_on_extto/"/>
     <published>2026-12-30T09:13:50.409000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yx5prs/fmhy_not_working_even_though_it_worked_before/</id>
-    <title>FMHY not working even though it worked before???</title>
-    <updated>2026-12-30T09:08:49.149000+00:00</updated>
-    <author>
-      <name>/u/natsukitoobae</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/aogxiordxnai1.png" alt="FMHY not working even though it worked before???" loading="lazy"&gt; &lt;a href="https://i.redd.it/aogxiordxnai1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yx5prs/fmhy_not_working_even_though_it_worked_before/"/>
-    <link href="https://i.redd.it/aogxiordxnai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-30T09:08:49.149000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yx4im3/active_since_irc_and_chit_chatting_with_friends/</id>
-    <title>Active since IRC and chit chatting with friends. in 1998ish</title>
-    <updated>2026-12-30T07:53:33.984000+00:00</updated>
-    <author>
-      <name>/u/kyree2</name>
-    </author>
-    <content type="html">Active IRCs?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yx4im3/active_since_irc_and_chit_chatting_with_friends/"/>
-    <published>2026-12-30T07:53:33.984000+00:00</published>
   </entry>
 </feed>

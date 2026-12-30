@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-30T16:06:40.166000+00:00</updated>
+  <updated>2026-12-30T16:39:23.172000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yxequi/cant_activate_a_second_whatsapp_account_via_text/</id>
+    <title>Can't activate a second WhatsApp account via text</title>
+    <updated>2026-12-30T16:39:23.172000+00:00</updated>
+    <author>
+      <name>/u/boringblobking</name>
+    </author>
+    <content type="html">I&amp;#x27;m trying to make a second WhatsApp account as WhatsApp allows two accounts per device, but each time I try get a verification code to create the account, it tells me to wait an hour or a few hours and try again saying &amp;quot;You recently connected, please wait x many hours before trying again&amp;quot;. I tried verification code via call and it worked. Why is this?</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yxequi/cant_activate_a_second_whatsapp_account_via_text/"/>
+    <published>2026-12-30T16:39:23.172000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yxemyo/i_got_hacked_and_whatsapp_is_being_useless/</id>
+    <title>I got hacked and WhatsApp is being useless</title>
+    <updated>2026-12-30T16:35:08.074000+00:00</updated>
+    <author>
+      <name>/u/19bux</name>
+    </author>
+    <content type="html">So recently, WhatsApp changed it so that to log back in, you need a password. You can&amp;#x27;t get an SMS. &lt;br&gt;&lt;br&gt;I randomly got logged out on every single device I own, and literally the only options are to either reset my account in 6 days or input some sort of imaginary password I never set. &lt;br&gt;&lt;br&gt;The help center just takes me to an incompetent AI that won&amp;#x27;t send me an SMS, and says I have to wait the 6 days. I&amp;#x27;m freaking out now since my phone number is listed as some stupid business account with the name &amp;quot;chika&amp;quot; &lt;br&gt;&lt;br&gt;I ALSO can&amp;#x27;t just delete and reinstall the app! Because weirdly enough, it just gives me the same prompt, and resets the timer for the reset.</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yxemyo/i_got_hacked_and_whatsapp_is_being_useless/"/>
+    <published>2026-12-30T16:35:08.074000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yxdxfb/what_happened/</id>
     <title>What happened???</title>
@@ -265,28 +287,5 @@
     <content type="html">Several months ago I have been sent several videos. I was not interested to watch them at the time, so I never tapped it for download.&lt;br&gt;Now due to certain circumstances I need to see them. When tapping it to start the download it doesn’t happen.&lt;br&gt;Is there any way to “restore” the files? Asking the sender is particularly NOT an option.</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1ywkzoc/video_has_never_been_downloaded_still_available/"/>
     <published>2026-12-29T16:56:56.445000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1ywkr41/me_banearon_en_whatsap/</id>
-    <title>Me banearon en whatsap</title>
-    <updated>2026-12-29T16:47:28.506000+00:00</updated>
-    <author>
-      <name>/u/PrudentExample1644</name>
-    </author>
-    <content type="html">Quiero platicarles mi situación, hace una semana tuve hablando con una chica en whatsap, cuando nos dejamos creo que me subió a un grupo en donde me reportaron, después de pedí 4 revisiones y me bloquearon el teléfono, cambie de número con el mismo teléfono y me dejo usarlo unos 10 minutos, me solicitaron una revisión, ahora no me deja iniciar sesión y dice que intente después, realmente lo necesito para la universidad, envié un mensaje en contactarnos donde le escribí qué necesitaba para la universidad me escribió una IA y dijo que esperara y que intentara más tarde, sinceramente no se que hacer, creo que esperar intentarlo. Si me bloquean ese número creo que solo tendré que esperar los 60 días como dicen en reddit.💧</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1ywkr41/me_banearon_en_whatsap/"/>
-    <published>2026-12-29T16:47:28.506000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1ywkco6/não_paro_de_tomar_restrições_seguidas/</id>
-    <title>Não paro de tomar restrições seguidas</title>
-    <updated>2026-12-29T16:31:13.212000+00:00</updated>
-    <author>
-      <name>/u/Weekly-Analysis841</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/q5dq6ttjziai1.jpeg" alt="Não paro de tomar restrições seguidas" loading="lazy"&gt; &lt;a href="https://i.redd.it/q5dq6ttjziai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1ywkco6/não_paro_de_tomar_restrições_seguidas/"/>
-    <link href="https://i.redd.it/q5dq6ttjziai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-29T16:31:13.212000+00:00</published>
   </entry>
 </feed>
