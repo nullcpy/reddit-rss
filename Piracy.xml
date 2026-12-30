@@ -2,10 +2,44 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-29T22:33:15.536000+00:00</updated>
+  <updated>2026-12-29T23:47:27.257000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywuzx4/ichi_the_killer_english_sub/</id>
+    <title>Ichi the Killer English Sub</title>
+    <updated>2026-12-29T23:47:27.257000+00:00</updated>
+    <author>
+      <name>/u/fortiox</name>
+    </author>
+    <content type="html">Literally where omg… every site i find has its subtitles off sync please help&lt;br&gt;Spanish sub also helps 😓😓😓</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywuzx4/ichi_the_killer_english_sub/"/>
+    <published>2026-12-29T23:47:27.257000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywu212/l1_widevine_cdm/</id>
+    <title>L1 Widevine CDM</title>
+    <updated>2026-12-29T23:04:58.521000+00:00</updated>
+    <author>
+      <name>/u/Aggravating_Rate_571</name>
+    </author>
+    <content type="html">I would like to obtain a L1 WVD for certain project. I found a site or two selling one for about 200 smackaroos but who knows if they are complete scam or not. Very hesitant to try it out. &lt;br&gt;&lt;br&gt;There is no technical documentation for the streaming platform so I have no idea if they even support &amp;gt;720 for the streams I&amp;#x27;m after. &lt;br&gt;&lt;br&gt;Currently I can get 1080 (for some streams) and 720 for live streams with a L3 CDM. &lt;br&gt;&lt;br&gt;Any ideas how to proceed WITH TESTING?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywu212/l1_widevine_cdm/"/>
+    <published>2026-12-29T23:04:58.521000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1ywtvnr/ai_2026_crack_got_detected_by_its_overlord_what/</id>
+    <title>Ai 2026 crack got detected by its overlord, what now?</title>
+    <updated>2026-12-29T22:57:02.625000+00:00</updated>
+    <author>
+      <name>/u/gabensalty</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/yeoerelrvkai1.png" alt="Ai 2026 crack got detected by its overlord, what now?" loading="lazy"&gt; &lt;a href="https://i.redd.it/yeoerelrvkai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1ywtvnr/ai_2026_crack_got_detected_by_its_overlord_what/"/>
+    <link href="https://i.redd.it/yeoerelrvkai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-29T22:57:02.625000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1ywtcdq/tell_me_the_capabilities_of_onn/</id>
     <title>Tell me the capabilities of Onn</title>
@@ -73,17 +107,6 @@
     <link href="https://www.reddit.com/r/Piracy/comments/1ywshgg/i_just_thought_they_put_it_up_on_youtube_cause/"/>
     <link href="https://i.redd.it/1atitpnplkai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-29T21:55:51.001000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywsh0o/any_good_source_for_cad_software/</id>
-    <title>Any good source for CAD software?</title>
-    <updated>2026-12-29T21:55:17.687000+00:00</updated>
-    <author>
-      <name>/u/LimitlessChud</name>
-    </author>
-    <content type="html">Specifically Exocad, I&amp;#x27;m trying to get DentalCAD specifically but I can&amp;#x27;t find it or get a lead on how to pirate it</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywsh0o/any_good_source_for_cad_software/"/>
-    <published>2026-12-29T21:55:17.687000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1ywrpk2/recommendations_on_pictures_from_alamy/</id>
@@ -260,27 +283,5 @@
     <content type="html">Apologies if Im being ignorant but I refuse to believe that Hindi speaking Indians are the only people pirating movies and uploading them to torrent and streaming sites. Yet, somehow, Hindi audio seems to be included in almost every release I come across, even when the movie is originally in English or another language.</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1ywi4ft/why_does_almost_every_pirated_movie_or_tv_series/"/>
     <published>2026-12-29T15:01:09.531000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywhpwe/is_safari_the_best_to_bypass_fingerprinting/</id>
-    <title>Is safari the best to bypass fingerprinting powered website new account ban</title>
-    <updated>2026-12-29T14:44:17.882000+00:00</updated>
-    <author>
-      <name>/u/RonovaMiasmaGold</name>
-    </author>
-    <content type="html">There is a website (not Reddit) has fingerprinting powered new account ban. You got your acc banned, you create a new acc, the website will ban you again swiftly. &lt;br&gt;&lt;br&gt;I’ve tried different ip, vpn, devices, browsers, fingerprinting obfuscation browser extensions etc didn’t work &lt;br&gt;&lt;br&gt;Until I used safari, activated all privacy features and I’m back no detection. &lt;br&gt;&lt;br&gt;Wondering if it is the best solution?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywhpwe/is_safari_the_best_to_bypass_fingerprinting/"/>
-    <published>2026-12-29T14:44:17.882000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1ywgc6r/there_are_so_many_websites_for_moviesweb_series/</id>
-    <title>There are so many websites for movies,web series and anime but what about courses like any individual person course or udemy courses</title>
-    <updated>2026-12-29T13:43:09.922000+00:00</updated>
-    <author>
-      <name>/u/hello_friend_77</name>
-    </author>
-    <content type="html">okay there&amp;#x27;s a course that costs $260, but as a student I can&amp;#x27;t afford it</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1ywgc6r/there_are_so_many_websites_for_moviesweb_series/"/>
-    <published>2026-12-29T13:43:09.922000+00:00</published>
   </entry>
 </feed>
