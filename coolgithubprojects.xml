@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-30T22:28:43.003000+00:00</updated>
+  <updated>2026-12-30T22:47:47.571000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxnqup/cat_cursor_for_linux/</id>
+    <title>Cat Cursor for Linux</title>
+    <updated>2026-12-30T22:47:47.571000+00:00</updated>
+    <author>
+      <name>/u/Lyvielle</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxnqup/cat_cursor_for_linux/"&gt;Cat Cursor for Linux&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxnqup/cat_cursor_for_linux/"/>
+    <published>2026-12-30T22:47:47.571000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxnbf8/rip_windows_taskbar/</id>
     <title>RIP WINDOWS TASKBAR</title>
@@ -269,16 +280,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxhs3b/libre_arcade_about_80_old_opensource_and_freely/"&gt;Libre Arcade: about 80 old open-source and freely released games, playable in the browser&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxhs3b/libre_arcade_about_80_old_opensource_and_freely/"/>
     <published>2026-12-30T18:38:48.927000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxhl0r/how_kite_my_705_kib_rust_launcher_tells_a_windows/</id>
-    <title>How Kite, my 705 KiB Rust launcher, tells a Windows key tap from the end of Win+E</title>
-    <updated>2026-12-30T18:30:47.883000+00:00</updated>
-    <author>
-      <name>/u/RabbitAntique4970</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxhl0r/how_kite_my_705_kib_rust_launcher_tells_a_windows/"&gt;How Kite, my 705 KiB Rust launcher, tells a Windows key tap from the end of Win+E&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxhl0r/how_kite_my_705_kib_rust_launcher_tells_a_windows/"/>
-    <published>2026-12-30T18:30:47.883000+00:00</published>
   </entry>
 </feed>
