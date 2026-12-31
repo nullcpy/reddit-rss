@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-31T09:32:05.923000+00:00</updated>
+  <updated>2026-12-31T10:30:29.264000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy039s/i_maintain_takecheck_an_obs_plugin_that_checks/</id>
-    <title>I maintain TakeCheck, an OBS plugin that checks for a muted mic even when the game audio sounds fine</title>
-    <updated>2026-12-31T09:32:05.923000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy0zne/standalone_android_emulator_app_for_xiaomi_smart/</id>
+    <title>Standalone Android emulator app for Xiaomi Smart Band 10 / 10 Pro / 11</title>
+    <updated>2026-12-31T10:30:29.264000+00:00</updated>
     <author>
-      <name>/u/MathEnvironmental573</name>
+      <name>/u/kral_katili</name>
     </author>
-    <content type="html">A game and a mic can share one recording track. Mute the mic and the waveform still looks busy. That’s the case I wanted a quick way to check before recording an hour of footage.&lt;br&gt;&lt;br&gt;TakeCheck records ten seconds in OBS, lets you hear the saved tracks and compares them with the live inputs. It can flag a muted source on a busy track. A waveform by itself can’t tell you which source made the sound.&lt;br&gt;&lt;br&gt;There’s also a two-track example that runs in your browser. Play Mic, then Play both. That’s the same MP4 both times. You can try your own clip locally, too. The browser only sees what made it into the file, so it can’t diagnose the original mute switch.&lt;br&gt;&lt;br&gt;The plugin is C++ for Windows x64, GPL-2.0-or-later. The browser preview uses WebCodecs through Mediabunny and mixes two short PCM previews using their timestamps.&lt;br&gt;&lt;br&gt;AI disclosure — I used Codex for development, tests, docs and this write-up. The sample uses synthetic speech and music recorded through OBS. &lt;a href="https://github.com/flarni/TakeCheck"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy039s/i_maintain_takecheck_an_obs_plugin_that_checks/"/>
-    <published>2026-12-31T09:32:05.923000+00:00</published>
+    <content type="html">I&amp;#x27;ve been developing an open-source Android app that lets you run original Xiaomi Smart Band firmware directly on your Android device.&lt;br&gt;&lt;br&gt;The idea is to make Xiaomi Band firmware accessible for experimentation without requiring the actual wearable.&lt;br&gt;&lt;br&gt;Features:&lt;br&gt;&lt;br&gt;Supports 8 Xiaomi Band and Watch models.&lt;br&gt;&lt;br&gt;Runs original firmware using QEMU.&lt;br&gt;&lt;br&gt;Works directly on Android.&lt;br&gt;&lt;br&gt;No physical wearable required.&lt;br&gt;&lt;br&gt;No PC required.&lt;br&gt;&lt;br&gt;Open-source and actively developed.&lt;br&gt;&lt;br&gt;The project is still evolving, and contributions, feedback and ideas are welcome!&lt;br&gt;&lt;br&gt;GitHub: https://github.com/0xberkay/miband-emulator &lt;a href="https://github.com/0xberkay/miband-emulator"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy0zne/standalone_android_emulator_app_for_xiaomi_smart/"/>
+    <published>2026-12-31T10:30:29.264000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxzv3w/the_torch_api_on_vulkan_for_the_gpus_torch_will/</id>
-    <title>The torch API on Vulkan, for the GPUs torch will not train on</title>
-    <updated>2026-12-31T09:17:27.984000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy0rci/wsuap_run_ios_and_macos_arm64_programs_on_windows/</id>
+    <title>WSUAP: run iOS and macOS ARM64 programs on Windows via a compatibility layer (not a VM)</title>
+    <updated>2026-12-31T10:15:34.633000+00:00</updated>
     <author>
-      <name>/u/nicknails69</name>
+      <name>/u/ActuaryAltruistic295</name>
     </author>
-    <content type="html">Research by Humans, built with the help of Claude code. You will find no AI slop in this code ;)&lt;br&gt;&lt;br&gt;100% Open Source. The torch API on Vulkan, for the GPUs torch will not train on: consumer AMD and Intel cards, and Windows.&lt;br&gt;&lt;br&gt;Grilly trains and runs models with torch&amp;#x27;s names, argument order and semantics, on any GPU with a Vulkan 1.2 driver. No CUDA, no ROCm, nothing to compile. It is early: what exists matches torch, and what does not exist yet raises an error that says so rather than behaving differently.&lt;br&gt;&lt;br&gt;Improved iteration of Grilly v1 (c++ / python)&lt;br&gt;&lt;br&gt;Core ported to rust&lt;br&gt;&lt;br&gt;A 1:1 compatibility with torch api (open an issue if you find a bug we will fix it same day usually)&lt;br&gt;&lt;br&gt;Beyond torch. Anything torch has no name for lives in its own module:&lt;br&gt;&lt;br&gt;`grilly.vsa`: vector symbolic architectures, sparse block codes (IBM NVSA) and packed binary hypervectors;&lt;br&gt;&lt;br&gt;`grilly.snn`: spiking neurons, surrogate gradients and plasticity rules, with SpikingJelly&amp;#x27;s API;&lt;br&gt;&lt;br&gt;`grilly.learning`: evolution strategies and other rules that are not gradient descent;&lt;br&gt;&lt;br&gt;`grilly.video`: decoder frames (NV12, P010) as RGB tensors and back, and frame generation by motion compensation (3–11 ms per 1080p frame) or with RIFE v4.26, a learned network (18 ms at half-scale flow, 27 ms at full scale);&lt;br&gt;&lt;br&gt;`grilly-live` (Windows): frame generation for any window on the desktop, shown in a click-through overlay on top of it. &lt;a href="https://github.com/Grillcheese-AI/grilly2"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxzv3w/the_torch_api_on_vulkan_for_the_gpus_torch_will/"/>
-    <published>2026-12-31T09:17:27.984000+00:00</published>
+    <content type="html">WSUAP is a compatibility layer that runs iOS and macOS ARM64 programs on Windows. Think of it as WSL, but for Apple platforms: it is not a virtual machine.&lt;br&gt;&lt;br&gt;It can bring up the iOS home screen and the macOS desktop on Windows. As a performance example, Phigros runs at a stable 60 FPS and can reach up to 80 FPS at its limit.&lt;br&gt;&lt;br&gt;You need to provide your own IPSW.&lt;br&gt;&lt;br&gt;GitHub: https://github.com/teamCreating/WSUAP&lt;br&gt;&lt;br&gt;Disclosure: AI assistance was used to draft this post. &lt;a href="https://github.com/teamCreating/WSUAP"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy0rci/wsuap_run_ios_and_macos_arm64_programs_on_windows/"/>
+    <published>2026-12-31T10:15:34.633000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxzjtv/nothing_explorer_a_faster_minimalist_windows_file/</id>
-    <title>Nothing Explorer — a faster, minimalist Windows File Explorer replacement I built in C#/.NET 8 [open source]</title>
-    <updated>2026-12-31T08:57:18.900000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy0ha6/i_built_3_crossplatform_linux_windows_opensource/</id>
+    <title>I built 3 cross-platform (Linux &amp; Windows) open-source Python tools with green CI — feedback welcome</title>
+    <updated>2026-12-31T09:58:03.499000+00:00</updated>
     <author>
-      <name>/u/MiladBahmanyar</name>
+      <name>/u/jacktheproject22</name>
     </author>
-    <content type="html">Windows 11 Explorer always felt slow and heavy to me, so I built my own replacement: Nothing Explorer (C#/.NET 8 + WPF, MIT license).&lt;br&gt;&lt;br&gt;I benchmarked it head-to-head against Windows 11 Explorer with an automated UI Automation suite that&amp;#x27;s included in the repo:&lt;br&gt;&lt;br&gt;Launch to interactive: 370 ms vs 898 ms (2.4× faster)&lt;br&gt;&lt;br&gt;10,000-file folder: 332 ms vs 942 ms (2.8×)&lt;br&gt;&lt;br&gt;Deep search, 25,000 nested files: 522 ms vs 2,035 ms (3.9×)&lt;br&gt;&lt;br&gt;RAM with 3 tabs: 201 MB vs 562 MB (64% less)&lt;br&gt;&lt;br&gt;Features: dual-pane split view (F3), macOS-style Spacebar Quick Look for video/code/ZIP/PDF, per-folder colors &amp;amp; tags, a This PC dashboard with live CPU/GPU/RAM telemetry, batch rename with regex, and crash-isolated shell extensions so a bad context-menu handler can&amp;#x27;t freeze the UI.&lt;br&gt;&lt;br&gt;Free download (standalone zip needs nothing installed) + source: https://github.com/miladbahmanyar22-dev/NothingExplorer&lt;br&gt;&lt;br&gt;It&amp;#x27;s my own project and v1.0.0 just shipped. Honest feedback welcome — what would you need to switch from Explorer?&lt;br&gt;&lt;br&gt;Disclosure: I used AI assistance to draft this post; the app itself is my own project. &lt;a href="https://github.com/miladbahmanyar22-dev/NothingExplorer"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxzjtv/nothing_explorer_a_faster_minimalist_windows_file/"/>
-    <published>2026-12-31T08:57:18.900000+00:00</published>
+    <content type="html">Hey everyone, I recently published three open-source, MIT-licensed Python projects built and verified for both Linux and Windows with passing GitHub Actions CI, and I’d love to share them here: code-health-bot — https://github.com/xqmo910-code/code-health-bot — is a zero-dependency static code analyzer and security scanner supporting 20+ languages across six analyzers with HTML, JSON, and SARIF 2.1.0 reports plus an optional FastAPI server and LLM mode; face_beauty — https://github.com/xqmo910-code/face_beauty — is a privacy-first local Flask, dlib (68 facial landmarks), and OpenCV web app with a bilingual EN/TR dark-mode UI that calculates golden-ratio proportions and 10 facial symmetry metrics directly on your machine; and maps — https://github.com/xqmo910-code/maps — is a cross-platform Playwright CLI utility for Google Maps business data extraction with SOCKS5/HTTP proxy support, rotating logs, and 38 passing offline selector tests. You can check out the full repos and docs on my GitHub profile at https://github.com/xqmo910-code — any feedback, bug reports, or suggestions are really appreciated! &lt;a href="https://github.com/xqmo910-code/code-health-bot"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy0ha6/i_built_3_crossplatform_linux_windows_opensource/"/>
+    <published>2026-12-31T09:58:03.499000+00:00</published>
   </entry>
 </feed>

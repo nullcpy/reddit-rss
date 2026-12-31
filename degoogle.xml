@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/degoogle/.rss</id>
   <title>r/degoogle</title>
-  <updated>2026-12-31T09:54:49.292000+00:00</updated>
+  <updated>2026-12-31T10:25:44.987000+00:00</updated>
   <link href="https://www.reddit.com/r/degoogle/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/degoogle</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yy0x1g/basic_alternatives_to_google_and_samsung_apps_for/</id>
+    <title>Basic alternatives to Google and Samsung apps for privacy and removing forced AI features?</title>
+    <updated>2026-12-31T10:25:44.987000+00:00</updated>
+    <author>
+      <name>/u/ava_the_cam_op</name>
+    </author>
+    <content type="html">Setting up a new phone and trying to figure out what alternatives to the default apps to use. So far I have: &lt;br&gt;&lt;br&gt;Google play store -&amp;gt; Aurora store &lt;br&gt;&lt;br&gt;Google Chrome -&amp;gt; Firefox with Ublock &lt;br&gt;&lt;br&gt;Gmail -&amp;gt; Proton Mail &lt;br&gt;&lt;br&gt;Google Calendar -&amp;gt; Proton Calendar &lt;br&gt;&lt;br&gt;Are there any reliable alternatives to other apps like Camera and Google photos apps without AI auto filters? &lt;br&gt;&lt;br&gt;And any other basic privacy focused alternatives to default or regular use android/google/samsung apps?</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yy0x1g/basic_alternatives_to_google_and_samsung_apps_for/"/>
+    <published>2026-12-31T10:25:44.987000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/degoogle/comments/1yy0fk1/which_one_is_better_and_why_installer_xrevived/</id>
     <title>which one is better (and why?) -Installer Xrevived -InstallWithOptions -Other(comments)</title>
@@ -287,16 +298,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/degoogle/comments/1yxke2x/they_take_your_phone_we_fight_back_own_your_phone/"&gt;They take your phone. We fight back. | Own Your Phone&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/degoogle/comments/1yxke2x/they_take_your_phone_we_fight_back_own_your_phone/"/>
     <published>2026-12-30T20:22:32.234000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yxk4k9/how_much_better_is_ios_compared_to_android/</id>
-    <title>How much better is ios compared to android?</title>
-    <updated>2026-12-30T20:11:26.127000+00:00</updated>
-    <author>
-      <name>/u/megaspr1c</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/degoogle/comments/1yxk4k9/how_much_better_is_ios_compared_to_android/"&gt;How much better is ios compared to android?&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yxk4k9/how_much_better_is_ios_compared_to_android/"/>
-    <published>2026-12-30T20:11:26.127000+00:00</published>
   </entry>
 </feed>

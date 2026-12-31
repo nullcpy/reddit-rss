@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-31T09:40:27.437000+00:00</updated>
+  <updated>2026-12-31T10:01:18.609000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yy0j9j/whatsapp_does_not_let_register/</id>
+    <title>WhatsApp does not let register</title>
+    <updated>2026-12-31T10:01:18.609000+00:00</updated>
+    <author>
+      <name>/u/Specialist-Lunch-241</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/mcpnxx34cvai1.jpeg" alt="WhatsApp does not let register" loading="lazy"&gt; &lt;a href="https://i.redd.it/mcpnxx34cvai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yy0j9j/whatsapp_does_not_let_register/"/>
+    <link href="https://i.redd.it/mcpnxx34cvai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T10:01:18.609000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yy07se/a_gui_native_whatsapp_client_just_dropped_for/</id>
     <title>A GUI native WhatsApp client just dropped for windows and linux based on the multidevice API 👀</title>
@@ -276,16 +288,5 @@
     <content type="html">My mom keeps sending (spamming me with) YouTube and ShareChat links. I&amp;#x27;ve told her multiple times to stop, but she doesn&amp;#x27;t. I&amp;#x27;ve had her notifications muted for a while now. &lt;br&gt;&lt;br&gt;The problem is that sometimes we need to share important files, but they get buried in the sea of spam she sends. &lt;br&gt;&lt;br&gt;I&amp;#x27;m wondering if there&amp;#x27;s a way to automatically delete messages based on custom rules, such as messages containing links to certain websites. &lt;br&gt;&lt;br&gt;AFAIK, WhatsApp doesn&amp;#x27;t support custom message filters. I&amp;#x27;m wondering if there&amp;#x27;s any workaround or way to build something like this. I&amp;#x27;m on an iPhone.</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yx9jpf/is_there_a_way_to_automatically_filter_or_delete/"/>
     <published>2026-12-30T12:56:22.829000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yx9agq/phone_display_is_completely_damaged_and_there_is/</id>
-    <title>Phone display is completely damaged, and there is no Whatsapp backup. How do I get chat history on a new phone ?</title>
-    <updated>2026-12-30T12:42:41.226000+00:00</updated>
-    <author>
-      <name>/u/DreamLoveHope14</name>
-    </author>
-    <content type="html">Phone display is completely damaged, and there is no Whatsapp backup. How do I get chat history on a new phone ? Please help there are important stuff in there.</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yx9agq/phone_display_is_completely_damaged_and_there_is/"/>
-    <published>2026-12-30T12:42:41.226000+00:00</published>
   </entry>
 </feed>

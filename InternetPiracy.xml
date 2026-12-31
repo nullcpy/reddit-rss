@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/InternetPiracy/.rss</id>
   <title>r/InternetPiracy</title>
-  <updated>2026-12-31T09:44:53.757000+00:00</updated>
+  <updated>2026-12-31T10:29:31.726000+00:00</updated>
   <link href="https://www.reddit.com/r/InternetPiracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/InternetPiracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/InternetPiracy/comments/1yy0z3b/where_to_watch_one_piece_hd_remastered/</id>
+    <title>Where to Watch One Piece HD Remastered?</title>
+    <updated>2026-12-31T10:29:31.726000+00:00</updated>
+    <author>
+      <name>/u/SmallReply7232</name>
+    </author>
+    <content type="html">Hello as the title explains it i would like to know where i can watch One Piece But specifically The Remastered Hd version by toei i cant seem to find it in other sites also it is 16:3 ratio</content>
+    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yy0z3b/where_to_watch_one_piece_hd_remastered/"/>
+    <published>2026-12-31T10:29:31.726000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/InternetPiracy/comments/1yy0a65/is_there_a_sever_like_watchedcx/</id>
     <title>Is there a sever like watched;cx?</title>
@@ -274,16 +285,5 @@
     <content type="html">No idea what’s going on but was using lookmovie for a while which was working fine. Something happened there and it’s not working anymore. Not only that I’ve literally spent hours trying all different ones listed on Reddit and elsewhere. This has been really frustrating. I literally just need 1 site that works. Have spent like 5 hours and still nothing.</content>
     <link href="https://www.reddit.com/r/InternetPiracy/comments/1yx4k8b/none_of_these_sites_are_working_for_me/"/>
     <published>2026-12-30T07:56:26.485000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/InternetPiracy/comments/1yx2kv4/any_ways_to_get_live2d_cubism_v5/</id>
-    <title>any ways to get live2d cubism v5?</title>
-    <updated>2026-12-30T05:59:05.421000+00:00</updated>
-    <author>
-      <name>/u/Lord_Potatoh</name>
-    </author>
-    <content type="html">as the title says, I&amp;#x27;m rlly can&amp;#x27;t seem to find a crack for cubism v5. I&amp;#x27;ve searched almost all the major sites and the megathread to no avail. Any help would be appreciated. Thanks</content>
-    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yx2kv4/any_ways_to_get_live2d_cubism_v5/"/>
-    <published>2026-12-30T05:59:05.421000+00:00</published>
   </entry>
 </feed>

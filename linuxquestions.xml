@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/linuxquestions/.rss</id>
   <title>r/linuxquestions</title>
-  <updated>2026-12-31T10:01:33.181000+00:00</updated>
+  <updated>2026-12-31T10:28:31.687000+00:00</updated>
   <link href="https://www.reddit.com/r/linuxquestions/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/linuxquestions</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yy0yj5/what_photo_sorting_apps_are_out_there_for_linux/</id>
+    <title>What photo sorting apps are out there for Linux that can help me sift through duplicate photos quickly?</title>
+    <updated>2026-12-31T10:28:31.687000+00:00</updated>
+    <author>
+      <name>/u/Arrin_Snyders</name>
+    </author>
+    <content type="html">So, I&amp;#x27;m finally trying to start cleaning up my data back-ups, and by far the hardest part is sorting through the mass of photos I&amp;#x27;ve gathered over the years. My back-ups are spread across 1 computer and 2 external HDDs, drawn from 5 different PCs and laptops I&amp;#x27;ve owned over the years with lots of overlap between them as I often sloppily backed them up (usually when switching computers or reinstalling the OS) in bulk rather than trying to really organize my files beforehand. So I have a lot of redundant data takeing up space, plus it&amp;#x27;s very very hard to navigate it all. &lt;br&gt;&lt;br&gt;I need something that can detect duplicates reasonably well, and not just based on file names. So that probably means something that uses AI, ideally local even though my hardware isn&amp;#x27;t great for most models (RX 6700 XT, intel i5 11400, 32 GB DDR4 RAM). I also need something that won&amp;#x27;t simply delete duplicates on its own, I want to be able to check first. And I would like it to be free to use since I will only really use it just this one time. I just want to help me consolidate my photos into one organized library that I can then back-up and (hopefully) maintain manually going forward. &lt;br&gt;&lt;br&gt;Most of the apps I&amp;#x27;ve found seem more well suited for a home server, while I just need something that can run on my desktop with no Docker containers or anything too complicated involved. I&amp;#x27;m on Kubuntu 26.04, so it would have to be either a Flatpak/Snap, or something that can be installed on a Debian-based OS. Any suggestions?</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yy0yj5/what_photo_sorting_apps_are_out_there_for_linux/"/>
+    <published>2026-12-31T10:28:31.687000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yy0o04/how_should_a_linux_distro_handle_nts_by_default/</id>
+    <title>How should a Linux distro handle NTS by default when some networks block it?</title>
+    <updated>2026-12-31T10:09:43.885000+00:00</updated>
+    <author>
+      <name>/u/DenysESP</name>
+    </author>
+    <content type="html">I&amp;#x27;m working on a Linux distribution that hasn&amp;#x27;t had its first public release yet, and I&amp;#x27;m trying to decide on sensible defaults for time synchronization. It uses chrony, and I&amp;#x27;ve set NTS servers as the default so the time comes from authenticated sources. &lt;br&gt;&lt;br&gt;Some networks block NTS, which uses TCP port 4460 for key exchange. For those, I added plain NTP servers as a fallback. Chrony&amp;#x27;s default authselectmode mix requires an authenticated source, and in testing the clock didn&amp;#x27;t get set at all when NTS was blocked. I switched to authselectmode ignore and added trust prefer to the NTS servers. In a VM, chrony picked an NTS server normally and switched to a plain NTP server when port 4460 was blocked. &lt;br&gt;&lt;br&gt;I&amp;#x27;d like to use my own NTP Pool vendor zone for the fallback, since a distribution shouldn&amp;#x27;t use another distribution&amp;#x27;s vendor zone. I also asked the operators of the public time servers in the config whether they&amp;#x27;re OK with a distribution hardcoding their servers, even though their websites don&amp;#x27;t say you need permission. Two of them have agreed so far. &lt;br&gt;&lt;br&gt;Is plain NTP an acceptable fallback for a desktop distro, or would you rather the clock not sync at all when NTS is unavailable? And would you contact public time server operators before adding them as defaults? &lt;br&gt;&lt;br&gt;(edited with AI help)</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yy0o04/how_should_a_linux_distro_handle_nts_by_default/"/>
+    <published>2026-12-31T10:09:43.885000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yy0jfe/people_of_internet_which_fun_distro_to_choose_for/</id>
     <title>People of internet, which fun distro to choose for older notebook?</title>
@@ -13,7 +35,7 @@
     <author>
       <name>/u/KyselaOgurka</name>
     </author>
-    <content type="html">Hi, I have an older notebook which i don&amp;#x27;t really use (specs listed below), I&amp;#x27;ve tried running it on mint before but wasn&amp;#x27;t really satisfied with the performance or looks, so I&amp;#x27;m looking for customizable light weight distro with which I could learn some practical things along the way. I&amp;#x27;m running dual boot kubuntu / win setup on my man pc, so I&amp;#x27;m mainly briefly familiar with this distro, so I&amp;#x27;m the beginning of learning curve. &lt;br&gt;&lt;br&gt;Notebook specs: &lt;br&gt;&lt;br&gt;Machine: &lt;br&gt;&lt;br&gt;Type: Laptop System: HP product: HP EliteBook 745 G3 v: N/A &lt;br&gt;&lt;br&gt;date: 04/04/2017 &lt;br&gt;&lt;br&gt;CPU: &lt;br&gt;&lt;br&gt;Info: quad core model: AMD PRO A8-8600B R6 10 Compute Cores 4C+6G bits: 64 &lt;br&gt;&lt;br&gt;Speed (MHz): avg: 1199 high: 1200 min/max: 1200/1600 boost: enabled cores: &lt;br&gt;&lt;br&gt;Graphics: &lt;br&gt;&lt;br&gt;Device-1: AMD Wani [Radeon R5/R6/R7 Graphics] vendor: Hinge-Problems &lt;br&gt;&lt;br&gt;speed: 480 Mb/s lanes: 1 bus-ID: 1-1.1:3 chip-ID: 04ca:7054 class-ID: 0e02 &lt;br&gt;&lt;br&gt;Monitor-1 (worst monitor ever btw): eDP-1 mapped: eDP model: AU Optronics 0x2e3c res: 1366x768 &lt;br&gt;&lt;br&gt;Drives: &lt;br&gt;&lt;br&gt;Local Storage: total: 238.47 GiB &lt;br&gt;&lt;br&gt;Memory: &lt;br&gt;&lt;br&gt;System RAM: total: 8 GiB available: 2x DDR3 4 GiB speed: 1600 MT/s volts &lt;br&gt;&lt;br&gt;Thank you for your ideas ^ ^</content>
+    <content type="html">Hi, I have an older notebook which i don&amp;#x27;t really use (specs listed below), I&amp;#x27;ve tried running it on mint before but wasn&amp;#x27;t really satisfied with the performance or looks, so I&amp;#x27;m looking for customizable light weight distro with which I could learn some practical things along the way. I&amp;#x27;m running dual boot kubuntu / win setup on my man pc (I noticed the typo, but i&amp;#x27;ll keep it because I find it rather amusing!!), so I&amp;#x27;m mainly briefly familiar with this distro finding myself at the very beginning of learning curve. &lt;br&gt;&lt;br&gt;Notebook specs: &lt;br&gt;&lt;br&gt;Machine: &lt;br&gt;&lt;br&gt;Type: Laptop System: HP product: HP EliteBook 745 G3 v: N/A &lt;br&gt;&lt;br&gt;date: 04/04/2017 &lt;br&gt;&lt;br&gt;CPU: &lt;br&gt;&lt;br&gt;Info: quad core model: AMD PRO A8-8600B R6 10 Compute Cores 4C+6G bits: 64 &lt;br&gt;&lt;br&gt;Speed (MHz): avg: 1199 high: 1200 min/max: 1200/1600 boost: enabled cores: &lt;br&gt;&lt;br&gt;Graphics: &lt;br&gt;&lt;br&gt;Device-1: AMD Wani [Radeon R5/R6/R7 Graphics] vendor: Hinge-Problems &lt;br&gt;&lt;br&gt;speed: 480 Mb/s lanes: 1 bus-ID: 1-1.1:3 chip-ID: 04ca:7054 class-ID: 0e02 &lt;br&gt;&lt;br&gt;Monitor-1 (worst monitor ever btw): eDP-1 mapped: eDP model: AU Optronics 0x2e3c res: 1366x768 &lt;br&gt;&lt;br&gt;Drives: 256GB M.2 SATA III SSD &lt;br&gt;&lt;br&gt;Memory: &lt;br&gt;&lt;br&gt;System RAM: total: 8 GiB available: 2x DDR3 4 GiB speed: 1600 MT/s volts &lt;br&gt;&lt;br&gt;Thank you for your ideas ^ ^</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yy0jfe/people_of_internet_which_fun_distro_to_choose_for/"/>
     <published>2026-12-31T10:01:33.181000+00:00</published>
   </entry>
@@ -35,7 +57,7 @@
     <author>
       <name>/u/Haunted-Xylophone</name>
     </author>
-    <content type="html">I&amp;#x27;m not the most savvy with Linux and I&amp;#x27;m not sure if this is the place to ask, but I have a Origin pc EON-17x, x170KM-G laptop (uses a 11600k cpu and a laptop Nvidia 3070 gpu) with Windows 10 installed that I&amp;#x27;ve been trying to reflash to Linux (tried both CachyOS and Bazzite) for a family member for two days now and every time I choose an option in Grub it completely freezes with nothing but a static white cursor in the top left. I&amp;#x27;ve waited for over an hour just to see if it will boot but it never does. &lt;br&gt;&lt;br&gt;It uses a 2020 InsydeH2O bios which means there seems to be things I can&amp;#x27;t access or change, but I have turned off everything relevant in bios plus extra and then used strange combinations out of pure desperation, there is also no hibernation or fast boot or anything turned on in windows. &lt;br&gt;&lt;br&gt;I have also tried multiple reflashes of the usb and verified nothing is wrong, I have tried two different usbs and all of the usb slots on the computer, I have tried updating bios, tried turning off the windows boot in bios to force it to boot from usb, tried unplugging the power cables and seeing if battery would fix it, tried removing quiet in the Grub menu for Bazzite, tried more things I&amp;#x27;m blanking on at the moment also. &lt;br&gt;&lt;br&gt;I&amp;#x27;m mystified, it&amp;#x27;s all the same freeze that needs the power button held down to get out of it regardless of what I try or what option I pick and I&amp;#x27;m starting to wonder if I&amp;#x27;m stupid or if these OSes are incompatible with the hardware and I haven&amp;#x27;t realised or what. I would like some suggestions or help on what to do here because I&amp;#x27;m out of ideas.</content>
+    <content type="html">I&amp;#x27;m not the most savvy with Linux and I&amp;#x27;m not sure if this is the place to ask, but I have a Origin pc EON-17x, x170KM-G laptop (uses a 11600k cpu and a laptop Nvidia 3070 gpu) with Windows 10 installed that I&amp;#x27;ve been trying to reflash to Linux (tried both CachyOS and Bazzite) for a family member for two days now and every time I choose an option in the menu (grub I Think?) it completely freezes with nothing but a static white cursor in the top left. I&amp;#x27;ve waited for over an hour just to see if it will boot but it never does. &lt;br&gt;&lt;br&gt;It uses a 2020 InsydeH2O bios which means there seems to be things I can&amp;#x27;t access or change, but I have turned off everything relevant in bios plus extra and then used strange combinations out of pure desperation, there is also no hibernation or fast boot or anything turned on in windows. &lt;br&gt;&lt;br&gt;I have also tried multiple reflashes of the usb and verified nothing is wrong, I have tried two different usbs and all of the usb slots on the computer, I have tried updating bios, tried turning off the windows boot in bios to force it to boot from usb, tried unplugging the power cables and seeing if battery would fix it, tried removing quiet in the Grub menu for Bazzite, tried more things I&amp;#x27;m blanking on at the moment also. &lt;br&gt;&lt;br&gt;I&amp;#x27;m mystified, it&amp;#x27;s all the same freeze that needs the power button held down to get out of it regardless of what I try or what option I pick and I&amp;#x27;m starting to wonder if I&amp;#x27;m stupid or if these OSes are incompatible with the hardware and I haven&amp;#x27;t realised or what. I would like some suggestions or help on what to do here because I&amp;#x27;m out of ideas.</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yxzppd/bootable_usbs_freeze_after_grub_never_starts_live/"/>
     <published>2026-12-31T09:07:54.318000+00:00</published>
   </entry>
@@ -258,27 +280,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/linuxquestions/comments/1yxfq1k/adrien_wont_shut_the_fck_down/"&gt;Adrien won&amp;#x27;t Shut the F*ck Down!&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yxfq1k/adrien_wont_shut_the_fck_down/"/>
     <published>2026-12-30T17:18:12.484000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yxfksy/operating_system_block/</id>
-    <title>Operating system block</title>
-    <updated>2026-12-30T17:12:20.699000+00:00</updated>
-    <author>
-      <name>/u/Akashi4354</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/linuxquestions/comments/1yxfksy/operating_system_block/"&gt;Operating system block&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxfksy/operating_system_block/"/>
-    <published>2026-12-30T17:12:20.699000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yxfjaq/best_distro_for_mobile_workstation/</id>
-    <title>best distro for mobile workstation</title>
-    <updated>2026-12-30T17:10:34.981000+00:00</updated>
-    <author>
-      <name>/u/Rhodianer</name>
-    </author>
-    <content type="html">Hi, i just bought a thinkpad p15 gen2 and i dont really know if my usual laptop pick (I.e. MX Linux or Mint xfce) is really suited for this ammount of processing power or if i should opt for something else. I am open for opinions! Thanks!</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxfjaq/best_distro_for_mobile_workstation/"/>
-    <published>2026-12-30T17:10:34.981000+00:00</published>
   </entry>
 </feed>

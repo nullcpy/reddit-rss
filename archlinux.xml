@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/archlinux/.rss</id>
   <title>r/archlinux</title>
-  <updated>2026-12-31T04:24:54.107000+00:00</updated>
+  <updated>2026-12-31T06:27:35.591000+00:00</updated>
   <link href="https://www.reddit.com/r/archlinux/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/archlinux</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1yxx48j/sigterm_when_changing_theme_sddm/</id>
+    <title>SIGTERM when changing theme (SDDM)</title>
+    <updated>2026-12-31T06:27:35.591000+00:00</updated>
+    <author>
+      <name>/u/Crazy_Tie_5868</name>
+    </author>
+    <content type="html">I&amp;#x27;ve just installed SDDM, and I tried to change the theme (to maldives, which I have installed; this directory is reflected in /usr/lib/sddm/sddm.conf.d/default.conf, which is my only sddm config file). When I do, I am presented with the systemd startup screen with a mouse. Looking at the journalctl for sddm, I am presented with: &lt;br&gt;&lt;br&gt;Dec 31 00:14:36 hpnz sddm-helper\[12593\]: Starting Wayland user session: &amp;quot;/usr/share/sddm/scripts/wayland-session&amp;quot; &amp;quot;/usr/bin/start-hyprla&amp;gt;&lt;br&gt;&lt;br&gt;Dec 31 00:14:36 hpnz sddm\[12526\]: Session started true&lt;br&gt;&lt;br&gt;Dec 31 00:19:48 hpnz sddm\[12526\]: Signal received: SIGTERM&lt;br&gt;&lt;br&gt;Dec 31 00:19:48 hpnz systemd\[1\]: Stopping Simple Desktop Display Manager...&lt;br&gt;&lt;br&gt;Dec 31 00:19:49 hpnz sddm\[12526\]: Auth: sddm-helper exited with 255&lt;br&gt;&lt;br&gt;Dec 31 00:19:49 hpnz sddm\[12526\]: Socket server stopping...&lt;br&gt;&lt;br&gt;Dec 31 00:19:49 hpnz sddm\[12526\]: Socket server stopped.&lt;br&gt;&lt;br&gt;Dec 31 00:19:49 hpnz sddm\[12526\]: Display server stopping...&lt;br&gt;&lt;br&gt;Dec 31 00:19:49 hpnz sddm\[12526\]: Display server stopped.&lt;br&gt;&lt;br&gt;This appears to be the relevant bit of it, anyway. &lt;br&gt;&lt;br&gt;I have installed `qt6-declarative` and other packages of the sort, and I am completely stuck. Any help is appreciated.</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yxx48j/sigterm_when_changing_theme_sddm/"/>
+    <published>2026-12-31T06:27:35.591000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/archlinux/comments/1yxuuh1/kde_plasma_or_cinnamon/</id>
     <title>KDE Plasma or Cinnamon?</title>
@@ -269,16 +280,5 @@
     <content type="html">Is there a new systemd shenanigan in a recent update since couple days ago? &lt;br&gt;&lt;br&gt;My mounts issued via cron no longer work. Or rather they do (all commands run successfully when debugged) but they get silently umounted for reasons unknown. &lt;br&gt;&lt;br&gt;I have this in fstab: &lt;br&gt;&lt;br&gt;tmpfs /home/user/SomeGame/AppData tmpfs noauto,user,size=1G &lt;br&gt;&lt;br&gt;I have this in my users crontab: &lt;br&gt;&lt;br&gt;@reboot sleep 60 &amp;amp;&amp;amp; mount ~/SomeGame/AppData &amp;amp;&amp;amp; rsync -a ~/SomeGame/AppData.local/. ~/SomeGame/AppData/. &lt;br&gt;&lt;br&gt;*/15 * * * * rsync -a ~/SomeGame/AppData/. ~/SomeGame/AppData.local/. &lt;br&gt;&lt;br&gt;The @reboot job mounts tmpfs and populates with data from a local dir. &lt;br&gt;&lt;br&gt;The */15 job syncs only changes to disk every 15 mins. &lt;br&gt;&lt;br&gt;So what is supposed to happen, and what used to work, is this mounts a tmpfs for a game that constantly writes a shitton of savegame data while playing, but still store the data persistently at regular intervals. &lt;br&gt;&lt;br&gt;And twas fine except it stopped working couple days ago. The mount succeeds. But then it just silently vanishes. There is no log message. Even with systemd log_level debug I can&amp;#x27;t find any. &lt;br&gt;&lt;br&gt;Not sure how to find out what&amp;#x27;s doing the umount, any suggestion welcome</content>
     <link href="https://www.reddit.com/r/archlinux/comments/1yucnx0/crontab_mounts_are_silently_umounted_by_systemd/"/>
     <published>2026-12-26T22:46:30.877000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/archlinux/comments/1yu2pgf/encryption/</id>
-    <title>Encryption</title>
-    <updated>2026-12-26T15:19:40.967000+00:00</updated>
-    <author>
-      <name>/u/intelparkmc</name>
-    </author>
-    <content type="html">I’ve been using Arch on my thinkpad for a while without encryption. Is it worth it to reinstall arch with encryption or is it not super necessary?</content>
-    <link href="https://www.reddit.com/r/archlinux/comments/1yu2pgf/encryption/"/>
-    <published>2026-12-26T15:19:40.967000+00:00</published>
   </entry>
 </feed>

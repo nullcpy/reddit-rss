@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/ActuallyOpenSource/.rss</id>
   <title>r/ActuallyOpenSource</title>
-  <updated>2026-12-31T09:58:49.131000+00:00</updated>
+  <updated>2026-12-31T10:21:45.120000+00:00</updated>
   <link href="https://www.reddit.com/r/ActuallyOpenSource/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/ActuallyOpenSource</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yy0uuo/3_tiny_opensource_windows_tools_to_fix_virtual/</id>
+    <title>3 tiny open-source Windows tools to fix virtual desktop &amp; keyboard annoyances</title>
+    <updated>2026-12-31T10:21:45.120000+00:00</updated>
+    <author>
+      <name>/u/inmorsecode</name>
+    </author>
+    <content type="html">I made these 3 tools for windows that I use a lot. I know they&amp;#x27;re like super-niche and for windows power users, but really useful if you happen to be one of the 3 people in the world that may need them (all open source, do whatever you want with them): &lt;br&gt;&lt;br&gt;DesktopTie - Apps open on the virtual desktop where you start them not on the desktop you jumped to. https://github.com/0RuiAlvel0/desktoptie &lt;br&gt;&lt;br&gt;Desktop Indicator - Know which virtual desktop you are in at all times with this handy always on taskbar indicator (no, this is not a thing you can do on stock windows). https://github.com/0RuiAlvel0/desktopindicator &lt;br&gt;&lt;br&gt;Desktop Scroll - Scroll with your keyboard (because I try to never use the mouse - other apps for mouse navigation already exist, so no need to make those - I use neverclick - but for scrolling there was nothing). https://github.com/0RuiAlvel0/destktopscroll &lt;br&gt;&lt;br&gt;Enjoy</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yy0uuo/3_tiny_opensource_windows_tools_to_fix_virtual/"/>
+    <published>2026-12-31T10:21:45.120000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yy0how/openlauncher_v170_gpl30_minimalist_android/</id>
     <title>OpenLauncher v1.7.0 (GPL-3.0) - minimalist Android launcher with zero INTERNET permission, now on official F-Droid</title>
@@ -32,9 +43,9 @@
     <author>
       <name>/u/1iFabi</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/sgxemxvzxuai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801303138%2CNmJiNmJiYjBmMjViOGMwODI2MjlmNmNhNDZkOWI0NGQxMTE0NDE0NjEzNzQ1ODAwN2ZhOTgyZGI0YWNkZTRjNQ%3D%3D" alt="Vitral: pick your wallpaper from a fan across the whole screen, and the desktop takes its colours (Windows 11, Rust, GPL-3.0)" loading="lazy"&gt; &lt;a href="https://v.redd.it/sgxemxvzxuai1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/sgxemxvzxuai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801305343%2CNmVjZTY0ZDAwMDNkZDk1NzE5MmRmN2Q4NWU4ZGIyNTc3YTRlMTYxODE0OTNmM2RkNDQ2YjIxMDM4ZjBjNjg2OQ%3D%3D" alt="Vitral: pick your wallpaper from a fan across the whole screen, and the desktop takes its colours (Windows 11, Rust, GPL-3.0)" loading="lazy"&gt; &lt;a href="https://v.redd.it/sgxemxvzxuai1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yxzw26/vitral_pick_your_wallpaper_from_a_fan_across_the/"/>
-    <link href="https://v.redd.it/sgxemxvzxuai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801303138%2CNmJiNmJiYjBmMjViOGMwODI2MjlmNmNhNDZkOWI0NGQxMTE0NDE0NjEzNzQ1ODAwN2ZhOTgyZGI0YWNkZTRjNQ%3D%3D"/>
+    <link href="https://v.redd.it/sgxemxvzxuai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801305343%2CNmVjZTY0ZDAwMDNkZDk1NzE5MmRmN2Q4NWU4ZGIyNTc3YTRlMTYxODE0OTNmM2RkNDQ2YjIxMDM4ZjBjNjg2OQ%3D%3D"/>
     <published>2026-12-31T09:19:07.556000+00:00</published>
   </entry>
   <entry>
@@ -159,9 +170,9 @@
     <author>
       <name>/u/LucasDelcloo</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/kg0ctzclqlai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801303140%2CMzEzOWZhMzI0NTMyMWQ2YTRkZDUxYWIwNTBhOTY2ZjNiZGYyOGM0YzlkZjIzOTk1Y2M4NTE4ZTRkOTJhNjg0Yg%3D%3D" alt="Ik heb een notch voor Windows gemaakt, met een klein robotje/mascotte erin (gratis en opensource)" loading="lazy"&gt; &lt;a href="https://v.redd.it/kg0ctzclqlai1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/kg0ctzclqlai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801305344%2CY2MyMThmZWYyNzIwOWE5NDk2NzQwZmU2OTM3M2ViYzc5NTA2MWM3MjIwODIyM2ZjOWUyODdiYjE4YWVjMjg5NA%3D%3D" alt="Ik heb een notch voor Windows gemaakt, met een klein robotje/mascotte erin (gratis en opensource)" loading="lazy"&gt; &lt;a href="https://v.redd.it/kg0ctzclqlai1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1ywxlpf/ik_heb_een_notch_voor_windows_gemaakt_met_een/"/>
-    <link href="https://v.redd.it/kg0ctzclqlai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801303140%2CMzEzOWZhMzI0NTMyMWQ2YTRkZDUxYWIwNTBhOTY2ZjNiZGYyOGM0YzlkZjIzOTk1Y2M4NTE4ZTRkOTJhNjg0Yg%3D%3D"/>
+    <link href="https://v.redd.it/kg0ctzclqlai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801305344%2CY2MyMThmZWYyNzIwOWE5NDk2NzQwZmU2OTM3M2ViYzc5NTA2MWM3MjIwODIyM2ZjOWUyODdiYjE4YWVjMjg5NA%3D%3D"/>
     <published>2026-12-30T01:44:44.158000+00:00</published>
   </entry>
   <entry>
@@ -228,9 +239,9 @@
     <author>
       <name>/u/Zenpher</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/0pzkfbgopfai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801303140%2CNTIyYTA1NWIwYjI0YWFjMjY1OTQ3YjJlYjg0ZmYyMGJjZTFiOTk3NDNlMzQ5MmExOThhOTA1N2U0M2RjNWE1YQ%3D%3D" alt="Pley, a fast modern media server - December update" loading="lazy"&gt; &lt;a href="https://v.redd.it/0pzkfbgopfai1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/0pzkfbgopfai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801305344%2CYWE4ZThjZTg5ZTYxNzU1NWQ4M2NkMjNjMzQ4MGM2Y2ZjOGE5NTE5OWE0MjUzNTZjZGNkMzc5MDc1YWU0ZTY5ZQ%3D%3D" alt="Pley, a fast modern media server - December update" loading="lazy"&gt; &lt;a href="https://v.redd.it/0pzkfbgopfai1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yw7red/pley_a_fast_modern_media_server_december_update/"/>
-    <link href="https://v.redd.it/0pzkfbgopfai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801303140%2CNTIyYTA1NWIwYjI0YWFjMjY1OTQ3YjJlYjg0ZmYyMGJjZTFiOTk3NDNlMzQ5MmExOThhOTA1N2U0M2RjNWE1YQ%3D%3D"/>
+    <link href="https://v.redd.it/0pzkfbgopfai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801305344%2CYWE4ZThjZTg5ZTYxNzU1NWQ4M2NkMjNjMzQ4MGM2Y2ZjOGE5NTE5OWE0MjUzNTZjZGNkMzc5MDc1YWU0ZTY5ZQ%3D%3D"/>
     <published>2026-12-29T05:30:30.262000+00:00</published>
   </entry>
   <entry>
@@ -240,9 +251,9 @@
     <author>
       <name>/u/Due-Vermicelli-9679</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/58pgw467seai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801303140%2CMDdlNzI3YWZhOTcxNGFlYjhjYzI1ZTRkMzIxNTRhYjE0YWExYzIwYmFiM2YyMzI3ZTUzMmM2NThhNzk2MGQwYw%3D%3D" alt="I built ByteTrim: a free, open source app that compresses files to an exact size and strips hidden metadata Macos/linux/windows" loading="lazy"&gt; &lt;a href="https://v.redd.it/58pgw467seai1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/58pgw467seai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801305344%2CM2JkY2ExMjcyOTViNGE5MjVlYzJmNGU2NDg3MjA1NGZhOWMwMDJmOTY3MmExOTkxMGYzY2NmZDFlMjI0YjBkYg%3D%3D" alt="I built ByteTrim: a free, open source app that compresses files to an exact size and strips hidden metadata Macos/linux/windows" loading="lazy"&gt; &lt;a href="https://v.redd.it/58pgw467seai1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yw40n5/i_built_bytetrim_a_free_open_source_app_that/"/>
-    <link href="https://v.redd.it/58pgw467seai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801303140%2CMDdlNzI3YWZhOTcxNGFlYjhjYzI1ZTRkMzIxNTRhYjE0YWExYzIwYmFiM2YyMzI3ZTUzMmM2NThhNzk2MGQwYw%3D%3D"/>
+    <link href="https://v.redd.it/58pgw467seai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801305344%2CM2JkY2ExMjcyOTViNGE5MjVlYzJmNGU2NDg3MjA1NGZhOWMwMDJmOTY3MmExOTkxMGYzY2NmZDFlMjI0YjBkYg%3D%3D"/>
     <published>2026-12-29T02:21:19.966000+00:00</published>
   </entry>
   <entry>
@@ -290,16 +301,5 @@
     <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yvd5jf/whatareyousaying_ways_explainable_speechtotext/"/>
     <link href="https://i.redd.it/oe31i7ybi8ai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-28T05:15:21.935000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yv0qfs/dutch_education_erp_community_developing/</id>
-    <title>Dutch education ERP / community developing</title>
-    <updated>2026-12-27T19:29:51.557000+00:00</updated>
-    <author>
-      <name>/u/Minimum_Leave_9844</name>
-    </author>
-    <content type="html">I&amp;#x27;m currently developing a software platform intended to support a new school that I eventually want to establish. The goal is that an online school can fulfill its entire business processes through the ERP. &lt;br&gt;&lt;br&gt;I&amp;#x27;m a big supporter of open-source development, and my long-term goal is to make the entire platform open source. However, during the development and establishment of the school, I would like to retain some competitive advantage and prevent others from immediately reusing the entire codebase to establish a competing organisation. &lt;br&gt;&lt;br&gt;I&amp;#x27;m considering a source-available licensing model that would allow people to inspect the code, contribute improvements, develop plugins and create modifications, while temporarily restricting competing commercial use. &lt;br&gt;&lt;br&gt;Once the school would be established and running for a fee years, I consider transitioning the license to open source. I’m aware that source-available software is not considered open source, and I&amp;#x27;ve been looking into models such as the BSL, FSL and delayed open-source publication. &lt;br&gt;&lt;br&gt;What I&amp;#x27;m particularly interested in is the perspective of people who actively contribute to open-source software.&lt;br&gt;&lt;br&gt;Would you personally contribute to a project under these conditions? Or what drives you to contribute to a project in the first place?&lt;br&gt;&lt;br&gt;Is there an existing licensing or governance model that you think strikes a fair balance between protecting an organisation during its early stages and encouraging community-driven development?&lt;br&gt;&lt;br&gt;I&amp;#x27;m interested in both positive and critical points of view.</content>
-    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yv0qfs/dutch_education_erp_community_developing/"/>
-    <published>2026-12-27T19:29:51.557000+00:00</published>
   </entry>
 </feed>
