@@ -8,7 +8,7 @@ import unittest
 from unittest.mock import patch
 
 from scripts import detect_changes as changes
-from scripts import feeds_index, notify_discord
+from scripts import feeds_index, notify_discord, prune_site
 from scripts.subreddits import feed_url
 
 
@@ -82,6 +82,44 @@ class ChangeDetectionTests(unittest.TestCase):
         added, removed = changes.detect_changes([], [Path("mcp.xml")], BASE)
         self.assertEqual(added, [])
         self.assertEqual(removed, [{"name": "mcp", "url": f"{BASE}/mcp.xml"}])
+
+    def test_non_refreshable_feeds_are_not_reported_added(self):
+        published = []
+        states = {
+            "PiratingWebsites": {"status": "banned", "reason": "copyright"},
+            "mcp": {"status": "active"},
+        }
+        added, removed = changes.detect_changes(
+            ["PiratingWebsites", "mcp"], published, BASE, states)
+        self.assertEqual(added, [{"name": "mcp", "url": f"{BASE}/mcp.xml"}])
+        self.assertEqual(removed, [])
+
+    def test_removed_wins_over_skipped_status(self):
+        published = [Path("gone.xml")]
+        states = {"gone": {"status": "banned"}}
+        added, removed = changes.detect_changes([], published, BASE, states)
+        self.assertEqual(added, [])
+        self.assertEqual(removed, [{"name": "gone", "url": f"{BASE}/gone.xml"}])
+
+
+class PruneSiteTests(unittest.TestCase):
+    def test_prunes_orphaned_xml_only(self):
+        with tempfile.TemporaryDirectory() as directory:
+            site = Path(directory)
+            (site / "kept.xml").write_text("feed")
+            (site / "orphan.xml").write_text("feed")
+            removed = prune_site.prune_site(site, ["kept"])
+            self.assertEqual(removed, ["orphan.xml"])
+            self.assertTrue((site / "kept.xml").exists())
+            self.assertFalse((site / "orphan.xml").exists())
+
+    def test_case_insensitive_names(self):
+        with tempfile.TemporaryDirectory() as directory:
+            site = Path(directory)
+            (site / "Kept.xml").write_text("feed")
+            removed = prune_site.prune_site(site, ["KEPT"])
+            self.assertEqual(removed, [])
+            self.assertTrue((site / "Kept.xml").exists())
 
 
 class DiscordTests(unittest.TestCase):

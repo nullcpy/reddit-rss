@@ -5,13 +5,22 @@ import json
 from pathlib import Path
 
 try:
-    from scripts.subreddits import feed_url, load_subreddits
+    from scripts.subreddits import feed_url, load_subreddits, load_state, should_refresh
 except ModuleNotFoundError:
-    from subreddits import feed_url, load_subreddits
+    from subreddits import feed_url, load_subreddits, load_state, should_refresh
 
 
-def detect_changes(subreddits, published_files, base_url):
-    desired = {name.lower(): name for name in subreddits}
+def detect_changes(subreddits, published_files, base_url, states=None):
+    desired_all = {name.lower(): name for name in subreddits}
+    if states is None:
+        desired = desired_all
+    else:
+        # Fields that can't be refreshed (banned, paused, ...) will never be published;
+        # don't report them as "added" on every run.
+        desired = {
+            key: name for key, name in desired_all.items()
+            if should_refresh(states, name)
+        }
     published = {path.stem.lower(): path.stem for path in published_files}
     added = [
         {"name": desired[key], "url": feed_url(desired[key], base_url)}
@@ -19,7 +28,7 @@ def detect_changes(subreddits, published_files, base_url):
     ]
     removed = [
         {"name": published[key], "url": feed_url(published[key], base_url)}
-        for key in sorted(set(published) - set(desired))
+        for key in sorted(set(published) - set(desired_all))
     ]
     return added, removed
 
@@ -32,8 +41,9 @@ def main():
     args = parser.parse_args()
 
     subreddits = load_subreddits(args.subreddits)
+    states = load_state(args.subreddits)
     published = sorted(Path(args.site_dir).glob("*.xml"))
-    added, removed = detect_changes(subreddits, published, args.base_url)
+    added, removed = detect_changes(subreddits, published, args.base_url, states)
     print(f"added={json.dumps(added)}")
     print(f"removed={json.dumps(removed)}")
     return 0

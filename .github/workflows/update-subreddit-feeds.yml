@@ -132,10 +132,13 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          find site -maxdepth 1 -name '*.xml' -delete
+          # Copy newly generated feeds into the site branch
           if [ -d feeds ]; then
             find feeds -maxdepth 1 -name '*.xml' -exec cp {} site/ \;
           fi
+          # Keep XMLs for subreddits still in config (even if banned/paused);
+          # only remove files for subreddits deleted from subreddits.json.
+          python scripts/prune_site.py --site-dir site
           if [ -n "$(git -C site status --porcelain)" ]; then
             git -C site add -A
             git -C site commit -m "update Reddit feeds"
