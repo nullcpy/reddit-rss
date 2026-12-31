@@ -2,10 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/InternetPiracy/.rss</id>
   <title>r/InternetPiracy</title>
-  <updated>2026-12-31T10:29:31.726000+00:00</updated>
+  <updated>2026-12-31T11:29:25.740000+00:00</updated>
   <link href="https://www.reddit.com/r/InternetPiracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/InternetPiracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/InternetPiracy/comments/1yy1xqx/what_precautions_should_i_take_while_pirating_on/</id>
+    <title>What precautions should i take while pirating on my desktop?</title>
+    <updated>2026-12-31T11:29:25.740000+00:00</updated>
+    <author>
+      <name>/u/PassIndividual5987</name>
+    </author>
+    <content type="html">I&amp;#x27;m new to pirating on my desktop, though i have been doing it on my phone. I usually just use a vpn and then go to the website on my phone. I have heard of people using &amp;quot;torrent&amp;quot; to pirate on a desktop, what exactly is it and what precautions should i take while pirating on my laptop? It is a family desktop which is why I&amp;#x27;m afraid of any virus corrupting it 🥀</content>
+    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yy1xqx/what_precautions_should_i_take_while_pirating_on/"/>
+    <published>2026-12-31T11:29:25.740000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/InternetPiracy/comments/1yy177f/which_app_is_best_to_watch_movie/</id>
+    <title>Which app is best to watch movie</title>
+    <updated>2026-12-31T10:44:05.247000+00:00</updated>
+    <author>
+      <name>/u/Kerala3268499</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/8ju6shqqjvai1.jpeg" alt="Which app is best to watch movie" loading="lazy"&gt; &lt;a href="https://i.redd.it/8ju6shqqjvai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yy177f/which_app_is_best_to_watch_movie/"/>
+    <link href="https://i.redd.it/8ju6shqqjvai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T10:44:05.247000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/InternetPiracy/comments/1yy0z3b/where_to_watch_one_piece_hd_remastered/</id>
     <title>Where to Watch One Piece HD Remastered?</title>
@@ -263,27 +286,5 @@
     <link href="https://i.redd.it/94dyjdkqioai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <link href="https://i.redd.it/vz50f8rqioai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-30T11:05:59.709000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/InternetPiracy/comments/1yx6uwt/movies_download_sites/</id>
-    <title>Movies download sites</title>
-    <updated>2026-12-30T10:21:21.707000+00:00</updated>
-    <author>
-      <name>/u/FLAME_uwu</name>
-    </author>
-    <content type="html">I live in my college dorms , so I prefer downloading movies and show . But the problem is my shit college wifi keeps disrupting the non-resumable downloads , they either restart or completely stops to download . &lt;br&gt;&lt;br&gt;So what can be the best way to download like torrents maybe , I want subtitles too . &lt;br&gt;&lt;br&gt;I know about fmhy</content>
-    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yx6uwt/movies_download_sites/"/>
-    <published>2026-12-30T10:21:21.707000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/InternetPiracy/comments/1yx4k8b/none_of_these_sites_are_working_for_me/</id>
-    <title>None of these sites are working for me</title>
-    <updated>2026-12-30T07:56:26.485000+00:00</updated>
-    <author>
-      <name>/u/funkytownmcgoo</name>
-    </author>
-    <content type="html">No idea what’s going on but was using lookmovie for a while which was working fine. Something happened there and it’s not working anymore. Not only that I’ve literally spent hours trying all different ones listed on Reddit and elsewhere. This has been really frustrating. I literally just need 1 site that works. Have spent like 5 hours and still nothing.</content>
-    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yx4k8b/none_of_these_sites_are_working_for_me/"/>
-    <published>2026-12-30T07:56:26.485000+00:00</published>
   </entry>
 </feed>

@@ -2,10 +2,54 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/linuxquestions/.rss</id>
   <title>r/linuxquestions</title>
-  <updated>2026-12-31T10:28:31.687000+00:00</updated>
+  <updated>2026-12-31T12:31:51.867000+00:00</updated>
   <link href="https://www.reddit.com/r/linuxquestions/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/linuxquestions</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yy2zsd/what_linux_distro_should_i_use_for_dualbooting/</id>
+    <title>What Linux distro should I use for dualbooting with windows</title>
+    <updated>2026-12-31T12:31:51.867000+00:00</updated>
+    <author>
+      <name>/u/bonby-guy</name>
+    </author>
+    <content type="html">I have tiny11 on my computer and I want to dualboot with Linux but what Linux should i use</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yy2zsd/what_linux_distro_should_i_use_for_dualbooting/"/>
+    <published>2026-12-31T12:31:51.867000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yy2tg4/ultramarine_45_not_working_on_raspberry_pi_5500/</id>
+    <title>Ultramarine 45 not working on Raspberry Pi 5/500</title>
+    <updated>2026-12-31T12:21:40.631000+00:00</updated>
+    <author>
+      <name>/u/buttersugartoastLP</name>
+    </author>
+    <content type="html">I just got a Raspberry Pi 500 for Christmas and I&amp;#x27;ve been in-between distros to use on it. I want to use Ultramarine 45 (which supports the Pi 5) and have used Raspberry Pi Imager to flash it to my microSD card but I&amp;#x27;m having a problem when my computer boots it. &lt;br&gt;&lt;br&gt;When I&amp;#x27;m in the GRUB menu to select which version of ultramarine I&amp;#x27;d like to boot, my keyboard doesn&amp;#x27;t respond, and once I&amp;#x27;m booted in my mouse doesn&amp;#x27;t respond either. So I&amp;#x27;m stuck on its accessibility options screen when you first boot into it. &lt;br&gt;&lt;br&gt;I&amp;#x27;d love to try this distro out so I&amp;#x27;d like to figure out what the issue is if anyone has any insight for me. Thank you!</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yy2tg4/ultramarine_45_not_working_on_raspberry_pi_5500/"/>
+    <published>2026-12-31T12:21:40.631000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yy1rul/which_linux_command_did_you_use_for_years_before/</id>
+    <title>Which Linux command did you use for years before you really understood what it does?</title>
+    <updated>2026-12-31T11:19:22.218000+00:00</updated>
+    <author>
+      <name>/u/BitReiter</name>
+    </author>
+    <content type="html">Coming from the Windows side, I notice how easy it is to copy a line from some forum, see that it works and never think about it again. chmod 777 is probably the classic, it fixes the problem and creates three new ones. I&amp;#x27;m trying to look up every flag before I hit enter, but honestly that gets old fast when you just want the thing to run. tar feels like something people memorize without ever knowing why. What was yours, and what did it turn out to actually do?</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yy1rul/which_linux_command_did_you_use_for_years_before/"/>
+    <published>2026-12-31T11:19:22.218000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yy1ega/weird_problem/</id>
+    <title>Weird problem</title>
+    <updated>2026-12-31T10:57:03.294000+00:00</updated>
+    <author>
+      <name>/u/frankdrebin7777</name>
+    </author>
+    <content type="html">I am a new linux user. Since i installed fedora, I noticed, that when i don&amp;#x27;t use my PC for certain amount of time, the screen goes blank and rgb on my keyboard and mouse stops working. When that happens, I can&amp;#x27;t do anything with my PC. I can&amp;#x27;t even force restart, because power button does not react. The only way to get my PC to work is unplugging and plugging PSU. Did someone else have that problem too? What could be the issue?</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yy1ega/weird_problem/"/>
+    <published>2026-12-31T10:57:03.294000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yy0yj5/what_photo_sorting_apps_are_out_there_for_linux/</id>
     <title>What photo sorting apps are out there for Linux that can help me sift through duplicate photos quickly?</title>
@@ -236,49 +280,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/linuxquestions/comments/1yxlmtv/cant_get_into_live_environment/"&gt;Can’t get into Live Environment&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yxlmtv/cant_get_into_live_environment/"/>
     <published>2026-12-30T21:15:31.920000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yxjpo3/ive_been_thinking_about_installing_linux_but_i/</id>
-    <title>Ive been thinking about installing linux but i dont know which distro should i use, what would you suggest?</title>
-    <updated>2026-12-30T19:55:10.830000+00:00</updated>
-    <author>
-      <name>/u/Prize_Spell8530</name>
-    </author>
-    <content type="html">I have a laptop intel with a core i-3-1005G1 and 8gb of ram (that turns like 7 years old in march), ive been thinking about switching to linux recently but im not sure which distro should i use for my pc &lt;br&gt;&lt;br&gt;I have been thinking about using linux mint and bazzite because people have told me linux mint is both beginner-friendly and looks just like windows, however on the other side i like to play videogames A LOT so ive also been interested in using bazzite as ive been told is good to play videogames so i have also been thinking about getting that one &lt;br&gt;&lt;br&gt;Still, im unsure so i would like to know if there are distros way better that would fit my preferences while also making sure it gets the 100% potential of my pc, thx.</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxjpo3/ive_been_thinking_about_installing_linux_but_i/"/>
-    <published>2026-12-30T19:55:10.830000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yxieqm/cachyos_problem/</id>
-    <title>Cachyos problem</title>
-    <updated>2026-12-30T19:03:18.436000+00:00</updated>
-    <author>
-      <name>/u/joo_beenhere_</name>
-    </author>
-    <content type="html">I&amp;#x27;m using cachyos and my games doesn&amp;#x27;t work with lutris steam bottles not a single game I have work example (elden ring/devil may cry5/ god of war 4/ horizon/etc) &lt;br&gt;&lt;br&gt;There&amp;#x27;s only one game that works and I don&amp;#x27;t know how and it&amp;#x27;s (assassin&amp;#x27;s Creed black flag) &lt;br&gt;&lt;br&gt;I want you to help me with this problem and all these games work fine on windows &lt;br&gt;&lt;br&gt;Plus I tried many protons and prefixes and changing many things I hope you guys to help me.</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxieqm/cachyos_problem/"/>
-    <published>2026-12-30T19:03:18.436000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yxgte6/can_i_install_linux_without_a_preexisting_os/</id>
-    <title>Can I install Linux without a preexisting OS?</title>
-    <updated>2026-12-30T18:01:18.371000+00:00</updated>
-    <author>
-      <name>/u/Parking_Link7008</name>
-    </author>
-    <content type="html">Hello! I am quite new to this, so maybe a bit of a novice question... I am hoping to get a framework laptop and install ubuntu or mint. On the framework website it gives me the option to add windows 11 (for an additional cost) or select that I don&amp;#x27;t want any operatimg system. I am assuming I can just select no operatimg system and then install Linux. Juat wanting to check though, in case I do need some kind of existing system for Linux to attach to /write itself on top of?</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxgte6/can_i_install_linux_without_a_preexisting_os/"/>
-    <published>2026-12-30T18:01:18.371000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yxfq1k/adrien_wont_shut_the_fck_down/</id>
-    <title>Adrien won't Shut the F*ck Down!</title>
-    <updated>2026-12-30T17:18:12.484000+00:00</updated>
-    <author>
-      <name>/u/rafalweb</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/linuxquestions/comments/1yxfq1k/adrien_wont_shut_the_fck_down/"&gt;Adrien won&amp;#x27;t Shut the F*ck Down!&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxfq1k/adrien_wont_shut_the_fck_down/"/>
-    <published>2026-12-30T17:18:12.484000+00:00</published>
   </entry>
 </feed>

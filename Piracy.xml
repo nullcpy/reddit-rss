@@ -2,10 +2,57 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-31T10:31:39.170000+00:00</updated>
+  <updated>2026-12-31T12:37:25.772000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yy338x/sony_being_scummy_no_it_cant_be/</id>
+    <title>Sony? Being scummy? No it can't be!</title>
+    <updated>2026-12-31T12:37:25.772000+00:00</updated>
+    <author>
+      <name>/u/Artistic_Context_906</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/au003osy3wai1.jpeg" alt="Sony? Being scummy? No it can&amp;#x27;t be!" loading="lazy"&gt; &lt;a href="https://i.redd.it/au003osy3wai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yy338x/sony_being_scummy_no_it_cant_be/"/>
+    <link href="https://i.redd.it/au003osy3wai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T12:37:25.772000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yy2i45/was_bored_so_i_downloaded_these_in_my_hard_drive/</id>
+    <title>was bored so i downloaded these in my hard drive</title>
+    <updated>2026-12-31T12:03:19.070000+00:00</updated>
+    <author>
+      <name>/u/PurpleDurian7220</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/z0sfr5uqxvai1.png" alt="was bored so i downloaded these in my hard drive" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yy2i45"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yy2i45/was_bored_so_i_downloaded_these_in_my_hard_drive/"/>
+    <link href="https://i.redd.it/z0sfr5uqxvai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/z5b91khuxvai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-31T12:03:19.070000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yy1u05/title_kobo_epub_drm_vs_social_drm_how/</id>
+    <title>Title: Kobo EPUB ( DRM vs Social DRM) – How identifiable is a purchased ebook?</title>
+    <updated>2026-12-31T11:22:58.641000+00:00</updated>
+    <author>
+      <name>/u/FigureImmediate2892</name>
+    </author>
+    <content type="html">I&amp;#x27;m based in the Netherlands and recently noticed that Rakuten Kobo allows me to export purchased ebooks in two formats:&lt;br&gt;&lt;br&gt;DRM EPUB&lt;br&gt;&lt;br&gt;Social DRM (SDRM) EPUB&lt;br&gt;&lt;br&gt;I&amp;#x27;m trying to understand the privacy implications of both formats and how they work with Calibre. &lt;br&gt;&lt;br&gt;A few questions:&lt;br&gt;&lt;br&gt;Does Kobo&amp;#x27;s Social DRM embed the buyer&amp;#x27;s name, email address, order number or other identifying information directly into the EPUB?&lt;br&gt;&lt;br&gt;Does DRM contain identifying information in the downloaded files, or is identification primarily linked to the account?&lt;br&gt;&lt;br&gt;What personal information is normally included in standard EPUB metadata?&lt;br&gt;&lt;br&gt;Can Calibre inspect and edit ordinary EPUB metadata without affecting DRM?&lt;br&gt;&lt;br&gt;Is there a reliable way to determine what personal information a Kobo EPUB contains without bypassing its DRM?&lt;br&gt;&lt;br&gt;Are there differences between Kobo Netherlands and other regional Kobo stores regarding Social DRM?&lt;br&gt;&lt;br&gt;I&amp;#x27;m particularly interested in understanding what information is associated with a purchased EPUB and what privacy implications each export option has before sharing it with relatives. &lt;br&gt;&lt;br&gt;Is de-DRMing with calibre sufficient? &lt;br&gt;&lt;br&gt;Thanks!</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yy1u05/title_kobo_epub_drm_vs_social_drm_how/"/>
+    <published>2026-12-31T11:22:58.641000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yy1fq9/nickelodeon_cartoon_network_struggle_as_hbo/</id>
+    <title>Nickelodeon &amp; Cartoon Network Struggle as HBO Max/Paramount+ Purge Animation Ahead of 2027</title>
+    <updated>2026-12-31T10:59:18.110000+00:00</updated>
+    <author>
+      <name>/u/Justinrich2001</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/Piracy/comments/1yy1fq9/nickelodeon_cartoon_network_struggle_as_hbo/"&gt;Nickelodeon &amp;amp; Cartoon Network Struggle as HBO Max/Paramount+ Purge Animation Ahead of 2027&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yy1fq9/nickelodeon_cartoon_network_struggle_as_hbo/"/>
+    <published>2026-12-31T10:59:18.110000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yy10ay/hbo_max_pulls_animated_shows_again_this_time_in/</id>
     <title>HBO Max Pulls Animated Shows Again, This Time in Latin America | Animation World Network</title>
@@ -30,14 +77,216 @@
     <published>2026-12-31T10:31:05.583000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yy0gmz/werwulf_p1rated_somewhere_or_no/</id>
-    <title>Werwulf p1rated somewhere or no?</title>
-    <updated>2026-12-31T09:56:50.268000+00:00</updated>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxym1z/2026_in_review_annas_archive_cox_hianime_ai/</id>
+    <title>2026 in Review: Anna's Archive, Cox, HiAnime, AI Torrents, and DNS Piracy Blocking * TorrentFreak</title>
+    <updated>2026-12-31T07:57:12.176000+00:00</updated>
     <author>
-      <name>/u/Sussy_Swarm</name>
+      <name>/u/LighteningOneIN</name>
     </author>
-    <content type="html">Thats the entire question</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yy0gmz/werwulf_p1rated_somewhere_or_no/"/>
-    <published>2026-12-31T09:56:50.268000+00:00</published>
+    <content type="html">What a year 2026 has been. Anna&amp;#x27;s Archive went dark, the Supreme Court sided with Internet provider Cox in its billion-dollar piracy battle, and HiAnime&amp;#x27;s operators were sentenced to prison.&lt;br&gt;&lt;br&gt;Elsewhere, several DNS resolvers decided to pull their services over blocking orders, while AI companies had to explain their torrenting habits in court.&lt;br&gt;&lt;br&gt;Anna’s Archive Goes Dark&lt;br&gt;Supreme Court Sides With Cox&lt;br&gt;&lt;br&gt;In March, the U.S. Supreme Court reversed the piracy verdict against Internet provider Cox, which originally came with $1 billion in damages. Knowing that some subscribers pirate isn’t enough to hold an ISP liable, the Court ruled. The provider has to intend for its service to be used for infringement.&lt;br&gt;&lt;br&gt;The effects were soon felt elsewhere. In April, the record labels dropped their lawsuits against Verizon and Altice, where billions of dollars in potential damages were at stake.&lt;br&gt;&lt;br&gt;They were also ready to walk away from their case against Grande, but the Texas ISP wouldn’t let them. This month, the Fifth Circuit ruled that the labels have to pay Grande’s appeal costs.&lt;br&gt;&lt;br&gt;How much that will be has yet to be decided.&lt;br&gt;&lt;br&gt;AI Giants and Their Torrents&lt;br&gt;DNS Resolvers Head for the Exit&lt;br&gt;HiAnime: From Goodbye to Prison&lt;br&gt;World Cup Crackdown&lt;br&gt;Pirate Giants Fall&lt;br&gt;Denuvo Hunts ‘voices38’&lt;br&gt;&lt;br&gt;And that&amp;#x27;s just the tip of the iceberg. &lt;a href="https://torrentfreak.com/2026-in-review-annas-archive-cox-hianime-ai-torrents-and-dns-piracy-blocking/"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxym1z/2026_in_review_annas_archive_cox_hianime_ai/"/>
+    <published>2026-12-31T07:57:12.176000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxyepp/welib_is_likely_involved_in_laundering_money_for/</id>
+    <title>WeLib is likely involved in laundering money for credit card fraud and call center scams</title>
+    <updated>2026-12-31T07:44:19.348000+00:00</updated>
+    <author>
+      <name>/u/Individual_List_2947</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/lxpn0xt8nuai1.png" alt="WeLib is likely involved in laundering money for credit card fraud and call center scams" loading="lazy"&gt; &lt;a href="https://i.redd.it/lxpn0xt8nuai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxyepp/welib_is_likely_involved_in_laundering_money_for/"/>
+    <link href="https://i.redd.it/lxpn0xt8nuai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-31T07:44:19.348000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxxrof/are_there_any_good_alternatives_to_steamidra/</id>
+    <title>Are there any good alternatives to Steamidra?</title>
+    <updated>2026-12-31T07:05:37.754000+00:00</updated>
+    <author>
+      <name>/u/Shaktiman355</name>
+    </author>
+    <content type="html">Hey everyone, &lt;br&gt;&lt;br&gt;Since Steamidra is no longer actively maintained and seems to have been abandoned, I&amp;#x27;ve been looking for a reliable alternative. &lt;br&gt;&lt;br&gt;I really loved its manifest-based approach to downloading Steam games. The whole process was simple and convenient. &lt;br&gt;&lt;br&gt;Are there any similar tools that are still actively maintained? I&amp;#x27;d love to hear your experiences. &lt;br&gt;&lt;br&gt;Thanks in advance!</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxxrof/are_there_any_good_alternatives_to_steamidra/"/>
+    <published>2026-12-31T07:05:37.754000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxxiik/offline_genshin_impact/</id>
+    <title>Offline Genshin Impact</title>
+    <updated>2026-12-31T06:50:38.520000+00:00</updated>
+    <author>
+      <name>/u/fekul0</name>
+    </author>
+    <content type="html">Is there anybody who&amp;#x27;s rebuilt the server software for Genshin and paired it with the client in order to launch it offline? I want to cheat in a bunch of characters and Replay through the story. I don&amp;#x27;t care if it&amp;#x27;s quite a few updates behind. That&amp;#x27;s to be expected. &lt;br&gt;&lt;br&gt;I have seen a few projects on GitHub, but I can&amp;#x27;t tell if they&amp;#x27;re full of viruses. Also, I do run Linux, so it might be a bit harder. I&amp;#x27;m on Cachy OS. &lt;br&gt;&lt;br&gt;I did see that there was someone who put Genshin characters in Breath of the Wild, so I&amp;#x27;d expect that they&amp;#x27;d have at least somewhat of a decomp by now.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxxiik/offline_genshin_impact/"/>
+    <published>2026-12-31T06:50:38.520000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxxhiq/streaming_on_roku_tv/</id>
+    <title>Streaming on Roku TV?</title>
+    <updated>2026-12-31T06:49:02.301000+00:00</updated>
+    <author>
+      <name>/u/haunting_girl</name>
+    </author>
+    <content type="html">I just recently got a roku tv and want to stream movies and shows but there&amp;#x27;s no way in hell i&amp;#x27;m getting like 3 different $20 subscriptions. I&amp;#x27;m pretty experienced with piracy on pc but as far as tvs go I&amp;#x27;m completely in the dark. I usually just use fmhy but i&amp;#x27;m guessing that&amp;#x27;s not an option here. I see that jellyfin is an app on here and i do have a jellyfin server but i&amp;#x27;ve heard it sucks on roku. Any advice on how i can make this work (keeping in mind i have no experience with this)? also will i need a vpn or anything? any advice would be much appreciated.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxxhiq/streaming_on_roku_tv/"/>
+    <published>2026-12-31T06:49:02.301000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxx0yw/mihon_giving_me_this_batcavekeiyoushi/</id>
+    <title>Mihon giving me this - batcave/keiyoushi</title>
+    <updated>2026-12-31T06:22:22.176000+00:00</updated>
+    <author>
+      <name>/u/noodleth_cassette</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/ct7xlu019uai1.jpeg" alt="Mihon giving me this - batcave/keiyoushi" loading="lazy"&gt; &lt;a href="https://i.redd.it/ct7xlu019uai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxx0yw/mihon_giving_me_this_batcavekeiyoushi/"/>
+    <link href="https://i.redd.it/ct7xlu019uai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T06:22:22.176000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxv92k/hardware_recommended_eink_reader/</id>
+    <title>Hardware: Recommended E-Ink Reader?</title>
+    <updated>2026-12-31T04:46:45.338000+00:00</updated>
+    <author>
+      <name>/u/Timeless-Story</name>
+    </author>
+    <content type="html">I&amp;#x27;ll always prefer print, but lately I&amp;#x27;ve found a lot of things to read I simply can&amp;#x27;t get on paper (until I find a cheap print-on-demand that binds nicely and does really low runs, even 1 of 1). &lt;br&gt;&lt;br&gt;Until then, I&amp;#x27;m looking for an E-Reader. &lt;br&gt;&lt;br&gt;I&amp;#x27;m also looking for something that can reliably turn PDFs into EPubs. (Yes, I know PDF is designed to hold the formatting, but on smaller e-Readers the formatting needs to change to fit the screen size). &lt;br&gt;&lt;br&gt;Any recommendations?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxv92k/hardware_recommended_eink_reader/"/>
+    <published>2026-12-31T04:46:45.338000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxtnq7/stuck_at_587_and_confused/</id>
+    <title>Stuck at 58.7% and confused</title>
+    <updated>2026-12-31T03:23:18.030000+00:00</updated>
+    <author>
+      <name>/u/Bruhmcbruhthefirst</name>
+    </author>
+    <content type="html">I&amp;#x27;m using qbittorrent and I&amp;#x27;m stuck at 58.7% for one of my downloads. My seeds usually say 0(10) and peers 0(14) and my download is stalled. I occasionally get my seeds at 1(10) or even my peers at 1(14) but it stays for a few seconds before going back to 0 and I&amp;#x27;m not downloading anything while I&amp;#x27;m seemingly connected to the sources. I have another torrent that&amp;#x27;s downloading fine alongside it. I haven&amp;#x27;t been doing this too long so I don&amp;#x27;t know if it&amp;#x27;s a me problem or a file problem. I tried changing my port number, force re-announce, force download and past that I&amp;#x27;m unsure.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxtnq7/stuck_at_587_and_confused/"/>
+    <published>2026-12-31T03:23:18.030000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxs6g0/pirating_on_ps5/</id>
+    <title>Pirating on PS5?</title>
+    <updated>2026-12-31T02:10:00.558000+00:00</updated>
+    <author>
+      <name>/u/squoid_</name>
+    </author>
+    <content type="html">I usually pirate on my PC, but recently I don’t have access to it anymore. I would just stream to my tv, but I enjoy watching movies with my headphones because of the better sound quality and because I don’t want to bother my roommates who go to bed early. Are there any good options for pirating on PS5 that don’t require access to a PC or am I just out of luck?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxs6g0/pirating_on_ps5/"/>
+    <published>2026-12-31T02:10:00.558000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxs18z/obscure_books_bibliographic_scarcity/</id>
+    <title>Obscure Books, Bibliographic Scarcity</title>
+    <updated>2026-12-31T02:03:07.010000+00:00</updated>
+    <author>
+      <name>/u/thesourceandthesound</name>
+    </author>
+    <content type="html">Hello there! &lt;br&gt;&lt;br&gt;I&amp;#x27;ve been a land-lubber for like 10 years but there is a book I&amp;#x27;ve been wanting and can&amp;#x27;t afford. It&amp;#x27;s niche, often out of print, and gatekept by hobbyists. The book in particular I&amp;#x27;m curious about is an instructional art book by a renowned artisan in a niche medium. Is this something I can find on the high seas or is it a bit too niche? Apologies if this is not allowed here, hopefully I broke no rules.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxs18z/obscure_books_bibliographic_scarcity/"/>
+    <published>2026-12-31T02:03:07.010000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxrypx/how_to_level_up/</id>
+    <title>How to level up</title>
+    <updated>2026-12-31T01:59:58.506000+00:00</updated>
+    <author>
+      <name>/u/notrdy313</name>
+    </author>
+    <content type="html">Hello Piracy sub, &lt;br&gt;&lt;br&gt;I&amp;#x27;m familiar with downloading torrents, for games, movies, audio, and books. &lt;br&gt;&lt;br&gt;And I want to learn what other things can be pirated? And how do you learn about the latest trends? &lt;br&gt;&lt;br&gt;Besides seeding, how else can one contribute? &lt;br&gt;&lt;br&gt;If you could provide some examples or point me to where to learn these type of things would be really helpful 🙏</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxrypx/how_to_level_up/"/>
+    <published>2026-12-31T01:59:58.506000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxrwjp/anybody_have_any_information_on_the_black_box/</id>
+    <title>Anybody have any information on the Black Box</title>
+    <updated>2026-12-31T01:56:56.942000+00:00</updated>
+    <author>
+      <name>/u/ASAP_SCRAFTY</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/omr42c5pxsai1.jpeg" alt="Anybody have any information on the Black Box" loading="lazy"&gt; &lt;a href="https://i.redd.it/omr42c5pxsai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxrwjp/anybody_have_any_information_on_the_black_box/"/>
+    <link href="https://i.redd.it/omr42c5pxsai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T01:56:56.942000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxqyyf/meta_insiders_admitted_that_ai_is_a_huge_theft/</id>
+    <title>Meta Insiders Admitted That AI Is a Huge Theft From Human Creatives, Court Documents Show</title>
+    <updated>2026-12-31T01:10:59.409000+00:00</updated>
+    <author>
+      <name>/u/gvufhidjo</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/Piracy/comments/1yxqyyf/meta_insiders_admitted_that_ai_is_a_huge_theft/"&gt;Meta Insiders Admitted That AI Is a Huge Theft From Human Creatives, Court Documents Show&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxqyyf/meta_insiders_admitted_that_ai_is_a_huge_theft/"/>
+    <published>2026-12-31T01:10:59.409000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxpasu/cracked_editing_software_question/</id>
+    <title>Cracked editing software question</title>
+    <updated>2026-12-30T23:57:56.315000+00:00</updated>
+    <author>
+      <name>/u/SnooTangerines6389</name>
+    </author>
+    <content type="html">So I currently run a cracked version of a video editing software on my computer, before I got a warning saying I can’t use it anymore because it’s not legitimate, but I just blocked the softwares Internet connection and it works perfectly again. &lt;br&gt;&lt;br&gt;But since I’m going to film school soon they give you a free subscription to the softwares.&lt;br&gt;Now I wanna continue using my main PC and don’t wanna have to get a laptop, would I be able to use another software from that company that’s legitimate on the same pc? Or would it detect the unlicensed version somehow again. &lt;br&gt;&lt;br&gt;Even though it’s connection is blocked in firewall. Let me know thanks everyone.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxpasu/cracked_editing_software_question/"/>
+    <published>2026-12-30T23:57:56.315000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxnfwo/is_there_currently_any_way_to_bypass_deviantart/</id>
+    <title>Is there currently any way to bypass Deviantart paywalls?</title>
+    <updated>2026-12-30T22:34:15.027000+00:00</updated>
+    <author>
+      <name>/u/axbycz2</name>
+    </author>
+    <content type="html">Pawchive doesn&amp;#x27;t seem to support it, Deviantart gallery downloaders can&amp;#x27;t seem to get them, most &amp;quot;paywall blocker&amp;quot; sites are either for articles or don&amp;#x27;t work, archivebuttons almost worked, but to see &amp;quot;mature&amp;quot; content, you have to be logged in but even tho I am on all other pages, in the embedded page doesn&amp;#x27;t seem to be signed in or let me do so. Not sure what else to try, and I know Deviant art is notorious for locking down these kinds of things, but I wish you luck on your search</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxnfwo/is_there_currently_any_way_to_bypass_deviantart/"/>
+    <published>2026-12-30T22:34:15.027000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxmm2b/parents_want_me_to_hit_and_run/</id>
+    <title>Parents want me to hit and run..</title>
+    <updated>2026-12-30T21:58:31.956000+00:00</updated>
+    <author>
+      <name>/u/Frequent_Annual9775</name>
+    </author>
+    <content type="html">Heya all, I&amp;#x27;m 17, live with my parents, and today we had a heated discussion about torrenting. &lt;br&gt;&lt;br&gt;I made the mistake of proudly showing my dad I set up an uptime monitor, which would notify me if my upload speed went questionably low. &lt;br&gt;&lt;br&gt;He rightfully asked, &amp;quot;Are there any risks we could have because you are torrenting?&amp;quot;. I tried to explain that the chance would be really small to almost not exist. I have my vpn rightfully bound to qbit and seed like 100 torrents with a fraction of our total bandwidth to not create any inconveniences. &lt;br&gt;&lt;br&gt;Then my mom came in and started firing about how it was illegal, and suddenly, both my mom and dad were convinced the whole world was against me and tracking every move. Mind you, they have 0 knowledge about how this all works, yet they think I&amp;#x27;m fully traceable just because I seed some torrents and that the police can show up at any moment. They are now really angry that I take part in an &amp;quot;illegal network&amp;quot;. I tried to explain I&amp;#x27;m not fully traceable because I seed some torrents, but they are really really convinced I am. &lt;br&gt;&lt;br&gt;They make such a big deal of it, yet they admit pirating in the early ages (copying cds from libraries and all that stuff). But the difference was &amp;quot;that was for personal use only, I&amp;#x27;m seeding my movies, so I&amp;#x27;m not using it for personal ends.&amp;quot; I tried explaining to them if no one seeded, no one can download anything. But to them, that&amp;#x27;s only good. They&amp;#x27;re saying it&amp;#x27;s fine if I download a movie here and there, but I must not seed because it&amp;#x27;s keeping this &amp;quot;illegal network&amp;quot; active. &lt;br&gt;&lt;br&gt;I&amp;#x27;m absolutely lost, like sharing is caring. I&amp;#x27;m not going to hit and run. They just unplugged my NAS, and I&amp;#x27;m just angry.. I can&amp;#x27;t have a good conversation with them about it because they&amp;#x27;re not willing to take any information from my side. I&amp;#x27;ve tried my best to explain everything as simple as possible, yet they just keep repeating the same arguments. &lt;br&gt;&lt;br&gt;EDIT: I&amp;#x27;m not trying to disobey, it&amp;#x27;s their house. They&amp;#x27;re responsible for me, so it is what it is. I just feel unheard. They&amp;#x27;re so convinced about themselves and their arguments.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxmm2b/parents_want_me_to_hit_and_run/"/>
+    <published>2026-12-30T21:58:31.956000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxm0uu/any_way_to_bypass_this/</id>
+    <title>any way to bypass this?</title>
+    <updated>2026-12-30T21:32:31.265000+00:00</updated>
+    <author>
+      <name>/u/StrawberryKey9102</name>
+    </author>
+    <content type="html">or is there another way to download a video from a website?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxm0uu/any_way_to_bypass_this/"/>
+    <published>2026-12-30T21:32:31.265000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxldll/help_with_installing_ps54_pkgs_via_usb_on_latest/</id>
+    <title>Help with installing PS5/4 PKGs via usb on latest firmware?</title>
+    <updated>2026-12-30T21:04:42.016000+00:00</updated>
+    <author>
+      <name>/u/jojilion</name>
+    </author>
+    <content type="html">Hi there! First time PS5 jailbreaker here. &lt;br&gt;&lt;br&gt;Whenever I try to install a game (for the PS4, Persona 3 Reload and PS5, SH2 remake) it gives me the error that it’s corrupted for persona 3 and just…doesn’t install for silent hill 2, no error at all. I’m running on the latest jailbreak able firmware and using etaHEN’s package installer with a default cluster size 900+ GB USB formatted in EXFAT. &lt;br&gt;&lt;br&gt;With P3R, the error occurs at 2% and with Silent Hill 2, it’s instant &lt;br&gt;&lt;br&gt;I got the games from Super-PSX, so if that’s an issue I apologise for being oblivious lmao, but any help would be very much appreciated! &lt;br&gt;&lt;br&gt;I just wanna play SH2 for the first time, man.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxldll/help_with_installing_ps54_pkgs_via_usb_on_latest/"/>
+    <published>2026-12-30T21:04:42.016000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxl70v/how_it_mustve_felt_using_keygens/</id>
+    <title>How it must've felt using keygens</title>
+    <updated>2026-12-30T20:56:59.661000+00:00</updated>
+    <author>
+      <name>/u/ajbjc</name>
+    </author>
+    <content type="html">&lt;img src="https://v.redd.it/eza7r7l6grai1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder%2Cvp9%2ChlsMatchRes&amp;amp;v=1&amp;amp;a=1801312672%2CNTZhMWRmYjFlYzZiYjkyZGJlNjBmYzY1YmIyZWQ3Nzc1NmEyMjUwYmY1ZGI0MDdkNzdhNDRiY2EzMGYzMmExMA%3D%3D" alt="How it must&amp;#x27;ve felt using keygens" loading="lazy"&gt; &lt;a href="https://v.redd.it/eza7r7l6grai1"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxl70v/how_it_mustve_felt_using_keygens/"/>
+    <link href="https://v.redd.it/eza7r7l6grai1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder%2Cvp9%2ChlsMatchRes&amp;v=1&amp;a=1801312672%2CNTZhMWRmYjFlYzZiYjkyZGJlNjBmYzY1YmIyZWQ3Nzc1NmEyMjUwYmY1ZGI0MDdkNzdhNDRiY2EzMGYzMmExMA%3D%3D"/>
+    <published>2026-12-30T20:56:59.661000+00:00</published>
   </entry>
 </feed>

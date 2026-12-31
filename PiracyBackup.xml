@@ -2,10 +2,63 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/PiracyBackup/.rss</id>
   <title>r/PiracyBackup</title>
-  <updated>2026-12-31T10:28:26.849000+00:00</updated>
+  <updated>2026-12-31T12:42:05.240000+00:00</updated>
   <link href="https://www.reddit.com/r/PiracyBackup/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/PiracyBackup</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yy362c/arvio_is_now_on_samsung_tvs_beta_a_free/</id>
+    <title>ARVIO is now on Samsung TVs (beta): a free, open-source media hub already used by 50,000+ people on Android</title>
+    <updated>2026-12-31T12:42:05.240000+00:00</updated>
+    <author>
+      <name>/u/VeterinarianFun5886</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/1n2i9s7a4wai1.png" alt="ARVIO is now on Samsung TVs (beta): a free, open-source media hub already used by 50,000+ people on Android" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yy362c"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yy362c/arvio_is_now_on_samsung_tvs_beta_a_free/"/>
+    <link href="https://i.redd.it/1n2i9s7a4wai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/etmqw8wb4wai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/ocrdud9c4wai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/2w0kd0gc4wai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/fjy68epc4wai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/3psokp7d4wai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/ke8dvp7d4wai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/x5un6p7d4wai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/ba9zjp7d4wai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-31T12:42:05.240000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yy2ypj/how_to_use_lidarr_need_help_to_pirate_music_for/</id>
+    <title>How to use Lidarr, need help to pirate music for my Y1 inioasis player</title>
+    <updated>2026-12-31T12:30:11.212000+00:00</updated>
+    <author>
+      <name>/u/Wonderful_Region_216</name>
+    </author>
+    <content type="html">Hey guys, manage to download lidarr without a virus lol, now I’m just lost on how to use it, I plan on hopping off Spotify because rates are rubbish, but now I’m here, I am completely hopeless at the matter of pirating music as I have no experience &lt;br&gt;&lt;br&gt;Thanks for help lads!, happy new years too</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yy2ypj/how_to_use_lidarr_need_help_to_pirate_music_for/"/>
+    <published>2026-12-31T12:30:11.212000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yy2usb/spotify_music_to_mp3_or_flac_to_upload_to/</id>
+    <title>Spotify music to mp3 or Flac to upload to innioasis y1</title>
+    <updated>2026-12-31T12:23:49.193000+00:00</updated>
+    <author>
+      <name>/u/Wonderful_Region_216</name>
+    </author>
+    <content type="html">Hey guys I need some sites for Spotify playlists to mp3 or flac because I’m kind of trying to stay away from my phone, been on a dumb phone for the past month and haven’t looked back, only been using my phone for Spotify and also Spotify has been raising their rates which is wack. &lt;br&gt;&lt;br&gt;But yeah I need some sites to convert them into flac or mp3 to send into my innioasis y1, I don’t mind the ones that have a subscription but if possible for free &lt;br&gt;&lt;br&gt;Thanks for the help!</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yy2usb/spotify_music_to_mp3_or_flac_to_upload_to/"/>
+    <published>2026-12-31T12:23:49.193000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yy19e4/recommendations_for_finding_specific_translations/</id>
+    <title>Recommendations for finding specific translations for the Illiad and Odyssey</title>
+    <updated>2026-12-31T10:48:11.583000+00:00</updated>
+    <author>
+      <name>/u/PotentialAccess9818</name>
+    </author>
+    <content type="html">Does anyone have any recommendations for where I can read Robert Fitzgerald&amp;#x27;s or Emily Wilson&amp;#x27;s translation of the Illiad and Odyssey?</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yy19e4/recommendations_for_finding_specific_translations/"/>
+    <published>2026-12-31T10:48:11.583000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/PiracyBackup/comments/1yy0yhj/i_built_the_world_fastest_iptv_app_i_thought_you/</id>
     <title>I built the world fastest IPTV app, I thought you guys might appreciate it (free)</title>
@@ -39,5 +92,210 @@
     <content type="html">I&amp;#x27;m broke ASF and really wanna watch spicy bl but all the cites I go on don&amp;#x27;t have any and I can&amp;#x27;t afford Crunchyroll so like if any other yaoi lover out there can give me a site with mignon on it I will be forever grateful</content>
     <link href="https://www.reddit.com/r/PiracyBackup/comments/1yy01vt/anyone_know_a_good_anime_piracy_sites_with_spicy/"/>
     <published>2026-12-31T09:29:47.065000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yxz3yn/downloading_from_the_internet_archive/</id>
+    <title>Downloading from the Internet Archive.</title>
+    <updated>2026-12-31T08:27:52.854000+00:00</updated>
+    <author>
+      <name>/u/Whole_Positive_3634</name>
+    </author>
+    <content type="html">Is downloading media, such as a game, in this case from the Internet Archive, considered piracy? I am very paranoid about going through with it, but it is very difficult to find the game normally. What makes me question whether it is or not is considering the fact that they would even allow this to be done on a website like the Internet Archive.</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yxz3yn/downloading_from_the_internet_archive/"/>
+    <published>2026-12-31T08:27:52.854000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yxwa05/how_do_you_pirate_games_on_quest_standalone/</id>
+    <title>How do you pirate games on quest standalone</title>
+    <updated>2026-12-31T05:40:47.474000+00:00</updated>
+    <author>
+      <name>/u/Ghoul-2232</name>
+    </author>
+    <content type="html">I know a lot of time you have to get a PC to pirate games, but I want to put games on my standalone headset. Is there any way to do that for Meta quest games or anything like that?</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yxwa05/how_do_you_pirate_games_on_quest_standalone/"/>
+    <published>2026-12-31T05:40:47.474000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yxuzoe/amplitube_5_reverse_engineering/</id>
+    <title>Amplitube 5 reverse engineering</title>
+    <updated>2026-12-31T04:32:33.190000+00:00</updated>
+    <author>
+      <name>/u/Useful-Wrangler-5661</name>
+    </author>
+    <content type="html">Hi, im new here and I dont know how do u guys work. Is there any way someone can make amplitube 5 max reverse engineered like some of app i&amp;#x27;ve seen (spotify ect). And on top of that to make it even more user frendly, maybe better ui, layout, maybe posibility to add your own skin to amp or guitar effect pedals??</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yxuzoe/amplitube_5_reverse_engineering/"/>
+    <published>2026-12-31T04:32:33.190000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yxuo4c/vpn_service_necessity_and_apple_tv_setup/</id>
+    <title>VPN service necessity and apple tv setup</title>
+    <updated>2026-12-31T04:15:38.380000+00:00</updated>
+    <author>
+      <name>/u/Audi-8V</name>
+    </author>
+    <content type="html">Thinking about coming back and trying out iptv again. Using an appleTV, it seems Nowseen and Strong8k are the consensus best bets out of the gate. I assume that I will need to have a VPN service in place to make sure this traffic is masked is that correct? &lt;br&gt;&lt;br&gt;I have typically used expressVPN frequently, I believe I can map the nowseen app within the expressVPN app to forward the traffic exclusively from the iptv service but I am not sure that’s correct. Does anyone know the best way to forward this traffic only through the vpn? Would this be better accomplished at the router level? &lt;br&gt;&lt;br&gt;Thanks in advance for any help!</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yxuo4c/vpn_service_necessity_and_apple_tv_setup/"/>
+    <published>2026-12-31T04:15:38.380000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yxucsv/poetry_book_cantillations_jack_hirschman_pdf/</id>
+    <title>Poetry Book: Cantillations, Jack Hirschman PDF</title>
+    <updated>2026-12-31T03:59:35.998000+00:00</updated>
+    <author>
+      <name>/u/newestmorningstar</name>
+    </author>
+    <content type="html">Does anyone know where can i find/look for it?</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yxucsv/poetry_book_cantillations_jack_hirschman_pdf/"/>
+    <published>2026-12-31T03:59:35.998000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yxua2c/annas_archive_torrents_are_looking_much_better/</id>
+    <title>Anna's Archive torrents are looking MUCH BETTER!</title>
+    <updated>2026-12-31T03:55:30.222000+00:00</updated>
+    <author>
+      <name>/u/ChristTheOnlyAnswer</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/PiracyBackup/comments/1yxua2c/annas_archive_torrents_are_looking_much_better/"&gt;Anna&amp;#x27;s Archive torrents are looking MUCH BETTER!&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yxua2c/annas_archive_torrents_are_looking_much_better/"/>
+    <published>2026-12-31T03:55:30.222000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yxt7il/annas_archive_rescue_update_dec_30_important_last/</id>
+    <title>Anna's Archive Rescue Update (Dec 30): Important Last Shelf bug fix, swarm gains, and a simple guide on how to help</title>
+    <updated>2026-12-31T03:01:11.482000+00:00</updated>
+    <author>
+      <name>/u/JF4b10</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/PiracyBackup/comments/1yxt7il/annas_archive_rescue_update_dec_30_important_last/"&gt;Anna&amp;#x27;s Archive Rescue Update (Dec 30): Important Last Shelf bug fix, swarm gains, and a simple guide on how to help&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yxt7il/annas_archive_rescue_update_dec_30_important_last/"/>
+    <published>2026-12-31T03:01:11.482000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yxt4hc/annas_archive_rescue_update_dec_30_important_last/</id>
+    <title>Anna's Archive Rescue Update (Dec 30): Important Last Shelf bug fix, swarm gains, and a simple guide on how to help</title>
+    <updated>2026-12-31T02:57:09.286000+00:00</updated>
+    <author>
+      <name>/u/JF4b10</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/PiracyBackup/comments/1yxt4hc/annas_archive_rescue_update_dec_30_important_last/"&gt;Anna&amp;#x27;s Archive Rescue Update (Dec 30): Important Last Shelf bug fix, swarm gains, and a simple guide on how to help&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yxt4hc/annas_archive_rescue_update_dec_30_important_last/"/>
+    <published>2026-12-31T02:57:09.286000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yxs7fp/after_effects_2024_crashing_on_splash_screen_even/</id>
+    <title>after effects 2024 crashing on splash screen (even after fresh install and plugins/scripts removed</title>
+    <updated>2026-12-31T02:11:14.218000+00:00</updated>
+    <author>
+      <name>/u/Ok-Consequence9647</name>
+    </author>
+    <content type="html">&lt;img src="https://v.redd.it/zcctih8kzsai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801313284%2CODk3ZGI1OWUzMjdiOTQ3ZGE2NmMyOTE0OWZkMDY0MmFhNjliZDUxMzNlMGFmZTg1MGVkZmQ2MjI5NTAzMjBjOQ%3D%3D" alt="after effects 2024 crashing on splash screen (even after fresh install and plugins/scripts removed" loading="lazy"&gt; &lt;a href="https://v.redd.it/zcctih8kzsai1"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yxs7fp/after_effects_2024_crashing_on_splash_screen_even/"/>
+    <link href="https://v.redd.it/zcctih8kzsai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801313284%2CODk3ZGI1OWUzMjdiOTQ3ZGE2NmMyOTE0OWZkMDY0MmFhNjliZDUxMzNlMGFmZTg1MGVkZmQ2MjI5NTAzMjBjOQ%3D%3D"/>
+    <published>2026-12-31T02:11:14.218000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yxrvo1/best_canadian_and_us_iptvstreams_for_shows_on_my/</id>
+    <title>Best Canadian and US iptv/streams for shows on my apple box</title>
+    <updated>2026-12-31T01:55:46.265000+00:00</updated>
+    <author>
+      <name>/u/FalconX909</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/PiracyBackup/comments/1yxrvo1/best_canadian_and_us_iptvstreams_for_shows_on_my/"&gt;Best Canadian and US iptv/streams for shows on my apple box&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yxrvo1/best_canadian_and_us_iptvstreams_for_shows_on_my/"/>
+    <published>2026-12-31T01:55:46.265000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yxqm5o/best_torrenting_website_for_remux_movies/</id>
+    <title>best torrenting website for REMUX movies??</title>
+    <updated>2026-12-31T00:54:18.930000+00:00</updated>
+    <author>
+      <name>/u/daddyfr0st165</name>
+    </author>
+    <content type="html">hey i’m looking for a website [like ex(dot)to] which has many REMUXED Movie &amp;amp; TVshow torrents uploaded. but most of the seeders are ver inactive or a lot were uploaded like 10 years ago…Can you give me some suggestions??</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yxqm5o/best_torrenting_website_for_remux_movies/"/>
+    <published>2026-12-31T00:54:18.930000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yxp2m3/thisvid_states_not_available_in_my_region/</id>
+    <title>Thisvid states not available in my region</title>
+    <updated>2026-12-30T23:47:34.314000+00:00</updated>
+    <author>
+      <name>/u/KeyCryptographer882</name>
+    </author>
+    <content type="html">Was on the site an hour ago, now I get the message. Anyone else? Can I do anything? Tried on two browsers, same message</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yxp2m3/thisvid_states_not_available_in_my_region/"/>
+    <published>2026-12-30T23:47:34.314000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yxonbp/looking_for_a_website_to_watch_keroro_gunsous_jp/</id>
+    <title>Looking for a website to watch keroro gunsous jp dubbed and eng subbed</title>
+    <updated>2026-12-30T23:28:16.604000+00:00</updated>
+    <author>
+      <name>/u/MarzipanBeginning165</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/PiracyBackup/comments/1yxonbp/looking_for_a_website_to_watch_keroro_gunsous_jp/"&gt;Looking for a website to watch keroro gunsous jp dubbed and eng subbed&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yxonbp/looking_for_a_website_to_watch_keroro_gunsous_jp/"/>
+    <published>2026-12-30T23:28:16.604000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yxnwg9/is_nflixtvorg_safe_for_an_email_when_it_says_it/</id>
+    <title>Is nflixtv.org safe, For an email? When it says it will be private at january 2, i want to sign in and claim an account, but for that i would have to use an email and my password, but apparently it wants my real password? Should I do it?</title>
+    <updated>2026-12-30T22:54:55.019000+00:00</updated>
+    <author>
+      <name>/u/Zealousideal_Let7710</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/PiracyBackup/comments/1yxnwg9/is_nflixtvorg_safe_for_an_email_when_it_says_it/"&gt;Is nflixtv.org safe, For an email? When it says it will be private at january 2, i want to sign in and claim an account, but for that i would have to use an email and my password, but apparently it wants my real password? Should I do it?&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yxnwg9/is_nflixtvorg_safe_for_an_email_when_it_says_it/"/>
+    <published>2026-12-30T22:54:55.019000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yxnq3w/i_need_2026_version_of_after_effects_can_someone/</id>
+    <title>I need 2026 Version of after effects Can someone help me?</title>
+    <updated>2026-12-30T22:46:48.885000+00:00</updated>
+    <author>
+      <name>/u/Main-Economist-7923</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/PiracyBackup/comments/1yxnq3w/i_need_2026_version_of_after_effects_can_someone/"&gt;I need 2026 Version of after effects Can someone help me?&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yxnq3w/i_need_2026_version_of_after_effects_can_someone/"/>
+    <published>2026-12-30T22:46:48.885000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yxnn4v/need_help_with_keygen_safety/</id>
+    <title>need help with keygen safety!!</title>
+    <updated>2026-12-30T22:43:07.884000+00:00</updated>
+    <author>
+      <name>/u/CoalEaterBeater123</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/ah0ehd0ryrai1.png" alt="need help with keygen safety!!" loading="lazy"&gt; &lt;a href="https://i.redd.it/ah0ehd0ryrai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yxnn4v/need_help_with_keygen_safety/"/>
+    <link href="https://i.redd.it/ah0ehd0ryrai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-30T22:43:07.884000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yxk3rj/i_built_an_anime_streaming_site_and_just_released/</id>
+    <title>I built an anime streaming site and just released its biggest update yet! — KOI anime 2.0 (koianime.lol)</title>
+    <updated>2026-12-30T20:10:29.039000+00:00</updated>
+    <author>
+      <name>/u/xenus1235</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/ruta9sju7rai1.png" alt="I built an anime streaming site and just released its biggest update yet! — KOI anime 2.0 (koianime.lol)" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yxk3rj"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yxk3rj/i_built_an_anime_streaming_site_and_just_released/"/>
+    <link href="https://i.redd.it/ruta9sju7rai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/asuky0wu7rai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/mmbvay5v7rai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/dpjbwifv7rai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/33qxs3ov7rai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-30T20:10:29.039000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yxj9yv/many_copies_a_new_shadow_library_in_the_works/</id>
+    <title>Many Copies – a new shadow library in the works</title>
+    <updated>2026-12-30T19:37:30.272000+00:00</updated>
+    <author>
+      <name>/u/__pilatus__</name>
+    </author>
+    <content type="html">Came across this guy (@0xSero) on X/Twitter who&amp;#x27;s working on recreating Anna&amp;#x27;s Archive. The project&amp;#x27;s called Many Copies. &lt;br&gt;&lt;br&gt;Apparently he&amp;#x27;s already downloaded 100TB of the archive, has another 110TB downloading and a few friends downloading another 456TB. &lt;br&gt;&lt;br&gt;The site&amp;#x27;s already up with around 179k books and 8.9 million research papers. &lt;br&gt;&lt;br&gt;There&amp;#x27;s also an option to contribute spare storage if anyone&amp;#x27;s interested. &lt;br&gt;&lt;br&gt;Still pretty early days but figured I&amp;#x27;d share it here. &lt;br&gt;&lt;br&gt;Anyone aware of any other similar projects in the works?&lt;br&gt;&lt;br&gt;Website: https://manycopies.org/&lt;br&gt;&lt;br&gt;Contribute: https://swarm.manycopies.org/&lt;br&gt;&lt;br&gt;Source: https://x.com/0xSero/status/2138207276465086595</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yxj9yv/many_copies_a_new_shadow_library_in_the_works/"/>
+    <published>2026-12-30T19:37:30.272000+00:00</published>
   </entry>
 </feed>

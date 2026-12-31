@@ -2,10 +2,129 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/MorpheApp/.rss</id>
   <title>r/MorpheApp</title>
-  <updated>2026-12-31T10:19:16.259000+00:00</updated>
+  <updated>2026-12-31T12:44:04.379000+00:00</updated>
   <link href="https://www.reddit.com/r/MorpheApp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/MorpheApp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yy377d/rooted_finally_managed_to_login_to_morphe_reddit/</id>
+    <title>[ROOTED] Finally managed to login to Morphe reddit after trying literally everything!</title>
+    <updated>2026-12-31T12:44:04.379000+00:00</updated>
+    <author>
+      <name>/u/notorioushumans</name>
+    </author>
+    <content type="html">So I&amp;#x27;ve been trying to get patched Reddit working for quite some time now. Previously tried it with ReVanced too but google login never worked and even with the correct username and password it would say invalid credentials. So I just gave up and continued using the stock Reddit app. &lt;br&gt;&lt;br&gt;Today I decided to give Morphe Manager a try and went through the pinned troubleshooting post. &lt;br&gt;&lt;br&gt;Tried pretty much everythingg&lt;br&gt;&lt;br&gt;Patched 2024.02.0 with only spoof signature enabled&lt;br&gt;&lt;br&gt;Removed reddit from accounts and sync&lt;br&gt;&lt;br&gt;Cleared app data&lt;br&gt;&lt;br&gt;Switched to mobile data since I have adguard running on my router&lt;br&gt;&lt;br&gt;Temporarily disabled google play services while logging in&lt;br&gt;&lt;br&gt;Tried both email and username with password&lt;br&gt;&lt;br&gt;Even verified my credentials through firefox private browsing which worked perfectly fine&lt;br&gt;&lt;br&gt;Still nothing lmao. &lt;br&gt;&lt;br&gt;Then I realised I&amp;#x27;m literally rooted so why am I even doing all this 😭 &lt;br&gt;&lt;br&gt;This worked for me&lt;br&gt;&lt;br&gt;Uninstalled patched reddit and installed the official reddit from play store.&lt;br&gt;&lt;br&gt;Logged into my account normally. In my case it automatically logged me back in somehow lol.&lt;br&gt;&lt;br&gt;Granted Morphe Manager superuser access through Magisk.&lt;br&gt;&lt;br&gt;Went to Settings &amp;gt; Installation and selected Root install and Root mount mode.&lt;br&gt;&lt;br&gt;My installed reddit version was 2026.50.0 so I had to enable pre-release patches and experimental app versions under Sources &amp;gt; Morphe Patches.&lt;br&gt;&lt;br&gt;Selected recommended patches (106 in my case).&lt;br&gt;&lt;br&gt;Patched it and tapped Mount.&lt;br&gt;&lt;br&gt;Opened Reddit and boommm already logged in with all the Morphe settings available. &lt;br&gt;&lt;br&gt;My setup&lt;br&gt;&lt;br&gt;Magisk&lt;br&gt;&lt;br&gt;Morphe Manager 2.13.0&lt;br&gt;&lt;br&gt;Morphe Patches 2.9.0-dev.8&lt;br&gt;&lt;br&gt;Reddit 2026.50.0&lt;br&gt;&lt;br&gt;Make sure you disable automatic updates for reddit in play store since an update can mess up the mount. Also you don&amp;#x27;t need experimental patches if your installed version is already supported by stable patches. &lt;br&gt;&lt;br&gt;Idk if this is already common knowledge among rooted users but I couldn&amp;#x27;t find a recent dedicated post about this so thought I&amp;#x27;d share my experience in case someone else is struggling with the same issue. &lt;br&gt;&lt;br&gt;Hopefully this saves someone a couple hours of messing around with random settings lol.</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy377d/rooted_finally_managed_to_login_to_morphe_reddit/"/>
+    <published>2026-12-31T12:44:04.379000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yy3240/about_i_am_sober_app/</id>
+    <title>About I Am Sober app</title>
+    <updated>2026-12-31T12:35:37.518000+00:00</updated>
+    <author>
+      <name>/u/dvnny_g</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/1qqvc77n3wai1.jpeg" alt="About I Am Sober app" loading="lazy"&gt; &lt;a href="https://i.redd.it/1qqvc77n3wai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy3240/about_i_am_sober_app/"/>
+    <link href="https://i.redd.it/1qqvc77n3wai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T12:35:37.518000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yy30pi/need_help_boosting_to_get_an_app_patched/</id>
+    <title>Need help boosting to get an app patched</title>
+    <updated>2026-12-31T12:33:18.902000+00:00</updated>
+    <author>
+      <name>/u/AnuDroid</name>
+    </author>
+    <content type="html">I found a android head unit launcher which is the best I have tried so far but some themes are behind paywall so I am trying to get this patched. &lt;br&gt;&lt;br&gt;App name - StradaOS: Car Launcher &lt;br&gt;&lt;br&gt;Link - https://play.google.com/store/apps/details?id=com.stradaos.launcher &lt;br&gt;&lt;br&gt;Help me up vote it in the app request list.</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy30pi/need_help_boosting_to_get_an_app_patched/"/>
+    <published>2026-12-31T12:33:18.902000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yy2wgp/no_option_to_filter_search_results_on_youtube/</id>
+    <title>no option to filter search results on youtube</title>
+    <updated>2026-12-31T12:26:33.309000+00:00</updated>
+    <author>
+      <name>/u/Early_Morning145</name>
+    </author>
+    <content type="html">does anyone know how I can fix that? id like to be able to filter by &amp;quot;uploaded in the last week&amp;quot; but there&amp;#x27;s no 3 dots in the search bar for me :/</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy2wgp/no_option_to_filter_search_results_on_youtube/"/>
+    <published>2026-12-31T12:26:33.309000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yy2rtg/southstar21_patches_preview_of_new_download/</id>
+    <title>southstar21 patches: Preview of new Download features animation, what do you think?</title>
+    <updated>2026-12-31T12:18:58.428000+00:00</updated>
+    <author>
+      <name>/u/southstarangel</name>
+    </author>
+    <content type="html">&lt;img src="https://cf.preview.redd.it/x0qkc8yn0wai1.gif?width=800&amp;amp;format=mp4&amp;amp;s=625e2b023d7e32a640af4b610ee2b8ed31dc6e9c" alt="southstar21 patches: Preview of new Download features animation, what do you think?" loading="lazy"&gt; &lt;a href="https://i.redd.it/x0qkc8yn0wai1.gif"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy2rtg/southstar21_patches_preview_of_new_download/"/>
+    <link href="https://cf.preview.redd.it/x0qkc8yn0wai1.gif?width=800&amp;format=mp4&amp;s=625e2b023d7e32a640af4b610ee2b8ed31dc6e9c"/>
+    <published>2026-12-31T12:18:58.428000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yy1xvn/issue_with_highest_quality/</id>
+    <title>Issue with highest quality</title>
+    <updated>2026-12-31T11:29:38.616000+00:00</updated>
+    <author>
+      <name>/u/Suspicious_Jury_6755</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/6jokdbgvrvai1.jpeg" alt="Issue with highest quality" loading="lazy"&gt; &lt;a href="https://i.redd.it/6jokdbgvrvai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy1xvn/issue_with_highest_quality/"/>
+    <link href="https://i.redd.it/6jokdbgvrvai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T11:29:38.616000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yy1s9n/can_translated_original_be_added_for_comment/</id>
+    <title>Can "(Translated) Original" be added for Comment translations?</title>
+    <updated>2026-12-31T11:20:05.293000+00:00</updated>
+    <author>
+      <name>/u/Substantial-Meat-417</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/krnemcs5qvai1.jpeg" alt="Can &amp;quot;(Translated) Original&amp;quot; be added for Comment translations?" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yy1s9n"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy1s9n/can_translated_original_be_added_for_comment/"/>
+    <link href="https://i.redd.it/krnemcs5qvai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/681bxqz5qvai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T11:20:05.293000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yy1fgc/x_antigo_twitter/</id>
+    <title>X antigo twitter</title>
+    <updated>2026-12-31T10:58:45.737000+00:00</updated>
+    <author>
+      <name>/u/JRTT01</name>
+    </author>
+    <content type="html">O X tem uma nova atualização experimental 12.57.0-alpha.02 &lt;br&gt;&lt;br&gt;Porém não acho o apk &lt;br&gt;&lt;br&gt;Nessa versão.</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy1fgc/x_antigo_twitter/"/>
+    <published>2026-12-31T10:58:45.737000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yy1eau/microg_update_issue/</id>
+    <title>MicroG update issue</title>
+    <updated>2026-12-31T10:56:45.057000+00:00</updated>
+    <author>
+      <name>/u/CarlOrff</name>
+    </author>
+    <content type="html">I have the install permissions for microg set to always ask, however the update only works if I change it to always allow. Does anyone know why? &lt;br&gt;&lt;br&gt;Using pixel 9pro, I want to update from 8 to 8.0.0.2.</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy1eau/microg_update_issue/"/>
+    <published>2026-12-31T10:56:45.057000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yy1d5i/speed_aware_remaining_time_youtube_patch_awaiting/</id>
+    <title>Speed aware remaining time, YouTube patch awaiting approval</title>
+    <updated>2026-12-31T10:54:47.138000+00:00</updated>
+    <author>
+      <name>/u/Sioscottecs23</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/1gi3xo4klvai1.png" alt="Speed aware remaining time, YouTube patch awaiting approval" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yy1d5i"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy1d5i/speed_aware_remaining_time_youtube_patch_awaiting/"/>
+    <link href="https://i.redd.it/1gi3xo4klvai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/rs7lk2qklvai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/pw0rtyxklvai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/bjmzxmlllvai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-31T10:54:47.138000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/MorpheApp/comments/1yy0tep/instagram_dm_text_box_is_flushed_all_the_way_to/</id>
     <title>Instagram DM text box is flushed all the way to the bottom</title>
@@ -180,117 +299,5 @@
     <content type="html">I&amp;#x27;ve recently been using YouTube revanced but I stumbled onto morphe. I have it downloaded but I&amp;#x27;m not entirely sure how to use it properly. If anyone can help me out, would be much appreciated. Thank you🫡👍</content>
     <link href="https://www.reddit.com/r/MorpheApp/comments/1yxvnhz/how_do_i_use_morphe/"/>
     <published>2026-12-31T05:07:25.926000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yxup0m/remove_black_oval_shaped_background_on_overlay/</id>
-    <title>Remove black oval shaped background on overlay buttons at the bottom of YouTube player</title>
-    <updated>2026-12-31T04:16:53.932000+00:00</updated>
-    <author>
-      <name>/u/ukesh_shrestha</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/gfu573wnmtai1.jpeg" alt="Remove black oval shaped background on overlay buttons at the bottom of YouTube player" loading="lazy"&gt; &lt;a href="https://i.redd.it/gfu573wnmtai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxup0m/remove_black_oval_shaped_background_on_overlay/"/>
-    <link href="https://i.redd.it/gfu573wnmtai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-31T04:16:53.932000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yxu5co/is_there_an_easy_way_to_toggle_mono_audio_in/</id>
-    <title>Is there an easy way to toggle mono audio in YouTube?</title>
-    <updated>2026-12-31T03:48:31.199000+00:00</updated>
-    <author>
-      <name>/u/Adorable_Risk_4324</name>
-    </author>
-    <content type="html">I watch some videos where the audio is split poorly. For example, voices only come through the left channel while sound effects come through the right. I know I can manually switch to mono audio in my phone&amp;#x27;s accessibility settings, but it&amp;#x27;s a hassle to constantly toggle it on and off. Is there a faster way or a built-in feature to do this directly in the app?</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxu5co/is_there_an_easy_way_to_toggle_mono_audio_in/"/>
-    <published>2026-12-31T03:48:31.199000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yxt362/cant_open_twitterx_posts_via_links/</id>
-    <title>Can't open twitter/x posts via links</title>
-    <updated>2026-12-31T02:55:20.989000+00:00</updated>
-    <author>
-      <name>/u/MrqsGioGio</name>
-    </author>
-    <content type="html">Title, links just take me to the home feed. Also &amp;quot;open in app&amp;quot; on browsers does not work and takes me to the main feed as well.</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxt362/cant_open_twitterx_posts_via_links/"/>
-    <published>2026-12-31T02:55:20.989000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yxsp4t/youtube_search_filters_absolutely_suck/</id>
-    <title>YouTube search filters absolutely suck</title>
-    <updated>2026-12-31T02:36:01.390000+00:00</updated>
-    <author>
-      <name>/u/Soggy-Library7222</name>
-    </author>
-    <content type="html">YouTube&amp;#x27;s search feature is garbage. Any way for Morphe to improve it? &lt;br&gt;&lt;br&gt;More duration and upload date options, searching the video id or url would actually pull that video in search results, ability to search by video title directly. &lt;br&gt;&lt;br&gt;Thanks!</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxsp4t/youtube_search_filters_absolutely_suck/"/>
-    <published>2026-12-31T02:36:01.390000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yxrx1l/having_issues_with_the_new_phone_and_the_64_arm/</id>
-    <title>Having issues with the new phone and the 64 arm</title>
-    <updated>2026-12-31T01:57:39.628000+00:00</updated>
-    <author>
-      <name>/u/FresnosFinest559</name>
-    </author>
-    <content type="html">So maybe somebody can help me out with a workaround, or maybe there&amp;#x27;s not a workaround. Long story short, I got a Google Pixel 11 Pro XL. It&amp;#x27;s not rooted or anything. &lt;br&gt;&lt;br&gt;But recently, I&amp;#x27;ve been having issues with apps that I&amp;#x27;ve already had on my old phone because I had a Google Pixel 9a, which was a cheaper version. Now it&amp;#x27;s telling me that 32-bit&amp;#x27;s the only one that&amp;#x27;s available. How do I go about this? Please.</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxrx1l/having_issues_with_the_new_phone_and_the_64_arm/"/>
-    <published>2026-12-31T01:57:39.628000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yxrba8/hushgram_ig_account_ban/</id>
-    <title>HushGram ig account ban</title>
-    <updated>2026-12-31T01:27:47.976000+00:00</updated>
-    <author>
-      <name>/u/Business_Space798</name>
-    </author>
-    <content type="html">Hello, i just wanna know if it&amp;#x27;s safe to install the ig hushgram or whether it might get an account banned? i wanna ask if anyone faced any issues with that patch. thanks</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxrba8/hushgram_ig_account_ban/"/>
-    <published>2026-12-31T01:27:47.976000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yxqxp8/how_do_i_pause_youtube_when_switching_to_another/</id>
-    <title>How do I pause youtube when switching to another app or when i close picture in picture?</title>
-    <updated>2026-12-31T01:09:19.023000+00:00</updated>
-    <author>
-      <name>/u/ChikyScaresYou</name>
-    </author>
-    <content type="html">I had been using revanced, but i finally gave up and used morphe to get youtube, and one thing that&amp;#x27;s bothering me is fhat the video resumes playing as soon as i reopen youtube. I can&amp;#x27;t find any way to fix that. Anyone knows how?</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxqxp8/how_do_i_pause_youtube_when_switching_to_another/"/>
-    <published>2026-12-31T01:09:19.023000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yxqeh2/morphe_thinksapk_is_already_patched_even_though/</id>
-    <title>morphe thinks"apk is already patched" even though its from apkmirror</title>
-    <updated>2026-12-31T00:44:15.206000+00:00</updated>
-    <author>
-      <name>/u/Ok_Conference4794</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/z3cbnmbqksai1.jpeg" alt="morphe thinks&amp;quot;apk is already patched&amp;quot; even though its from apkmirror" loading="lazy"&gt; &lt;a href="https://i.redd.it/z3cbnmbqksai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxqeh2/morphe_thinksapk_is_already_patched_even_though/"/>
-    <link href="https://i.redd.it/z3cbnmbqksai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-31T00:44:15.206000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yxntfz/hush_messenger_cant_create_pin_for_fb/</id>
-    <title>Hush messenger can't create pin for fb</title>
-    <updated>2026-12-30T22:51:02.014000+00:00</updated>
-    <author>
-      <name>/u/Dylan9705</name>
-    </author>
-    <content type="html">I am currently using Hush Messenger and I also am using a patched version of Facebook. When I try to get muse connect Messenger, it&amp;#x27;s making me have a required pin, but I cannot make a pin or anything. It will not load the page??</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxntfz/hush_messenger_cant_create_pin_for_fb/"/>
-    <published>2026-12-30T22:51:02.014000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yxnn22/best_google_photos_patch_right_now_background/</id>
-    <title>Best Google Photos patch right now? Background backup isn't working</title>
-    <updated>2026-12-30T22:43:02.441000+00:00</updated>
-    <author>
-      <name>/u/Taedium_offlciel</name>
-    </author>
-    <content type="html">Hey everyone, &lt;br&gt;&lt;br&gt;What&amp;#x27;s currently the best patch for Google Photos? I&amp;#x27;ve already tried a few different ones, but none of them back up my photos in the background. &lt;br&gt;&lt;br&gt;If anyone has a working version/patch combo or knows a fix to get background backup working properl I&amp;#x27;d really appreciate it! &lt;br&gt;&lt;br&gt;Thanks in advance.</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxnn22/best_google_photos_patch_right_now_background/"/>
-    <published>2026-12-30T22:43:02.441000+00:00</published>
   </entry>
 </feed>

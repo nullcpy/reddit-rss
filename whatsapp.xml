@@ -2,21 +2,56 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-31T10:01:18.609000+00:00</updated>
+  <updated>2026-12-31T12:08:14.229000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yy0j9j/whatsapp_does_not_let_register/</id>
-    <title>WhatsApp does not let register</title>
-    <updated>2026-12-31T10:01:18.609000+00:00</updated>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yy2l5r/my_suspended_whatsapp_account_added_my_other/</id>
+    <title>My suspended WhatsApp account added my other number to a group</title>
+    <updated>2026-12-31T12:08:14.229000+00:00</updated>
     <author>
-      <name>/u/Specialist-Lunch-241</name>
+      <name>/u/Mr-perfect-devx</name>
     </author>
-    <content type="html">&lt;img src="https://i.redd.it/mcpnxx34cvai1.jpeg" alt="WhatsApp does not let register" loading="lazy"&gt; &lt;a href="https://i.redd.it/mcpnxx34cvai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yy0j9j/whatsapp_does_not_let_register/"/>
-    <link href="https://i.redd.it/mcpnxx34cvai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-31T10:01:18.609000+00:00</published>
+    <content type="html">&lt;img src="https://i.redd.it/7c5awa0ryvai1.jpeg" alt="My suspended WhatsApp account added my other number to a group" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yy2l5r"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yy2l5r/my_suspended_whatsapp_account_added_my_other/"/>
+    <link href="https://i.redd.it/7c5awa0ryvai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/xeyoua9ryvai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T12:08:14.229000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yy2ijv/my_whatsapp_account_got_banned/</id>
+    <title>my whatsapp account got banned</title>
+    <updated>2026-12-31T12:04:02.247000+00:00</updated>
+    <author>
+      <name>/u/Icy_Security3007</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/a0z59e60yvai1.png" alt="my whatsapp account got banned" loading="lazy"&gt; &lt;a href="https://i.redd.it/a0z59e60yvai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yy2ijv/my_whatsapp_account_got_banned/"/>
+    <link href="https://i.redd.it/a0z59e60yvai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-31T12:04:02.247000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yy2hnx/usernames/</id>
+    <title>Usernames</title>
+    <updated>2026-12-31T12:02:35.388000+00:00</updated>
+    <author>
+      <name>/u/Any_Instance9481</name>
+    </author>
+    <content type="html">Does a single living soul on this planet actually have the ability to search for people by username on WhatsApp yet? Speak up if you do.</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yy2hnx/usernames/"/>
+    <published>2026-12-31T12:02:35.388000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yy1v99/transfer_chat_history_error/</id>
+    <title>Transfer chat history error</title>
+    <updated>2026-12-31T11:25:09.029000+00:00</updated>
+    <author>
+      <name>/u/Stonersamba</name>
+    </author>
+    <content type="html">Hi all, &lt;br&gt;&lt;br&gt;I have one plus 9R which I’ve been using since 5years. &lt;br&gt;&lt;br&gt;Got an iPhone recently and I’m trying to transfer WhatsApp chats. &lt;br&gt;&lt;br&gt;The chats are backed up since 2017 and I’ve been trying to transfer the chats since 2 days. &lt;br&gt;&lt;br&gt;Every time at around 70%, the transfer fails. &lt;br&gt;&lt;br&gt;What do I need to do to transfer chats seamlessly. &lt;br&gt;&lt;br&gt;All WhatsApp experts, need some time.</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yy1v99/transfer_chat_history_error/"/>
+    <published>2026-12-31T11:25:09.029000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yy07se/a_gui_native_whatsapp_client_just_dropped_for/</id>
@@ -255,38 +290,5 @@
     <content type="html">Hey guys, someone blocked me on WhatsApp a while ago, and I couldn’t see their name under their profile number. However, a few days ago, their name suddenly started appearing as ~XXXX &lt;br&gt;&lt;br&gt;What’s interesting is that when I check their profile from my other WhatsApp Business account, I still can’t see their name. &lt;br&gt;&lt;br&gt;Does this mean they’ve unblocked me on my personal number and possibly still have my number saved? Or is there another explanation for this? &lt;br&gt;&lt;br&gt;Has anyone else experienced something similar?</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yxbl1m/does_this_mean_someone_has_unblocked_me_on/"/>
     <published>2026-12-30T14:30:39.291000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yxawsa/took_a_new_sim_registered_on_whatsapp_and_now_i/</id>
-    <title>Took a new Sim, registered on WhatsApp and now I am facing a new problem</title>
-    <updated>2026-12-30T14:00:53.267000+00:00</updated>
-    <author>
-      <name>/u/daddyb4ever</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1yxawsa/took_a_new_sim_registered_on_whatsapp_and_now_i/"&gt;Took a new Sim, registered on WhatsApp and now I am facing a new problem&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yxawsa/took_a_new_sim_registered_on_whatsapp_and_now_i/"/>
-    <published>2026-12-30T14:00:53.267000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yx9oiq/my_whatsapp_deleted_all_my_chats/</id>
-    <title>My WhatsApp deleted all my chats!!</title>
-    <updated>2026-12-30T13:02:30.614000+00:00</updated>
-    <author>
-      <name>/u/Some_Wind_157</name>
-    </author>
-    <content type="html">I have a serious problem with WhatsApp. All of my chats suddenly disappeared on their own, without me doing anything. &lt;br&gt;&lt;br&gt;I didn&amp;#x27;t update WhatsApp, reinstall it, clear its data, or change any settings. I didn&amp;#x27;t give any command to delete my chats. &lt;br&gt;&lt;br&gt;All my conversations are now completely empty, and I don&amp;#x27;t know what caused this to happen and I have a backup but it&amp;#x27;s says it&amp;#x27;s not found. &lt;br&gt;&lt;br&gt;Has anyone experienced the same issue? Is there any way to recover all my deleted chats, including old messages?</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yx9oiq/my_whatsapp_deleted_all_my_chats/"/>
-    <published>2026-12-30T13:02:30.614000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yx9jpf/is_there_a_way_to_automatically_filter_or_delete/</id>
-    <title>Is there a way to automatically filter or delete WhatsApp messages based on custom rules? (iPhone)</title>
-    <updated>2026-12-30T12:56:22.829000+00:00</updated>
-    <author>
-      <name>/u/Atlas0635</name>
-    </author>
-    <content type="html">My mom keeps sending (spamming me with) YouTube and ShareChat links. I&amp;#x27;ve told her multiple times to stop, but she doesn&amp;#x27;t. I&amp;#x27;ve had her notifications muted for a while now. &lt;br&gt;&lt;br&gt;The problem is that sometimes we need to share important files, but they get buried in the sea of spam she sends. &lt;br&gt;&lt;br&gt;I&amp;#x27;m wondering if there&amp;#x27;s a way to automatically delete messages based on custom rules, such as messages containing links to certain websites. &lt;br&gt;&lt;br&gt;AFAIK, WhatsApp doesn&amp;#x27;t support custom message filters. I&amp;#x27;m wondering if there&amp;#x27;s any workaround or way to build something like this. I&amp;#x27;m on an iPhone.</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yx9jpf/is_there_a_way_to_automatically_filter_or_delete/"/>
-    <published>2026-12-30T12:56:22.829000+00:00</published>
   </entry>
 </feed>

@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-31T10:30:29.264000+00:00</updated>
+  <updated>2026-12-31T12:29:34.830000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy0zne/standalone_android_emulator_app_for_xiaomi_smart/</id>
-    <title>Standalone Android emulator app for Xiaomi Smart Band 10 / 10 Pro / 11</title>
-    <updated>2026-12-31T10:30:29.264000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy2ybo/i_made_a_small_desktop_app_that_keeps_all_my_ai/</id>
+    <title>I made a small desktop app that keeps all my AI chats in one window (open source, Linux + Windows)</title>
+    <updated>2026-12-31T12:29:34.830000+00:00</updated>
     <author>
-      <name>/u/kral_katili</name>
+      <name>/u/pur3TEK</name>
     </author>
-    <content type="html">I&amp;#x27;ve been developing an open-source Android app that lets you run original Xiaomi Smart Band firmware directly on your Android device.&lt;br&gt;&lt;br&gt;The idea is to make Xiaomi Band firmware accessible for experimentation without requiring the actual wearable.&lt;br&gt;&lt;br&gt;Features:&lt;br&gt;&lt;br&gt;Supports 8 Xiaomi Band and Watch models.&lt;br&gt;&lt;br&gt;Runs original firmware using QEMU.&lt;br&gt;&lt;br&gt;Works directly on Android.&lt;br&gt;&lt;br&gt;No physical wearable required.&lt;br&gt;&lt;br&gt;No PC required.&lt;br&gt;&lt;br&gt;Open-source and actively developed.&lt;br&gt;&lt;br&gt;The project is still evolving, and contributions, feedback and ideas are welcome!&lt;br&gt;&lt;br&gt;GitHub: https://github.com/0xberkay/miband-emulator &lt;a href="https://github.com/0xberkay/miband-emulator"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy0zne/standalone_android_emulator_app_for_xiaomi_smart/"/>
-    <published>2026-12-31T10:30:29.264000+00:00</published>
+    <content type="html">I use several AI tools and became frustrated with switching between web browser tabs. I then developed ‘AI Dock’ a single window containing separate tabs for each AI tool. Up to four tabs can be displayed and you can move dividers to help analyse responses from different AIs to the same question.&lt;br&gt;&lt;br&gt;Features&lt;br&gt;&lt;br&gt;Each tab has its own login allowing both a work and personal account (for the same service) to be open at the same time.&lt;br&gt;&lt;br&gt;A tab will flash to indicate that a response has been completed allowing you to carry out other tasks.&lt;br&gt;&lt;br&gt;Links open in your web browser.&lt;br&gt;&lt;br&gt;If you accidentally close a tab then you can reverse this action and remain logged in.&lt;br&gt;&lt;br&gt;Colours can be changed.&lt;br&gt;&lt;br&gt;Initially Gemini, ChatGPT, Claude and Muse are included in AI Dock and any website can be added (by entering its URL). Note that AI Dock is based on Electron it displays regular web sites and you use your own logins (no API keys are used). Tabs can be put ‘to sleep’ if they consume too much memory. However, ‘response completed’ is determined by analysing whether a web page is quiet so occasionally AI Dock will make an incorrect determination. Furthermore, the Windows version of AI Dock is not digitally signed and Windows may give a warning.&lt;br&gt;&lt;br&gt;AI Dock is freely available and is MIT licensed. AppImage, .deb and a pacman package (for Arch and CachyOS) and a Windows installer are available.&lt;br&gt;&lt;br&gt;I didn&amp;#x27;t pay the license in the windows app so it detects as wierd software, feel free to scan my code if you doubt. &lt;a href="https://github.com/AlvOps/ai-dock"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy2ybo/i_made_a_small_desktop_app_that_keeps_all_my_ai/"/>
+    <published>2026-12-31T12:29:34.830000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy0rci/wsuap_run_ios_and_macos_arm64_programs_on_windows/</id>
-    <title>WSUAP: run iOS and macOS ARM64 programs on Windows via a compatibility layer (not a VM)</title>
-    <updated>2026-12-31T10:15:34.633000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy2hlh/triage_an_aipowered_cli_for_analyzing_and/</id>
+    <title>Triage, an AI-powered CLI for analyzing and improving codebases</title>
+    <updated>2026-12-31T12:02:29.453000+00:00</updated>
     <author>
-      <name>/u/ActuaryAltruistic295</name>
+      <name>/u/MagMag556</name>
     </author>
-    <content type="html">WSUAP is a compatibility layer that runs iOS and macOS ARM64 programs on Windows. Think of it as WSL, but for Apple platforms: it is not a virtual machine.&lt;br&gt;&lt;br&gt;It can bring up the iOS home screen and the macOS desktop on Windows. As a performance example, Phigros runs at a stable 60 FPS and can reach up to 80 FPS at its limit.&lt;br&gt;&lt;br&gt;You need to provide your own IPSW.&lt;br&gt;&lt;br&gt;GitHub: https://github.com/teamCreating/WSUAP&lt;br&gt;&lt;br&gt;Disclosure: AI assistance was used to draft this post. &lt;a href="https://github.com/teamCreating/WSUAP"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy0rci/wsuap_run_ios_and_macos_arm64_programs_on_windows/"/>
-    <published>2026-12-31T10:15:34.633000+00:00</published>
+    <content type="html">Hi everyone,&lt;br&gt;&lt;br&gt;I built Triage, a command-line tool that helps analyze software projects and identify areas that may need attention.&lt;br&gt;&lt;br&gt;Triage can run with local models through Ollama or with cloud providers supported by LiteLLM. This makes it possible to use the tool locally without sending your code to an external provider.&lt;br&gt;&lt;br&gt;Features include:&lt;br&gt;&lt;br&gt;AI-assisted codebase analysis&lt;br&gt;&lt;br&gt;Ollama support for local models&lt;br&gt;&lt;br&gt;Support for OpenAI, OpenRouter, Anthropic and other LiteLLM providers&lt;br&gt;&lt;br&gt;Configurable models through --model or TRIAGE_MODEL&lt;br&gt;&lt;br&gt;Simple CLI workflow&lt;br&gt;&lt;br&gt;Documentation and installation instructions&lt;br&gt;&lt;br&gt;Open-source and available on GitHub&lt;br&gt;&lt;br&gt;Quick start:&lt;br&gt;&lt;br&gt;pip install triage-cli&lt;br&gt;triage run .&lt;br&gt;&lt;br&gt;For local Ollama usage:&lt;br&gt;&lt;br&gt;ollama pull qwen2.5-coder:7b&lt;br&gt;export TRIAGE_MODEL=ollama/qwen2.5-coder:7b&lt;br&gt;triage run .&lt;br&gt;&lt;br&gt;Website and documentation:&lt;br&gt;https://magni.envs.net/triage&lt;br&gt;&lt;br&gt;GitHub repository:&lt;br&gt;https://github.com/MagMag555/triage&lt;br&gt;&lt;br&gt;This project was build and partially designed with AI!&lt;br&gt;&lt;br&gt;Feedback and suggestions are very welcome! &lt;a href="https://github.com/MagMag555/triage"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy2hlh/triage_an_aipowered_cli_for_analyzing_and/"/>
+    <published>2026-12-31T12:02:29.453000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy0ha6/i_built_3_crossplatform_linux_windows_opensource/</id>
-    <title>I built 3 cross-platform (Linux &amp; Windows) open-source Python tools with green CI — feedback welcome</title>
-    <updated>2026-12-31T09:58:03.499000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy2hgh/ever_wondered_if_a_dog_and_a_fox_can_have_a/</id>
+    <title>Ever wondered if a dog and a fox can have a hybrid? I made a free site about it</title>
+    <updated>2026-12-31T12:02:15.881000+00:00</updated>
     <author>
-      <name>/u/jacktheproject22</name>
+      <name>/u/Zamv00</name>
     </author>
-    <content type="html">Hey everyone, I recently published three open-source, MIT-licensed Python projects built and verified for both Linux and Windows with passing GitHub Actions CI, and I’d love to share them here: code-health-bot — https://github.com/xqmo910-code/code-health-bot — is a zero-dependency static code analyzer and security scanner supporting 20+ languages across six analyzers with HTML, JSON, and SARIF 2.1.0 reports plus an optional FastAPI server and LLM mode; face_beauty — https://github.com/xqmo910-code/face_beauty — is a privacy-first local Flask, dlib (68 facial landmarks), and OpenCV web app with a bilingual EN/TR dark-mode UI that calculates golden-ratio proportions and 10 facial symmetry metrics directly on your machine; and maps — https://github.com/xqmo910-code/maps — is a cross-platform Playwright CLI utility for Google Maps business data extraction with SOCKS5/HTTP proxy support, rotating logs, and 38 passing offline selector tests. You can check out the full repos and docs on my GitHub profile at https://github.com/xqmo910-code — any feedback, bug reports, or suggestions are really appreciated! &lt;a href="https://github.com/xqmo910-code/code-health-bot"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy0ha6/i_built_3_crossplatform_linux_windows_opensource/"/>
-    <published>2026-12-31T09:58:03.499000+00:00</published>
+    <content type="html">It happened at least once: in Brazil, a pampas fox had a pup with a domestic dog.&lt;br&gt;&lt;br&gt;I got curious about cases like this and made Hybridipedia. You pick a father and a mother among cats, dogs, horses and bears, and it shows you whether a hybrid is documented, whether it is fertile, and why.&lt;br&gt;&lt;br&gt;There are 89 documented hybrids so far, each with its sources, and an evolutionary tree that shows how far apart the two species are.&lt;br&gt;&lt;br&gt;Feel free to try it: https://zamv00.github.io/Hybridipedia/ &lt;a href="https://github.com/Zamv00/Hybridipedia"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy2hgh/ever_wondered_if_a_dog_and_a_fox_can_have_a/"/>
+    <published>2026-12-31T12:02:15.881000+00:00</published>
   </entry>
 </feed>
