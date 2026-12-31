@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/signal/.rss</id>
   <title>r/signal</title>
-  <updated>2026-12-30T15:40:49.970000+00:00</updated>
+  <updated>2026-12-31T04:14:47.603000+00:00</updated>
   <link href="https://www.reddit.com/r/signal/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/signal</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/signal/comments/1yxunj6/we_need_a_hide_messages_from_user_feature/</id>
+    <title>We Need a “Hide Messages From User” Feature</title>
+    <updated>2026-12-31T04:14:47.603000+00:00</updated>
+    <author>
+      <name>/u/darqness_00</name>
+    </author>
+    <content type="html">there’s always link spammers in groups, blocking them doesn’t stop from seeing their messages in groups, and admins don’t always ban/remove them. we NEED to be able to hide all the messages from a specific user in a group. Please add this feature. &lt;img src="https://emoji.redditmedia.com/igu167dlaezz_t5_3nqvj/snoo_hearteyes" alt="We Need a “Hide Messages From User” Feature" loading="lazy"&gt;</content>
+    <link href="https://www.reddit.com/r/signal/comments/1yxunj6/we_need_a_hide_messages_from_user_feature/"/>
+    <link href="https://emoji.redditmedia.com/igu167dlaezz_t5_3nqvj/snoo_hearteyes" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T04:14:47.603000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/signal/comments/1yxd9j6/numerical_pin_appearing_over_phone_screen_when/</id>
     <title>Numerical pin appearing over phone screen when phone is locked?</title>
@@ -267,7 +279,7 @@
     <author>
       <name>/u/ryanmerket</name>
     </author>
-    <content type="html">&lt;img src="https://emoji.redditmedia.com/wrxx93eyeax11_t5_2s9g5/news" alt="Hijackers ran The Intercept&amp;#x27;s old Signal tip line to seek U.S. intelligence documents, Hewa says" loading="lazy"&gt; &lt;a href="https://runtimewire.com/article/hijackers-ran-the-intercept-s-old-signal-tip-line-to-seek-u-s-intelligence"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">A five-month investigation by Hewa traced a hard-drive pickup to London and found people posing as newsroom staff using The Intercept&amp;#x27;s old Signal tip line to seek U.S. intelligence documents. &lt;img src="https://emoji.redditmedia.com/wrxx93eyeax11_t5_2s9g5/news" alt="Hijackers ran The Intercept&amp;#x27;s old Signal tip line to seek U.S. intelligence documents, Hewa says" loading="lazy"&gt; &lt;a href="https://runtimewire.com/article/hijackers-ran-the-intercept-s-old-signal-tip-line-to-seek-u-s-intelligence"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/signal/comments/1yqp53t/hijackers_ran_the_intercepts_old_signal_tip_line/"/>
     <link href="https://emoji.redditmedia.com/wrxx93eyeax11_t5_2s9g5/news" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-22T02:42:41.194000+00:00</published>
@@ -295,17 +307,5 @@
     <link href="https://www.reddit.com/r/signal/comments/1yptmbc/why_everyone_get_so_much_trouble_with_backup/"/>
     <link href="https://emoji.redditmedia.com/hxrobn3pfax11_t5_2s9g5/speech" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-21T00:43:30.165000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/signal/comments/1ypsxsg/is_there_a_workaround_for_location_sharing/</id>
-    <title>Is there a workaround for location sharing without Google Play Services installed?</title>
-    <updated>2026-12-21T00:09:13.241000+00:00</updated>
-    <author>
-      <name>/u/Hi-kun</name>
-    </author>
-    <content type="html">Location sharing does not work on a fully de-googeled (GrapheneOS) phone because Signal uses Google Play Services to obtain location and mapping data. Are there any solutions to this? &lt;img src="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" alt="Is there a workaround for location sharing without Google Play Services installed?" loading="lazy"&gt;</content>
-    <link href="https://www.reddit.com/r/signal/comments/1ypsxsg/is_there_a_workaround_for_location_sharing/"/>
-    <link href="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-21T00:09:13.241000+00:00</published>
   </entry>
 </feed>

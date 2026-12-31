@@ -2,283 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-31T01:13:49.722000+00:00</updated>
+  <updated>2026-12-31T07:11:43.386000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxr128/migrated_my_local_ai_token_usage_widget_from/</id>
-    <title>Migrated my local AI token usage widget from Electron (83 MB) to Tauri 2 + Rust (5.5 MB single exe)</title>
-    <updated>2026-12-31T01:13:49.722000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxxvdm/little_lull_i_built_an_opensource_break_reminder/</id>
+    <title>Little Lull - I built an open-source break reminder that adapts to what you're doing</title>
+    <updated>2026-12-31T07:11:43.386000+00:00</updated>
     <author>
-      <name>/u/Boxestwo</name>
+      <name>/u/Professional-Sir9077</name>
     </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxr128/migrated_my_local_ai_token_usage_widget_from/"&gt;Migrated my local AI token usage widget from Electron (83 MB) to Tauri 2 + Rust (5.5 MB single exe)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxr128/migrated_my_local_ai_token_usage_widget_from/"/>
-    <published>2026-12-31T01:13:49.722000+00:00</published>
+    <content type="html">I built Little Lull because I kept ignoring break reminders that popped up at the worst possible moments, especially while gaming or coding.&lt;br&gt;&lt;br&gt;It adjusts your break intervals based on screen brightness, text size, and activity, and tries to wait for a natural pause before reminding you. It also has automatic brightness adjustment, optional camera-based eye distance and blink detection, customizable themes, and little desktop pets.&lt;br&gt;&lt;br&gt;Everything is processed locally. It&amp;#x27;s free, open source, and available for Windows and macOS (Apple Silicon).&lt;br&gt;&lt;br&gt;There&amp;#x27;s an interactive web demo if you want to try it without installing anything: https://little-lull.maxcai.dev/en/?ref=reddit&lt;br&gt;&lt;br&gt;GitHub: https://github.com/NYCXAM/little-lull&lt;br&gt;&lt;br&gt;Please consider leaving a star if you find it helpful or interesting. Also feel free to leave a comment about what you think, especially if you&amp;#x27;ve tried other break reminder apps before! &lt;a href="https://github.com/NYCXAM/little-lull"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxxvdm/little_lull_i_built_an_opensource_break_reminder/"/>
+    <published>2026-12-31T07:11:43.386000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxqu87/i_made_rustify_a_music_player_with_one_queue_for/</id>
-    <title>I made Rustify, a music player with one queue for Spotify playlists, YouTube Music, local files, radio and podcasts (Kotlin and Rust)</title>
-    <updated>2026-12-31T01:04:41.717000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxxku7/i_built_a_free_github_actions_bot_that_maintains/</id>
+    <title>I built a free GitHub Actions bot that maintains all my public repos through pull requests</title>
+    <updated>2026-12-31T06:54:26.096000+00:00</updated>
     <author>
-      <name>/u/PabloSoage36</name>
+      <name>/u/ANONYMOUS_of_reddit</name>
     </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxqu87/i_made_rustify_a_music_player_with_one_queue_for/"&gt;I made Rustify, a music player with one queue for Spotify playlists, YouTube Music, local files, radio and podcasts (Kotlin and Rust)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxqu87/i_made_rustify_a_music_player_with_one_queue_for/"/>
-    <published>2026-12-31T01:04:41.717000+00:00</published>
+    <content type="html">I have a bunch of public repos with missing READMEs, inconsistent formatting and outdated libraries. I built repo-gardener to handle that upkeep.&lt;br&gt;&lt;br&gt;It runs hourly on GitHub Actions and visits up to 2 repos per run. For each one, it:&lt;br&gt;&lt;br&gt;- writes or improves the README and a guide from the source code (Gemini free tier)&lt;br&gt;&lt;br&gt;- formats the code with ruff, prettier, clang-format or rustfmt&lt;br&gt;&lt;br&gt;- suggests up to 5 small bug fixes&lt;br&gt;&lt;br&gt;Renovate handles library updates every Monday.&lt;br&gt;&lt;br&gt;It never merges anything. Everything arrives as a pull request, and closing one means it won&amp;#x27;t come back until you push new commits.&lt;br&gt;&lt;br&gt;Some limitations:&lt;br&gt;&lt;br&gt;- The AI fixes pass a syntax check, but they aren&amp;#x27;t run or tested, so you need to read them.&lt;br&gt;&lt;br&gt;- AI-written docs can get things wrong.&lt;br&gt;&lt;br&gt;- It needs a GitHub token with write access to your repos, stored as an Actions secret.&lt;br&gt;&lt;br&gt;- Your public code is sent to Gemini, and Google may use free-tier content to improve its products. Private repos are skipped.&lt;br&gt;&lt;br&gt;It&amp;#x27;s MIT licensed, and you can run your own copy by forking it: https://github.com/Debkumar-Baksi/repo-gardener&lt;br&gt;&lt;br&gt;I&amp;#x27;d like feedback on the safety side in particular. Would you trust something like this with your repos, and if not, what would need to change?&lt;br&gt;&lt;br&gt;i used claude code to build this. &lt;a href="https://github.com/Debkumar-Baksi/repo-gardener"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxxku7/i_built_a_free_github_actions_bot_that_maintains/"/>
+    <published>2026-12-31T06:54:26.096000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxqmgs/dayangacfreppy_ai_harness_for_circuit_boards/</id>
-    <title>dayangac/freppy: AI harness for circuit boards: describe a board, and freppy calculates it as maths (FRep), checks it with KiCad and writes the files to order or mill it</title>
-    <updated>2026-12-31T00:54:42.721000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxxgde/got_fed_up_with_ads_broken_tv_casting_subtitles/</id>
+    <title>Got fed up with ads, broken TV casting subtitles, and mismatched movie cuts, so I built my own Android media player</title>
+    <updated>2026-12-31T06:47:09.882000+00:00</updated>
     <author>
-      <name>/u/Catholic_Justinian</name>
+      <name>/u/Fragrant-Dress6110</name>
     </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxqmgs/dayangacfreppy_ai_harness_for_circuit_boards/"&gt;dayangac/freppy: AI harness for circuit boards: describe a board, and freppy calculates it as maths (FRep), checks it with KiCad and writes the files to order or mill it&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxqmgs/dayangacfreppy_ai_harness_for_circuit_boards/"/>
-    <published>2026-12-31T00:54:42.721000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxqgfv/dither_pad_turn_photos_into_dithered_pixel_art_in/</id>
-    <title>Dither Pad: turn photos into dithered pixel art in your browser, nothing gets uploaded</title>
-    <updated>2026-12-31T00:46:52.503000+00:00</updated>
-    <author>
-      <name>/u/EpicSalty</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxqgfv/dither_pad_turn_photos_into_dithered_pixel_art_in/"&gt;Dither Pad: turn photos into dithered pixel art in your browser, nothing gets uploaded&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxqgfv/dither_pad_turn_photos_into_dithered_pixel_art_in/"/>
-    <published>2026-12-31T00:46:52.503000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxqfcc/i_turned_my_job_applications_into_a_little_city/</id>
-    <title>I turned my job applications into a little city</title>
-    <updated>2026-12-31T00:45:23.245000+00:00</updated>
-    <author>
-      <name>/u/The_Mr_Suit</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxqfcc/i_turned_my_job_applications_into_a_little_city/"&gt;I turned my job applications into a little city&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxqfcc/i_turned_my_job_applications_into_a_little_city/"/>
-    <published>2026-12-31T00:45:23.245000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxqdyu/ssd_gentle_refresh_opensource_windows_tool_to/</id>
-    <title>SSD Gentle Refresh — open-source Windows tool to find &amp; selectively refresh slow ("cold") SSD files</title>
-    <updated>2026-12-31T00:43:31.956000+00:00</updated>
-    <author>
-      <name>/u/OkLeading9374</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxqdyu/ssd_gentle_refresh_opensource_windows_tool_to/"&gt;SSD Gentle Refresh — open-source Windows tool to find &amp;amp; selectively refresh slow (&amp;quot;cold&amp;quot;) SSD files&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxqdyu/ssd_gentle_refresh_opensource_windows_tool_to/"/>
-    <published>2026-12-31T00:43:31.956000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxq7q1/i_built_retui_launcher_a_terminal_aesthetic_home/</id>
-    <title>I built Re:TUI Launcher. A terminal aesthetic home screen for your android with termux integration</title>
-    <updated>2026-12-31T00:35:08+00:00</updated>
-    <author>
-      <name>/u/DvilSpawn</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxq7q1/i_built_retui_launcher_a_terminal_aesthetic_home/"&gt;I built Re:TUI Launcher. A terminal aesthetic home screen for your android with termux integration&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxq7q1/i_built_retui_launcher_a_terminal_aesthetic_home/"/>
-    <published>2026-12-31T00:35:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxq2ab/shotverdict_visual_qa_cli_for_aibuilt_apps_with/</id>
-    <title>ShotVerdict — visual QA CLI for AI-built apps, with tofu-glyph and complex-script clipping checks (MIT)</title>
-    <updated>2026-12-31T00:28:11.995000+00:00</updated>
-    <author>
-      <name>/u/hidecard</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxq2ab/shotverdict_visual_qa_cli_for_aibuilt_apps_with/"&gt;ShotVerdict — visual QA CLI for AI-built apps, with tofu-glyph and complex-script clipping checks (MIT)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxq2ab/shotverdict_visual_qa_cli_for_aibuilt_apps_with/"/>
-    <published>2026-12-31T00:28:11.995000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxpr45/talktoyourpc_os_with_fully_local_ai_sios/</id>
-    <title>Talk-to-your-PC OS with fully local AI - SiOS</title>
-    <updated>2026-12-31T00:13:55.884000+00:00</updated>
-    <author>
-      <name>/u/luckyseafarer</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxpr45/talktoyourpc_os_with_fully_local_ai_sios/"&gt;Talk-to-your-PC OS with fully local AI - SiOS&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxpr45/talktoyourpc_os_with_fully_local_ai_sios/"/>
-    <published>2026-12-31T00:13:55.884000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxppmb/suite_rust_for_windows_11_task_manager_photos/</id>
-    <title>Suite Rust for Windows 11: Task Manager, Photos, Media Player and Explorer in Rust</title>
-    <updated>2026-12-31T00:12:00.099000+00:00</updated>
-    <author>
-      <name>/u/Easy-Menu9178</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxppmb/suite_rust_for_windows_11_task_manager_photos/"&gt;Suite Rust for Windows 11: Task Manager, Photos, Media Player and Explorer in Rust&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxppmb/suite_rust_for_windows_11_task_manager_photos/"/>
-    <published>2026-12-31T00:12:00.099000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxpoit/gannet_copies_files_and_folders_on_one_pc_or/</id>
-    <title>gannet copies files and folders on one PC, or directly between PCs on your network, and checks every file it copies and resumes after interruptions automatically. For Windows, Linux and macOS. Built in Rust with GPUI.</title>
-    <updated>2026-12-31T00:10:36.618000+00:00</updated>
-    <author>
-      <name>/u/h_toothroot</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxpoit/gannet_copies_files_and_folders_on_one_pc_or/"&gt;gannet copies files and folders on one PC, or directly between PCs on your network, and checks every file it copies and resumes after interruptions automatically. For Windows, Linux and macOS. Built in Rust with GPUI.&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxpoit/gannet_copies_files_and_folders_on_one_pc_or/"/>
-    <published>2026-12-31T00:10:36.618000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxplvm/free_onepage_tools_unpaidovertime_calculator_and/</id>
-    <title>Free one-page tools: unpaid-overtime calculator and garnishment-limit checker</title>
-    <updated>2026-12-31T00:07:28.068000+00:00</updated>
-    <author>
-      <name>/u/its_LEVI1</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxplvm/free_onepage_tools_unpaidovertime_calculator_and/"&gt;Free one-page tools: unpaid-overtime calculator and garnishment-limit checker&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxplvm/free_onepage_tools_unpaidovertime_calculator_and/"/>
-    <published>2026-12-31T00:07:28.068000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxpc4t/cellforge_build_animated_terminal_interfaces_with/</id>
-    <title>CellForge - Build animated terminal interfaces with Rust</title>
-    <updated>2026-12-30T23:59:38.696000+00:00</updated>
-    <author>
-      <name>/u/Superb_Information48</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxpc4t/cellforge_build_animated_terminal_interfaces_with/"&gt;CellForge - Build animated terminal interfaces with Rust&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxpc4t/cellforge_build_animated_terminal_interfaces_with/"/>
-    <published>2026-12-30T23:59:38.696000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxp7u3/ive_been_working_on_a_dependency_auditing_tool/</id>
-    <title>I've been working on a dependency auditing tool called Promeia – It's currently in beta!</title>
-    <updated>2026-12-30T23:54:09.063000+00:00</updated>
-    <author>
-      <name>/u/EralexFl</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxp7u3/ive_been_working_on_a_dependency_auditing_tool/"&gt;I&amp;#x27;ve been working on a dependency auditing tool called Promeia – It&amp;#x27;s currently in beta!&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxp7u3/ive_been_working_on_a_dependency_auditing_tool/"/>
-    <published>2026-12-30T23:54:09.063000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxp57d/ashline_open_source_program_to_find_leaked_api/</id>
-    <title>Ashline: Open source program to find leaked API keys, move them out of code, and verify revocation</title>
-    <updated>2026-12-30T23:50:42.878000+00:00</updated>
-    <author>
-      <name>/u/ZucchiniMuscilini</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxp57d/ashline_open_source_program_to_find_leaked_api/"&gt;Ashline: Open source program to find leaked API keys, move them out of code, and verify revocation&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxp57d/ashline_open_source_program_to_find_leaked_api/"/>
-    <published>2026-12-30T23:50:42.878000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxp09r/arpspecter_control_who_uses_your_network_ipv4_and/</id>
-    <title>arpspecter — control who uses your network, IPv4 and IPv6 (Python)</title>
-    <updated>2026-12-30T23:44:24.323000+00:00</updated>
-    <author>
-      <name>/u/Objective_Bug9655</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxp09r/arpspecter_control_who_uses_your_network_ipv4_and/"&gt;arpspecter — control who uses your network, IPv4 and IPv6 (Python)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxp09r/arpspecter_control_who_uses_your_network_ipv4_and/"/>
-    <published>2026-12-30T23:44:24.323000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxoibx/i_built_a_354line_node_script_that_turns_json/</id>
-    <title>I built a 354-line Node script that turns JSON into numbered SVG diagrams for READMEs</title>
-    <updated>2026-12-30T23:21:51.510000+00:00</updated>
-    <author>
-      <name>/u/JackPanQW</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxoibx/i_built_a_354line_node_script_that_turns_json/"&gt;I built a 354-line Node script that turns JSON into numbered SVG diagrams for READMEs&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxoibx/i_built_a_354line_node_script_that_turns_json/"/>
-    <published>2026-12-30T23:21:51.510000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxobvl/webcloner_save_a_full_website_for_offline_use/</id>
-    <title>WebCloner: save a full website for offline use, including JavaScript-rendered content</title>
-    <updated>2026-12-30T23:13:49.284000+00:00</updated>
-    <author>
-      <name>/u/Easy-Menu9178</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxobvl/webcloner_save_a_full_website_for_offline_use/"&gt;WebCloner: save a full website for offline use, including JavaScript-rendered content&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxobvl/webcloner_save_a_full_website_for_offline_use/"/>
-    <published>2026-12-30T23:13:49.284000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxo1wt/i_built_turbosave_an_opensource_windows_app_for/</id>
-    <title>I built TurboSave, an open-source Windows app for saving video and audio</title>
-    <updated>2026-12-30T23:01:26.389000+00:00</updated>
-    <author>
-      <name>/u/Individual_Carry1713</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxo1wt/i_built_turbosave_an_opensource_windows_app_for/"&gt;I built TurboSave, an open-source Windows app for saving video and audio&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxo1wt/i_built_turbosave_an_opensource_windows_app_for/"/>
-    <published>2026-12-30T23:01:26.389000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxnqup/cat_cursor_for_linux/</id>
-    <title>Cat Cursor for Linux</title>
-    <updated>2026-12-30T22:47:47.571000+00:00</updated>
-    <author>
-      <name>/u/Lyvielle</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxnqup/cat_cursor_for_linux/"&gt;Cat Cursor for Linux&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxnqup/cat_cursor_for_linux/"/>
-    <published>2026-12-30T22:47:47.571000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxnbf8/rip_windows_taskbar/</id>
-    <title>RIP WINDOWS TASKBAR</title>
-    <updated>2026-12-30T22:28:43.003000+00:00</updated>
-    <author>
-      <name>/u/SheikhHamdaan</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxnbf8/rip_windows_taskbar/"&gt;RIP WINDOWS TASKBAR&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxnbf8/rip_windows_taskbar/"/>
-    <published>2026-12-30T22:28:43.003000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxn6yl/flimmer_about_60_streaming_services_in_one/</id>
-    <title>Flimmer - about 60 streaming services in one keyboard-controlled app for Windows and Mac</title>
-    <updated>2026-12-30T22:23:22.618000+00:00</updated>
-    <author>
-      <name>/u/wenzi1009</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxn6yl/flimmer_about_60_streaming_services_in_one/"&gt;Flimmer - about 60 streaming services in one keyboard-controlled app for Windows and Mac&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxn6yl/flimmer_about_60_streaming_services_in_one/"/>
-    <published>2026-12-30T22:23:22.618000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxn05b/havesomefactories_a_react_component_that_shows/</id>
-    <title>havesome-factories: a React component that shows your agents as animated team</title>
-    <updated>2026-12-30T22:15:04.421000+00:00</updated>
-    <author>
-      <name>/u/Muvayah</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxn05b/havesomefactories_a_react_component_that_shows/"&gt;havesome-factories: a React component that shows your agents as animated team&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxn05b/havesomefactories_a_react_component_that_shows/"/>
-    <published>2026-12-30T22:15:04.421000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxmgiu/submodulebranchhook_git_hook_that_makes/</id>
-    <title>submodule-branch-hook: Git hook that makes submodules more intuitive to work with</title>
-    <updated>2026-12-30T21:51:49.593000+00:00</updated>
-    <author>
-      <name>/u/XCido</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxmgiu/submodulebranchhook_git_hook_that_makes/"&gt;submodule-branch-hook: Git hook that makes submodules more intuitive to work with&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxmgiu/submodulebranchhook_git_hook_that_makes/"/>
-    <published>2026-12-30T21:51:49.593000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxlz6m/built_my_first_coding_project_trios_a_trilingual/</id>
-    <title>Built my first coding project: TRIOS, a trilingual (EN/FR/AR) rotating space station gravity simulator</title>
-    <updated>2026-12-30T21:30:27.725000+00:00</updated>
-    <author>
-      <name>/u/MotherAd7045</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxlz6m/built_my_first_coding_project_trios_a_trilingual/"&gt;Built my first coding project: TRIOS, a trilingual (EN/FR/AR) rotating space station gravity simulator&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxlz6m/built_my_first_coding_project_trios_a_trilingual/"/>
-    <published>2026-12-30T21:30:27.725000+00:00</published>
+    <content type="html">Sharing ZPlayer, a personal project I built for my own daily use (with AI assistance along the way), figured some of you might have the exact same headaches and find it interesting.&lt;br&gt;&lt;br&gt;I&amp;#x27;m a bit of a movie maniac and watch movies almost every single day, and sometimes I cast them to the TV so my family can watch together. For years I used a popular Play Store video player because its playback features were solid and it could chew through almost anything, even weird or partially corrupted video files, much like VLC. Eventually the ads got unbearable, especially when you deal with them daily. On top of that, English isn&amp;#x27;t my first language and modern movie dialogue basically sounds like whispering half the time, so we rely heavily on subtitles. And here are the two things kept ruining our watch:&lt;br&gt;&lt;br&gt;Cut intros vs. full subtitles: I&amp;#x27;d play a movie with a trimmed intro, download a subtitle file made for the full version, and get stuck with a massive timing mismatch. A normal delay slider doesn&amp;#x27;t fix cut scenes, so I had to manually trace and re-adjust subs constantly while watching.&lt;br&gt;&lt;br&gt;Broken casting controls: Nothing kills family movie night faster than loading an external CC file while casting to the TV, only for the old app to force a full recast/restart from scratch, and still not let me tweak subtitle delay during the cast. Half the time we&amp;#x27;d give up and finish the movie with no subtitles at all, guessing the plot from the action on screen while missing the actual depth of the story.&lt;br&gt;&lt;br&gt;Eventually I said enough, did what a normal nerd does, and built my own player to keep that &amp;quot;plays anything&amp;quot; capability without the ads, plus the fixes I wished the original had:&lt;br&gt;&lt;br&gt;- Dual engine playback (Media3 + libVLC): Runs Media3 for smooth everyday playback and automatically falls back to libVLC when a stubborn codec or partially corrupted file refuses to cooperate.&lt;br&gt;&lt;br&gt;- Offline speech-to-subtitle auto-sync: Uses Rust + Earshot completely on-device to listen to the dialogue track and fit mismatched subtitles automatically in ~30-60s while you watch, even across cut intros or missing scenes.&lt;br&gt;&lt;br&gt;- Live CC control while casting: Casts to Chromecast / Google TV and lets you swap subtitle files or adjust CC delay on the fly without restarting the stream while everyone is watching.&lt;br&gt;&lt;br&gt;- All-in-one extras I actually use: IPTV (.m3u, Xtream, and public iptv-org channels with auto-reconnect), music playback with synced karaoke lyrics, and an encrypted private folder.&lt;br&gt;&lt;br&gt;Open-source (GPL-3.0), zero ads, no tracking, no accounts. Since I made this primarily for my own phone, it&amp;#x27;s an experimental personal repo rather than a commercial product, just putting the source and APK out there in case it saves another daily movie watcher the frustration. &lt;a href="https://github.com/Huerte/ZPlayer"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxxgde/got_fed_up_with_ads_broken_tv_casting_subtitles/"/>
+    <published>2026-12-31T06:47:09.882000+00:00</published>
   </entry>
 </feed>

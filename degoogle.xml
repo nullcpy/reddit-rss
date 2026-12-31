@@ -1,0 +1,288 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://www.reddit.com/r/degoogle/.rss</id>
+  <title>r/degoogle</title>
+  <updated>2026-12-31T06:53:46.845000+00:00</updated>
+  <link href="https://www.reddit.com/r/degoogle/" rel="alternate"/>
+  <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <subtitle>Atom feed for r/degoogle</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yxxkfn/dev_looking_for_open_source_dialers/</id>
+    <title>[DEV] Looking for open source dialers - ShizuCallRecorder-API</title>
+    <updated>2026-12-31T06:53:46.845000+00:00</updated>
+    <author>
+      <name>/u/kitsumed</name>
+    </author>
+    <content type="html">This is about Android. &lt;br&gt;&lt;br&gt;[DEV] (For rule 3) I am the dev. I&amp;#x27;m asking for recommendations for dialers, though it could be seen as promoting my library, so feel free to delete if that&amp;#x27;s the case. I assume r/degoogle users often use custom or open-source Android dialers instead of the Google/OEM one, so they probably know more. That&amp;#x27;s why I thought of crossposting in this sub. &lt;a href="https://www.reddit.com/r/fossdroid/comments/1yxx824/looking_for_open_source_dialers/"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yxxkfn/dev_looking_for_open_source_dialers/"/>
+    <published>2026-12-31T06:53:46.845000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yxwctc/izzyondroids_reproducible_build_has_not_been/</id>
+    <title>IzzyOnDroid's reproducible build has not been working for nearly a month.</title>
+    <updated>2026-12-31T05:45:09.441000+00:00</updated>
+    <author>
+      <name>/u/JOEROGAN11b</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/63sv3max1uai1.png" alt="IzzyOnDroid&amp;#x27;s reproducible build has not been working for nearly a month." loading="lazy"&gt; &lt;a href="https://i.redd.it/63sv3max1uai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yxwctc/izzyondroids_reproducible_build_has_not_been/"/>
+    <link href="https://i.redd.it/63sv3max1uai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-31T05:45:09.441000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yxw91l/is_there_any_way_to_bypass_permission/</id>
+    <title>Is there any way to bypass permission?</title>
+    <updated>2026-12-31T05:39:22.108000+00:00</updated>
+    <author>
+      <name>/u/idkwhothefuckareyou</name>
+    </author>
+    <content type="html">Is there any way to bypass/spoof permission that app requires WITHOUT root? Like phone permission, sms permission, location permission etc. I saw it somewhere but scrolled it cuz I thought it&amp;#x27;s not useful. But eventually I need it. If someone knows, please share it. Thanks.</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yxw91l/is_there_any_way_to_bypass_permission/"/>
+    <published>2026-12-31T05:39:22.108000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yxvp3u/uninstalling_system_apps/</id>
+    <title>Uninstalling system apps</title>
+    <updated>2026-12-31T05:09:41.221000+00:00</updated>
+    <author>
+      <name>/u/psysilex</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/degoogle/comments/1yxvp3u/uninstalling_system_apps/"&gt;Uninstalling system apps&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yxvp3u/uninstalling_system_apps/"/>
+    <published>2026-12-31T05:09:41.221000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yxvn1c/googles_lockeddown_android_friday_and_the/</id>
+    <title>Google’s “Locked-Down Android” Friday And The Uncertain Future Of Android</title>
+    <updated>2026-12-31T05:06:46.227000+00:00</updated>
+    <author>
+      <name>/u/OneSplit6102</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/qgzz7dpavtai1.jpeg" alt="Google’s “Locked-Down Android” Friday And The Uncertain Future Of Android" loading="lazy"&gt; &lt;a href="https://i.redd.it/qgzz7dpavtai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yxvn1c/googles_lockeddown_android_friday_and_the/"/>
+    <link href="https://i.redd.it/qgzz7dpavtai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T05:06:46.227000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yxs3pe/aurora_store_not_working/</id>
+    <title>Aurora Store not working</title>
+    <updated>2026-12-31T02:06:27.546000+00:00</updated>
+    <author>
+      <name>/u/Dalmation3</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/8jyspa9ezsai1.jpeg" alt="Aurora Store not working" loading="lazy"&gt; &lt;a href="https://i.redd.it/8jyspa9ezsai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yxs3pe/aurora_store_not_working/"/>
+    <link href="https://i.redd.it/8jyspa9ezsai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T02:06:27.546000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yxs09l/am_i_on_a_good_track_with_these_apps/</id>
+    <title>Am i on a good track with these apps?</title>
+    <updated>2026-12-31T02:01:47.981000+00:00</updated>
+    <author>
+      <name>/u/Similar_Nectarine_76</name>
+    </author>
+    <content type="html">Hi guys, im new to this place so please mind my quite big question. &lt;br&gt;&lt;br&gt;So couple days ago i finally decided i was tired of Google owning everything while being aware of such (which felt... bad, especially since i never liked them but Google always had conveniency that won me over) and started removing them out of my life at once. &lt;br&gt;&lt;br&gt;For around 4 years i have used Firefox but i never touched the settings, here&amp;#x27;s what i did to remove a good chunk of Google in these days : &lt;br&gt;&lt;br&gt;- Firefox + Google = Firefox + Duck Duck Go + Privacy Badger extension + Turn off data use in Firefox &lt;br&gt;&lt;br&gt;- Google Drive = Filen &lt;br&gt;&lt;br&gt;- Youtube = Youtube Revanced (I was sick of ads, this app has been giving great results to me but i don&amp;#x27;t see the community talking about it. I have heard of Newpipe and such but im not a fan of the interface) &lt;br&gt;&lt;br&gt;- Google Photos = Fossify Gallery &lt;br&gt;&lt;br&gt;- Google Authenthicator = Proton Authenticator &lt;br&gt;&lt;br&gt;Many, many other useless Google apps were also deactivated/removed, including Gemini who i am 100% sure was openly spying on me despite turning off mic perms. Literally just talking normally IRL and that thing would enter the conversation like nothing happened... It&amp;#x27;s actually super creepy, i have already seen random people get the same experience 😕 &lt;br&gt;&lt;br&gt;I have also decided to replace more apps to improve my overall privacy :) &lt;br&gt;&lt;br&gt;- Spotify + Soundcloud Free = NepTune (Which is actually surprisingly good, considering It&amp;#x27;s free. It feels like Paid Spotify) &lt;br&gt;&lt;br&gt;- VPN = Proton VPN &lt;br&gt;&lt;br&gt;Are these good or fine enough options for someone who doesn&amp;#x27;t &amp;quot;know about the subject&amp;quot; and wishes to better protect themselfes? I did give the about section of this sub with the alternatives a read + made my own research. &lt;br&gt;&lt;br&gt;If you guys got more suggestions, feel free to comment. I will read all of them 🙂 &lt;br&gt;&lt;br&gt;Srry for any mistake in my wording, English is not my main language. ;)</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yxs09l/am_i_on_a_good_track_with_these_apps/"/>
+    <published>2026-12-31T02:01:47.981000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yxryws/i_have_a_moto_g17_power_are_there_any_operating/</id>
+    <title>I have a Moto G17 Power, are there any operating systems that support it?</title>
+    <updated>2026-12-31T02:00:10.567000+00:00</updated>
+    <author>
+      <name>/u/Successful-Dealer301</name>
+    </author>
+    <content type="html">This Christmas I was gifted a moto g17 power, I didn&amp;#x27;t really get a choice on the matter but a new phone is a new phone. What I really want to know is if there are any operating systems available for it, I kept on looking and nothing popped up, so I wanted to ask if there are any options? If not, is there anything I can do to the phone to degoogle it as much as possible? Thank you in advance.</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yxryws/i_have_a_moto_g17_power_are_there_any_operating/"/>
+    <published>2026-12-31T02:00:10.567000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yxqtct/google_restricts_my_search_results_when_i_use_a/</id>
+    <title>Google restricts my search results when I use a VPN or an alternative DNS server.</title>
+    <updated>2026-12-31T01:03:29.360000+00:00</updated>
+    <author>
+      <name>/u/duendeverde39</name>
+    </author>
+    <content type="html">Yesterday, on my tablet, I was prompted to sign in to verify that I’m not a bot on youtube. I generally only use a VPN or similar tools when absolutely necessary. Now that I’m using alternative software on android, my public IP address gets restricted quite frequently. &lt;br&gt;&lt;br&gt;I tried Cloudflare WARP, which allowed me to watch the video, but I immediately encountered numerous CAPTCHAs in the search engine. Afterward, only two pages of results appeared. When I disabled Cloudflare WARP, a large number of results showed up again. &lt;br&gt;&lt;br&gt;On top of having to deal with being forced to sign in to YouTube, and then being limited to just three pages of search results when not signed in, now there’s this: they completely block the search engine if you try to bypass their restrictions using a VPN or similar tool. &lt;br&gt;&lt;br&gt;It’s truly disgusting. Despite everything, Google used to work reasonably well—but it’s getting progressively worse. I hate how they’re slowly tightening the noose around your neck. In the end, they always end up making things worse for you, forcing you to turn to other services—which often turn out to be inferior simply because they lack the massive scale of Google.</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yxqtct/google_restricts_my_search_results_when_i_use_a/"/>
+    <published>2026-12-31T01:03:29.360000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yxny6c/account_head_scratcher/</id>
+    <title>Account Head Scratcher</title>
+    <updated>2026-12-30T22:57:00.313000+00:00</updated>
+    <author>
+      <name>/u/RebelStrategist</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/dx79zzak1sai1.jpeg" alt="Account Head Scratcher" loading="lazy"&gt; &lt;a href="https://www.reddit.com/r/GMail/comments/1yxny0w/account_head_scratcher/"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yxny6c/account_head_scratcher/"/>
+    <link href="https://i.redd.it/dx79zzak1sai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-30T22:57:00.313000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yxnxxk/eu_ando_com_um_medo_quase_irracional_de_que_em_um/</id>
+    <title>Eu ando com um medo quase irracional de que em um futuro não tão distante os "Homens no poder " vão controlar o mundo graças a I.A.</title>
+    <updated>2026-12-30T22:56:42.715000+00:00</updated>
+    <author>
+      <name>/u/Intrepid_Kitchen5916</name>
+    </author>
+    <content type="html">1—NOS FICAREMOS SEM EMPREGOS &lt;br&gt;&lt;br&gt;Não adianta fala que os que se especializa em certa área vai usar a I.A. apenas como ferramenta, pois isso é algo que não funciona em todos os lugares e é temporário para somente os posimos 2 a 5 anos &lt;br&gt;&lt;br&gt;2—FIM DO CAPITALISMO &lt;br&gt;&lt;br&gt;Parece um sonho mas não, em um mundo aonde não temos empregos não temos dinheiro então ou o sistema financeiro do mundo vai ruir (oque abri várias possibilidades) ou somente os ricos tiram o que comprar &lt;br&gt;&lt;br&gt;e nós os pobres vamos ter que plantar se não morrer de fome (sei da teoria de que os produtos graça, os avanços tecnológicos e científicos ficariam tão baratos que seriam de graça para todas as pessoas, mas não estou acreditando muito nisso não) &lt;br&gt;&lt;br&gt;3—VIGILÂNCIA EM MASSA &lt;br&gt;&lt;br&gt;Um empresa de Wi-Fi dos Estados Unidos usa um modelo de roteador para monitorar as casa que usam o modelo para mapeamento de dentro das casas o próprio Wi-Fi é usado com ráda infravermelho que funciona 24 horas por dia, todos os dias da semana, e ela também pode passar essas informações para a polícia se requisitado sem pedir permissão para os donos da casa. eles alegam que é para o &amp;quot;combate de crimes domésticos&amp;quot; &lt;br&gt;&lt;br&gt;Mas eles simplesmente sabem o que acontece dentro das nossas casas com precisão absurda, SABEM EM QUE HORÁRIO AS PESSOAS DORMEM E ACORDAM, QUANDO AS CRIANÇAS ESTÃO SOZINHAS EM CASA E ECT... &lt;br&gt;&lt;br&gt;Além de câmeras nas ruas e em nossos dispositivos eletrônicos, a contidade de dados exuberante que produzimos todos os dias com as redes sociais (sem falar que elas podem e são usadas para mudar a forma como pensamos) &lt;br&gt;&lt;br&gt;Se eu ficar falando de todos os métodos de espionagem existentes, eu precisaria do dobro do tempo da idade do nosso universo para acabar &lt;br&gt;&lt;br&gt;4— CONTROLE MENTAL, REPITO CONTROLE MENTAL &lt;br&gt;&lt;br&gt;Cientista já consegue usa I.A. para controlar formas de vida como ratos e pombos empatando chips em seus cérebros e os usaram como personagens de videogame &lt;br&gt;&lt;br&gt;E eles não tiveram resistência mental para perceber que foram controlados e só questão de tempo até funciona em humanos assim como em todos as obras de ficção científica como cyberpunk 2077, ou Brainiac em Smallville as aventuras do superboy e ect &lt;br&gt;&lt;br&gt;5—LEITORA DE MENTES &lt;br&gt;&lt;br&gt;Outros cientistas usam I.A. em uma máquina de Ressonância para conseguir interpretar os pensamentos da cobaia, eles passam um filme para o voluntário colocaram ele na máquina e pediram para lembrar e focar em uma cena específica, a I.A. erro as palavras usadas mas acertou o significado da frase, os rosto dos atores ficaram distorcidos e algumas cores ficaram erradas mas os pesquisadores acertaram a maioria das cenas em que os voluntários estavam pensando. &lt;br&gt;&lt;br&gt;Imagine isso em 1 ou 2 anos sendo usado em guerras claro que só funcionou no que ele estava pensando no momento do experimento &lt;br&gt;&lt;br&gt;6—desabafo &lt;br&gt;&lt;br&gt;Eu queria fazer faculdade de programação e engenharia mecânica mas ainda tenho que terminar o ensino médio e uma faculdade levar em torno de 4 a 5 anos até lá não terá mas humanos nessa área (o âmbito artístico e alguns poucos ainda irá existir ) teve um caso de um gênio da matemática que já foi premiado várias vezes viu que o Chat GPT postou um documento com 700 problemas de matemática resolvidos e ele Quando viu chorou tanto que acordou a filha pequena no quarto ao lado pois o GPT resolveu 16 dos problemas que ele passou a vida tentando resolver entre outros matemáticas e físicos então se até os gênios estão sendo ultrapassado e ficando obsoletos que dira eu que não sou especial, Não estou vendo muito sentido em continuar estudando tanto para os meus sonhos e para a escola já que o sistema educacional nunca foi mesmo eficiente (isso sem entrar no assunto de que foi feito para forma operários e pessoas que apenas obedecem os ordens de seus líderes e superiores//que pó algum motivo as pessoas não acreditam nisso e tratam como teoria da Conspiração) &lt;br&gt;&lt;br&gt;Me desculpe por não ter as informações específicas como nomes dos Cientistas, Matemáticos e Artigos Científicos e ect pois só estou escrevendo o que lembro de cabeça mas de qualquer forma vou para de vê e consumir conteúdo de I.A tanto para não enlouquecer e por que o Mercado do Medo é real e algumas das novidades que surgem podem ser mentiras apenas para lucra ou uso dos países para fazer os outros países do mundo teme sua tecnologia. &lt;br&gt;&lt;br&gt;Fiquem a vontade para me corrigir se eu tiver falado alguma coisa errada ou escrevido errado 😕</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yxnxxk/eu_ando_com_um_medo_quase_irracional_de_que_em_um/"/>
+    <published>2026-12-30T22:56:42.715000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yxnfvh/newbie_trying_to_degoogle_where_i_can/</id>
+    <title>Newbie trying to degoogle where I can</title>
+    <updated>2026-12-30T22:34:12.678000+00:00</updated>
+    <author>
+      <name>/u/Kind-Character-8726</name>
+    </author>
+    <content type="html">Hi All, &lt;br&gt;&lt;br&gt;I have been reading this sub for a little and I am slowly learning.&lt;br&gt;Over the past few months I have been taking a few steps to degoogle, partly to save money/stop paying google for storage, but also to take control of my privacy. &lt;br&gt;&lt;br&gt;I have switched from google photos to Immich on both my phone and my Wife&amp;#x27;s phone. this has been good. &lt;br&gt;&lt;br&gt;I am using cloudflare&amp;#x27;s DNS to help block some trackers where possible. &lt;br&gt;&lt;br&gt;Started trialing different keyboards, starting with heliboard (although Im not loving it yet) &lt;br&gt;&lt;br&gt;I would love to consider graphene on my phone but I do love having my payment cards in my phone &amp;amp; my pixel watch. &lt;br&gt;&lt;br&gt;Is there some way to keep wallet functionality on graphene? Or do I just need to start to change my habits? &lt;br&gt;&lt;br&gt;Thank you all for your time</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yxnfvh/newbie_trying_to_degoogle_where_i_can/"/>
+    <published>2026-12-30T22:34:12.678000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yxmzxw/pittsburg_ca_versus_ai_goliath/</id>
+    <title>Pittsburg, CA versus AI Goliath</title>
+    <updated>2026-12-30T22:14:48.882000+00:00</updated>
+    <author>
+      <name>/u/Calvinball_24</name>
+    </author>
+    <content type="html">A few train stops from Frontier AI headquarters, working class Bay Area exurbs are among the many areas targeted for data center development, eroding public trust in local government. &lt;a href="https://www.hardresetmedia.com/p/pittsburg-ca-versus-ai-goliath"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yxmzxw/pittsburg_ca_versus_ai_goliath/"/>
+    <published>2026-12-30T22:14:48.882000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yxmmqj/getting_my_first_iphone_13_mini_and_wondering_if/</id>
+    <title>Getting my first iPhone (13 mini) and wondering if it needs to be degoogled and if it can be?</title>
+    <updated>2026-12-30T21:59:20.788000+00:00</updated>
+    <author>
+      <name>/u/-CommieFornia-</name>
+    </author>
+    <content type="html">Never had an iPhone and wanted one bc it would be good for my work where I need a smartphone and bc it works with my Apple watch Ultra 2 I got almost 2 yrs ago. Never had an iPhone before this and without one my Apple watch was pretty functionless and neutered. &lt;br&gt;&lt;br&gt;My main dislike with Google has been of course the invasion of privacy and the Google maps tracking everywhere u go. So in android I use waze or an FDroid map to feel less &amp;quot;tracked&amp;quot; by google but I have found the FDroid maps to be laggy and buggy (plus FDroid doesn&amp;#x27;t work on apple). Also storage can be an issue bc the fdroid map needs offline downloads to work well and even with those it can still be laggy (slow). I am realizing I likely need a standalone GPS unit for my car that people buy from Best buy/Walmart if lag and tracking are a concern to me (great, another expense)...but does anyone know if the GPS standalone units u get at stores also track you and sell ur data? Do iPhones also track u and sell ur data from Apple 🍎 maps? &lt;br&gt;&lt;br&gt;I have a light phone 2 that I will likely continue using and my Apple watch will be my secondary device and then my iPhone will be for work. Outside of that I don&amp;#x27;t know what else I can do to degoogle my life and info (outside of not having Gmail). Any advice would be appreciated...my goal isn&amp;#x27;t just degoogling though, but to not carry around a large phone (that&amp;#x27;s why I have the iPhone 13mini, and the light phone which is the size of a small stack of credit cards, and the Apple watch so keep size in mind pls). Also, I know the pixels exist with graphene OS but imo they are huge and I have small hands and don&amp;#x27;t like carrying large phones... &lt;br&gt;&lt;br&gt;I think the best way to be safe is just to only go online with ur pc at home and use cash. I don&amp;#x27;t know if I trust the idea that a phone made by google can be degoogled...? But if it&amp;#x27;s true someone pls explain</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yxmmqj/getting_my_first_iphone_13_mini_and_wondering_if/"/>
+    <published>2026-12-30T21:59:20.788000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yxm7nf/help_creating_goolag_account_for_yt/</id>
+    <title>Help creating goolag account for yt</title>
+    <updated>2026-12-30T21:40:53.854000+00:00</updated>
+    <author>
+      <name>/u/FuckUpMaster9000</name>
+    </author>
+    <content type="html">Hello, &lt;br&gt;&lt;br&gt;i&amp;#x27;m almost done degoogling my email and i also want to stop feeding my existing google account (with which i have a long history) to create a new one with fake name, date of birth, a dedicated email alias and everything, just to watch youtube and have the personalized feed and history. &lt;br&gt;&lt;br&gt;i tried creating it under a vpn but it requires me handing over my phone number to do the verification (account based in the eu). &lt;br&gt;&lt;br&gt;is there a way to create an account without phone number? i don&amp;#x27;t want them associating my number with the previous accounts. &lt;br&gt;&lt;br&gt;Thanks</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yxm7nf/help_creating_goolag_account_for_yt/"/>
+    <published>2026-12-30T21:40:53.854000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yxlw4t/using_a_local_llm_to_migrate_out_of_gmail/</id>
+    <title>Using a local llm to migrate out of Gmail</title>
+    <updated>2026-12-30T21:26:43.599000+00:00</updated>
+    <author>
+      <name>/u/CasteNoBar</name>
+    </author>
+    <content type="html">Has anyone written a guide or even better a tool that employs an ai running on your own machine to sort thru all your Gmail and report which addressees probably need to be notified (accounts, friends, etc). &lt;br&gt;&lt;br&gt;Step one: takeout.Google.com to request your data. They send you download links in a day or so. Then you have your complete Gmail archive in mbox format (zipped) which is perfectly readable and processable by a local model. It might be slow but that doesn’t matter. &lt;br&gt;&lt;br&gt;Has anyone gone this route? Any suggestions to fill in?</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yxlw4t/using_a_local_llm_to_migrate_out_of_gmail/"/>
+    <published>2026-12-30T21:26:43.599000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yxlbmv/what_are_the_best_foss_apps_to_replace_google/</id>
+    <title>What are the BEST FOSS apps to replace (google) Android system apps?</title>
+    <updated>2026-12-30T21:02:16.963000+00:00</updated>
+    <author>
+      <name>/u/horkaa</name>
+    </author>
+    <content type="html">Title says it, what are some good alternatives to (usually) google android system apps like: &lt;br&gt;&lt;br&gt;• Phone, Contacts, Sms &lt;br&gt;&lt;br&gt;• (Photo and Video) Gallery &lt;br&gt;&lt;br&gt;• File Manager &lt;br&gt;&lt;br&gt;(and more apps like clock(alarm), notes, etc.. but those are less of a concern and it&amp;#x27;s easier to find alternatives) &lt;br&gt;&lt;br&gt;What I&amp;#x27;m looking for are simple, clean with nice ui, privacy respecting alternatives to Google or the phone manufacturers system apps. &lt;br&gt;&lt;br&gt;Lastly, is there any Actual online maps alternative to Google maps? from what i know Waze is owned by Google.</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yxlbmv/what_are_the_best_foss_apps_to_replace_google/"/>
+    <published>2026-12-30T21:02:16.963000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yxkt62/netherlands_bans_the_sale_of_meta_glasses/</id>
+    <title>Netherlands bans the sale of Meta glasses</title>
+    <updated>2026-12-30T20:40:23.128000+00:00</updated>
+    <author>
+      <name>/u/Lonely_Quote_9311</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/degoogle/comments/1yxkt62/netherlands_bans_the_sale_of_meta_glasses/"&gt;Netherlands bans the sale of Meta glasses&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yxkt62/netherlands_bans_the_sale_of_meta_glasses/"/>
+    <published>2026-12-30T20:40:23.128000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yxkkxa/installwithoptions_or_installerx_revived/</id>
+    <title>InstallWithOptions or InstallerX Revived</title>
+    <updated>2026-12-30T20:30:39.295000+00:00</updated>
+    <author>
+      <name>/u/Economy_Outside3583</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/degoogle/comments/1yxkkxa/installwithoptions_or_installerx_revived/"&gt;InstallWithOptions or InstallerX Revived&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yxkkxa/installwithoptions_or_installerx_revived/"/>
+    <published>2026-12-30T20:30:39.295000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yxke2x/they_take_your_phone_we_fight_back_own_your_phone/</id>
+    <title>They take your phone. We fight back. | Own Your Phone</title>
+    <updated>2026-12-30T20:22:32.234000+00:00</updated>
+    <author>
+      <name>/u/Roger01007</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/degoogle/comments/1yxke2x/they_take_your_phone_we_fight_back_own_your_phone/"&gt;They take your phone. We fight back. | Own Your Phone&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yxke2x/they_take_your_phone_we_fight_back_own_your_phone/"/>
+    <published>2026-12-30T20:22:32.234000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yxk4k9/how_much_better_is_ios_compared_to_android/</id>
+    <title>How much better is ios compared to android?</title>
+    <updated>2026-12-30T20:11:26.127000+00:00</updated>
+    <author>
+      <name>/u/megaspr1c</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/degoogle/comments/1yxk4k9/how_much_better_is_ios_compared_to_android/"&gt;How much better is ios compared to android?&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yxk4k9/how_much_better_is_ios_compared_to_android/"/>
+    <published>2026-12-30T20:11:26.127000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yxjdx7/grapheneos_hates_linux/</id>
+    <title>GrapheneOS hates Linux?</title>
+    <updated>2026-12-30T19:41:55.017000+00:00</updated>
+    <author>
+      <name>/u/_nazwa_</name>
+    </author>
+    <content type="html">Hi,GrapheneOS is a great OS but the discord server says that Windows is better than Linux.What do yall think about that? &lt;br&gt;&lt;br&gt;And they are saying that security=privacy.Should we trust GOS? &lt;br&gt;&lt;br&gt;Another question:Is Android really more secure than Desktop Linux? &lt;br&gt;&lt;br&gt;I have proof and if you don&amp;#x27;t believe me just look at their discord server.</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yxjdx7/grapheneos_hates_linux/"/>
+    <published>2026-12-30T19:41:55.017000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yxiwd6/what_is_up_with_aurora_store/</id>
+    <title>What is up with aurora store???</title>
+    <updated>2026-12-30T19:22:29.041000+00:00</updated>
+    <author>
+      <name>/u/Skibidicumsplasher</name>
+    </author>
+    <content type="html">Its either, error code 502 or you are rate limited wtff</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yxiwd6/what_is_up_with_aurora_store/"/>
+    <published>2026-12-30T19:22:29.041000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yxidps/medical_apps_now_whitelist_keyboards_and_forces/</id>
+    <title>Medical apps now whitelist Keyboards and forces me to use gboard</title>
+    <updated>2026-12-30T19:02:11.928000+00:00</updated>
+    <author>
+      <name>/u/NoStudy3384</name>
+    </author>
+    <content type="html">So I stumbled across one ridiculous issue and that&amp;#x27;s being apps checking which keyboards are active and forcing me to use the default one, which is gboard. No, SwiftKey is also prohibited. And my FOSS Helium board without ANY telemetry is prohibited. It&amp;#x27;s completely okay to redirect my data to Google but helium is bad. Wtf?!?!?! Is there a workaround like spoofing?</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yxidps/medical_apps_now_whitelist_keyboards_and_forces/"/>
+    <published>2026-12-30T19:02:11.928000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yxhm41/how_to_report_this_issue_with_my_google_account/</id>
+    <title>How to report this issue with my google account? And what is the most efficient way to migrate my gmail and services to another email service</title>
+    <updated>2026-12-30T18:31:57.048000+00:00</updated>
+    <author>
+      <name>/u/pieceofpeaceofpi</name>
+    </author>
+    <content type="html">Ive had an issue with someone or something attaching itself to my google accounts. &lt;br&gt;&lt;br&gt;When I try to unlink a unknown device that is shown in my state but has no specific device information. I shows the city as a single letter with my state next to it and will show as a PC, Android(generic) or ios (I haven&amp;#x27;t used iPhone in months, and I closed my iCloud account). &lt;br&gt;&lt;br&gt;I tried to remove the unknown devices but get an error message google webpage. I refreshed the page and it still does the same thing. &lt;br&gt;&lt;br&gt;The URL for the error page has 25,000 characters. I used the google official page to manage my account information and navigate to the device list on my account, so I know I&amp;#x27;m not on a phishing site. it does the same thing on my phone when I manage my account from the settings. and that session on the device list auto-deletes when I close it. &lt;br&gt;&lt;br&gt;It is still there and will not go away, even if I log out and log back in, refresh the page, or try a different device. None of my devices show as &amp;quot;current device&amp;quot; when I try to remove it. and there is nowhere to report to google. &lt;br&gt;&lt;br&gt;It would help anyway because last time I reported something to google, they basically told me to fuck off, it was no reason to report this. That was for a phishing ad that was showing in my Gmail app. they said it was legitimate even though it had the classic &amp;quot;your account was hacked&amp;quot; phishing webpage. &lt;br&gt;&lt;br&gt;If anyone wants to see the link, I can send see if I can post the screenshot here or send a screenshot of the URL and how it looks in a text editor. &lt;br&gt;&lt;br&gt;Ive tried for 2 years to get it to stop linking to my account and altering my telemetry data.&lt;br&gt;I plan to stop using google services and already have in most cases, but my issue is migrating all my emails and services to a more secure service without spending days contacts merchants, contacts, clients, &amp;amp; etc.. If anyone has advice on this as well that would help. &lt;br&gt;&lt;br&gt;Setting up a forwarding address in Gmail would defeat the purpose of transitioning my important accounts to the other email service. &lt;br&gt;&lt;br&gt;How do I report this and what is the most efficient way to migrate my information away from Gmail and google services</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yxhm41/how_to_report_this_issue_with_my_google_account/"/>
+    <published>2026-12-30T18:31:57.048000+00:00</published>
+  </entry>
+</feed>

@@ -1,0 +1,284 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://www.reddit.com/r/archlinux/.rss</id>
+  <title>r/archlinux</title>
+  <updated>2026-12-31T04:24:54.107000+00:00</updated>
+  <link href="https://www.reddit.com/r/archlinux/" rel="alternate"/>
+  <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <subtitle>Atom feed for r/archlinux</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1yxuuh1/kde_plasma_or_cinnamon/</id>
+    <title>KDE Plasma or Cinnamon?</title>
+    <updated>2026-12-31T04:24:54.107000+00:00</updated>
+    <author>
+      <name>/u/Technical_Rich_3080</name>
+    </author>
+    <content type="html">How does KDE Plasma and Cinnamon stack up to each other? &lt;br&gt;&lt;br&gt;Is it simply a matter of taste or are there other considerations? Are they both Windows-like in the same sense? &lt;br&gt;&lt;br&gt;Is there a significant difference in resource usage? Customization? Settings options?</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yxuuh1/kde_plasma_or_cinnamon/"/>
+    <published>2026-12-31T04:24:54.107000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1yxrvie/signal_desktop_system_tray_icon_missing_on_kde/</id>
+    <title>Signal Desktop system tray icon missing on KDE Plasma. Anyone else experiencing this?</title>
+    <updated>2026-12-31T01:55:31.867000+00:00</updated>
+    <author>
+      <name>/u/PingMyHeart</name>
+    </author>
+    <content type="html">Is anyone else using Signal Desktop from the official Arch repositories on KDE Plasma experiencing an issue where the system tray icon no longer appears? &lt;br&gt;&lt;br&gt;My package is fully up to date, and I distinctly remember the tray icon being there a while ago, but I&amp;#x27;m not sure exactly when it disappeared. &lt;br&gt;&lt;br&gt;I&amp;#x27;m mainly trying to determine whether this is an issue isolated to my setup or something others are experiencing as well.</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yxrvie/signal_desktop_system_tray_icon_missing_on_kde/"/>
+    <published>2026-12-31T01:55:31.867000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1yxrcvx/after_years_of_rock_solid_performance_i3_is/</id>
+    <title>After years of rock solid performance, i3 is deader than Disco for me. Why can't I get it working again? Why can't I just uninstall it COMPLETELY and download it brand new?</title>
+    <updated>2026-12-31T01:30:03.292000+00:00</updated>
+    <author>
+      <name>/u/PaniacThrilla</name>
+    </author>
+    <content type="html">I&amp;#x27;ve been trying to fix this for so long, I would be instantly banned from this subreddit for admitting it. I used AI (I know! I know...) and it has run me in the same circles, literally the same failed solution so many times. &lt;br&gt;&lt;br&gt;Please, someone save me. Even if it&amp;#x27;s just to mock me and read the AUR in its entirety.</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yxrcvx/after_years_of_rock_solid_performance_i3_is/"/>
+    <published>2026-12-31T01:30:03.292000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1yxqa9d/error_executing_command_as_another_user_not/</id>
+    <title>Error executing command as another user: Not authorized This incident has been reported.</title>
+    <updated>2026-12-31T00:38:26.364000+00:00</updated>
+    <author>
+      <name>/u/all_come_undone</name>
+    </author>
+    <content type="html">I cannot run the Davinci Resolve Studio installer because of the error Error executing command as another user: Not authorized This incident has been reported. This happens whenever I run a program and it asks me to authenticate via terminal. I&amp;#x27;ve had this issue since the last beta build which is when I first noticed it after trying to install it. This issue popped up again when I tried to do something else that required authentication in the terminal I started it from, lately. I&amp;#x27;m not sure what happened.</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yxqa9d/error_executing_command_as_another_user_not/"/>
+    <published>2026-12-31T00:38:26.364000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1yxp8lp/gs_apparmor_profile_blocks_cups_filters_from/</id>
+    <title>gs AppArmor profile blocks CUPS filters from reading /var/spool/cups/tmp</title>
+    <updated>2026-12-30T23:55:10.462000+00:00</updated>
+    <author>
+      <name>/u/n1l2</name>
+    </author>
+    <content type="html">Could someone confirm this issue: &lt;br&gt;&lt;br&gt;Since apparmor 5.0.2-2, printing PDFs via CUPS fails with: &lt;br&gt;&lt;br&gt;pdftopdf filter function failed. &lt;br&gt;&lt;br&gt;The audit log shows: &lt;br&gt;&lt;br&gt;apparmor=&amp;quot;DENIED&amp;quot; operation=&amp;quot;open&amp;quot; class=&amp;quot;file&amp;quot; profile=&amp;quot;gs&amp;quot; name=&amp;quot;/var/spool/cups/tmp/...&amp;quot; requested\_mask=&amp;quot;r&amp;quot; denied\_mask=&amp;quot;r&amp;quot; fsuid=209&lt;br&gt;&lt;br&gt;&lt;br&gt;Cause: The gs profile in /etc/apparmor.d/gs does not allow Ghostscript to read CUPS temporary files under /var/spool/cups/tmp/. The pdftopdf filter invokes Ghostscript on these files, so the filter fails. &lt;br&gt;&lt;br&gt;Suggested fix: Allow access to CUPS temp files in the gs profile, for example: &lt;br&gt;&lt;br&gt;owner /var/spool/cups/tmp/** rwk, &lt;br&gt;&lt;br&gt;Local workaround: Adding that rule to /etc/apparmor.d/local/gs and reloading the profile with apparmor_parser -r /etc/apparmor.d/gs resolves the issue.</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yxp8lp/gs_apparmor_profile_blocks_cups_filters_from/"/>
+    <published>2026-12-30T23:55:10.462000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1yxnnh3/arch_linux_4_second_boot/</id>
+    <title>Arch Linux 4 second boot</title>
+    <updated>2026-12-30T22:43:31.958000+00:00</updated>
+    <author>
+      <name>/u/Small-Wolf-220</name>
+    </author>
+    <content type="html">Been experimenting with an old Thinkpad and arch linux. Turns out, with some firmware and basic arch tweaks, you get get a pretty fast cold boot. (I did almost brick it once when messing with the boot loader lol)&lt;br&gt;&lt;br&gt;Setup: i5-3320M, SATA SSD, Arch, niri, hyprlock.&lt;br&gt;&lt;br&gt;Happy to answer questions! &lt;a href="https://youtu.be/As-cBDt4J0Q?si=zM2aTYT7jHHRM9Fa"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yxnnh3/arch_linux_4_second_boot/"/>
+    <published>2026-12-30T22:43:31.958000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1yxipkl/audio_suddenly_stopped_working_on_arch_linux_on/</id>
+    <title>Audio suddenly stopped working on arch linux on framework 13 pro intel x7 385H</title>
+    <updated>2026-12-30T19:14:58.329000+00:00</updated>
+    <author>
+      <name>/u/xXBongSlut420Xx</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/archlinux/comments/1yxipkl/audio_suddenly_stopped_working_on_arch_linux_on/"&gt;Audio suddenly stopped working on arch linux on framework 13 pro intel x7 385H&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yxipkl/audio_suddenly_stopped_working_on_arch_linux_on/"/>
+    <published>2026-12-30T19:14:58.329000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1yxg099/termux_sandbox_run_arch_via_termux_chroot/</id>
+    <title>Termux Sandbox: Run Arch via Termux chroot</title>
+    <updated>2026-12-30T17:29:35.354000+00:00</updated>
+    <author>
+      <name>/u/Dry-Welcome6830</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/archlinux/comments/1yxg099/termux_sandbox_run_arch_via_termux_chroot/"&gt;Termux Sandbox: Run Arch via Termux chroot&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yxg099/termux_sandbox_run_arch_via_termux_chroot/"/>
+    <published>2026-12-30T17:29:35.354000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1yx9r4x/need_some_advice_on_legacy_drivers_for_my_old_pc/</id>
+    <title>Need some Advice on Legacy drivers for my old pc</title>
+    <updated>2026-12-30T13:06:05.826000+00:00</updated>
+    <author>
+      <name>/u/__KOM</name>
+    </author>
+    <content type="html">I have a pc which i use at home for almost nothing, rn it has linux mint + i3wm ( i was experimenting with i3 ) but the thing is the pc has a nvidia gt 710, whose drivers arent supported on the current newest LTS of mint (470.xx legacy drivers) and the open source nouveau drivers are not working well with cinnamon and with i3 ( watching yt on 1080p lags it out a lot ). The only options which make sense to me rn are staying on mint or going to windows 10 (ew). Should i try arch linux because i am scared that the rolling releases of arch ( i use omarchy on my laptop which i daily drive for uni ) will break stuff ( because i wont touch this pc for 4-5 months when i am away for uni ). &lt;br&gt;&lt;br&gt;Need some helpp</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yx9r4x/need_some_advice_on_legacy_drivers_for_my_old_pc/"/>
+    <published>2026-12-30T13:06:05.826000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1ywu8ke/using_third_party_repos_with_v3_packages/</id>
+    <title>using third party repos with v3 packages</title>
+    <updated>2026-12-29T23:12:58.594000+00:00</updated>
+    <author>
+      <name>/u/my_ai_gf_left_me</name>
+    </author>
+    <content type="html">Hey dudes. Been an arch linux user for approx 6 years. I recently dabbled with another arch based distro but want to return to arch. If I wanted to use another arch based distros&amp;#x27; v3 package repo, is it as simple as adding that repo to my pacman.conf? &lt;br&gt;&lt;br&gt;basically i&amp;#x27;d like to install arch, add cachyos repos, then install the kde plasma desktop environment</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1ywu8ke/using_third_party_repos_with_v3_packages/"/>
+    <published>2026-12-29T23:12:58.594000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1ywsh5r/support_for_elgatos_stream_deck/</id>
+    <title>Support for Elgato's Stream Deck</title>
+    <updated>2026-12-29T21:55:27.625000+00:00</updated>
+    <author>
+      <name>/u/el_toro_2022</name>
+    </author>
+    <content type="html">I have been a contributor to the AUR for a while now, starting with swiss-army-knife. Then followed Mitchell Gravity Set and Slit Scan.&lt;br&gt;&lt;br&gt;I know many are looking for support for the Stream Deck on Linux, and there is a Python version for that, but lacking a lot of the features that I want.&lt;br&gt;&lt;br&gt;So I wrote Powerdeck in Haskell, and its pretty cool, I think. It has most of the functionality the Python version does and a lot more. It even has a ZMQ/CBOR interface, so you can directly wire it up to other Linux applications in a language agnostic way. Support for sending keystroke macros directly to running applications is not supported yet, but is in the road map.&lt;br&gt;&lt;br&gt;I wish it to approach and then rival the Elgato&amp;#x27;s application on Windows, and I can easily get it there over time.&lt;br&gt;&lt;br&gt;I know the LLM aspect is a bit of a bugaboo for some, so I&amp;#x27;ll be flat-out honest. This was a project that has been dormant for some time, but then I decided to spend some time using Claude under my strict direction to bring it forward. I have checked out every aspect of it and have a number of tests for it.&lt;br&gt;&lt;br&gt;I am a software engineer with many, many years of experience. I started off writing an OS from scratch for Data General&amp;#x27;s Nova 4X computers when I was 18. And what an experience that was. It was like running across a tightrope hanging over a great chasm and only realising what I did once I reached the other side!&lt;br&gt;&lt;br&gt;But I digress.&lt;br&gt;&lt;br&gt;If you are using Stream Deck, you may want to try this out.&lt;br&gt;&lt;br&gt;https://aur.archlinux.org/packages/powerdeck&lt;br&gt;&lt;br&gt;I have other applications in the AUR as well, in Haskell and C++, BTW. 🥸 Slit Scan, a digital implementation of what Douglas Trumbull did for the star-gate sequence in 2001: A Space Odyssey, and Mitchell Gravity Set, 5th Generation, that I began in C++ but then ported that work over to Haskell.&lt;br&gt;&lt;br&gt;I also have a couple of applications currently in Flathub, and I intend to add Powerdeck there eventually. Oh, but will have a slog with their hardware access rules since Powerdeck uses /dev to talk to the USB, which cuts against the grain of sandboxing, and they do not currently have a fine-grained way to allow access to something like Stream Deck. So we&amp;#x27;ll see how that goes.&lt;br&gt;&lt;br&gt;I have been an avid user and developer for Arch for sometime now. In fact, some years back when I built a monster machine on fairly new hardware, Arch was the only distro I could get working on it at all. I&amp;#x27;m sure the rest have caught up by now, but I was just amazed that I got it working. And to those who claim that &amp;quot;Arch is too hard to install&amp;quot;, well, I have to say RTFAW! LOL&lt;br&gt;&lt;br&gt;I remain open to feedback, criticisms, and even pull requests. If you see some functionality you would like to see in Powerdeck, just let me know. Thank you. &lt;a href="https://github.com/flajann2/powerdeck"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1ywsh5r/support_for_elgatos_stream_deck/"/>
+    <published>2026-12-29T21:55:27.625000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1ywqjaa/arch_as_daily/</id>
+    <title>Arch as Daily?</title>
+    <updated>2026-12-29T20:34:27.900000+00:00</updated>
+    <author>
+      <name>/u/Lady_Arch1m3des</name>
+    </author>
+    <content type="html">I&amp;#x27;ve been using fedora for the better part of a year on my laptop. I&amp;#x27;ve had essentially 0 problems with it and I enjoy dnf workflows and etc. about 5 or 6 months ago the wifi but to my desktops motherboard fried so I&amp;#x27;m getting it fixed in about a week. I figure this is about as good a time as any to explore other distros and just explore outside my comfort zone in some way. I&amp;#x27;ve heard great things about arch and id love to try it out but I&amp;#x27;m curious to hear from those of you who have been on it for a while how it is as a daily driver? One thing I love about fedora is how it all-round just works. It&amp;#x27;s pretty stable and I&amp;#x27;m quite fond of the overall formula. From what ive seen and read arch seems to be a different beast in that regard so I just thought I&amp;#x27;d come to ask about it prior to dipping my toes in</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1ywqjaa/arch_as_daily/"/>
+    <published>2026-12-29T20:34:27.900000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1ywq9ey/kwin_wayland_pageflip_timed_out/</id>
+    <title>kwin wayland pageflip timed out</title>
+    <updated>2026-12-29T20:23:35.673000+00:00</updated>
+    <author>
+      <name>/u/Ok-Friendship-8124</name>
+    </author>
+    <content type="html">I&amp;#x27;ve tried updating the drivers, doing &amp;quot;sudo pacman - Syu&amp;quot; i&amp;#x27;ve tried so many thing but it doesn&amp;#x27;t change anything and i need to use my computer... But i can&amp;#x27;t! I need help... I have an nvidia gpu ask me anything you need...</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1ywq9ey/kwin_wayland_pageflip_timed_out/"/>
+    <published>2026-12-29T20:23:35.673000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1yweaos/plymouth_only_shows_on_shutdown/</id>
+    <title>Plymouth only shows on shutdown</title>
+    <updated>2026-12-29T11:58:38.746000+00:00</updated>
+    <author>
+      <name>/u/sveabn</name>
+    </author>
+    <content type="html">I recently reinstalled Arch, and I decided to try Plymouth. I followed the setup guide on the Arch Wiki but no luck. Plymouth only shows up on shutdown for a few seconds, on startup I have a black screen until greetd (gtkgreet) opens. &lt;br&gt;&lt;br&gt;I have a 9070xt and 9600x. I use systemd-boot so I added quiet splash to arch.conf. My mkinitcpio hooks and modules are as follows: &lt;br&gt;&lt;br&gt;HOOKS=(base systemd plymouth autodetect microcode modconf kms keyboard sd-vconsole block filesystems fsck) &lt;br&gt;&lt;br&gt;MODULES=(amdgpu) &lt;br&gt;&lt;br&gt;And yes, I have regenerated my initramfs. I am using the default plymouth config (Theme=bgrt)</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yweaos/plymouth_only_shows_on_shutdown/"/>
+    <published>2026-12-29T11:58:38.746000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1ywbjj5/aesthetics_or_function_which_do_you_value_in_a/</id>
+    <title>aesthetics or function, which do you value in a terminal?</title>
+    <updated>2026-12-29T09:11:15.956000+00:00</updated>
+    <author>
+      <name>/u/axeaxeaxeaxewastaken</name>
+    </author>
+    <content type="html">I recently started working on my own terminal. Which one would you focus on, do people even use the &amp;quot;advanced&amp;quot; features which are available in a terminal?</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1ywbjj5/aesthetics_or_function_which_do_you_value_in_a/"/>
+    <published>2026-12-29T09:11:15.956000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1yvz9fi/i_want_to_buy_a_laptop_to_tinker_with_arch_as/</id>
+    <title>I want to buy a laptop to tinker with arch as much as i want, what is the min requirement i should look for Arch+KDE machine</title>
+    <updated>2026-12-28T22:46:17.334000+00:00</updated>
+    <author>
+      <name>/u/Clausab</name>
+    </author>
+    <content type="html">I live in Morocco and the used computers scene is not very cheap and i want to buy a laptop to install arch with KDE, what is the minimum requirements so that arch+kde works well?</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yvz9fi/i_want_to_buy_a_laptop_to_tinker_with_arch_as/"/>
+    <published>2026-12-28T22:46:17.334000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1yvxntm/about_arch_packages/</id>
+    <title>About arch packages</title>
+    <updated>2026-12-28T21:37:14.784000+00:00</updated>
+    <author>
+      <name>/u/Alvaroms25</name>
+    </author>
+    <content type="html">I recently learned that official arch packages can be built locally by trusted contributors and then those built packages are uploaded to the official repos, isn&amp;#x27;t that a security risk? What happens if the contributor machine is infected and malware somehow ends up in the final package? &lt;br&gt;&lt;br&gt;I&amp;#x27;m sorry if this is a dumb question, but i&amp;#x27;m genuinely curious.</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yvxntm/about_arch_packages/"/>
+    <published>2026-12-28T21:37:14.784000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1yvugw0/windows_broke_it_and_i_dont_know_what_to_do/</id>
+    <title>Windows broke it and I don’t know what to do</title>
+    <updated>2026-12-28T19:27:25.973000+00:00</updated>
+    <author>
+      <name>/u/Kaijuking99</name>
+    </author>
+    <content type="html">I have arch, dual booted, alongside windows, and one other distro called parrot. Anyway, when I was logging onto windows for something it decided to update itself, and then my computer restarted and dumped me in the grub rescue command area thing. Can I please have some help? I have no goddamn what I’m doing or what happened…</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yvugw0/windows_broke_it_and_i_dont_know_what_to_do/"/>
+    <published>2026-12-28T19:27:25.973000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1yv6pd2/the_atheros_firmware_update_broke_my_wifi/</id>
+    <title>The atheros firmware update broke my wifi</title>
+    <updated>2026-12-27T23:56:02.883000+00:00</updated>
+    <author>
+      <name>/u/IGOLTA</name>
+    </author>
+    <content type="html">Be careful I am using the Thinkpad T14 gen 3 and the update of the wifi card firmware broke it. I downgraded and put it in IgnorePkg as a temporary solution. Disclaimer: I am not an advenced user and just want to warn others. &lt;br&gt;&lt;br&gt;I am talking about this package: &lt;br&gt;&lt;br&gt;https://archlinux.org/packages/core/any/linux-firmware-atheros/</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yv6pd2/the_atheros_firmware_update_broke_my_wifi/"/>
+    <published>2026-12-27T23:56:02.883000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1yuzm4n/anti_virus_aur_helper/</id>
+    <title>Anti virus aur helper</title>
+    <updated>2026-12-27T18:42:40.911000+00:00</updated>
+    <author>
+      <name>/u/HiIExists</name>
+    </author>
+    <content type="html">Is there any aur helper that automaticly scans packages for virusses?</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yuzm4n/anti_virus_aur_helper/"/>
+    <published>2026-12-27T18:42:40.911000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1yus3vi/my_first_week_with_arch_linux_my_experience/</id>
+    <title>My first week with Arch Linux: my experience</title>
+    <updated>2026-12-27T13:11:01.764000+00:00</updated>
+    <author>
+      <name>/u/FeatureResident9203</name>
+    </author>
+    <content type="html">(Not a native English speaker, I tried my best ok?) &lt;br&gt;&lt;br&gt;One week ago I switched from MacOS to Arch Linux. I always used MacOS for personal use and Windows for work. I already have a little bit of experience with linux, I manage my homelab with 3 ubuntu servers. &lt;br&gt;&lt;br&gt;After a long consideration, I decided to switch to Linux taking advantage of Black Friday deals to buy a new Thinkpad E16 Gen 4 with an I7 and 32gb of ram. &lt;br&gt;&lt;br&gt;I decided to completely switch to Linux because I wanted more personalisation, macOs felt super tight to me, especially his window manager. &lt;br&gt;&lt;br&gt;The most difficult part was finding alternatives for the apple ecosystem, for example I switched from iCloud to Dropbox and from aidrop to localsend. &lt;br&gt;&lt;br&gt;I’ve installed arch with hyprland, and yes, the learning curve was very high. I saw some YouTube videos about hyprland and how it works but I didn’t expect this level of complexity. &lt;br&gt;&lt;br&gt;But literally after 2-3 days of using it daily I got accustomed, I’ve installed a dotfile (ML4W) and I started using it without any problem. &lt;br&gt;&lt;br&gt;Choosing a pre-built dotfile was the right move for me, I needed my laptop asap and I couldn’t lose time by downloading every single component. Other than that, how can I rice hyprland without knowing anything about it? So when I’ll have time I will create a new dotfile with my personal preferences. &lt;br&gt;&lt;br&gt;During this week I’ve encountered a lot of “problems” (but in reality they’re not problems, it is just how Linux works) , and I solved them thanks to the help of AI. When I got stuck I’ve just asked to explain the problem and the trade off of the solution. I always say to not run any command, but to write it and explain how it works. And in the end I will write it by myself on the terminal. &lt;br&gt;&lt;br&gt;For example I didn’t know that I needed to install the bluetooth (blueman) , so I lost 5 minutes trying to understand how to connect my keyboard to the laptop, and with the help of the AI I’ve solved this issue. Yes I’m a completely arch noob lol. &lt;br&gt;&lt;br&gt;But at the end I’m very satisfied with this experience, I’ve learnt a lot of things during my first week. The only downside is that I can’t develop iOS applications… so I need to connect via screen mirroring to my MacBook for launching emulator and signing the app with xcode… but I can live with that.</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yus3vi/my_first_week_with_arch_linux_my_experience/"/>
+    <published>2026-12-27T13:11:01.764000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1yuif8b/new_arch_user_guide/</id>
+    <title>new arch user guide</title>
+    <updated>2026-12-27T03:37:04.563000+00:00</updated>
+    <author>
+      <name>/u/Fuzzy-Art2129</name>
+    </author>
+    <content type="html">so basically guys i installed arch on my new laptop with hyperland but idk what i do next what i learn and how to learn and why i installed linux (i hate windows for blotware and bg apps or ads many more ) 🙃 and whereto learn if somnone is professional in this feild or arch user pls help me or guide me i am very glad for this and what i do with terminal i open terminal and only look at the terminal without doing anything so i am interested in cybersecurity</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yuif8b/new_arch_user_guide/"/>
+    <published>2026-12-27T03:37:04.563000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1yui2tu/el_home/</id>
+    <title>El home</title>
+    <updated>2026-12-27T03:18:13.525000+00:00</updated>
+    <author>
+      <name>/u/Actionadicter</name>
+    </author>
+    <content type="html">¿Cómo mantienen organizado su Home en arch? &lt;br&gt;&lt;br&gt;Llevo unos meses usando Linux y en tan poco tiempo si uno no mantiene una estructura limpia o cada tanto se pone a organizar entonces todo se vuelve un lío rápidamente, ¿existe alguna forma de automatizar las cosas? O que tipo de &amp;quot;Estructura limpia&amp;quot; se debería hacer con las cosas</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yui2tu/el_home/"/>
+    <published>2026-12-27T03:18:13.525000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1yucnx0/crontab_mounts_are_silently_umounted_by_systemd/</id>
+    <title>crontab mounts are silently umounted, by systemd?</title>
+    <updated>2026-12-26T22:46:30.877000+00:00</updated>
+    <author>
+      <name>/u/BigSappari</name>
+    </author>
+    <content type="html">Is there a new systemd shenanigan in a recent update since couple days ago? &lt;br&gt;&lt;br&gt;My mounts issued via cron no longer work. Or rather they do (all commands run successfully when debugged) but they get silently umounted for reasons unknown. &lt;br&gt;&lt;br&gt;I have this in fstab: &lt;br&gt;&lt;br&gt;tmpfs /home/user/SomeGame/AppData tmpfs noauto,user,size=1G &lt;br&gt;&lt;br&gt;I have this in my users crontab: &lt;br&gt;&lt;br&gt;@reboot sleep 60 &amp;amp;&amp;amp; mount ~/SomeGame/AppData &amp;amp;&amp;amp; rsync -a ~/SomeGame/AppData.local/. ~/SomeGame/AppData/. &lt;br&gt;&lt;br&gt;*/15 * * * * rsync -a ~/SomeGame/AppData/. ~/SomeGame/AppData.local/. &lt;br&gt;&lt;br&gt;The @reboot job mounts tmpfs and populates with data from a local dir. &lt;br&gt;&lt;br&gt;The */15 job syncs only changes to disk every 15 mins. &lt;br&gt;&lt;br&gt;So what is supposed to happen, and what used to work, is this mounts a tmpfs for a game that constantly writes a shitton of savegame data while playing, but still store the data persistently at regular intervals. &lt;br&gt;&lt;br&gt;And twas fine except it stopped working couple days ago. The mount succeeds. But then it just silently vanishes. There is no log message. Even with systemd log_level debug I can&amp;#x27;t find any. &lt;br&gt;&lt;br&gt;Not sure how to find out what&amp;#x27;s doing the umount, any suggestion welcome</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yucnx0/crontab_mounts_are_silently_umounted_by_systemd/"/>
+    <published>2026-12-26T22:46:30.877000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1yu2pgf/encryption/</id>
+    <title>Encryption</title>
+    <updated>2026-12-26T15:19:40.967000+00:00</updated>
+    <author>
+      <name>/u/intelparkmc</name>
+    </author>
+    <content type="html">I’ve been using Arch on my thinkpad for a while without encryption. Is it worth it to reinstall arch with encryption or is it not super necessary?</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yu2pgf/encryption/"/>
+    <published>2026-12-26T15:19:40.967000+00:00</published>
+  </entry>
+</feed>

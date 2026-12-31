@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://www.reddit.com/r/MorpheApp/.rss</id>
+  <title>r/MorpheApp</title>
+  <updated>2026-12-31T07:06:48.882000+00:00</updated>
+  <link href="https://www.reddit.com/r/MorpheApp/" rel="alternate"/>
+  <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <subtitle>Atom feed for r/MorpheApp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yxxseq/im_not_able_to_search_normally/</id>
+    <title>Im not able to search normally</title>
+    <updated>2026-12-31T07:06:48.882000+00:00</updated>
+    <author>
+      <name>/u/Slow-Pound4239</name>
+    </author>
+    <content type="html">It only shows search downloads and im not able to find any setting to revert this . &lt;a href="https://i.redd.it/8kv3506zeuai1"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxxseq/im_not_able_to_search_normally/"/>
+    <published>2026-12-31T07:06:48.882000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yxxovp/will_my_google_photos_backups_be_safe_if_i/</id>
+    <title>Will My Google Photos Backups Be Safe If I Uninstall or Switch Patched Google Photos?</title>
+    <updated>2026-12-31T07:00:54.422000+00:00</updated>
+    <author>
+      <name>/u/Ok-Balance6208</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/ll27sk5xfuai1.jpeg" alt="Will My Google Photos Backups Be Safe If I Uninstall or Switch Patched Google Photos?" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yxxovp"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxxovp/will_my_google_photos_backups_be_safe_if_i/"/>
+    <link href="https://i.redd.it/ll27sk5xfuai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/uk7h6ccxfuai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T07:00:54.422000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yxxopw/how_to_disable_this_shitty_new_ui_in_reddit_tablet/</id>
+    <title>How to disable this shitty new UI in reddit tablet</title>
+    <updated>2026-12-31T07:00:42.865000+00:00</updated>
+    <author>
+      <name>/u/Prime_Twister</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/yj5xmmsvfuai1.jpeg" alt="How to disable this shitty new UI in reddit tablet" loading="lazy"&gt; &lt;a href="https://i.redd.it/yj5xmmsvfuai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxxopw/how_to_disable_this_shitty_new_ui_in_reddit_tablet/"/>
+    <link href="https://i.redd.it/yj5xmmsvfuai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T07:00:42.865000+00:00</published>
+  </entry>
+</feed>

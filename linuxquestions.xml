@@ -1,0 +1,284 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://www.reddit.com/r/linuxquestions/.rss</id>
+  <title>r/linuxquestions</title>
+  <updated>2026-12-31T06:01:23.477000+00:00</updated>
+  <link href="https://www.reddit.com/r/linuxquestions/" rel="alternate"/>
+  <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <subtitle>Atom feed for r/linuxquestions</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yxwnni/linux_for_battery_life/</id>
+    <title>Linux for battery life</title>
+    <updated>2026-12-31T06:01:23.477000+00:00</updated>
+    <author>
+      <name>/u/megnm9</name>
+    </author>
+    <content type="html">I have a laptop with a degraded battery, and I&amp;#x27;m looking for a bare-metal Linux distribution that consumes as little power as possible. &lt;br&gt;&lt;br&gt;I&amp;#x27;m also looking for an extremely lightweight and power-efficient window manager. &lt;br&gt;&lt;br&gt;Any advice guys?</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxwnni/linux_for_battery_life/"/>
+    <published>2026-12-31T06:01:23.477000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yxvvv6/linux_mint_coil_whine_issue/</id>
+    <title>Linux mint coil whine issue</title>
+    <updated>2026-12-31T05:19:18.854000+00:00</updated>
+    <author>
+      <name>/u/SouvikSaha07</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/linuxquestions/comments/1yxvvv6/linux_mint_coil_whine_issue/"&gt;Linux mint coil whine issue&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxvvv6/linux_mint_coil_whine_issue/"/>
+    <published>2026-12-31T05:19:18.854000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yxuzz7/drive_cloning/</id>
+    <title>Drive cloning</title>
+    <updated>2026-12-31T04:32:59.601000+00:00</updated>
+    <author>
+      <name>/u/Sufficient-Ask-1120</name>
+    </author>
+    <content type="html">Hey everybody &lt;br&gt;&lt;br&gt;I need some advice on cloning a drive. I have been using an old mechanical drive temporarily until I can afford a ssd. I am getting a ssd soon and would like to know what is the best way to clone a mechanical drive to a ssd. &lt;br&gt;&lt;br&gt;can I just use DD? &lt;br&gt;&lt;br&gt;Thank you</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxuzz7/drive_cloning/"/>
+    <published>2026-12-31T04:32:59.601000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yxumia/kde_plasma_or_cinnamon/</id>
+    <title>KDE Plasma or Cinnamon?</title>
+    <updated>2026-12-31T04:13:15.579000+00:00</updated>
+    <author>
+      <name>/u/Technical_Rich_3080</name>
+    </author>
+    <content type="html">How does KDE Plasma and Cinnamon stack up to each other? &lt;br&gt;&lt;br&gt;Is it simply a matter of taste or are there other considerations? Are they both Windows-like in the same sense? &lt;br&gt;&lt;br&gt;Is there a significant difference in resource usage? Customization? Settings options?</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxumia/kde_plasma_or_cinnamon/"/>
+    <published>2026-12-31T04:13:15.579000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yxtwn9/linux_mint_how_do_i_preserve_a_customized_menu/</id>
+    <title>Linux Mint - how do I preserve a customized menu?</title>
+    <updated>2026-12-31T03:35:59.727000+00:00</updated>
+    <author>
+      <name>/u/Embarrassed-Gate3675</name>
+    </author>
+    <content type="html">I am a Linux Mint / Cinnamon fan -- fast, boring, and an easy jump from Windows 11 (to me those are all good things). &lt;br&gt;&lt;br&gt;One problem... &lt;br&gt;&lt;br&gt;I spent a lot of time customizing the Menu (the drop-down start menu). It&amp;#x27;s an old quirk which applies to my use of Windows. Mint does a good job self-organizing installed program, and I can easily pin frequently used ones to the menu bar... but I like the set up I&amp;#x27;m familiar with. For example, a folder I call &amp;quot;Word&amp;quot; that has links to OnlyOffice and Master PDF etc. &lt;br&gt;&lt;br&gt;NOW it changed itself. Possibly this is related to a mess that happened when New York City had a WiFi blackout for 4 hours in the middle of upgrading to &amp;quot;Adrian&amp;quot; (27). I had to use Timeshift via terminal to roll back to an older version. But possible the problem occurred before that (I wasn&amp;#x27;t paying attention). &lt;br&gt;&lt;br&gt;Q: is there a way to preserve a MENU setup? So if it spontaneously changes again I can just reload (or install or whatever) a configuration file (or something).</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxtwn9/linux_mint_how_do_i_preserve_a_customized_menu/"/>
+    <published>2026-12-31T03:35:59.727000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yxtv05/forgot_ata_password_on_kingston_240gb_25_sata_ssd/</id>
+    <title>Forgot ATA password on Kingston 240GB 2.5" SATA SSD (from ASUS X541U) – Just want to wipe/reset security lock to reuse it</title>
+    <updated>2026-12-31T03:33:37.395000+00:00</updated>
+    <author>
+      <name>/u/Miserable_Delay_6486</name>
+    </author>
+    <content type="html">Hi everyone, &lt;br&gt;&lt;br&gt;I have a Kingston 240GB 2.5&amp;quot; SATA SSD (likely an A400) that originally had an ATA HDD password (both User and Master) set via the BIOS of an ASUS X541U. &lt;br&gt;&lt;br&gt;Important constraints:&lt;br&gt;&lt;br&gt;The original ASUS X541U is dead (broken screen, no charger), so I cannot use it to unlock or clear the drive.&lt;br&gt;&lt;br&gt;I have completely forgotten both the User and Master passwords.&lt;br&gt;&lt;br&gt;I do not need any data (the SSD is already formatted). I just want to clear the ATA lock so I can install it as the boot drive in another laptop, as I can&amp;#x27;t afford a new drive right now.&lt;br&gt;&lt;br&gt;Current status:&lt;br&gt;&lt;br&gt;When connected directly via SATA to my desktop PC, I can access and format the SSD normally without any password prompt.&lt;br&gt;&lt;br&gt;When installed in the target laptop, the BIOS blocks boot and asks for the HDD password.&lt;br&gt;&lt;br&gt;Standard Linux hdparm commands (--security-disable / --security-erase) fail because I don&amp;#x27;t know either password.&lt;br&gt;&lt;br&gt;Is there any way to wipe the ATA security state without the original laptop or password—for example, using a Kingston/Phison/SMI MPTool (firmware reflash) on my desktop PC, or is this SSD permanently locked out from being used as a boot drive in laptops? &lt;br&gt;&lt;br&gt;Thanks for any help!</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxtv05/forgot_ata_password_on_kingston_240gb_25_sata_ssd/"/>
+    <published>2026-12-31T03:33:37.395000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yxtor2/absolute_noob_nothing_shows_up_in_kiwix/</id>
+    <title>Absolute Noob, nothing shows up in Kiwix</title>
+    <updated>2026-12-31T03:24:44.233000+00:00</updated>
+    <author>
+      <name>/u/babganoosh1</name>
+    </author>
+    <content type="html">Already tried to update and install using Bazaar, and re installed Debian (and updated) to have a fresh slate &lt;a href="https://www.reddit.com/r/Kiwix/comments/1ywy2in/absolute_noob_nothing_shows_up_in_kiwix/"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxtor2/absolute_noob_nothing_shows_up_in_kiwix/"/>
+    <published>2026-12-31T03:24:44.233000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yxtgbg/help_w_options_internal_ssd_for_linuxexternal_ssd/</id>
+    <title>Help w/ options: Internal SSD for Linux/External SSD for Windows?</title>
+    <updated>2026-12-31T03:13:04.686000+00:00</updated>
+    <author>
+      <name>/u/Normal-Variation8921</name>
+    </author>
+    <content type="html">(Incredibly new to all of this FYI) &lt;a href="https://www.reddit.com/r/linuxfornoobs/comments/1yxtdrj/help_w_options_internal_ssd_for_linuxexternal_ssd/"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxtgbg/help_w_options_internal_ssd_for_linuxexternal_ssd/"/>
+    <published>2026-12-31T03:13:04.686000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yxsljn/thinking_on_trying_debian_after_half_a_year_of/</id>
+    <title>Thinking on trying debian after half a year of linux mint debian</title>
+    <updated>2026-12-31T02:31:01.899000+00:00</updated>
+    <author>
+      <name>/u/ParrotttPlayer</name>
+    </author>
+    <content type="html">I installed debian xfce fro a friend old today, and that got me thinking if i should try debian on my main setup. What would be big differences from such switch? I know that desktop enviroment is the main thing, but if it can be configured with a gtk file, i already have one saved. I don&amp;#x27;t use much bleeding edge programs, but would there be a graphical software manager? I would like to know what you think, and which de i should try</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxsljn/thinking_on_trying_debian_after_half_a_year_of/"/>
+    <published>2026-12-31T02:31:01.899000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yxoyom/upgrading_wine_on_ubuntu_removes_wine/</id>
+    <title>Upgrading Wine on Ubuntu Removes Wine</title>
+    <updated>2026-12-30T23:42:22.361000+00:00</updated>
+    <author>
+      <name>/u/dark-welkin</name>
+    </author>
+    <content type="html">I want to upgrade wine from version 10 to 11 on Ubuntu 26.04 (Resolute). I followed the instructions on Wine&amp;#x27;s website, but installing wine seems to remove the wine command. What is going on here? &lt;br&gt;&lt;br&gt;$ wine --version&lt;br&gt;wine-10.0 (Ubuntu 10.0~repack-12ubuntu1)&lt;br&gt;&lt;br&gt;$ sudo wget -NP /etc/apt/sources.list.d/ https://dl.winehq.org/wine-builds/ubuntu/dists/resolute/winehq-resolute.sources&lt;br&gt;--2026-12-30 17:36:56--  https://dl.winehq.org/wine-builds/ubuntu/dists/resolute/winehq-resolute.sources&lt;br&gt;Resolving dl.winehq.org (dl.winehq.org)... 2a04:4e42:83::729, 146.75.78.217&lt;br&gt;Connecting to dl.winehq.org (dl.winehq.org)|2a04:4e42:83::729|:443... connected.&lt;br&gt;HTTP request sent, awaiting response... 304 Not Modified&lt;br&gt;File ‘/etc/apt/sources.list.d/winehq-resolute.sources’ not modified on server. Omitting download.&lt;br&gt;&lt;br&gt;$ sudo apt update&lt;br&gt;Hit:1 https://dl.winehq.org/wine-builds/ubuntu resolute InRelease&lt;br&gt;...&lt;br&gt;&lt;br&gt;$ sudo apt install --install-recommends winehq-stable&lt;br&gt;The following packages were automatically installed and are no longer required:&lt;br&gt;  libwine  libz-mingw-w64  wine-common  wine64&lt;br&gt;Use &amp;#x27;sudo apt autoremove&amp;#x27; to remove them.&lt;br&gt;&lt;br&gt;Installing:&lt;br&gt;  winehq-stable&lt;br&gt;                                                                                                      &lt;br&gt;REMOVING:&lt;br&gt;  wine&lt;br&gt;...&lt;br&gt;$ which wine&lt;br&gt;$</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxoyom/upgrading_wine_on_ubuntu_removes_wine/"/>
+    <published>2026-12-30T23:42:22.361000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yxobw8/how_is_ai_making_desktop_linux_better_or_is_it/</id>
+    <title>How is AI making desktop Linux better? Or is it?</title>
+    <updated>2026-12-30T23:13:50.763000+00:00</updated>
+    <author>
+      <name>/u/sir_culo</name>
+    </author>
+    <content type="html">I use Linux back with suse 8.0 and I probably stopped using it around 2014 or so. it was refreshing but it was so frustrating because of the drivers and I just didn&amp;#x27;t want to configure my machine. I just wanted to use it. &lt;br&gt;&lt;br&gt;Now it looks like Linux is finally ready? I&amp;#x27;d like to use it to make music as well as just regular old general desktop user stuff. &lt;br&gt;&lt;br&gt;I&amp;#x27;m curious as to whether AI has enabled development and bug squashing on Linux to go much faster. I imagine it has. What are you all seeing? Are the consumer level apps getting much better much faster? &lt;br&gt;&lt;br&gt;Looking to load mint or fedora or Ubuntu onto a USB stick and see what happens.</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxobw8/how_is_ai_making_desktop_linux_better_or_is_it/"/>
+    <published>2026-12-30T23:13:50.763000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yxo6p7/big_problem/</id>
+    <title>Big problem</title>
+    <updated>2026-12-30T23:07:28.252000+00:00</updated>
+    <author>
+      <name>/u/Pulomg</name>
+    </author>
+    <content type="html">On every Linux distribution I install and use Discord, there are huge bugs and I don&amp;#x27;t understand why only on Mint there is no bug, but I would like to switch to Debian or Cachy</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxo6p7/big_problem/"/>
+    <published>2026-12-30T23:07:28.252000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yxnv65/external_ssd_problem/</id>
+    <title>External SSD problem</title>
+    <updated>2026-12-30T22:53:17.265000+00:00</updated>
+    <author>
+      <name>/u/Skiting</name>
+    </author>
+    <content type="html">Hi, I&amp;#x27;ve recently bought a Verbatim Vx500 to install Linux on it so my welded 256GB internal storage won&amp;#x27;t suffer from dual-boot. Unfortunately, I tried installing many distros on it (OpenSUSE, MX Linux, Mint, Artix, ...) and absolutely nothing works. I&amp;#x27;ve tried partitionning the storage myself manually, diable AUS filter but it won&amp;#x27;t work aswell. Apparently the ASMedia system is known for not being OS-friendly. Everytime I tried unblocking it and install Linux, everytime it switched it&amp;#x27;s name from /dev/sdc through /dev/sdf. So I wondered if someone already fixed that somehow</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxnv65/external_ssd_problem/"/>
+    <published>2026-12-30T22:53:17.265000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yxmypp/is_linux_secure_by_default/</id>
+    <title>Is Linux secure by default</title>
+    <updated>2026-12-30T22:13:22.173000+00:00</updated>
+    <author>
+      <name>/u/_nazwa_</name>
+    </author>
+    <content type="html">Hi there,Is Linux Secure by default like out of the box? And how would you rate it when it comes to security? &lt;br&gt;&lt;br&gt;Thanks!</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxmypp/is_linux_secure_by_default/"/>
+    <published>2026-12-30T22:13:22.173000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yxmwze/what_confused_you_most_when_you_first_started/</id>
+    <title>What confused you most when you first started using Linux?</title>
+    <updated>2026-12-30T22:11:15.184000+00:00</updated>
+    <author>
+      <name>/u/Sad-Cartographer7023</name>
+    </author>
+    <content type="html">I teach Linux, and someone told me my lessons start too far ahead for a complete beginner. They were right, so I&amp;#x27;m working on that. &lt;br&gt;&lt;br&gt;What did you get stuck on in your first few weeks? The terminal, permissions, vi, installing things, anything. And what finally made it click?</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxmwze/what_confused_you_most_when_you_first_started/"/>
+    <published>2026-12-30T22:11:15.184000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yxlmtv/cant_get_into_live_environment/</id>
+    <title>Can’t get into Live Environment</title>
+    <updated>2026-12-30T21:15:31.920000+00:00</updated>
+    <author>
+      <name>/u/Kaseffera</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/linuxquestions/comments/1yxlmtv/cant_get_into_live_environment/"&gt;Can’t get into Live Environment&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxlmtv/cant_get_into_live_environment/"/>
+    <published>2026-12-30T21:15:31.920000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yxjpo3/ive_been_thinking_about_installing_linux_but_i/</id>
+    <title>Ive been thinking about installing linux but i dont know which distro should i use, what would you suggest?</title>
+    <updated>2026-12-30T19:55:10.830000+00:00</updated>
+    <author>
+      <name>/u/Prize_Spell8530</name>
+    </author>
+    <content type="html">I have a laptop intel with a core i-3-1005G1 and 8gb of ram (that turns like 7 years old in march), ive been thinking about switching to linux recently but im not sure which distro should i use for my pc &lt;br&gt;&lt;br&gt;I have been thinking about using linux mint and bazzite because people have told me linux mint is both beginner-friendly and looks just like windows, however on the other side i like to play videogames A LOT so ive also been interested in using bazzite as ive been told is good to play videogames so i have also been thinking about getting that one &lt;br&gt;&lt;br&gt;Still, im unsure so i would like to know if there are distros way better that would fit my preferences while also making sure it gets the 100% potential of my pc, thx.</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxjpo3/ive_been_thinking_about_installing_linux_but_i/"/>
+    <published>2026-12-30T19:55:10.830000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yxieqm/cachyos_problem/</id>
+    <title>Cachyos problem</title>
+    <updated>2026-12-30T19:03:18.436000+00:00</updated>
+    <author>
+      <name>/u/joo_beenhere_</name>
+    </author>
+    <content type="html">I&amp;#x27;m using cachyos and my games doesn&amp;#x27;t work with lutris steam bottles not a single game I have work example (elden ring/devil may cry5/ god of war 4/ horizon/etc) &lt;br&gt;&lt;br&gt;There&amp;#x27;s only one game that works and I don&amp;#x27;t know how and it&amp;#x27;s (assassin&amp;#x27;s Creed black flag) &lt;br&gt;&lt;br&gt;I want you to help me with this problem and all these games work fine on windows &lt;br&gt;&lt;br&gt;Plus I tried many protons and prefixes and changing many things I hope you guys to help me.</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxieqm/cachyos_problem/"/>
+    <published>2026-12-30T19:03:18.436000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yxgte6/can_i_install_linux_without_a_preexisting_os/</id>
+    <title>Can I install Linux without a preexisting OS?</title>
+    <updated>2026-12-30T18:01:18.371000+00:00</updated>
+    <author>
+      <name>/u/Parking_Link7008</name>
+    </author>
+    <content type="html">Hello! I am quite new to this, so maybe a bit of a novice question... I am hoping to get a framework laptop and install ubuntu or mint. On the framework website it gives me the option to add windows 11 (for an additional cost) or select that I don&amp;#x27;t want any operatimg system. I am assuming I can just select no operatimg system and then install Linux. Juat wanting to check though, in case I do need some kind of existing system for Linux to attach to /write itself on top of?</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxgte6/can_i_install_linux_without_a_preexisting_os/"/>
+    <published>2026-12-30T18:01:18.371000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yxfq1k/adrien_wont_shut_the_fck_down/</id>
+    <title>Adrien won't Shut the F*ck Down!</title>
+    <updated>2026-12-30T17:18:12.484000+00:00</updated>
+    <author>
+      <name>/u/rafalweb</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/linuxquestions/comments/1yxfq1k/adrien_wont_shut_the_fck_down/"&gt;Adrien won&amp;#x27;t Shut the F*ck Down!&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxfq1k/adrien_wont_shut_the_fck_down/"/>
+    <published>2026-12-30T17:18:12.484000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yxfksy/operating_system_block/</id>
+    <title>Operating system block</title>
+    <updated>2026-12-30T17:12:20.699000+00:00</updated>
+    <author>
+      <name>/u/Akashi4354</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/linuxquestions/comments/1yxfksy/operating_system_block/"&gt;Operating system block&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxfksy/operating_system_block/"/>
+    <published>2026-12-30T17:12:20.699000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yxfjaq/best_distro_for_mobile_workstation/</id>
+    <title>best distro for mobile workstation</title>
+    <updated>2026-12-30T17:10:34.981000+00:00</updated>
+    <author>
+      <name>/u/Rhodianer</name>
+    </author>
+    <content type="html">Hi, i just bought a thinkpad p15 gen2 and i dont really know if my usual laptop pick (I.e. MX Linux or Mint xfce) is really suited for this ammount of processing power or if i should opt for something else. I am open for opinions! Thanks!</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxfjaq/best_distro_for_mobile_workstation/"/>
+    <published>2026-12-30T17:10:34.981000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yxfikl/is_linux_not_that_secure_somehow/</id>
+    <title>Is Linux not that secure "somehow"?</title>
+    <updated>2026-12-30T17:09:48.524000+00:00</updated>
+    <author>
+      <name>/u/_nazwa_</name>
+    </author>
+    <content type="html">So I made a post here about GrapheneOS users not liking Linux in the terms of security.One of the individuals that was making that claim was connected with SecureBlue a linux distro.As secureBlue says: &lt;br&gt;&lt;br&gt;&amp;quot;secureblue is for those whose first priority is using Linux, and second priority is security. secureblue does not claim to be the most secure option available on the desktop. We are limited in that regard by the current state of desktop Linux standardization, tooling, and upstream security development. What we aim for instead is to be the most secure option for those who already intend to use Linux. As such, if security is your first priority, secureblue may not be the best option for you.&amp;quot; &lt;br&gt;&lt;br&gt;Does that really REALLY mean that we can&amp;#x27;t trust linux with security or something?</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxfikl/is_linux_not_that_secure_somehow/"/>
+    <published>2026-12-30T17:09:48.524000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yxefsl/is_archiveneonkdeorg_down/</id>
+    <title>Is archive.neon.kde.org down ?</title>
+    <updated>2026-12-30T16:27:16.110000+00:00</updated>
+    <author>
+      <name>/u/KaKi_87</name>
+    </author>
+    <content type="html">https://archive.neon.kde.org/user/dists/noble/InRelease returns &amp;quot;Error 502 - Bad Gateway - CDN77 server is unable to reach website&amp;#x27;s origin server.&amp;quot; &lt;br&gt;&lt;br&gt;Did anyone else notice, are they working on it ?</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxefsl/is_archiveneonkdeorg_down/"/>
+    <published>2026-12-30T16:27:16.110000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yxd6ys/ufw_recommended_settings_for_a_dormitory/</id>
+    <title>Ufw recommended settings for a dormitory</title>
+    <updated>2026-12-30T15:37:51.959000+00:00</updated>
+    <author>
+      <name>/u/ComradeAdidas</name>
+    </author>
+    <content type="html">What should i put my ufw settings for a personal debian laptop used in a dormitory and school?</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxd6ys/ufw_recommended_settings_for_a_dormitory/"/>
+    <published>2026-12-30T15:37:51.959000+00:00</published>
+  </entry>
+</feed>

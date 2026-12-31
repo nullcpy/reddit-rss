@@ -1,0 +1,296 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://www.reddit.com/r/ActuallyOpenSource/.rss</id>
+  <title>r/ActuallyOpenSource</title>
+  <updated>2026-12-31T02:38:05.727000+00:00</updated>
+  <link href="https://www.reddit.com/r/ActuallyOpenSource/" rel="alternate"/>
+  <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <subtitle>Atom feed for r/ActuallyOpenSource</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yxsqlu/weatherpin_add_any_location_to_gnome_weather/</id>
+    <title>Weatherpin: Add any location to Gnome Weather</title>
+    <updated>2026-12-31T02:38:05.727000+00:00</updated>
+    <author>
+      <name>/u/starphish</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/64xialkr3tai1.png" alt="Weatherpin: Add any location to Gnome Weather" loading="lazy"&gt; &lt;a href="https://i.redd.it/64xialkr3tai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yxsqlu/weatherpin_add_any_location_to_gnome_weather/"/>
+    <link href="https://i.redd.it/64xialkr3tai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-31T02:38:05.727000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yxsqln/a_lightweight_windows_app_for_assigning_keyboard/</id>
+    <title>A lightweight Windows app for assigning keyboard shortcuts to applications and files</title>
+    <updated>2026-12-31T02:38:05.135000+00:00</updated>
+    <author>
+      <name>/u/Various-Agency-3052</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/98z2c81k4tai1.png" alt="A lightweight Windows app for assigning keyboard shortcuts to applications and files" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yxsqln"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yxsqln/a_lightweight_windows_app_for_assigning_keyboard/"/>
+    <link href="https://i.redd.it/98z2c81k4tai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/7jbxjrul4tai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-31T02:38:05.135000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yxqk2e/rustify_a_gplv3_music_player_that_can_draw_a_map/</id>
+    <title>Rustify, a GPLv3 music player that can draw a map of your songs by how they sound</title>
+    <updated>2026-12-31T00:51:35.790000+00:00</updated>
+    <author>
+      <name>/u/PabloSoage36</name>
+    </author>
+    <content type="html">Rustify plays Spotify playlists, YouTube Music, local files, Navidrome, radio and podcasts from one queue. It runs on Android, Windows, macOS, Linux and iOS, and in a browser from your own server. &lt;br&gt;&lt;br&gt;It listens to your songs once and puts the ones that sound alike together. Then you can walk the map, pick one song to see what goes with it, or ask for something like &amp;quot;calm, for driving at night&amp;quot;. All of that is worked out on your device. &lt;br&gt;&lt;br&gt;It can also take the voice out of a song, split it into drums, bass, voice and the rest, and show its chords as it plays. &lt;br&gt;&lt;br&gt;The license is GPLv3, and there are no ads or tracking. It is a beta, and the songs in the screenshots are made up. Bug reports help me most, above all with the phone or computer you use, since I can only test on a few. &lt;br&gt;&lt;br&gt;Code: https://github.com/PabloSoage/Rustify&lt;br&gt;Website with a demo: https://pablosoage.github.io/Rustify/</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yxqk2e/rustify_a_gplv3_music_player_that_can_draw_a_map/"/>
+    <published>2026-12-31T00:51:35.790000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yxpo49/the_easiest_way_to_build_and_deploy_workflow/</id>
+    <title>The easiest way to build and deploy workflow automations to Cloudflare with AwaitStep</title>
+    <updated>2026-12-31T00:10:07.196000+00:00</updated>
+    <author>
+      <name>/u/codefi_rt</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/0q6gvt0nesai1.png" alt="The easiest way to build and deploy workflow automations to Cloudflare with AwaitStep" loading="lazy"&gt; &lt;a href="https://i.redd.it/0q6gvt0nesai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yxpo49/the_easiest_way_to_build_and_deploy_workflow/"/>
+    <link href="https://i.redd.it/0q6gvt0nesai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-31T00:10:07.196000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yxplaa/hookecho_a_gplv3_radar_viewer_with_a_rust_core/</id>
+    <title>HookEcho, a GPLv3 radar viewer with a Rust core and a customizable web workspace</title>
+    <updated>2026-12-31T00:06:44.026000+00:00</updated>
+    <author>
+      <name>/u/d4vid87</name>
+    </author>
+    <content type="html">I develop HookEcho. It reads weather radar data and lets you follow the same location across multiple maps. The code, build instructions and license are here. &lt;br&gt;&lt;br&gt;https://github.com/d4vid87/hookecho &lt;br&gt;&lt;br&gt;In the desktop browser version, React and FlexLayout handle the workspace. The part I’d like feedback on is how the viewer communicates time. When you link four maps and drag one, the others follow. That spatial alignment can make it look like all four measurements happened at the same instant. &lt;br&gt;&lt;br&gt;For example, in the October 20, 2019 Dallas replay, reflectivity reads 9:28:27 PM CDT and velocity reads 9:28:47 PM. If you show the two side by side, where would you put the 20-second difference so it’s easy to spot even in a narrow pane? &lt;br&gt;&lt;br&gt;To reproduce it, open this scan and choose Dual in Views. &lt;br&gt;&lt;br&gt;https://app.hookecho.io/?dock=focus#goto=KFWS,-96.79,32.923,9.52,2019-10-21T02:25:00Z &lt;br&gt;&lt;br&gt;The viewer is free. I used AI assistance in development and in drafting this post.</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yxplaa/hookecho_a_gplv3_radar_viewer_with_a_rust_core/"/>
+    <published>2026-12-31T00:06:44.026000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yxhtav/videos_didnt_help_me_learn_and_build_so_i_vibe/</id>
+    <title>Videos didn't help me learn and build, so I vibe coded a plugin that does both at once</title>
+    <updated>2026-12-30T18:40:08.757000+00:00</updated>
+    <author>
+      <name>/u/Abde_Villiers17</name>
+    </author>
+    <content type="html">Hey everyone 👋 &lt;br&gt;&lt;br&gt;I could never really learn and build with videos. I&amp;#x27;d watch, but I wasn&amp;#x27;t building anything of my own. So I thought, why not do both at the same time? &lt;br&gt;&lt;br&gt;That became LearnFlow, a free, open source (MIT) plugin that turns your AI assistant into a learn-by-building mentor. &lt;br&gt;&lt;br&gt;You tell it something like &amp;quot;Teach me Spring Boot by building a code judge, 90 min a day&amp;quot; and it: &lt;br&gt;&lt;br&gt;• makes a day-by-day roadmap around your project &lt;br&gt;&lt;br&gt;• explains concepts and lets you try before giving the answer &lt;br&gt;&lt;br&gt;• tests you and brings back your weak topics &lt;br&gt;&lt;br&gt;• remembers your progress and teaching style across sessions &lt;br&gt;&lt;br&gt;It has setup for Claude Code, Codex, Gemini CLI, Copilot CLI, OpenCode, Cline and others. Some have had much less testing than others. &lt;br&gt;&lt;br&gt;Honest disclaimer: it&amp;#x27;s fully vibe coded. It has automated tests, but it needs real people using it for real learning. &lt;br&gt;&lt;br&gt;I&amp;#x27;d love your help: &lt;br&gt;&lt;br&gt;• Try it and tell me what felt useful, confusing or broken &lt;br&gt;&lt;br&gt;• Suggest features or better ways to teach &lt;br&gt;&lt;br&gt;• Contribute: bug fixes, docs, testing on other tools, anything. Beginners are very welcome &lt;br&gt;&lt;br&gt;Repo: https://github.com/MohitAgarwal17/learnflow &lt;br&gt;&lt;br&gt;Quick start in Claude Code (needs Node.js): &lt;br&gt;&lt;br&gt;/plugin marketplace add MohitAgarwal17/learnflow &lt;br&gt;&lt;br&gt;/plugin install learnflow@learnflow &lt;br&gt;&lt;br&gt;Blunt feedback is welcome. Thanks for checking it out!</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yxhtav/videos_didnt_help_me_learn_and_build_so_i_vibe/"/>
+    <published>2026-12-30T18:40:08.757000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yxgaa4/android_pc_remote_thumb_remote/</id>
+    <title>Android PC Remote [Thumb Remote]</title>
+    <updated>2026-12-30T17:40:25.587000+00:00</updated>
+    <author>
+      <name>/u/pablitohernandez</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/4qu1joa0hqai1.png" alt="Android PC Remote [Thumb Remote]" loading="lazy"&gt; &lt;a href="https://i.redd.it/4qu1joa0hqai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yxgaa4/android_pc_remote_thumb_remote/"/>
+    <link href="https://i.redd.it/4qu1joa0hqai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-30T17:40:25.587000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yxbubt/built_a_liquid_glass_island_for_windows_11_that/</id>
+    <title>built a liquid glass island for windows 11 that handles claude code prompts and like 15 other things</title>
+    <updated>2026-12-30T14:41:58.912000+00:00</updated>
+    <author>
+      <name>/u/isit_anubhav</name>
+    </author>
+    <content type="html">hey lovely people, give it a try. i hope you will enjoy it. if you like it just give me a star plz plz plz &lt;a href="https://www.reddit.com/r/ClaudeCoding/comments/1yxas2f/built_a_liquid_glass_island_for_windows_11_that/"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yxbubt/built_a_liquid_glass_island_for_windows_11_that/"/>
+    <published>2026-12-30T14:41:58.912000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yxbd4f/is_ai_changing_the_way_we_contribute_to_open/</id>
+    <title>Is AI Changing the Way We Contribute to Open Source?</title>
+    <updated>2026-12-30T14:21:08.196000+00:00</updated>
+    <author>
+      <name>/u/commitpy</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yxbd4f/is_ai_changing_the_way_we_contribute_to_open/"&gt;Is AI Changing the Way We Contribute to Open Source?&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yxbd4f/is_ai_changing_the_way_we_contribute_to_open/"/>
+    <published>2026-12-30T14:21:08.196000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yx6qth/whatsapp_clone_but_no_setup_signup_or_server/</id>
+    <title>WhatsApp Clone... But no Setup, Signup or Server</title>
+    <updated>2026-12-30T10:14:31.231000+00:00</updated>
+    <author>
+      <name>/u/Accurate-Screen8774</name>
+    </author>
+    <content type="html">I would like to share my project to get it out there too see what I&amp;#x27;ve overlooked. It isn&amp;#x27;t ready to replace any existing app or service. Please use responsibly.&lt;br&gt;&lt;br&gt;Demo: https://dim.glitr.io&lt;br&gt;&lt;br&gt;Code: https://github.com/positive-intentions/dimim&lt;br&gt;&lt;br&gt;Docs: https://glitr.io/docs/technical/research-and-development/dim/dimim&lt;br&gt;&lt;br&gt;It’s a fairly a unique stack and architecture in contrast to the traditional approach with mainstream messaging apps. To put it briefly, its a WebComponent-based frontend with no backend, WebRTC is used to establish a E2EE connection. There are nuances in the approach that can allow for:&lt;br&gt;&lt;br&gt;No installation or registration&lt;br&gt;&lt;br&gt;Local-first cryptography and storage&lt;br&gt;&lt;br&gt;No transpilation&lt;br&gt;&lt;br&gt;No tooling&lt;br&gt;&lt;br&gt;Works from index.html&lt;br&gt;&lt;br&gt;Users can use an OS, browser and network they trust&lt;br&gt;&lt;br&gt;Aiming for something that could be described as a vanilla JS &amp;quot;decentralized microfrontend architecture&amp;quot;, we can abstract complexity into seperate repositories to manage reusble functionality.&lt;br&gt;&lt;br&gt;The npm ecosystem is useful because you can have things like storybook, unit-testing and browser automation tools. So to see what is possible with the pure javascript approach, I created runTests.html. Like the main app, the code is just plain javascript and so it can be imported and tested in with live statics. The testing functionality here is especially far from finished. This is an important feature to do it properly because it would be doing a lot of heavy lifting as the project improves.&lt;br&gt;&lt;br&gt;To avoid vibecoded cryptography, the aim here is to avoid handling encryption where possible. Browsers that support webrtc, will have their own mechanisms for managing encryption (as required by the spec). The keys will not be accessible from app-level JS code. For security best-practice, users should use an OS, browser and network they trust.&lt;br&gt;&lt;br&gt;IMPORTANT DISCLAIMER: This is my own project. I am using AI. This is my own investigation to see what is possible. Its unreviewed, unaudited and far from finished. The details and documenttion around my project are intended for myself. Open-source for transparency, testing and demo purposes only. There will be breaking changes.&lt;br&gt;&lt;br&gt;I hope the documentation and source is clear enough for the basics, but feel free to reach out for clarity.&lt;br&gt;&lt;br&gt;Framework guide: https://glitr.io/docs/technical/research-and-development/dim/getting-started &lt;a href="https://github.com/positive-intentions/dimim"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yx6qth/whatsapp_clone_but_no_setup_signup_or_server/"/>
+    <published>2026-12-30T10:14:31.231000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1ywxlpf/ik_heb_een_notch_voor_windows_gemaakt_met_een/</id>
+    <title>Ik heb een notch voor Windows gemaakt, met een klein robotje/mascotte erin (gratis en opensource)</title>
+    <updated>2026-12-30T01:44:44.158000+00:00</updated>
+    <author>
+      <name>/u/LucasDelcloo</name>
+    </author>
+    <content type="html">&lt;img src="https://v.redd.it/kg0ctzclqlai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801293583%2COWVlYTRiM2QyZDY5NzYzNTJiMGQ3YjcyY2VjOWUzZDZiNThlN2JkZjVkZWU1ZDRjZGY0MjAwNWUwZDQ3MzAyYQ%3D%3D" alt="Ik heb een notch voor Windows gemaakt, met een klein robotje/mascotte erin (gratis en opensource)" loading="lazy"&gt; &lt;a href="https://v.redd.it/kg0ctzclqlai1"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1ywxlpf/ik_heb_een_notch_voor_windows_gemaakt_met_een/"/>
+    <link href="https://v.redd.it/kg0ctzclqlai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801293583%2COWVlYTRiM2QyZDY5NzYzNTJiMGQ3YjcyY2VjOWUzZDZiNThlN2JkZjVkZWU1ZDRjZGY0MjAwNWUwZDQ3MzAyYQ%3D%3D"/>
+    <published>2026-12-30T01:44:44.158000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1ywskvw/used_claude_to_make_myself_a_windows_pc/</id>
+    <title>Used claude to make myself a windows pc performance monitor. Free and oss, check it out if you'd like and leave feedback! &lt;3</title>
+    <updated>2026-12-29T22:00:01.623000+00:00</updated>
+    <author>
+      <name>/u/5ollys</name>
+    </author>
+    <content type="html">Howdy! I work as a SWE and love using grafana dashboards, but I wanted my own custom dashboard for my own pc without needing to worry about prometheus or grafana setups so I used claude and codex to make swissolly. &lt;br&gt;&lt;br&gt;It tracks pc performance metrics like cpu usage or memory usage, or disk space and displays them in a time-series manner so you can collect data and see how your pc did a day ago, a month ago, etc. It&amp;#x27;s free and oss, check it out and lmk what ya think! Just pushed a new version today with an auto update button. &lt;a href="https://www.reddit.com/r/foss/comments/1ywsk6u/used_claude_to_make_myself_a_windows_pc/"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1ywskvw/used_claude_to_make_myself_a_windows_pc/"/>
+    <published>2026-12-29T22:00:01.623000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1ywrkmb/i_made_a_free_agent_skill_that_ports_a_codebase/</id>
+    <title>I made a free agent skill that ports a codebase to Rust</title>
+    <updated>2026-12-29T21:16:40.184000+00:00</updated>
+    <author>
+      <name>/u/Confident-Lie4436</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/ActuallyOpenSource/comments/1ywrkmb/i_made_a_free_agent_skill_that_ports_a_codebase/"&gt;I made a free agent skill that ports a codebase to Rust&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1ywrkmb/i_made_a_free_agent_skill_that_ports_a_codebase/"/>
+    <published>2026-12-29T21:16:40.184000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1ywrgks/native_apple_music_written_in_rust/</id>
+    <title>Native Apple Music Written in Rust!</title>
+    <updated>2026-12-29T21:12:03.620000+00:00</updated>
+    <author>
+      <name>/u/Motor-Kiwi-279</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/28wryccydkai1.jpeg" alt="Native Apple Music Written in Rust!" loading="lazy"&gt; &lt;a href="https://i.redd.it/28wryccydkai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1ywrgks/native_apple_music_written_in_rust/"/>
+    <link href="https://i.redd.it/28wryccydkai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-29T21:12:03.620000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1ywqre2/gannet_a_crossplatform_alternative_for_teracopy/</id>
+    <title>gannet: A cross-platform alternative for Teracopy and localsend in one app</title>
+    <updated>2026-12-29T20:43:36.207000+00:00</updated>
+    <author>
+      <name>/u/h_toothroot</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/jz9208qr8kai1.png" alt="gannet: A cross-platform alternative for Teracopy and localsend in one app" loading="lazy"&gt; &lt;a href="https://i.redd.it/jz9208qr8kai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1ywqre2/gannet_a_crossplatform_alternative_for_teracopy/"/>
+    <link href="https://i.redd.it/jz9208qr8kai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-29T20:43:36.207000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1ywkq14/athanscribe_v011_an_opensource_localfirst_burmese/</id>
+    <title>AthanScribe v0.1.1 — an open-source, local-first Burmese speech-to-text app in Rust (Tauri v2, ort, Qwen3-ASR)</title>
+    <updated>2026-12-29T16:46:15.019000+00:00</updated>
+    <author>
+      <name>/u/ko-nay</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/ActuallyOpenSource/comments/1ywkq14/athanscribe_v011_an_opensource_localfirst_burmese/"&gt;AthanScribe v0.1.1 — an open-source, local-first Burmese speech-to-text app in Rust (Tauri v2, ort, Qwen3-ASR)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1ywkq14/athanscribe_v011_an_opensource_localfirst_burmese/"/>
+    <published>2026-12-29T16:46:15.019000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yw7red/pley_a_fast_modern_media_server_december_update/</id>
+    <title>Pley, a fast modern media server - December update</title>
+    <updated>2026-12-29T05:30:30.262000+00:00</updated>
+    <author>
+      <name>/u/Zenpher</name>
+    </author>
+    <content type="html">&lt;img src="https://v.redd.it/0pzkfbgopfai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801293583%2CN2E2ODAzMmM3NzUwZmQxZjEzNmI1NTk5ZWU0Njc3N2Y1NTQyMTJlNmFkMGUwYzY2Mjg5N2RiMDNlZDYzMDE1YQ%3D%3D" alt="Pley, a fast modern media server - December update" loading="lazy"&gt; &lt;a href="https://v.redd.it/0pzkfbgopfai1"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yw7red/pley_a_fast_modern_media_server_december_update/"/>
+    <link href="https://v.redd.it/0pzkfbgopfai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801293583%2CN2E2ODAzMmM3NzUwZmQxZjEzNmI1NTk5ZWU0Njc3N2Y1NTQyMTJlNmFkMGUwYzY2Mjg5N2RiMDNlZDYzMDE1YQ%3D%3D"/>
+    <published>2026-12-29T05:30:30.262000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yw40n5/i_built_bytetrim_a_free_open_source_app_that/</id>
+    <title>I built ByteTrim: a free, open source app that compresses files to an exact size and strips hidden metadata Macos/linux/windows</title>
+    <updated>2026-12-29T02:21:19.966000+00:00</updated>
+    <author>
+      <name>/u/Due-Vermicelli-9679</name>
+    </author>
+    <content type="html">&lt;img src="https://v.redd.it/58pgw467seai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801293583%2CYzgwY2U5ZGFhNjQzOGNhZmJhMWI1MDVlOTU4MDNmM2Q0MjU2MTUxNWI4MDIzMWNjN2JkYjIwMjk3NmY3ZDIwMg%3D%3D" alt="I built ByteTrim: a free, open source app that compresses files to an exact size and strips hidden metadata Macos/linux/windows" loading="lazy"&gt; &lt;a href="https://v.redd.it/58pgw467seai1"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yw40n5/i_built_bytetrim_a_free_open_source_app_that/"/>
+    <link href="https://v.redd.it/58pgw467seai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801293583%2CYzgwY2U5ZGFhNjQzOGNhZmJhMWI1MDVlOTU4MDNmM2Q0MjU2MTUxNWI4MDIzMWNjN2JkYjIwMjk3NmY3ZDIwMg%3D%3D"/>
+    <published>2026-12-29T02:21:19.966000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yvyx6l/introducing_bloodcore_a_utility_library_for_blood/</id>
+    <title>🩸 Introducing BloodCore — A utility library for Blood</title>
+    <updated>2026-12-28T22:31:16.781000+00:00</updated>
+    <author>
+      <name>/u/Rch-Caesar</name>
+    </author>
+    <content type="html">I&amp;#x27;m happy to introduce BloodCore, an open-source utility library built to make everyday development with Blood easier. &lt;br&gt;&lt;br&gt;It started from a simple problem: some basic operations in Blood required more code than expected. &lt;br&gt;&lt;br&gt;So I decided to build reusable utilities and share them with the community. &lt;br&gt;&lt;br&gt;Current modules:&lt;br&gt;&lt;br&gt;&amp;quot;bldc.io&amp;quot;&lt;br&gt;&lt;br&gt;&amp;quot;bldc.math&amp;quot;&lt;br&gt;&lt;br&gt;&amp;quot;bldc.convert&amp;quot;&lt;br&gt;&lt;br&gt;&amp;quot;bldc.string&amp;quot;&lt;br&gt;&lt;br&gt;BloodCore is an evolving project, and community feedback and contributions are welcome. &lt;br&gt;&lt;br&gt;Whether you want to use it, report a bug, suggest a feature, or contribute code, you&amp;#x27;re welcome! &lt;br&gt;&lt;br&gt;GitHub: https://github.com/rachedi-v3x/bloodcore &lt;br&gt;&lt;br&gt;Let&amp;#x27;s build the Blood ecosystem together. 🩸</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yvyx6l/introducing_bloodcore_a_utility_library_for_blood/"/>
+    <published>2026-12-28T22:31:16.781000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yvr5p3/what_if_iobit_driver_booster_and_nvcleanstall_had/</id>
+    <title>What if IOBit Driver Booster and NVCleanstall had a FOSS, WinUI baby?</title>
+    <updated>2026-12-28T17:16:49.881000+00:00</updated>
+    <author>
+      <name>/u/OHrsdmn12</name>
+    </author>
+    <content type="html">A driver debloating tool like NVCleanstall for both NVIDIA and AMD + an open-source driver updater, just like SDIO - but wtih a native, beautiful interface and only official sources. No weird driverpacks with an unknown origin.&lt;br&gt;&lt;br&gt;My friend Dyduś (polish nickname, haha!) made this app - it&amp;#x27;s still getting updated but even now it feels like a gamechanger. It&amp;#x27;s weird nobody made an AIO like this before lol &lt;a href="https://github.com/xNexon501/dydus"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yvr5p3/what_if_iobit_driver_booster_and_nvcleanstall_had/"/>
+    <published>2026-12-28T17:16:49.881000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yvkl3v/a_backup_you_can_check_before_wiping_your_phone/</id>
+    <title>A backup you can check before wiping your phone. How do you check yours?</title>
+    <updated>2026-12-28T12:34:40.014000+00:00</updated>
+    <author>
+      <name>/u/Cultural_Excuse1701</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/io29zjtnoaai1.png" alt="A backup you can check before wiping your phone. How do you check yours?" loading="lazy"&gt; &lt;a href="https://i.redd.it/io29zjtnoaai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yvkl3v/a_backup_you_can_check_before_wiping_your_phone/"/>
+    <link href="https://i.redd.it/io29zjtnoaai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-28T12:34:40.014000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yvd5jf/whatareyousaying_ways_explainable_speechtotext/</id>
+    <title>WhatAreYouSaying (WAYS): explainable speech-to-text ASR models. What are you building?</title>
+    <updated>2026-12-28T05:15:21.935000+00:00</updated>
+    <author>
+      <name>/u/buildforpeople_dev</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/oe31i7ybi8ai1.jpeg" alt="WhatAreYouSaying (WAYS): explainable speech-to-text ASR models. What are you building?" loading="lazy"&gt; &lt;a href="https://i.redd.it/oe31i7ybi8ai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yvd5jf/whatareyousaying_ways_explainable_speechtotext/"/>
+    <link href="https://i.redd.it/oe31i7ybi8ai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-28T05:15:21.935000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yv0qfs/dutch_education_erp_community_developing/</id>
+    <title>Dutch education ERP / community developing</title>
+    <updated>2026-12-27T19:29:51.557000+00:00</updated>
+    <author>
+      <name>/u/Minimum_Leave_9844</name>
+    </author>
+    <content type="html">I&amp;#x27;m currently developing a software platform intended to support a new school that I eventually want to establish. The goal is that an online school can fulfill its entire business processes through the ERP. &lt;br&gt;&lt;br&gt;I&amp;#x27;m a big supporter of open-source development, and my long-term goal is to make the entire platform open source. However, during the development and establishment of the school, I would like to retain some competitive advantage and prevent others from immediately reusing the entire codebase to establish a competing organisation. &lt;br&gt;&lt;br&gt;I&amp;#x27;m considering a source-available licensing model that would allow people to inspect the code, contribute improvements, develop plugins and create modifications, while temporarily restricting competing commercial use. &lt;br&gt;&lt;br&gt;Once the school would be established and running for a fee years, I consider transitioning the license to open source. I’m aware that source-available software is not considered open source, and I&amp;#x27;ve been looking into models such as the BSL, FSL and delayed open-source publication. &lt;br&gt;&lt;br&gt;What I&amp;#x27;m particularly interested in is the perspective of people who actively contribute to open-source software.&lt;br&gt;&lt;br&gt;Would you personally contribute to a project under these conditions? Or what drives you to contribute to a project in the first place?&lt;br&gt;&lt;br&gt;Is there an existing licensing or governance model that you think strikes a fair balance between protecting an organisation during its early stages and encouraging community-driven development?&lt;br&gt;&lt;br&gt;I&amp;#x27;m interested in both positive and critical points of view.</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yv0qfs/dutch_education_erp_community_developing/"/>
+    <published>2026-12-27T19:29:51.557000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yuskzr/i_built_company_agents_a_selfhosted_way_for_your/</id>
+    <title>I built Company Agents, a self-hosted way for your AI to talk directly to a business (Apache 2.0)</title>
+    <updated>2026-12-27T13:36:04.087000+00:00</updated>
+    <author>
+      <name>/u/ferdbons</name>
+    </author>
+    <content type="html">The internet was built for humans. Now we’re teaching AI to accept cookies and hunt for buttons we can barely find ourselves. I keep thinking we missed a step. &lt;br&gt;&lt;br&gt;If I ask my AI to move a delivery to Friday, why can’t it just ask the store’s AI? &lt;br&gt;&lt;br&gt;I built Company Agents to try that approach. It’s free, self-hosted and licensed under Apache 2.0. Each business picks the services it offers. Directions can come from an approved list. Rescheduling a delivery takes a custom connection to the company’s software. &lt;br&gt;&lt;br&gt;In the demo the store checks its calendar, my agent asks if 2–4 pm works, I confirm, and the store checks again before saving. It’s a simulation. The bit I wanted to get right is who gets to say yes and who actually writes the change. &lt;br&gt;&lt;br&gt;The business owns that connection. Different compatible personal agents can use it over A2A. &lt;br&gt;&lt;br&gt;Source and setup → https://github.com/ferdinandobons/company-agents &lt;br&gt;&lt;br&gt;50-second demo → https://companyagents.org/#watch &lt;br&gt;&lt;br&gt;My bet is that websites eventually disappear as the place we go to get things done. For anyone running your own software, what’s the first service you’d trust an outside agent to request?</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yuskzr/i_built_company_agents_a_selfhosted_way_for_your/"/>
+    <published>2026-12-27T13:36:04.087000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yub7nq/smoothwheel_051_mit_testing_what_happens_when_you/</id>
+    <title>SmoothWheel 0.5.1 (MIT) — testing what happens when you reverse a mouse wheel between frames on macOS</title>
+    <updated>2026-12-26T21:37:50.166000+00:00</updated>
+    <author>
+      <name>/u/Shoddy-Budget-491</name>
+    </author>
+    <content type="html">I maintain SmoothWheel, a Swift and AppKit menu bar app that smooths the steps of a physical mouse wheel. It leaves continuous trackpad scrolling alone. The code is MIT-licensed and the app has no third-party runtime dependencies. &lt;br&gt;&lt;br&gt;One of the fixes in 0.5.1 came down to a timing question. Suppose you’re scrolling down, the Mac misses a few frames, and you scroll up 1 ms before the next frame. How long have you been scrolling up? &lt;br&gt;&lt;br&gt;Only 1 ms. If the engine uses the whole time since the previous frame, it gives the new direction a head start. You can jump past the line you were trying to get back to. &lt;br&gt;&lt;br&gt;Here’s the regression test in the 0.5.1 source. It skips five ticks at a simulated 120 Hz, reverses the wheel, then compares the output with a fresh scroll starting at that exact instant. Both the timestamps and the distances have to match. You can run it without granting the test process Accessibility access. &lt;br&gt;&lt;br&gt;The release also evens out slow wheel steps. I’d welcome reports from people with horizontal tilt wheels. If you reverse the horizontal scroll while the page is still moving vertically, does the vertical motion stay steady? Your mouse model and the app you tried it in would help me reproduce any issues. &lt;br&gt;&lt;br&gt;The app itself needs Accessibility access to process wheel events. The free download is for Apple Silicon on macOS 13+, ad-hoc signed and not notarized.</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yub7nq/smoothwheel_051_mit_testing_what_happens_when_you/"/>
+    <published>2026-12-26T21:37:50.166000+00:00</published>
+  </entry>
+</feed>
