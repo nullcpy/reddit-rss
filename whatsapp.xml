@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-31T19:21:22.301000+00:00</updated>
+  <updated>2026-12-31T20:59:18.796000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yydyth/we_need_a_recorded_voice_call_mode_with_consent/</id>
+    <title>We need a Recorded Voice Call mode with consent built-in</title>
+    <updated>2026-12-31T20:59:18.796000+00:00</updated>
+    <author>
+      <name>/u/Rapha_elix</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/e07mjv8ilyai1.jpeg" alt="We need a Recorded Voice Call mode with consent built-in" loading="lazy"&gt; &lt;a href="https://i.redd.it/e07mjv8ilyai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yydyth/we_need_a_recorded_voice_call_mode_with_consent/"/>
+    <link href="https://i.redd.it/e07mjv8ilyai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T20:59:18.796000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yybx0s/researchers_find_198_analytics_fields_for_a/</id>
     <title>Researchers find 198 analytics fields for a single WhatsApp chat on Mac</title>
@@ -27,16 +39,5 @@
     <content type="html">Anyone else getting hundreds of WhatsApp registration code alerts a day? &lt;br&gt;&lt;br&gt;For the past few days, I’ve been getting hundreds of messages a day from WhatsApp’s verified account saying someone requested a registration code for my number. I use WhatsApp Business and haven’t requested any codes. Now I’m getting them at the email address linked to my account too. &lt;br&gt;&lt;br&gt;A lot of people I know are seeing the same thing. Is this happening elsewhere? Has anyone found a way to stop the requests?</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yyadg2/whatsapp_registration_code/"/>
     <published>2026-12-31T18:12:16.629000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yy9g4x/entire_conversation_history_gone/</id>
-    <title>entire conversation history gone....</title>
-    <updated>2026-12-31T17:31:01.123000+00:00</updated>
-    <author>
-      <name>/u/Withnail69</name>
-    </author>
-    <content type="html">Deleted a missed call on the desktop version of whatsapp and entire chat history with that person has gone. ChatGPT idiotically told me to delete the app and restore from backup now not only have I lost that conversation but every single conversation from the last two weeks. I don&amp;#x27;t understand where the chat went when all I did was delete a missed call</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yy9g4x/entire_conversation_history_gone/"/>
-    <published>2026-12-31T17:31:01.123000+00:00</published>
   </entry>
 </feed>

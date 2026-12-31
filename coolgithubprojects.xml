@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-31T20:12:44.333000+00:00</updated>
+  <updated>2026-12-31T20:57:23.143000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yydxhk/chesscom_game_review_sucks_so_i_built_my_own/</id>
+    <title>Chess.com game review sucks so I built my own</title>
+    <updated>2026-12-31T20:57:23.143000+00:00</updated>
+    <author>
+      <name>/u/sankilo_dev</name>
+    </author>
+    <content type="html">I wanted to review my games without hitting a paywall, so I made CroissMate. It runs Stockfish on your own device. You can play against it and see how good each move was while you play, or paste a PGN and get a full review with accuracy, move ratings and the better move when you miss one. It works on Windows and Android, it&amp;#x27;s free and the code is open. This is still a beta, so the ratings won&amp;#x27;t always match Chess.com and you&amp;#x27;ll probably find some bugs. I&amp;#x27;d really like to hear what feels wrong or what you would add &lt;a href="https://github.com/Duckdevv/croissmate"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yydxhk/chesscom_game_review_sucks_so_i_built_my_own/"/>
+    <published>2026-12-31T20:57:23.143000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyd11i/stilldisk_gplv3_alpha_standalone_windows_live/</id>
     <title>Stilldisk (GPLv3, Alpha) - standalone Windows live disk-imaging backup tool, looking for testers and code review</title>
@@ -27,16 +38,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yyc7fj/guys_i_made_a_discord_bot_project_markov_chain/"&gt;Guys i made a discord bot project markov chain with a bit of ai so just watch and if you can star and fork if you can&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyc7fj/guys_i_made_a_discord_bot_project_markov_chain/"/>
     <published>2026-12-31T19:34:54.027000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyc3mw/github_danutu89safepit_sandboxes_for_ai_agents_on/</id>
-    <title>GitHub - Danutu89/safepit: Sandboxes for AI agents, on your own server. Each one is isolated with Firecracker or gVisor and reaches only the websites you allow.</title>
-    <updated>2026-12-31T19:29:57.343000+00:00</updated>
-    <author>
-      <name>/u/Old_Zucchini2091</name>
-    </author>
-    <content type="html">I built Safepit with Claude: open-source sandboxes for coding agents, on your own server.&lt;br&gt;&lt;br&gt;`sp code` gives you a fresh Linux machine with Claude Code on it, and you open it over SSH. By default it reaches Claude, Codex, npm, PyPI and GitHub, and nothing else. Since 26 December my own coding agents, Claude Code included, have worked in a Safepit sandbox.&lt;br&gt;&lt;br&gt;Free, Apache 2.0. It&amp;#x27;s a prerelease and not ready for production.&lt;br&gt;&lt;br&gt;https://github.com/Danutu89/safepit &lt;a href="https://github.com/Danutu89/safepit"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyc3mw/github_danutu89safepit_sandboxes_for_ai_agents_on/"/>
-    <published>2026-12-31T19:29:57.343000+00:00</published>
   </entry>
 </feed>

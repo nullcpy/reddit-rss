@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/degoogle/.rss</id>
   <title>r/degoogle</title>
-  <updated>2026-12-31T20:18:02.679000+00:00</updated>
+  <updated>2026-12-31T21:04:28.242000+00:00</updated>
   <link href="https://www.reddit.com/r/degoogle/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/degoogle</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yye329/i_dont_know_how_but_somehow_i_have_2_google/</id>
+    <title>I don't know how, but somehow I have 2 Google accounts. One I pay extra for storage for photos and such. The other says i need to say for storage. What should I do?</title>
+    <updated>2026-12-31T21:04:28.242000+00:00</updated>
+    <author>
+      <name>/u/Affectionate-Gear447</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/degoogle/comments/1yye329/i_dont_know_how_but_somehow_i_have_2_google/"&gt;I don&amp;#x27;t know how, but somehow I have 2 Google accounts. One I pay extra for storage for photos and such. The other says i need to say for storage. What should I do?&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yye329/i_dont_know_how_but_somehow_i_have_2_google/"/>
+    <published>2026-12-31T21:04:28.242000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/degoogle/comments/1yyd4yx/ive_spent_the_last_6_months_using_free_and/</id>
     <title>I've spent the last 6 months using free and open-source software, and I'm still de-Googling. Here are the apps I've used and liked, in case they help someone.</title>
@@ -273,17 +284,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/degoogle/comments/1yxvp3u/uninstalling_system_apps/"&gt;Uninstalling system apps&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/degoogle/comments/1yxvp3u/uninstalling_system_apps/"/>
     <published>2026-12-31T05:09:41.221000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yxvn1c/googles_lockeddown_android_friday_and_the/</id>
-    <title>Google’s “Locked-Down Android” Friday And The Uncertain Future Of Android</title>
-    <updated>2026-12-31T05:06:46.227000+00:00</updated>
-    <author>
-      <name>/u/OneSplit6102</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/qgzz7dpavtai1.jpeg" alt="Google’s “Locked-Down Android” Friday And The Uncertain Future Of Android" loading="lazy"&gt; &lt;a href="https://i.redd.it/qgzz7dpavtai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yxvn1c/googles_lockeddown_android_friday_and_the/"/>
-    <link href="https://i.redd.it/qgzz7dpavtai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-31T05:06:46.227000+00:00</published>
   </entry>
 </feed>
