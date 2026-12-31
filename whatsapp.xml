@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-30T22:37:58.610000+00:00</updated>
+  <updated>2026-12-31T01:00:03.606000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yxniwy/papa_wemba/</id>
-    <title>Papa Wemba</title>
-    <updated>2026-12-30T22:37:58.610000+00:00</updated>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yxqqhl/whatsapp_rolled_out_usernames_improved_security/</id>
+    <title>WhatsApp rolled out usernames, improved security, and new design in 2026!</title>
+    <updated>2026-12-31T01:00:03.606000+00:00</updated>
     <author>
-      <name>/u/CardiologistSure5229</name>
+      <name>/u/WABetaInfo</name>
     </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1yxniwy/papa_wemba/"&gt;Papa Wemba&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yxniwy/papa_wemba/"/>
-    <published>2026-12-30T22:37:58.610000+00:00</published>
+    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1yxqqhl/whatsapp_rolled_out_usernames_improved_security/"&gt;WhatsApp rolled out usernames, improved security, and new design in 2026!&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yxqqhl/whatsapp_rolled_out_usernames_improved_security/"/>
+    <published>2026-12-31T01:00:03.606000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yxni82/the_door_is_locked_but_whatsapp_is_standing_next/</id>
