@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/linuxquestions/.rss</id>
   <title>r/linuxquestions</title>
-  <updated>2026-12-31T15:24:12.352000+00:00</updated>
+  <updated>2026-12-31T17:39:38.501000+00:00</updated>
   <link href="https://www.reddit.com/r/linuxquestions/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/linuxquestions</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yy9mzt/my_kubuntu_vm_doesnt_have_1440p_resolution/</id>
+    <title>My kubuntu vm doesn't have 1440p resolution</title>
+    <updated>2026-12-31T17:39:38.501000+00:00</updated>
+    <author>
+      <name>/u/mr_jogurt</name>
+    </author>
+    <content type="html">I&amp;#x27;m trying to setup a vm through vm manager to create a &amp;quot;third party&amp;quot; to record some stuff including discord and a website. I don&amp;#x27;t need the full 4k resolution for the vm but 1080p feels a bit too low for what I am trying to achieve. &lt;br&gt;&lt;br&gt;My Host has a 4k screen and a vertical 1440p screen both 16:9. As I use CachyOS on my system I followed this tutorial to set everything up as it wasn&amp;#x27;t a simple download vmm and start it as I was used from windows. &lt;br&gt;&lt;br&gt;Now when trying to set the resolution in the kubuntu vm I get some normal options and some really weird ones that does not fit the main system at all: 5120x2160, 4096x2160, 3840x2160 (which is my main screens resolution), 2560x1080, 2048x1152, 1920x1440, 1920x1080 and so on down to 640x480. I tried switching the video model but the default (virtio) does give the best options. In all of them 2560x1440 is not available which is weird as both vertical and horizontal sizes are available in other aspect ratios. Is there any way I can persuade the guest to go to 1440p 16:9 or do I have to choose to go 4k overkill or 1080p instead?</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yy9mzt/my_kubuntu_vm_doesnt_have_1440p_resolution/"/>
+    <published>2026-12-31T17:39:38.501000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yy8r8t/are_people_ok_with_vibecoded_stuff/</id>
+    <title>are people ok with vibecoded stuff?</title>
+    <updated>2026-12-31T17:01:25.110000+00:00</updated>
+    <author>
+      <name>/u/nd2k7</name>
+    </author>
+    <content type="html">i want to make many projects like a linux distro vut i don&amp;#x27;t know how to code and i&amp;#x27;ve been using ai for code but i&amp;#x27;m worried it&amp;#x27;ll get hate and things for being vibe coded. i do would like to learn how to code and code it myself but unfortunately my school doesn&amp;#x27;t teach that and i can&amp;#x27;t get any classes because of my age.</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yy8r8t/are_people_ok_with_vibecoded_stuff/"/>
+    <published>2026-12-31T17:01:25.110000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yy6ij8/debian_on_macbook_pro_2017/</id>
     <title>Debian on MacBook Pro 2017</title>
@@ -258,27 +280,5 @@
     <content type="html">I use Linux back with suse 8.0 and I probably stopped using it around 2014 or so. it was refreshing but it was so frustrating because of the drivers and I just didn&amp;#x27;t want to configure my machine. I just wanted to use it. &lt;br&gt;&lt;br&gt;Now it looks like Linux is finally ready? I&amp;#x27;d like to use it to make music as well as just regular old general desktop user stuff. &lt;br&gt;&lt;br&gt;I&amp;#x27;m curious as to whether AI has enabled development and bug squashing on Linux to go much faster. I imagine it has. What are you all seeing? Are the consumer level apps getting much better much faster? &lt;br&gt;&lt;br&gt;Looking to load mint or fedora or Ubuntu onto a USB stick and see what happens.</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yxobw8/how_is_ai_making_desktop_linux_better_or_is_it/"/>
     <published>2026-12-30T23:13:50.763000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yxo6p7/big_problem/</id>
-    <title>Big problem</title>
-    <updated>2026-12-30T23:07:28.252000+00:00</updated>
-    <author>
-      <name>/u/Pulomg</name>
-    </author>
-    <content type="html">On every Linux distribution I install and use Discord, there are huge bugs and I don&amp;#x27;t understand why only on Mint there is no bug, but I would like to switch to Debian or Cachy</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxo6p7/big_problem/"/>
-    <published>2026-12-30T23:07:28.252000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yxnv65/external_ssd_problem/</id>
-    <title>External SSD problem</title>
-    <updated>2026-12-30T22:53:17.265000+00:00</updated>
-    <author>
-      <name>/u/Skiting</name>
-    </author>
-    <content type="html">Hi, I&amp;#x27;ve recently bought a Verbatim Vx500 to install Linux on it so my welded 256GB internal storage won&amp;#x27;t suffer from dual-boot. Unfortunately, I tried installing many distros on it (OpenSUSE, MX Linux, Mint, Artix, ...) and absolutely nothing works. I&amp;#x27;ve tried partitionning the storage myself manually, diable AUS filter but it won&amp;#x27;t work aswell. Apparently the ASMedia system is known for not being OS-friendly. Everytime I tried unblocking it and install Linux, everytime it switched it&amp;#x27;s name from /dev/sdc through /dev/sdf. So I wondered if someone already fixed that somehow</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxnv65/external_ssd_problem/"/>
-    <published>2026-12-30T22:53:17.265000+00:00</published>
   </entry>
 </feed>

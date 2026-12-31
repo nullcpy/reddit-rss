@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-31T16:24:38.142000+00:00</updated>
+  <updated>2026-12-31T17:32:51.616000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy7wy5/therminal_customize_windows_terminal_visually/</id>
-    <title>Therminal: customize Windows Terminal visually, then apply it with one command</title>
-    <updated>2026-12-31T16:24:38.142000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy9hlj/most_of_this_kernel_was_written_by_ai_agents_the/</id>
+    <title>Most of this kernel was written by AI agents. The 100 MB ISO installs nothing: boot it in a VM and type doom</title>
+    <updated>2026-12-31T17:32:51.616000+00:00</updated>
     <author>
-      <name>/u/nullmuathdev</name>
+      <name>/u/RasifoX</name>
     </author>
-    <content type="html">i&amp;#x27;m not much of a terminal guy, but i made a tool called Therminal that makes customizing windows terminal easy for me with simple features.&lt;br&gt;&lt;br&gt;with the studio, you can change colors, fonts, the prompt, the startup picture, effects. then you copy one command and paste it in your terminal.&lt;br&gt;&lt;br&gt;the small features i use every day:&lt;br&gt;&lt;br&gt;suggestions while you type&lt;br&gt;&lt;br&gt;history search with ctrl+r&lt;br&gt;&lt;br&gt;a / menu for commands you save&lt;br&gt;&lt;br&gt;To be clear: this is a vibe coded tool. I built it with AI, for myself. It&amp;#x27;s free and open source, so you can read the code before you run anything, and it backs up your settings before every change.&lt;br&gt;&lt;br&gt;GitHub: https://github.com/nullMuath/Therminal&lt;br&gt;&lt;br&gt;Website, with guides and a studio for creating your own themes: https://therminal-dev.vercel.app/&lt;br&gt;&lt;br&gt;i&amp;#x27;m open to any suggestions :) &lt;a href="https://github.com/nullMuath/Therminal"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy7wy5/therminal_customize_windows_terminal_visually/"/>
-    <published>2026-12-31T16:24:38.142000+00:00</published>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yy9hlj/most_of_this_kernel_was_written_by_ai_agents_the/"&gt;Most of this kernel was written by AI agents. The 100 MB ISO installs nothing: boot it in a VM and type doom&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy9hlj/most_of_this_kernel_was_written_by_ai_agents_the/"/>
+    <published>2026-12-31T17:32:51.616000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy7vhu/pencil_1dependency_ai_skill_that_compiles_any/</id>
-    <title>Pencil: 1-dependency AI skill that compiles any question, PDF, or photo into a narrated 2D whiteboard or 3D HTML lesson (no diffusion model)</title>
-    <updated>2026-12-31T16:22:58.747000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy9big/sqlserverhizlikontrol_free_readonly_tsql_day1/</id>
+    <title>sql-server-hizli-kontrol: Free read-only T-SQL day-1 handover script to spot stale/unverified SQL Server backups</title>
+    <updated>2026-12-31T17:25:20.528000+00:00</updated>
     <author>
-      <name>/u/kushagarwal2907</name>
+      <name>/u/mkvoltran</name>
     </author>
-    <content type="html">Author here. Pencil compiles a compact 2D drawing XML or Three.js script into a single offline `lesson.html` (~100–850 KB) synced to browser speech synthesis, using headless Chromium contact sheets so the LLM visually inspects and fixes its own frames.&lt;br&gt;&lt;br&gt;Stack: Node 22.18+, Chrome/Edge/Chromium, 1 npm dependency (``pdfjs-dist``), no API key.&lt;br&gt;&lt;br&gt;Desktop / CLI (Claude Code, Cursor, Codex, Gemini CLI, Antigravity): `npx skills add kushagarwal2910-lang/pencil`&lt;br&gt;&lt;br&gt;Mobile (only works in Gemini Task Mode due to Node + Chromium requirement): paste this prompt:&lt;br&gt;&lt;br&gt;Download and install the Pencil skill from https://github.com/kushagarwal2910-lang/pencil safely so I can use it here to explain [topic/PDF/photo].&lt;br&gt;&lt;br&gt;Repo: https://github.com/kushagarwal2910-lang/pencil &lt;a href="https://github.com/kushagarwal2910-lang/pencil"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy7vhu/pencil_1dependency_ai_skill_that_compiles_any/"/>
-    <published>2026-12-31T16:22:58.747000+00:00</published>
+    <content type="html">When inheriting an unfamiliar SQL Server instance, scheduler green checkmarks don&amp;#x27;t always tell the whole story (missing LOG/FULL chains, COPY_ONLY quirks, missing CHECKDB, or zero recorded restores).&lt;br&gt;&lt;br&gt;I open-sourced a lightweight, read-only T-SQL script that queries msdb history for a fast day-1 triage — no changes to the server, no agents, no dependencies.&lt;br&gt;&lt;br&gt;(Caveat: it validates msdb metadata only, not physical file restorability — real restore testing / log shipping is still the gold standard. Feedback on extra handover checks welcome!) &lt;a href="https://github.com/mkpala/sql-server-hizli-kontrol"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy9big/sqlserverhizlikontrol_free_readonly_tsql_day1/"/>
+    <published>2026-12-31T17:25:20.528000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy7moc/three_linux_desktops_share_custody_of_my_terminal/</id>
-    <title>three linux desktops share custody of my terminal</title>
-    <updated>2026-12-31T16:12:16.797000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy9667/rick_and_morty_lang/</id>
+    <title>Rick and Morty Lang</title>
+    <updated>2026-12-31T17:19:03.015000+00:00</updated>
     <author>
-      <name>/u/SelectivelyCivil</name>
+      <name>/u/Diligent-Deal-1872</name>
     </author>
-    <content type="html">video&amp;#x27;s here, first handover&amp;#x27;s at 0:34 :) https://youtu.be/MEZRqcl4o7Y&lt;br&gt;&lt;br&gt;it&amp;#x27;s xmonad, niri and hyprland on arch linux (wayland). terminals survive the switch, everything else closes and comes back. a script presses the keys, i&amp;#x27;m not that fast :)&lt;br&gt;&lt;br&gt;and yeah, claude writes most of the code, on purpose. i decide how it looks and moves, then try it and send it back till it feels right.&lt;br&gt;&lt;br&gt;mgsloan and code-affinity got xmonad on wayland started. i brought it to this state. &lt;a href="https://github.com/NeshHari/Kazahana"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy7moc/three_linux_desktops_share_custody_of_my_terminal/"/>
-    <published>2026-12-31T16:12:16.797000+00:00</published>
+    <content type="html">What if Rick Sanchez got bored and decided to create his own programming language? 🧪&lt;br&gt;&lt;br&gt;Well, I made one. And it&amp;#x27;s probably the least productive thing Rick has ever invented.&lt;br&gt;&lt;br&gt;Introducing RickNMortyLang — a tiny, working programming language inspired by Rick and Morty.&lt;br&gt;&lt;br&gt;I wanted to combine two things I enjoy: programming language internals and Rick and Morty references. So I started wondering... what would JavaScript look like if Rick had designed it?&lt;br&gt;&lt;br&gt;Here&amp;#x27;s what came out of that experiment:&lt;br&gt;&lt;br&gt;Everything has been Rick-ified.&lt;br&gt;&lt;br&gt;🥒 pickle — Declare a variable.&lt;br&gt;&lt;br&gt;🌀 portal — Start a for loop.&lt;br&gt;&lt;br&gt;👨‍🔬 meeseeks — Define a function. Summon one, give it a job, get a result.&lt;br&gt;&lt;br&gt;🤯 ohJeez — Your good old if statement.&lt;br&gt;&lt;br&gt;🎵 getSchwifty — While loop.&lt;br&gt;&lt;br&gt;🗣️ wubbaLubbaDubDub() — Print something to the console.&lt;br&gt;&lt;br&gt;💀 existenceIsPain — Return a value.&lt;br&gt;&lt;br&gt;🍺 burp — Does absolutely nothing. You can put it anywhere.&lt;br&gt;&lt;br&gt;And yes, even error handling has been Rick-ified: tryRick { } fixItRick (e) { }&lt;br&gt;&lt;br&gt;This started as a silly fan project, but it turned into a fun little exercise in understanding how programming languages actually work.&lt;br&gt;&lt;br&gt;I&amp;#x27;m curious:&lt;br&gt;&lt;br&gt;What&amp;#x27;s your favourite Rick and Morty reference that could be turned into a programming keyword?&lt;br&gt;&lt;br&gt;If you could add one ridiculous feature to this language, what would it be?&lt;br&gt;&lt;br&gt;Would you actually try writing a small program in a language like this?&lt;br&gt;&lt;br&gt;I&amp;#x27;m considering adding more features, and I&amp;#x27;m very open to suggestions.&lt;br&gt;&lt;br&gt;Wubba Lubba Dub Dub! 🚀&lt;br&gt;&lt;br&gt;Unofficial fan project. Not affiliated with Adult Swim or the creators of Rick and Morty. &lt;a href="http://github.com/chhanamthorat/ricknmortylang/"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy9667/rick_and_morty_lang/"/>
+    <published>2026-12-31T17:19:03.015000+00:00</published>
   </entry>
 </feed>

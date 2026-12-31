@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-31T14:29:10.395000+00:00</updated>
+  <updated>2026-12-31T17:03:54.359000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yy8thb/help_im_looking_for_a_live_stream_of_either_the/</id>
+    <title>Help. I'm looking for a "Live" stream of either the CNN New Year's Eve live or the Dick Clark rocking New Year's Eve.</title>
+    <updated>2026-12-31T17:03:54.359000+00:00</updated>
+    <author>
+      <name>/u/thegreatniteowl</name>
+    </author>
+    <content type="html">I&amp;#x27;m really tired of watching random YouTube live streams on the New Year&amp;#x27;s or just watching the clock on my phone roll over. I&amp;#x27;d love to sit down with my mom and be able to watch one of these shows like we used to when I was younger. If anybody has some suggestions I would greatly appreciate it. Thank you and have a Happy New Year. 🥳</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yy8thb/help_im_looking_for_a_live_stream_of_either_the/"/>
+    <published>2026-12-31T17:03:54.359000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yy8ocb/best_way_to_download_movies/</id>
+    <title>Best way to download movies?</title>
+    <updated>2026-12-31T16:58:19.843000+00:00</updated>
+    <author>
+      <name>/u/ActuatorOutside5256</name>
+    </author>
+    <content type="html">Let’s say I want to avoid the audio desync and constant buffering by downloading the movie instead. &lt;br&gt;&lt;br&gt;I go on HydraTV or Aether, download the movie to a USB stick, and then… what? The video is encoded in a format that only works on those platforms. &lt;br&gt;&lt;br&gt;Am I missing something here, or is that just how it works?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yy8ocb/best_way_to_download_movies/"/>
+    <published>2026-12-31T16:58:19.843000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yy5ayt/downloading_question/</id>
     <title>Downloading Question</title>
@@ -263,27 +285,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/Piracy/comments/1yxqyyf/meta_insiders_admitted_that_ai_is_a_huge_theft/"&gt;Meta Insiders Admitted That AI Is a Huge Theft From Human Creatives, Court Documents Show&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yxqyyf/meta_insiders_admitted_that_ai_is_a_huge_theft/"/>
     <published>2026-12-31T01:10:59.409000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yxpasu/cracked_editing_software_question/</id>
-    <title>Cracked editing software question</title>
-    <updated>2026-12-30T23:57:56.315000+00:00</updated>
-    <author>
-      <name>/u/SnooTangerines6389</name>
-    </author>
-    <content type="html">So I currently run a cracked version of a video editing software on my computer, before I got a warning saying I can’t use it anymore because it’s not legitimate, but I just blocked the softwares Internet connection and it works perfectly again. &lt;br&gt;&lt;br&gt;But since I’m going to film school soon they give you a free subscription to the softwares.&lt;br&gt;Now I wanna continue using my main PC and don’t wanna have to get a laptop, would I be able to use another software from that company that’s legitimate on the same pc? Or would it detect the unlicensed version somehow again. &lt;br&gt;&lt;br&gt;Even though it’s connection is blocked in firewall. Let me know thanks everyone.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yxpasu/cracked_editing_software_question/"/>
-    <published>2026-12-30T23:57:56.315000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yxnfwo/is_there_currently_any_way_to_bypass_deviantart/</id>
-    <title>Is there currently any way to bypass Deviantart paywalls?</title>
-    <updated>2026-12-30T22:34:15.027000+00:00</updated>
-    <author>
-      <name>/u/axbycz2</name>
-    </author>
-    <content type="html">Pawchive doesn&amp;#x27;t seem to support it, Deviantart gallery downloaders can&amp;#x27;t seem to get them, most &amp;quot;paywall blocker&amp;quot; sites are either for articles or don&amp;#x27;t work, archivebuttons almost worked, but to see &amp;quot;mature&amp;quot; content, you have to be logged in but even tho I am on all other pages, in the embedded page doesn&amp;#x27;t seem to be signed in or let me do so. Not sure what else to try, and I know Deviant art is notorious for locking down these kinds of things, but I wish you luck on your search</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yxnfwo/is_there_currently_any_way_to_bypass_deviantart/"/>
-    <published>2026-12-30T22:34:15.027000+00:00</published>
   </entry>
 </feed>

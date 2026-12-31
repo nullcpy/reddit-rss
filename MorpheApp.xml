@@ -2,10 +2,54 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/MorpheApp/.rss</id>
   <title>r/MorpheApp</title>
-  <updated>2026-12-31T16:20:55.027000+00:00</updated>
+  <updated>2026-12-31T17:30:43.004000+00:00</updated>
   <link href="https://www.reddit.com/r/MorpheApp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/MorpheApp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yy9fvp/background_playing_in_youtube_morphe_issue/</id>
+    <title>Background playing in youtube morphe issue 🤔</title>
+    <updated>2026-12-31T17:30:43.004000+00:00</updated>
+    <author>
+      <name>/u/Sweet-Weight-2688</name>
+    </author>
+    <content type="html">Whenever I play any video and switch to another app it stops playing ☃️</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy9fvp/background_playing_in_youtube_morphe_issue/"/>
+    <published>2026-12-31T17:30:43.004000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yy9arm/reddit_is_fun_blocked_by_network_security_with_no/</id>
+    <title>Reddit is Fun: Blocked by Network Security with no login button</title>
+    <updated>2026-12-31T17:24:24.186000+00:00</updated>
+    <author>
+      <name>/u/TheOnlyChicken</name>
+    </author>
+    <content type="html">I had to sign out of all active sessions, and when I went to sign back on Rif it says blocked by network security. I&amp;#x27;m able to login via the official app and on the website directly. I&amp;#x27;ve already tried reinstalling/repatching the app. Anyone have this issue before?</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy9arm/reddit_is_fun_blocked_by_network_security_with_no/"/>
+    <published>2026-12-31T17:24:24.186000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yy9582/do_we_have_an_instagram_patch_which_disables_reels/</id>
+    <title>Do we have an Instagram patch which disables reels</title>
+    <updated>2026-12-31T17:17:52.520000+00:00</updated>
+    <author>
+      <name>/u/Disastrous_Savings56</name>
+    </author>
+    <content type="html">Same as the title. I don&amp;#x27;t want reels in my Insta. &lt;br&gt;&lt;br&gt;Also do we have anything to disable doom scrolling and add pages to the scroll of any spcial media app?</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy9582/do_we_have_an_instagram_patch_which_disables_reels/"/>
+    <published>2026-12-31T17:17:52.520000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yy91cp/duolingo_time_travel_thingy/</id>
+    <title>Duolingo time travel thingy</title>
+    <updated>2026-12-31T17:13:09.470000+00:00</updated>
+    <author>
+      <name>/u/MinitoonXD</name>
+    </author>
+    <content type="html">I just came across the solution for my problem of the suits event in duolingo and a client side glitch made me unable to collect the remaining two pieces at the end &lt;br&gt;&lt;br&gt;Is there anyway I can change the time of the app and make it seem like I&amp;#x27;ve done it in the past and collect the rest of them??</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy91cp/duolingo_time_travel_thingy/"/>
+    <published>2026-12-31T17:13:09.470000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/MorpheApp/comments/1yy7tt3/happy_new_year_and_thank_you_to_all_our_morphe/</id>
     <title>Happy New Year and Thank you to all our Morphe Community.</title>
@@ -257,52 +301,5 @@
     <link href="https://www.reddit.com/r/MorpheApp/comments/1yy06ok/youtube_morphe_always_resume_downloaded_videos/"/>
     <link href="https://i.redd.it/gocfadjw7vai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-31T09:38:23.433000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yy00qi/spotify_kazexor_patch/</id>
-    <title>Spotify KazeXor patch</title>
-    <updated>2026-12-31T09:27:39.394000+00:00</updated>
-    <author>
-      <name>/u/typinguser</name>
-    </author>
-    <content type="html">Hi everyone&lt;br&gt;I&amp;#x27;ve installed KazeXor patch on Spotify and am using the recommended Spotify version.&lt;br&gt;I am looking for the KazeXor settings (Aurora) in the app but cannot find them anywhere.&lt;br&gt;Can anyone guide me where the KazeXor settings are in the Spotify app? &lt;br&gt;&lt;br&gt;Thanks</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy00qi/spotify_kazexor_patch/"/>
-    <published>2026-12-31T09:27:39.394000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yxya3g/the_audio_of_downloaded_videos_is_almost_random/</id>
-    <title>The audio of downloaded videos is almost random</title>
-    <updated>2026-12-31T07:36:14.194000+00:00</updated>
-    <author>
-      <name>/u/DarkChaos1786</name>
-    </author>
-    <content type="html">When I download videos they usually get downloaded with original sound because those are my video specifications, but some multi language videos are downloaded with those terrible ai voices in other languages as chinese, arabic or others without giving me an option to keep the original audio. &lt;br&gt;&lt;br&gt;Some option that I&amp;#x27;m missing here?</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxya3g/the_audio_of_downloaded_videos_is_almost_random/"/>
-    <published>2026-12-31T07:36:14.194000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yxy5cz/whats_the_fix_lr_mobile_issue/</id>
-    <title>What's the fix? LR Mobile issue</title>
-    <updated>2026-12-31T07:28:13.277000+00:00</updated>
-    <author>
-      <name>/u/Street-Economy-6154</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/ct0fodoskuai1.jpeg" alt="What&amp;#x27;s the fix? LR Mobile issue" loading="lazy"&gt; &lt;a href="https://i.redd.it/ct0fodoskuai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxy5cz/whats_the_fix_lr_mobile_issue/"/>
-    <link href="https://i.redd.it/ct0fodoskuai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-31T07:28:13.277000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yxxovp/will_my_google_photos_backups_be_safe_if_i/</id>
-    <title>Will My Google Photos Backups Be Safe If I Uninstall or Switch Patched Google Photos?</title>
-    <updated>2026-12-31T07:00:54.422000+00:00</updated>
-    <author>
-      <name>/u/Ok-Balance6208</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/ll27sk5xfuai1.jpeg" alt="Will My Google Photos Backups Be Safe If I Uninstall or Switch Patched Google Photos?" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yxxovp"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxxovp/will_my_google_photos_backups_be_safe_if_i/"/>
-    <link href="https://i.redd.it/ll27sk5xfuai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/uk7h6ccxfuai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-31T07:00:54.422000+00:00</published>
   </entry>
 </feed>

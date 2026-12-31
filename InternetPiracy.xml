@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/InternetPiracy/.rss</id>
   <title>r/InternetPiracy</title>
-  <updated>2026-12-31T16:01:09.362000+00:00</updated>
+  <updated>2026-12-31T16:47:31.008000+00:00</updated>
   <link href="https://www.reddit.com/r/InternetPiracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/InternetPiracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/InternetPiracy/comments/1yy8fpz/guys_need_a_website_to_watch_movies_with_my_girl/</id>
+    <title>Guys need a website to watch movies with my girl online long distance</title>
+    <updated>2026-12-31T16:47:31.008000+00:00</updated>
+    <author>
+      <name>/u/PossibilityOwn3148</name>
+    </author>
+    <content type="html">Like steaming and chatting online while watching together from a room free</content>
+    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yy8fpz/guys_need_a_website_to_watch_movies_with_my_girl/"/>
+    <published>2026-12-31T16:47:31.008000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/InternetPiracy/comments/1yy7d6v/vivarium/</id>
     <title>Vivarium</title>
@@ -273,16 +284,5 @@
     <content type="html">How reliable is the live streams on fmhy?</content>
     <link href="https://www.reddit.com/r/InternetPiracy/comments/1yxcco7/fmhy/"/>
     <published>2026-12-30T15:03:28.892000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/InternetPiracy/comments/1yx97mc/any_moviebox_like_app/</id>
-    <title>Any moviebox like app?</title>
-    <updated>2026-12-30T12:38:30.768000+00:00</updated>
-    <author>
-      <name>/u/hunter0006k</name>
-    </author>
-    <content type="html">I have been using moviebox for 2 years but now it got some problems in downloading and most of the content is not available in 1080p . Any other app for streaming and downloading?</content>
-    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yx97mc/any_moviebox_like_app/"/>
-    <published>2026-12-30T12:38:30.768000+00:00</published>
   </entry>
 </feed>
