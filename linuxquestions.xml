@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/linuxquestions/.rss</id>
   <title>r/linuxquestions</title>
-  <updated>2026-12-31T17:59:36.105000+00:00</updated>
+  <updated>2026-12-31T18:42:00.169000+00:00</updated>
   <link href="https://www.reddit.com/r/linuxquestions/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/linuxquestions</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yyb1fs/amd_debian_13_troubles/</id>
+    <title>AMD Debian 13 troubles</title>
+    <updated>2026-12-31T18:42:00.169000+00:00</updated>
+    <author>
+      <name>/u/costcoitem</name>
+    </author>
+    <content type="html">Hello all, &lt;br&gt;&lt;br&gt;I am trying to run Debian on my Asus Zenbook S16 UM5606GA, but my system keeps crashing, only making me able to move the mouse regularly. &lt;br&gt;&lt;br&gt;I am aware of the Arch page for this laptop, but it doesn’t work. I edited the grub to include amdgpu.dcdebugmask=0x610, previously using nomodeset, 0x600, 0x200, and 0x400, but all it did was give me false hope. I don’t really have an option to go back to windows because there is no device in my house running windows (except for my work laptop, but that is completely locked down). I don’t have friends so I can’t ask one of them to let me use their device to create a bootable usb. &lt;br&gt;&lt;br&gt;Does anyone else have the same cpu and igpu? How do I overcome this? I really don’t want to run windows but this $2,000 dollar laptop is basically a really pretty brick.</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyb1fs/amd_debian_13_troubles/"/>
+    <published>2026-12-31T18:42:00.169000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yya2w1/im_a_blind_developer_who_built_a_linux/</id>
     <title>I’m a blind developer who built a Linux distribution with native screen reader support from boot to shutdown. Where can I find funding to continue  development?</title>
@@ -269,16 +280,5 @@
     <content type="html">I installed debian xfce fro a friend old today, and that got me thinking if i should try debian on my main setup. What would be big differences from such switch? I know that desktop enviroment is the main thing, but if it can be configured with a gtk file, i already have one saved. I don&amp;#x27;t use much bleeding edge programs, but would there be a graphical software manager? I would like to know what you think, and which de i should try</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yxsljn/thinking_on_trying_debian_after_half_a_year_of/"/>
     <published>2026-12-31T02:31:01.899000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yxoyom/upgrading_wine_on_ubuntu_removes_wine/</id>
-    <title>Upgrading Wine on Ubuntu Removes Wine</title>
-    <updated>2026-12-30T23:42:22.361000+00:00</updated>
-    <author>
-      <name>/u/dark-welkin</name>
-    </author>
-    <content type="html">I want to upgrade wine from version 10 to 11 on Ubuntu 26.04 (Resolute). I followed the instructions on Wine&amp;#x27;s website, but installing wine seems to remove the wine command. What is going on here? &lt;br&gt;&lt;br&gt;$ wine --version&lt;br&gt;wine-10.0 (Ubuntu 10.0~repack-12ubuntu1)&lt;br&gt;&lt;br&gt;$ sudo wget -NP /etc/apt/sources.list.d/ https://dl.winehq.org/wine-builds/ubuntu/dists/resolute/winehq-resolute.sources&lt;br&gt;--2026-12-30 17:36:56--  https://dl.winehq.org/wine-builds/ubuntu/dists/resolute/winehq-resolute.sources&lt;br&gt;Resolving dl.winehq.org (dl.winehq.org)... 2a04:4e42:83::729, 146.75.78.217&lt;br&gt;Connecting to dl.winehq.org (dl.winehq.org)|2a04:4e42:83::729|:443... connected.&lt;br&gt;HTTP request sent, awaiting response... 304 Not Modified&lt;br&gt;File ‘/etc/apt/sources.list.d/winehq-resolute.sources’ not modified on server. Omitting download.&lt;br&gt;&lt;br&gt;$ sudo apt update&lt;br&gt;Hit:1 https://dl.winehq.org/wine-builds/ubuntu resolute InRelease&lt;br&gt;...&lt;br&gt;&lt;br&gt;$ sudo apt install --install-recommends winehq-stable&lt;br&gt;The following packages were automatically installed and are no longer required:&lt;br&gt;  libwine  libz-mingw-w64  wine-common  wine64&lt;br&gt;Use &amp;#x27;sudo apt autoremove&amp;#x27; to remove them.&lt;br&gt;&lt;br&gt;Installing:&lt;br&gt;  winehq-stable&lt;br&gt;                                                                                                      &lt;br&gt;REMOVING:&lt;br&gt;  wine&lt;br&gt;...&lt;br&gt;$ which wine&lt;br&gt;$</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxoyom/upgrading_wine_on_ubuntu_removes_wine/"/>
-    <published>2026-12-30T23:42:22.361000+00:00</published>
   </entry>
 </feed>

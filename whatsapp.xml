@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-31T17:31:01.123000+00:00</updated>
+  <updated>2026-12-31T18:12:16.629000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yyadg2/whatsapp_registration_code/</id>
+    <title>WhatsApp registration code</title>
+    <updated>2026-12-31T18:12:16.629000+00:00</updated>
+    <author>
+      <name>/u/luckyn_t</name>
+    </author>
+    <content type="html">Anyone else getting hundreds of WhatsApp registration code alerts a day? &lt;br&gt;&lt;br&gt;For the past few days, I’ve been getting hundreds of messages a day from WhatsApp’s verified account saying someone requested a registration code for my number. I use WhatsApp Business and haven’t requested any codes. Now I’m getting them at the email address linked to my account too. &lt;br&gt;&lt;br&gt;A lot of people I know are seeing the same thing. Is this happening elsewhere? Has anyone found a way to stop the requests?</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yyadg2/whatsapp_registration_code/"/>
+    <published>2026-12-31T18:12:16.629000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yy9g4x/entire_conversation_history_gone/</id>
     <title>entire conversation history gone....</title>
@@ -280,16 +291,5 @@
     <link href="https://www.reddit.com/r/whatsapp/comments/1yxinaz/please_help_me/"/>
     <link href="https://i.redd.it/hwz28rjjxqai1.png" rel="enclosure" type="image/png"/>
     <published>2026-12-30T19:12:30.857000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yxhvkm/usernames/</id>
-    <title>Usernames</title>
-    <updated>2026-12-30T18:42:33.934000+00:00</updated>
-    <author>
-      <name>/u/ihatespurs4life</name>
-    </author>
-    <content type="html">So WhatsApp announced usernames in June earlier this year that they was coming at the end of year and here we are 2 days until the end of the year and still no usernames roll out worldwide &lt;br&gt;&lt;br&gt;Just curious what the hold up is and if there is why can’t WhatsApp make an announcement and say sorry there is a delay in a full usernames rollout ?</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yxhvkm/usernames/"/>
-    <published>2026-12-30T18:42:33.934000+00:00</published>
   </entry>
 </feed>

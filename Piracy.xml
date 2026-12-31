@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-31T16:58:19.843000+00:00</updated>
+  <updated>2026-12-31T18:38:34.908000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yyayj7/steamrip_iirc_hacktoolwin32gamehackmsr_in_risk_of/</id>
+    <title>(SteamRip iirc) HackTool:Win32/GameHack!MSR in Risk of Rain Returns. I've had the game for years now, it works, and I haven't noticed anything off about my PC. More in body...</title>
+    <updated>2026-12-31T18:38:34.908000+00:00</updated>
+    <author>
+      <name>/u/Katops</name>
+    </author>
+    <content type="html">I did a full scan of my PC using Windows Defender just randomly and this is the only file that came up (it&amp;#x27;s currently quarantined.) Searching for it doesn&amp;#x27;t take me to the file however. I&amp;#x27;ve played the game in the past without issue (Steam wasn&amp;#x27;t required or anything), but now I&amp;#x27;m just trying to figure out if I&amp;#x27;ve had a bad file on my PC without realising it all this time? &lt;br&gt;&lt;br&gt;I&amp;#x27;m sure I saw it in the past considering that I scan and check everything after each download. I&amp;#x27;ve been away from pulling PC games for a good while now though, so I&amp;#x27;m looking to the experts to help me understand if I&amp;#x27;m good to keep it or not. &lt;br&gt;&lt;br&gt;Additional info on the file from Windows Defender: &lt;br&gt;&lt;br&gt;Container File - C:\Users\katops\Saved Games\Risk of Rain Returns\Risk of Rain Returns b13005567.7z &lt;br&gt;&lt;br&gt;File - C:\Users\katops\Saved Games\Risk of Rain Returns\Risk of Rain Returns b13005567.7z-&amp;gt;Risk of Rain Returns b13005567/OnlineFix64.dll &lt;br&gt;&lt;br&gt;Cheers, and happy new year!</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yyayj7/steamrip_iirc_hacktoolwin32gamehackmsr_in_risk_of/"/>
+    <published>2026-12-31T18:38:34.908000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yy8ocb/best_way_to_download_movies/</id>
     <title>Best way to download movies?</title>
@@ -274,16 +285,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/Piracy/comments/1yxqyyf/meta_insiders_admitted_that_ai_is_a_huge_theft/"&gt;Meta Insiders Admitted That AI Is a Huge Theft From Human Creatives, Court Documents Show&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yxqyyf/meta_insiders_admitted_that_ai_is_a_huge_theft/"/>
     <published>2026-12-31T01:10:59.409000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yxpasu/cracked_editing_software_question/</id>
-    <title>Cracked editing software question</title>
-    <updated>2026-12-30T23:57:56.315000+00:00</updated>
-    <author>
-      <name>/u/SnooTangerines6389</name>
-    </author>
-    <content type="html">So I currently run a cracked version of a video editing software on my computer, before I got a warning saying I can’t use it anymore because it’s not legitimate, but I just blocked the softwares Internet connection and it works perfectly again. &lt;br&gt;&lt;br&gt;But since I’m going to film school soon they give you a free subscription to the softwares.&lt;br&gt;Now I wanna continue using my main PC and don’t wanna have to get a laptop, would I be able to use another software from that company that’s legitimate on the same pc? Or would it detect the unlicensed version somehow again. &lt;br&gt;&lt;br&gt;Even though it’s connection is blocked in firewall. Let me know thanks everyone.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yxpasu/cracked_editing_software_question/"/>
-    <published>2026-12-30T23:57:56.315000+00:00</published>
   </entry>
 </feed>

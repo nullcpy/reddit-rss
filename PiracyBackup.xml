@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/PiracyBackup/.rss</id>
   <title>r/PiracyBackup</title>
-  <updated>2026-12-31T18:13:37.915000+00:00</updated>
+  <updated>2026-12-31T18:43:46.406000+00:00</updated>
   <link href="https://www.reddit.com/r/PiracyBackup/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/PiracyBackup</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yyb2wc/i_made_the_worlds_secondfastest_iptv_player/</id>
+    <title>I made the world's second-fastest IPTV player (probably 😂)  Free lifetime for the next 24 hours!</title>
+    <updated>2026-12-31T18:43:46.406000+00:00</updated>
+    <author>
+      <name>/u/Michaudiptv</name>
+    </author>
+    <content type="html">Hey guys,&lt;br&gt;&lt;br&gt;I&amp;#x27;ve been working on my own IPTV player called Michaud IPTV Player for the past few months.&lt;br&gt;&lt;br&gt;Since someone already claimed the world&amp;#x27;s fastest IPTV player, I guess I&amp;#x27;ll settle for second place. 😂&lt;br&gt;&lt;br&gt;It&amp;#x27;s New Year&amp;#x27;s Eve, I&amp;#x27;m getting drunk tonight, so I figured I&amp;#x27;d post this before I do.&lt;br&gt;&lt;br&gt;Anyone who installs the app and activates their trial within the next 24 hours will receive a FREE lifetime license for one device.&lt;br&gt;&lt;br&gt;I&amp;#x27;ll activate your lifetime license manually on my end, so don&amp;#x27;t panic if it doesn&amp;#x27;t happen immediately. I might be recovering tomorrow. 🍻&lt;br&gt;&lt;br&gt;Here are some of the features:&lt;br&gt;&lt;br&gt;Michaud Arena: Built-in sports hub covering Hockey, Football, Baseball, Basketball, UFC/MMA and Boxing, with live scores, upcoming games, standings, rankings and channel matching.&lt;br&gt;&lt;br&gt;Built-in supplemental EPG.&lt;br&gt;&lt;br&gt;Intelligent movie grouping with quality badges and alternate version selection.&lt;br&gt;&lt;br&gt;Cinematic movie and series libraries.&lt;br&gt;&lt;br&gt;Universal search across Live TV, movies, series and EPG.&lt;br&gt;&lt;br&gt;Customizable categories and six colour themes.&lt;br&gt;&lt;br&gt;Phone companion with QR pairing, keyboard, voice dictation and remote control.&lt;br&gt;&lt;br&gt;Multiple playback engines with automatic fallback.&lt;br&gt;&lt;br&gt;Cloud Sync across devices.&lt;br&gt;&lt;br&gt;Currently working on recording, Google Drive recording storage and Live TV timeshift (pause and resume).&lt;br&gt;&lt;br&gt;Most of the current features are demonstrated in the video above.&lt;br&gt;&lt;br&gt;Download links:&lt;br&gt;&lt;br&gt;Android TV / Google TV / Fire TV: https://www.michaudplayer.com/download&lt;br&gt;&lt;br&gt;Android phones and tablets: https://www.michaudplayer.com/download/mobile&lt;br&gt;&lt;br&gt;Windows PC: https://www.michaudplayer.com/player&lt;br&gt;&lt;br&gt;Fire TV Downloader code: 1214376&lt;br&gt;&lt;br&gt;Important: The Downloader code is for the TV version only. If you&amp;#x27;re installing on a phone or tablet, use the dedicated mobile download link.&lt;br&gt;&lt;br&gt;It&amp;#x27;s a standalone IPTV player, so bring your own playlist.&lt;br&gt;&lt;br&gt;No payment required for the 24-hour lifetime license giveaway. Just install the app and activate your trial during the promotion.&lt;br&gt;&lt;br&gt;Give it a try, let me know what you think, and don&amp;#x27;t hold back on the feedback. There&amp;#x27;s always room for improvement.&lt;br&gt;&lt;br&gt;Happy New Year, everyone! 🍻 &lt;a href="https://youtu.be/xPYIbld6Flo"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yyb2wc/i_made_the_worlds_secondfastest_iptv_player/"/>
+    <published>2026-12-31T18:43:46.406000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yyazjb/repo_github_ou_prompt_pour_claude_code_configurer/</id>
+    <title>Repo GitHub ou prompt pour Claude Code : configurer un VPN avec IP étrangère pour un setup IPTV maison</title>
+    <updated>2026-12-31T18:39:43.838000+00:00</updated>
+    <author>
+      <name>/u/nmn_s</name>
+    </author>
+    <content type="html">Salut tout le monde, &lt;br&gt;&lt;br&gt;Je cherche à mettre en place une solution VPN chez moi pour changer mon adresse IP et passer par des serveurs situés à l&amp;#x27;étranger, dans le but de faire tourner mon setup IPTV depuis la maison. &lt;br&gt;&lt;br&gt;J&amp;#x27;utilise Claude Code et j&amp;#x27;aimerais automatiser/faciliter la configuration. Est-ce que vous connaîtriez :&lt;br&gt;&lt;br&gt;Un depot GitHub qui s&amp;#x27;intègre bien avec Claude Code pour déployer et gérer ce genre d&amp;#x27;accès ?&lt;br&gt;&lt;br&gt;Ou un bon prompt à donner à Claude Code pour qu&amp;#x27;il me génère toute la config proprement ?&lt;br&gt;&lt;br&gt;Si vous avez des retours d&amp;#x27;expérience ou des recommandations sur la meilleure stack pour ça , je suis preneur. &lt;br&gt;&lt;br&gt;Merci d&amp;#x27;avance !</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yyazjb/repo_github_ou_prompt_pour_claude_code_configurer/"/>
+    <published>2026-12-31T18:39:43.838000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/PiracyBackup/comments/1yyaej5/any_website_where_i_can_watchdownload_donghua/</id>
     <title>Any website where I can watch/download Donghua?</title>
@@ -16,288 +38,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/PiracyBackup/comments/1yyaej5/any_website_where_i_can_watchdownload_donghua/"&gt;Any website where I can watch/download Donghua?&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/PiracyBackup/comments/1yyaej5/any_website_where_i_can_watchdownload_donghua/"/>
     <published>2026-12-31T18:13:37.915000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yy9gpy/how_can_i_get_movies_to_download_to_my_torrent/</id>
-    <title>how can i get movies to download to my torrent with my custom library app?</title>
-    <updated>2026-12-31T17:31:45.822000+00:00</updated>
-    <author>
-      <name>/u/fghfn</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/63jr6x0dkxai1.png" alt="how can i get movies to download to my torrent with my custom library app?" loading="lazy"&gt; &lt;a href="https://i.redd.it/63jr6x0dkxai1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yy9gpy/how_can_i_get_movies_to_download_to_my_torrent/"/>
-    <link href="https://i.redd.it/63jr6x0dkxai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-31T17:31:45.822000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yy92n9/installing_games_from_fit_girl_repack/</id>
-    <title>Installing games from Fit Girl Repack</title>
-    <updated>2026-12-31T17:14:43.598000+00:00</updated>
-    <author>
-      <name>/u/fVckyoU94</name>
-    </author>
-    <content type="html">I don&amp;#x27;t have enough karmas to post on r/FitGirlRepack so I post it here.&lt;br&gt;I want to start downloading games from fitgirl but I have a question,&lt;br&gt;right now I&amp;#x27;m using proton vpn free plan and also malwarebytes free plan, is it safe if I downlaod games from fitgirl on my personal computer which has like, private datas, or should I run the exe on a virtual machine? Am I safe if I play them on my personal computer?</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yy92n9/installing_games_from_fit_girl_repack/"/>
-    <published>2026-12-31T17:14:43.598000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yy8z30/how_to_watch_dick_clarks_rockin_new_years_eve/</id>
-    <title>how to watch dick clarks rockin new years eve broadcast tonight online for free?</title>
-    <updated>2026-12-31T17:10:31.340000+00:00</updated>
-    <author>
-      <name>/u/Immediate-Field-9854</name>
-    </author>
-    <content type="html">hello, i love to watch it every year but this year i do not have a live tv antenna to watch it. i want to be able to watch it on my phone just as it appears on cable TV. can someone help me please?</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yy8z30/how_to_watch_dick_clarks_rockin_new_years_eve/"/>
-    <published>2026-12-31T17:10:31.340000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yy8q2w/dune_part_3_where_can_i_watch_full_movie/</id>
-    <title>dune part 3, where can i watch full movie?</title>
-    <updated>2026-12-31T17:00:20.535000+00:00</updated>
-    <author>
-      <name>/u/Imaserventofreps</name>
-    </author>
-    <content type="html">&lt;img src="https://v.redd.it/j7zvm3zlexai1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801332898%2CN2QxMTVhMGYxNTk4ZTI5OGRjNDU3Mjg4NjgzMGRkODhjNmIxMGYzNjQ4YjE0ZTgxZTViYzE3NmJkOWI2YmI1ZA%3D%3D" alt="dune part 3, where can i watch full movie?" loading="lazy"&gt; &lt;a href="https://v.redd.it/j7zvm3zlexai1"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yy8q2w/dune_part_3_where_can_i_watch_full_movie/"/>
-    <link href="https://v.redd.it/j7zvm3zlexai1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801332898%2CN2QxMTVhMGYxNTk4ZTI5OGRjNDU3Mjg4NjgzMGRkODhjNmIxMGYzNjQ4YjE0ZTgxZTViYzE3NmJkOWI2YmI1ZA%3D%3D"/>
-    <published>2026-12-31T17:00:20.535000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yy88up/vistatv_should_i_release_m_app_actually_using_for/</id>
-    <title>VistaTV ---should i release m app? Actually using for myself currently</title>
-    <updated>2026-12-31T16:39:01.902000+00:00</updated>
-    <author>
-      <name>/u/Plane-Appointment182</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/1yks0y82bxai1.jpeg" alt="VistaTV ---should i release m app? Actually using for myself currently" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yy88up"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yy88up/vistatv_should_i_release_m_app_actually_using_for/"/>
-    <link href="https://i.redd.it/1yks0y82bxai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/5e4iejg2bxai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-31T16:39:01.902000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yy7qsj/cant_find_specific_artist_on_kemono/</id>
-    <title>Can't find specific artist on kemono</title>
-    <updated>2026-12-31T16:17:15.779000+00:00</updated>
-    <author>
-      <name>/u/Cooooool8989UT</name>
-    </author>
-    <content type="html">I am trying to find this specific NSFW artists work for free. I guess they&amp;#x27;re too new because, I simply cannot find them on kemono. So, any tips?</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yy7qsj/cant_find_specific_artist_on_kemono/"/>
-    <published>2026-12-31T16:17:15.779000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yy7azn/best_app_for_movies_and_series/</id>
-    <title>Best app for movies and series</title>
-    <updated>2026-12-31T15:58:52.441000+00:00</updated>
-    <author>
-      <name>/u/dayim55</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/PiracyBackup/comments/1yy7azn/best_app_for_movies_and_series/"&gt;Best app for movies and series&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yy7azn/best_app_for_movies_and_series/"/>
-    <published>2026-12-31T15:58:52.441000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yy7055/a_free_opensource_media_player_for_phone_tv_and_pc/</id>
-    <title>A free open-source media player for phone, TV and PC</title>
-    <updated>2026-12-31T15:45:50.340000+00:00</updated>
-    <author>
-      <name>/u/sammyi_69</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/14sbq2fk1xai1.jpeg" alt="A free open-source media player for phone, TV and PC" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yy7055"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yy7055/a_free_opensource_media_player_for_phone_tv_and_pc/"/>
-    <link href="https://i.redd.it/14sbq2fk1xai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/vswxoymk1xai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/rjnarlsk1xai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/l1b66qvk1xai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-31T15:45:50.340000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yy6ii4/i_added_levels_a_free_season_pass_and_a_shop_to/</id>
-    <title>I added levels, a free season pass and a Shop to my anime app. What would make you open an anime app every day?</title>
-    <updated>2026-12-31T15:24:09.430000+00:00</updated>
-    <author>
-      <name>/u/OkBoysenberry7432</name>
-    </author>
-    <content type="html">&lt;img src="https://v.redd.it/fxicj5odxwai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801332898%2CNjk4NjJiMDUwMWZjYzEzYzNiYTY4ODkxNjg5ZDBhZjBkMzE2NTI2MGFmNmM2OTVjZjJmOGVkMDI3MDVlMTE5YQ%3D%3D" alt="I added levels, a free season pass and a Shop to my anime app. What would make you open an anime app every day?" loading="lazy"&gt; &lt;a href="https://v.redd.it/fxicj5odxwai1"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yy6ii4/i_added_levels_a_free_season_pass_and_a_shop_to/"/>
-    <link href="https://v.redd.it/fxicj5odxwai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801332898%2CNjk4NjJiMDUwMWZjYzEzYzNiYTY4ODkxNjg5ZDBhZjBkMzE2NTI2MGFmNmM2OTVjZjJmOGVkMDI3MDVlMTE5YQ%3D%3D"/>
-    <published>2026-12-31T15:24:09.430000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yy6cdb/has_anyone_tried_genpauto_and_is_it_just_as_safe/</id>
-    <title>has anyone tried genp-auto and is it just as safe as the original?</title>
-    <updated>2026-12-31T15:16:37.420000+00:00</updated>
-    <author>
-      <name>/u/shaggy2514</name>
-    </author>
-    <content type="html">the original genp doesn&amp;#x27;t work anymore and apps get stuck on waiting so has anyone tried the genp-auto thing that is on GitHub and is it safe? (saying this because i am not risking another virus on my computer again)</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yy6cdb/has_anyone_tried_genpauto_and_is_it_just_as_safe/"/>
-    <published>2026-12-31T15:16:37.420000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yy6abz/streaming_platform_for_multiple_languages_german/</id>
-    <title>Streaming Platform for multiple languages (german)</title>
-    <updated>2026-12-31T15:14:08.098000+00:00</updated>
-    <author>
-      <name>/u/InevitableDiet1717</name>
-    </author>
-    <content type="html">I use websites like &amp;quot;cineby.rocks&amp;quot;, but all the content is in English, which is okayish, but not exactly what I want. &lt;br&gt;&lt;br&gt;Does anyone know free streaming services for German content? &lt;br&gt;&lt;br&gt;Would be a great help! &lt;br&gt;&lt;br&gt;Thx</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yy6abz/streaming_platform_for_multiple_languages_german/"/>
-    <published>2026-12-31T15:14:08.098000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yy5eqe/iptv_channels_where_to_find_them/</id>
-    <title>IPTV channels &amp; where to find them</title>
-    <updated>2026-12-31T14:34:01.657000+00:00</updated>
-    <author>
-      <name>/u/TurnNBurn1986</name>
-    </author>
-    <content type="html">I’m looking at expanding my Jellyfin server but I’m looking for M3u playlists or links that work. I come across a lot of dead links with dispatcher. &lt;br&gt;&lt;br&gt;Any idea where I can find the good ones? Maybe I’m doing something wrong in dispatcharr? Some links I found worked but most are dead or die quick. &lt;br&gt;&lt;br&gt;Thanks.</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yy5eqe/iptv_channels_where_to_find_them/"/>
-    <published>2026-12-31T14:34:01.657000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yy4a94/unofficial_genp_removed_from_codefloe_due_to_dmca/</id>
-    <title>Unofficial GenP removed from CodeFloe due to DMCA</title>
-    <updated>2026-12-31T13:40:29.511000+00:00</updated>
-    <author>
-      <name>/u/ComradeBushtail</name>
-    </author>
-    <content type="html">Got the email this morning about my fork of it. Mine has gone private and the original was removed. If there’s anyone who wants to take over the revised project, I have an archive of my last working source material. I’m not RegardlessSomewhere, but tried contributing before he too went dark.</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yy4a94/unofficial_genp_removed_from_codefloe_due_to_dmca/"/>
-    <published>2026-12-31T13:40:29.511000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yy41ty/is_there_a_way_i_can_download_my_microsoft_movies/</id>
-    <title>Is there a way I can download my Microsoft movies to my NAS</title>
-    <updated>2026-12-31T13:28:48.513000+00:00</updated>
-    <author>
-      <name>/u/Living_Leopard_6471</name>
-    </author>
-    <content type="html">I have a lot of movies and shows on my Microsoft account, is there a way I can download them to my NAS?</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yy41ty/is_there_a_way_i_can_download_my_microsoft_movies/"/>
-    <published>2026-12-31T13:28:48.513000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yy3qwa/where_can_i_pirate_games_without_any_viruses/</id>
-    <title>where can I pirate games without any viruses?</title>
-    <updated>2026-12-31T13:13:02.473000+00:00</updated>
-    <author>
-      <name>/u/wizkuo</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/PiracyBackup/comments/1yy3qwa/where_can_i_pirate_games_without_any_viruses/"&gt;where can I pirate games without any viruses?&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yy3qwa/where_can_i_pirate_games_without_any_viruses/"/>
-    <published>2026-12-31T13:13:02.473000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yy362c/arvio_is_now_on_samsung_tvs_beta_a_free/</id>
-    <title>ARVIO is now on Samsung TVs (beta): a free, open-source media hub already used by 50,000+ people on Android</title>
-    <updated>2026-12-31T12:42:05.240000+00:00</updated>
-    <author>
-      <name>/u/VeterinarianFun5886</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/1n2i9s7a4wai1.png" alt="ARVIO is now on Samsung TVs (beta): a free, open-source media hub already used by 50,000+ people on Android" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yy362c"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yy362c/arvio_is_now_on_samsung_tvs_beta_a_free/"/>
-    <link href="https://i.redd.it/1n2i9s7a4wai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/etmqw8wb4wai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/ocrdud9c4wai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/2w0kd0gc4wai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/fjy68epc4wai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/3psokp7d4wai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/ke8dvp7d4wai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/x5un6p7d4wai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/ba9zjp7d4wai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-31T12:42:05.240000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yy2ypj/how_to_use_lidarr_need_help_to_pirate_music_for/</id>
-    <title>How to use Lidarr, need help to pirate music for my Y1 inioasis player</title>
-    <updated>2026-12-31T12:30:11.212000+00:00</updated>
-    <author>
-      <name>/u/Wonderful_Region_216</name>
-    </author>
-    <content type="html">Hey guys, manage to download lidarr without a virus lol, now I’m just lost on how to use it, I plan on hopping off Spotify because rates are rubbish, but now I’m here, I am completely hopeless at the matter of pirating music as I have no experience &lt;br&gt;&lt;br&gt;Thanks for help lads!, happy new years too</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yy2ypj/how_to_use_lidarr_need_help_to_pirate_music_for/"/>
-    <published>2026-12-31T12:30:11.212000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yy2usb/spotify_music_to_mp3_or_flac_to_upload_to/</id>
-    <title>Spotify music to mp3 or Flac to upload to innioasis y1</title>
-    <updated>2026-12-31T12:23:49.193000+00:00</updated>
-    <author>
-      <name>/u/Wonderful_Region_216</name>
-    </author>
-    <content type="html">Hey guys I need some sites for Spotify playlists to mp3 or flac because I’m kind of trying to stay away from my phone, been on a dumb phone for the past month and haven’t looked back, only been using my phone for Spotify and also Spotify has been raising their rates which is wack. &lt;br&gt;&lt;br&gt;But yeah I need some sites to convert them into flac or mp3 to send into my innioasis y1, I don’t mind the ones that have a subscription but if possible for free &lt;br&gt;&lt;br&gt;Thanks for the help!</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yy2usb/spotify_music_to_mp3_or_flac_to_upload_to/"/>
-    <published>2026-12-31T12:23:49.193000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yy19e4/recommendations_for_finding_specific_translations/</id>
-    <title>Recommendations for finding specific translations for the Illiad and Odyssey</title>
-    <updated>2026-12-31T10:48:11.583000+00:00</updated>
-    <author>
-      <name>/u/PotentialAccess9818</name>
-    </author>
-    <content type="html">Does anyone have any recommendations for where I can read Robert Fitzgerald&amp;#x27;s or Emily Wilson&amp;#x27;s translation of the Illiad and Odyssey?</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yy19e4/recommendations_for_finding_specific_translations/"/>
-    <published>2026-12-31T10:48:11.583000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yy0yhj/i_built_the_world_fastest_iptv_app_i_thought_you/</id>
-    <title>I built the world fastest IPTV app, I thought you guys might appreciate it (free)</title>
-    <updated>2026-12-31T10:28:26.849000+00:00</updated>
-    <author>
-      <name>/u/Adolffuckler</name>
-    </author>
-    <content type="html">Hey guys,&lt;br&gt;&lt;br&gt;I got sick of my TV crashing when browsing massive playlists so I decided to build my own IPTV player and i thought it could be useful for you guys too.&lt;br&gt;&lt;br&gt;It&amp;#x27;s called ZippyTV. I wrote my own search engine in Rust and did some programming magic to keep the whole thing tiny (900KB).&lt;br&gt;&lt;br&gt;this allows it to search huge playlists across millions of titles in milliseconds on even the shittiest devices.&lt;br&gt;&lt;br&gt;you can get the beta through app store here https://zippytv.app/beta&lt;br&gt;&lt;br&gt;or just download the apk directly https://zippytv.app/apk&lt;br&gt;&lt;br&gt;most features are explained in the video!&lt;br&gt;&lt;br&gt;please try it out and let me know what you think &lt;a href="https://www.youtube.com/watch?v=s5FBkmMgqHI"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yy0yhj/i_built_the_world_fastest_iptv_app_i_thought_you/"/>
-    <published>2026-12-31T10:28:26.849000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yy01zd/should_i_split_the_macintosh_disk_does_it_make_it/</id>
-    <title>Should I split the Macintosh disk? Does it make it any safer?</title>
-    <updated>2026-12-31T09:29:58.874000+00:00</updated>
-    <author>
-      <name>/u/ConsiderationNo7869</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/z5n0j0vz3vai1.png" alt="Should I split the Macintosh disk? Does it make it any safer?" loading="lazy"&gt; &lt;a href="https://i.redd.it/z5n0j0vz3vai1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yy01zd/should_i_split_the_macintosh_disk_does_it_make_it/"/>
-    <link href="https://i.redd.it/z5n0j0vz3vai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-31T09:29:58.874000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yy01vt/anyone_know_a_good_anime_piracy_sites_with_spicy/</id>
-    <title>Anyone know a good anime piracy sites with spicy bl on it</title>
-    <updated>2026-12-31T09:29:47.065000+00:00</updated>
-    <author>
-      <name>/u/Over_Refrigerator732</name>
-    </author>
-    <content type="html">I&amp;#x27;m broke ASF and really wanna watch spicy bl but all the cites I go on don&amp;#x27;t have any and I can&amp;#x27;t afford Crunchyroll so like if any other yaoi lover out there can give me a site with mignon on it I will be forever grateful</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yy01vt/anyone_know_a_good_anime_piracy_sites_with_spicy/"/>
-    <published>2026-12-31T09:29:47.065000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yxwa05/how_do_you_pirate_games_on_quest_standalone/</id>
-    <title>How do you pirate games on quest standalone</title>
-    <updated>2026-12-31T05:40:47.474000+00:00</updated>
-    <author>
-      <name>/u/Ghoul-2232</name>
-    </author>
-    <content type="html">I know a lot of time you have to get a PC to pirate games, but I want to put games on my standalone headset. Is there any way to do that for Meta quest games or anything like that?</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yxwa05/how_do_you_pirate_games_on_quest_standalone/"/>
-    <published>2026-12-31T05:40:47.474000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yxuzoe/amplitube_5_reverse_engineering/</id>
-    <title>Amplitube 5 reverse engineering</title>
-    <updated>2026-12-31T04:32:33.190000+00:00</updated>
-    <author>
-      <name>/u/Useful-Wrangler-5661</name>
-    </author>
-    <content type="html">Hi, im new here and I dont know how do u guys work. Is there any way someone can make amplitube 5 max reverse engineered like some of app i&amp;#x27;ve seen (spotify ect). And on top of that to make it even more user frendly, maybe better ui, layout, maybe posibility to add your own skin to amp or guitar effect pedals??</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yxuzoe/amplitube_5_reverse_engineering/"/>
-    <published>2026-12-31T04:32:33.190000+00:00</published>
   </entry>
 </feed>

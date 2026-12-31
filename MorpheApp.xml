@@ -2,10 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/MorpheApp/.rss</id>
   <title>r/MorpheApp</title>
-  <updated>2026-12-31T17:55:06.057000+00:00</updated>
+  <updated>2026-12-31T18:48:37.957000+00:00</updated>
   <link href="https://www.reddit.com/r/MorpheApp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/MorpheApp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yyb6wg/802_issues_with_micro_g/</id>
+    <title>8.0.2 issues with micro G</title>
+    <updated>2026-12-31T18:48:37.957000+00:00</updated>
+    <author>
+      <name>/u/Environmental-Let937</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/scxmpwu6yxai1.jpeg" alt="8.0.2 issues with micro G" loading="lazy"&gt; &lt;a href="https://i.redd.it/scxmpwu6yxai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyb6wg/802_issues_with_micro_g/"/>
+    <link href="https://i.redd.it/scxmpwu6yxai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T18:48:37.957000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yyaw36/trying_the_instagram_morphe/</id>
+    <title>Trying the Instagram morphe</title>
+    <updated>2026-12-31T18:35:31.716000+00:00</updated>
+    <author>
+      <name>/u/whoopest_negro69</name>
+    </author>
+    <content type="html">Back on IG for the first time in 6 months, this time using Morphe. &lt;br&gt;&lt;br&gt;I’ve been perma-banned multiple times on vanilla IG over some &amp;#x27;integrity&amp;#x27; rule, to the point where new accounts get flagged the second I make them. Morphe actually worked and let me in. &lt;br&gt;&lt;br&gt;Still seeing people on this sub get banned with it though, so I&amp;#x27;m not gonna get my hopes up. I&amp;#x27;m giving Meta&amp;#x27;s AI about a week before it flags me again.</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyaw36/trying_the_instagram_morphe/"/>
+    <published>2026-12-31T18:35:31.716000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/MorpheApp/comments/1yy9zbj/issues_with_the_latest_patches/</id>
     <title>Issues with the latest patches</title>
@@ -279,27 +302,5 @@
     <link href="https://i.redd.it/pw0rtyxklvai1.png" rel="enclosure" type="image/png"/>
     <link href="https://i.redd.it/bjmzxmlllvai1.png" rel="enclosure" type="image/png"/>
     <published>2026-12-31T10:54:47.138000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yy0tep/instagram_dm_text_box_is_flushed_all_the_way_to/</id>
-    <title>Instagram DM text box is flushed all the way to the bottom</title>
-    <updated>2026-12-31T10:19:16.259000+00:00</updated>
-    <author>
-      <name>/u/BanderCo3url</name>
-    </author>
-    <content type="html">I need a bit of help. I just updated using Piko patches and now the type/text box in my dms are flushed all the way down and it overlaps with my phone&amp;#x27;s navigation bar. And it looks like there a huge blank space at the very top as well</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy0tep/instagram_dm_text_box_is_flushed_all_the_way_to/"/>
-    <published>2026-12-31T10:19:16.259000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yy0rbk/replace_the_more_apps_card_with_a_floating_button/</id>
-    <title>Replace the “More apps” card with a floating + button</title>
-    <updated>2026-12-31T10:15:32.054000+00:00</updated>
-    <author>
-      <name>/u/Opposite_Peach_8350</name>
-    </author>
-    <content type="html">Hi Morphe team! &lt;br&gt;&lt;br&gt;Currently, users have to scroll all the way to the bottom of the Apps list to reach the “More apps” option. As the list grows, it takes longer to access. &lt;br&gt;&lt;br&gt;Could you replace the “More apps” card with a floating + button that stays visible while scrolling? Tapping it could open the same community patches page. &lt;br&gt;&lt;br&gt;The button could use the app’s existing dark blue and teal theme. I’ve attached a before-and-after mockup to show how it could look. &lt;br&gt;&lt;br&gt;Would love to see this in a future update! What do you think?</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy0rbk/replace_the_more_apps_card_with_a_floating_button/"/>
-    <published>2026-12-31T10:15:32.054000+00:00</published>
   </entry>
 </feed>

@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-31T17:32:51.616000+00:00</updated>
+  <updated>2026-12-31T18:17:07.902000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyahau/oreille_a_local_mcp_server_that_gives_ai/</id>
+    <title>oreille, a local MCP server that gives AI assistants ears on low end PCs</title>
+    <updated>2026-12-31T18:17:07.902000+00:00</updated>
+    <author>
+      <name>/u/harrenhal_</name>
+    </author>
+    <content type="html">Disclosure: I am the author of oreille, and I used AI help to draft and publish this post.&lt;br&gt;&lt;br&gt;Most audio tools assume a GPU, a heavy PyTorch install, or a paid cloud API. oreille assumes none of that. It is a local MCP server that turns sound into things a language model can read: a timed transcript, voice measures such as pitch, pauses and breaths, background sound tags, and a spectrogram image with the pitch curve drawn on it so a multimodal model can look at the sound.&lt;br&gt;&lt;br&gt;It runs on CPU only, with no PyTorch and no API key, and the audio never leaves your PC. It was built and tested on a 2019 laptop with 6 GB of RAM. In the benchmark in the repo, a 60 second excerpt takes about one minute to analyse on a Ryzen 5 3500U with 6 GB of RAM.&lt;br&gt;&lt;br&gt;The repo is MIT licensed: https://github.com/Ryman13005/oreille-mcp&lt;br&gt;&lt;br&gt;There are good first issues open for anyone who wants to help, and benchmarks from other modest machines would be especially welcome.&lt;br&gt;&lt;br&gt;What would you want your assistant to listen to first? &lt;a href="https://github.com/Ryman13005/oreille-mcp"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyahau/oreille_a_local_mcp_server_that_gives_ai/"/>
+    <published>2026-12-31T18:17:07.902000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yya9uu/i_built_an_opensource_alternative_to_songsterr/</id>
+    <title>I built an open-source alternative to Songsterr with fully local AI transcription, source separation and an interactive tab editor.</title>
+    <updated>2026-12-31T18:07:55.482000+00:00</updated>
+    <author>
+      <name>/u/B1ggieBoss</name>
+    </author>
+    <content type="html">OpenStrum is a free Windows app built with Electron and TypeScript. You can open a Guitar Pro file, loop a solo and move a note to another string without changing its pitch.&lt;br&gt;&lt;br&gt;It also turns recordings into editable tabs on your PC. The part I’m still working on is separating two guitars when they have similar tones, especially during fast solos.&lt;br&gt;&lt;br&gt;I used Codex to help write and test the code and draft this post. &lt;a href="https://github.com/Awguhst/OpenStrum"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yya9uu/i_built_an_opensource_alternative_to_songsterr/"/>
+    <published>2026-12-31T18:07:55.482000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy9hlj/most_of_this_kernel_was_written_by_ai_agents_the/</id>
     <title>Most of this kernel was written by AI agents. The 100 MB ISO installs nothing: boot it in a VM and type doom</title>
@@ -16,27 +38,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yy9hlj/most_of_this_kernel_was_written_by_ai_agents_the/"&gt;Most of this kernel was written by AI agents. The 100 MB ISO installs nothing: boot it in a VM and type doom&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy9hlj/most_of_this_kernel_was_written_by_ai_agents_the/"/>
     <published>2026-12-31T17:32:51.616000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy9big/sqlserverhizlikontrol_free_readonly_tsql_day1/</id>
-    <title>sql-server-hizli-kontrol: Free read-only T-SQL day-1 handover script to spot stale/unverified SQL Server backups</title>
-    <updated>2026-12-31T17:25:20.528000+00:00</updated>
-    <author>
-      <name>/u/mkvoltran</name>
-    </author>
-    <content type="html">When inheriting an unfamiliar SQL Server instance, scheduler green checkmarks don&amp;#x27;t always tell the whole story (missing LOG/FULL chains, COPY_ONLY quirks, missing CHECKDB, or zero recorded restores).&lt;br&gt;&lt;br&gt;I open-sourced a lightweight, read-only T-SQL script that queries msdb history for a fast day-1 triage — no changes to the server, no agents, no dependencies.&lt;br&gt;&lt;br&gt;(Caveat: it validates msdb metadata only, not physical file restorability — real restore testing / log shipping is still the gold standard. Feedback on extra handover checks welcome!) &lt;a href="https://github.com/mkpala/sql-server-hizli-kontrol"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy9big/sqlserverhizlikontrol_free_readonly_tsql_day1/"/>
-    <published>2026-12-31T17:25:20.528000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy9667/rick_and_morty_lang/</id>
-    <title>Rick and Morty Lang</title>
-    <updated>2026-12-31T17:19:03.015000+00:00</updated>
-    <author>
-      <name>/u/Diligent-Deal-1872</name>
-    </author>
-    <content type="html">What if Rick Sanchez got bored and decided to create his own programming language? 🧪&lt;br&gt;&lt;br&gt;Well, I made one. And it&amp;#x27;s probably the least productive thing Rick has ever invented.&lt;br&gt;&lt;br&gt;Introducing RickNMortyLang — a tiny, working programming language inspired by Rick and Morty.&lt;br&gt;&lt;br&gt;I wanted to combine two things I enjoy: programming language internals and Rick and Morty references. So I started wondering... what would JavaScript look like if Rick had designed it?&lt;br&gt;&lt;br&gt;Here&amp;#x27;s what came out of that experiment:&lt;br&gt;&lt;br&gt;Everything has been Rick-ified.&lt;br&gt;&lt;br&gt;🥒 pickle — Declare a variable.&lt;br&gt;&lt;br&gt;🌀 portal — Start a for loop.&lt;br&gt;&lt;br&gt;👨‍🔬 meeseeks — Define a function. Summon one, give it a job, get a result.&lt;br&gt;&lt;br&gt;🤯 ohJeez — Your good old if statement.&lt;br&gt;&lt;br&gt;🎵 getSchwifty — While loop.&lt;br&gt;&lt;br&gt;🗣️ wubbaLubbaDubDub() — Print something to the console.&lt;br&gt;&lt;br&gt;💀 existenceIsPain — Return a value.&lt;br&gt;&lt;br&gt;🍺 burp — Does absolutely nothing. You can put it anywhere.&lt;br&gt;&lt;br&gt;And yes, even error handling has been Rick-ified: tryRick { } fixItRick (e) { }&lt;br&gt;&lt;br&gt;This started as a silly fan project, but it turned into a fun little exercise in understanding how programming languages actually work.&lt;br&gt;&lt;br&gt;I&amp;#x27;m curious:&lt;br&gt;&lt;br&gt;What&amp;#x27;s your favourite Rick and Morty reference that could be turned into a programming keyword?&lt;br&gt;&lt;br&gt;If you could add one ridiculous feature to this language, what would it be?&lt;br&gt;&lt;br&gt;Would you actually try writing a small program in a language like this?&lt;br&gt;&lt;br&gt;I&amp;#x27;m considering adding more features, and I&amp;#x27;m very open to suggestions.&lt;br&gt;&lt;br&gt;Wubba Lubba Dub Dub! 🚀&lt;br&gt;&lt;br&gt;Unofficial fan project. Not affiliated with Adult Swim or the creators of Rick and Morty. &lt;a href="http://github.com/chhanamthorat/ricknmortylang/"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy9667/rick_and_morty_lang/"/>
-    <published>2026-12-31T17:19:03.015000+00:00</published>
   </entry>
 </feed>
