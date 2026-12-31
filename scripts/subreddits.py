@@ -8,7 +8,7 @@ from pathlib import Path
 SUBREDDITS_FILE = Path(__file__).resolve().parent.parent / "subreddits.json"
 NAME_PATTERN = re.compile(r"[A-Za-z0-9_]+")
 
-VALID_STATUSES = {"active", "banned", "private", "quarantined", "not_found", "error"}
+VALID_STATUSES = {"active", "inactive", "banned", "private", "quarantined", "not_found", "error"}
 
 
 def load_subreddits(path=None):
@@ -42,12 +42,16 @@ def save_state(state, path=None):
 
 
 def record_refresh(state, subreddit, now=None):
-    """Mark a subreddit as successfully refreshed."""
+    """Mark a subreddit as successfully refreshed, preserving a manual 'inactive' marker."""
     now = now or datetime.now(timezone.utc).isoformat()
-    state[subreddit] = {
-        "status": "active",
-        "last_refreshed": now,
-    }
+    existing = state.get(subreddit, {})
+    if existing.get("status") == "inactive":
+        state[subreddit] = {**existing, "last_refreshed": now}
+    else:
+        state[subreddit] = {
+            "status": "active",
+            "last_refreshed": now,
+        }
     return state
 
 
@@ -62,11 +66,15 @@ def record_failure(state, subreddit, reason):
         status = "quarantined"
     elif "doesn't exist" in reason.lower() or "not found" in reason.lower():
         status = "not_found"
-    state[subreddit] = {
-        "status": status,
-        "reason": reason,
-        "last_refreshed": state.get(subreddit, {}).get("last_refreshed"),
-    }
+    existing = state.get(subreddit, {})
+    if existing.get("status") == "inactive":
+        state[subreddit] = {**existing, "reason": reason, "last_refreshed": existing.get("last_refreshed")}
+    else:
+        state[subreddit] = {
+            "status": status,
+            "reason": reason,
+            "last_refreshed": existing.get("last_refreshed"),
+        }
     return state
 
 

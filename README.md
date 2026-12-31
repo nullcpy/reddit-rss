@@ -50,7 +50,9 @@ visible browser and scrolls for up to 25 unique posts. It preserves discussion
 permalinks as Atom entry IDs and writes the batch to `feeds/`. Feed state
 (status, last refresh time, and unavailability reasons) is recorded in
 `subreddits.json`. Banned or quarantined subreddits are skipped on subsequent
-refreshes until their state changes.
+refreshes until their state changes. To pause a feed without removing it, set
+its `status` to `"inactive"`; the feed stays paused across refreshes and is not
+reset to `active` automatically.
 
 ### GitHub Actions session
 

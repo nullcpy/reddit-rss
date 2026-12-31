@@ -132,6 +132,24 @@ class RefreshTests(unittest.TestCase):
 
     @patch.object(updater.time, "sleep")
     @patch.object(updater, "scrape_listing")
+    def test_inactive_subreddit_is_skipped_and_preserved(self, scrape, sleep):
+        state = sample_state(["test", "paused_sub"])
+        state["paused_sub"] = {"status": "inactive", "last_refreshed": "2026-12-30T00:00:00+00:00"}
+        self.source.write_text(json.dumps(state), encoding="utf-8")
+        scrape.return_value = sample_feed()
+        with patch("sys.stdout", io.StringIO()) as out:
+            self.assertEqual(updater.refresh_feeds(None), 0)
+        self.assertIn("Skipping r/paused_sub (status: inactive)", out.getvalue())
+        # Only "test" gets scraped; "paused_sub" is skipped.
+        scrape.assert_called_once_with(None, "test")
+        saved = json.loads(self.source.read_text(encoding="utf-8"))
+        # The manual "inactive" marker must survive, not be reset to "active".
+        self.assertEqual(saved["paused_sub"]["status"], "inactive")
+        self.assertTrue((self.feeds / "test.xml").exists())
+        self.assertFalse((self.feeds / "paused_sub.xml").exists())
+
+    @patch.object(updater.time, "sleep")
+    @patch.object(updater, "scrape_listing")
     def test_refresh_updates_state_with_timestamp(self, scrape, sleep):
         scrape.return_value = sample_feed()
         with patch("sys.stderr", io.StringIO()):
