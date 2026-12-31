@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-31T20:59:23.733000+00:00</updated>
+  <updated>2026-12-31T21:10:37.488000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yye7rs/alternative_comic_sources_to_batcave_for_reader/</id>
+    <title>Alternative comic sources to Batcave for reader apps?</title>
+    <updated>2026-12-31T21:10:37.488000+00:00</updated>
+    <author>
+      <name>/u/Kaoskitteh</name>
+    </author>
+    <content type="html">Been using Mihon to download manga and comics to read, but comics have been troublesome. Batcave has the widest library, but has been malfunctioning for the past few days. XOXO Comics did have an equivalent selection, but it seems like a lot of their more obscure titles are still listed despite the images no longer being available. And ReadComicsOnline just doesn&amp;#x27;t have a big library in the first place when it comes to special issues and non-DC/Marvel. &lt;br&gt;&lt;br&gt;Any other big sources with functioning Mihon extensions, or am I SOL?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yye7rs/alternative_comic_sources_to_batcave_for_reader/"/>
+    <published>2026-12-31T21:10:37.488000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yydyvg/technology_books_and_courses/</id>
     <title>Technology books and courses</title>
@@ -38,17 +49,6 @@
     <content type="html">Does anyone know sites to download huge number of books?, I run a homelab server, and trying to get huge number of books downloaded onto it, I tried torrents but most of the links for them are dead, and aren&amp;#x27;t much torrents for them, and not much torrents for goosebumps books.</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yydeum/does_anyone_know_sites_or_apps_to_download_huge/"/>
     <published>2026-12-31T20:31:36.359000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yyddla/i_download_stuff_specifically_in_720_or_1080p/</id>
-    <title>I download stuff, specifically in 720 or 1080p..</title>
-    <updated>2026-12-31T20:29:57.082000+00:00</updated>
-    <author>
-      <name>/u/dhokekitatti</name>
-    </author>
-    <content type="html">I&amp;#x27;ve limited internet. Which sites or process would help me find majority of content (film/shows) also downloadable and not just streaming. Cause I&amp;#x27;ve seen alot of sites have great streaming option but not reliable for being download friendly... &lt;br&gt;&lt;br&gt;I&amp;#x27;ve touched upon trying out Torrent sites like some 133x something site. But the main problem I face torrenting generally is a lot slower download speeds because of low seeds on low quality stuff. &lt;br&gt;&lt;br&gt;For context, just now I was trying to find the new &amp;#x27;making magic&amp;#x27; documentary of HP series. And I was unable to find somewhere to download it</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yyddla/i_download_stuff_specifically_in_720_or_1080p/"/>
-    <published>2026-12-31T20:29:57.082000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yyd8sl/recently_switched_internet_providers_do_we_need/</id>

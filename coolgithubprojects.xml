@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-31T20:57:23.143000+00:00</updated>
+  <updated>2026-12-31T21:14:42.184000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyeapr/sentinelbrowserlite_experimental_windows_browser/</id>
+    <title>SentinelBrowserLITE: experimental Windows browser without Chromium or WebView2 (C++20, GPL-3.0)</title>
+    <updated>2026-12-31T21:14:42.184000+00:00</updated>
+    <author>
+      <name>/u/Maminkareddit</name>
+    </author>
+    <content type="html">Modern browsers have gotten bloated. Even opening a basic text page spawns 15 processes and eats hundreds of MB of RAM because almost everything wraps Chromium, CEF, Electron, or WebView2.&lt;br&gt;&lt;br&gt;Sentinel Browser Lite (GPL-3.0-only) is an experimental, lightweight C++20 browser for Windows 10/11 x64 built without any of them. Instead, it pairs a native Win32/GDI shell with a patched litehtml renderer, QuickJS-NG for JavaScript, and WinHTTP.&lt;br&gt;&lt;br&gt;What works right now:&lt;br&gt;&lt;br&gt;Lightweight core: On Hacker News it sits at ~11 MB of RAM in a single process (heavier pages use more).&lt;br&gt;&lt;br&gt;Everyday basics: Tabs, back/forward history, bookmarks, keyboard navigation, zoom, light/dark themes, and Reader mode (F9).&lt;br&gt;&lt;br&gt;Web support: Live HTML/CSS, linked stylesheets, images, static SVG, classic JS, same-origin modules/import maps, DOM changes, basic forms, cookies, localStorage/sessionStorage, and limited fetch/XHR.&lt;br&gt;&lt;br&gt;Built-in filtering: Domain filtering using a bundled HaGeZi Multi LIGHT snapshot plus local overrides.&lt;br&gt;&lt;br&gt;Local tools &amp;amp; media: Local HTML reading, saving HTML, printing, PNG-to-WebP conversion, and user-initiated playback of some H.264 MP4 files via Windows Media Foundation (no streaming, DRM, or YouTube).&lt;br&gt;&lt;br&gt;Being upfront: It&amp;#x27;s strictly for experiments and public reading, not a daily driver yet. There&amp;#x27;s no OS sandbox, no site isolation, no CSP enforcement, plenty of modern sites break, and the preview .exe is unsigned.&lt;br&gt;&lt;br&gt;Rendering fixes, missing API reports, and small failing HTML/CSS/JS examples are welcome!&lt;br&gt;&lt;br&gt;Links:&lt;br&gt;&lt;br&gt;GitHub: https://github.com/maminka19482/SentinelBrowserLITE &lt;a href="https://github.com/maminka19482/SentinelBrowserLITE"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyeapr/sentinelbrowserlite_experimental_windows_browser/"/>
+    <published>2026-12-31T21:14:42.184000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yydxhk/chesscom_game_review_sucks_so_i_built_my_own/</id>
     <title>Chess.com game review sucks so I built my own</title>
@@ -27,16 +38,5 @@
     <content type="html">Hey everyone, I&amp;#x27;ve been working on a project called Stilldisk. The goal is pretty straightforward: image a running Windows PC (OS, apps, settings, files) straight to an external drive without rebooting, without setting up a server or account, and restore it onto a blank drive of the same size or larger using a minimal Alpine Linux recovery USB.&lt;br&gt;&lt;br&gt;A few design choices behind it:&lt;br&gt;&lt;br&gt;Live backups via Windows VSS directly (vssapi.dll COM interop, no extra runtime needed)&lt;br&gt;&lt;br&gt;Standalone single-PC CLI with optional Windows Task Scheduler integration (s4u, timestamped rotation, auto-parent chaining, retention pruning, JSONL run log)&lt;br&gt;&lt;br&gt;Open format: JSON manifest + Zstd-compressed SHA-256 content-addressed chunks&lt;br&gt;&lt;br&gt;Alpine Linux + Python restore script with exact GPT GUID/attribute preservation and post-restore read-back verification on by default&lt;br&gt;&lt;br&gt;Being completely upfront: right now this is Alpha and only tested inside VMs (Windows 11 Build 26300 + Alpine 3.25.1 in VMware, plus 542 .NET and 68 Python tests in CI). Do not rely on it as your only backup yet.&lt;br&gt;&lt;br&gt;I put the full list of what&amp;#x27;s tested, what&amp;#x27;s refused safely, and what&amp;#x27;s still untested on real hardware in the edge-case and verification log.&lt;br&gt;&lt;br&gt;If anyone wants to help out, the safest ways right now are:&lt;br&gt;&lt;br&gt;Reading through the code and opening issues for bugs or dumb assumptions&lt;br&gt;&lt;br&gt;Running read-only commands (stilldisk.exe list --json and probe-vss --json) on real laptops/desktops and sharing redacted output (especially Intel VMD/RST, BitLocker/Device Encryption, OEM recovery partitions)&lt;br&gt;&lt;br&gt;Running actual restore tests only inside VMs or on spare drives you don&amp;#x27;t mind wiping&lt;br&gt;&lt;br&gt;I have used AI for writing code and running tests. Feedback and blunt critique are welcome. &lt;a href="https://github.com/50unak/stilldisk"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyd11i/stilldisk_gplv3_alpha_standalone_windows_live/"/>
     <published>2026-12-31T20:12:44.333000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyc7fj/guys_i_made_a_discord_bot_project_markov_chain/</id>
-    <title>Guys i made a discord bot project markov chain with a bit of ai so just watch and if you can star and fork if you can</title>
-    <updated>2026-12-31T19:34:54.027000+00:00</updated>
-    <author>
-      <name>/u/SeveralBowler5546</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yyc7fj/guys_i_made_a_discord_bot_project_markov_chain/"&gt;Guys i made a discord bot project markov chain with a bit of ai so just watch and if you can star and fork if you can&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyc7fj/guys_i_made_a_discord_bot_project_markov_chain/"/>
-    <published>2026-12-31T19:34:54.027000+00:00</published>
   </entry>
 </feed>
