@@ -2,10 +2,76 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-30T22:47:47.571000+00:00</updated>
+  <updated>2026-12-30T23:54:09.063000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxp7u3/ive_been_working_on_a_dependency_auditing_tool/</id>
+    <title>I've been working on a dependency auditing tool called Promeia – It's currently in beta!</title>
+    <updated>2026-12-30T23:54:09.063000+00:00</updated>
+    <author>
+      <name>/u/EralexFl</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxp7u3/ive_been_working_on_a_dependency_auditing_tool/"&gt;I&amp;#x27;ve been working on a dependency auditing tool called Promeia – It&amp;#x27;s currently in beta!&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxp7u3/ive_been_working_on_a_dependency_auditing_tool/"/>
+    <published>2026-12-30T23:54:09.063000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxp57d/ashline_open_source_program_to_find_leaked_api/</id>
+    <title>Ashline: Open source program to find leaked API keys, move them out of code, and verify revocation</title>
+    <updated>2026-12-30T23:50:42.878000+00:00</updated>
+    <author>
+      <name>/u/ZucchiniMuscilini</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxp57d/ashline_open_source_program_to_find_leaked_api/"&gt;Ashline: Open source program to find leaked API keys, move them out of code, and verify revocation&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxp57d/ashline_open_source_program_to_find_leaked_api/"/>
+    <published>2026-12-30T23:50:42.878000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxp09r/arpspecter_control_who_uses_your_network_ipv4_and/</id>
+    <title>arpspecter — control who uses your network, IPv4 and IPv6 (Python)</title>
+    <updated>2026-12-30T23:44:24.323000+00:00</updated>
+    <author>
+      <name>/u/Objective_Bug9655</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxp09r/arpspecter_control_who_uses_your_network_ipv4_and/"&gt;arpspecter — control who uses your network, IPv4 and IPv6 (Python)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxp09r/arpspecter_control_who_uses_your_network_ipv4_and/"/>
+    <published>2026-12-30T23:44:24.323000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxoibx/i_built_a_354line_node_script_that_turns_json/</id>
+    <title>I built a 354-line Node script that turns JSON into numbered SVG diagrams for READMEs</title>
+    <updated>2026-12-30T23:21:51.510000+00:00</updated>
+    <author>
+      <name>/u/JackPanQW</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxoibx/i_built_a_354line_node_script_that_turns_json/"&gt;I built a 354-line Node script that turns JSON into numbered SVG diagrams for READMEs&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxoibx/i_built_a_354line_node_script_that_turns_json/"/>
+    <published>2026-12-30T23:21:51.510000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxobvl/webcloner_save_a_full_website_for_offline_use/</id>
+    <title>WebCloner: save a full website for offline use, including JavaScript-rendered content</title>
+    <updated>2026-12-30T23:13:49.284000+00:00</updated>
+    <author>
+      <name>/u/Easy-Menu9178</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxobvl/webcloner_save_a_full_website_for_offline_use/"&gt;WebCloner: save a full website for offline use, including JavaScript-rendered content&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxobvl/webcloner_save_a_full_website_for_offline_use/"/>
+    <published>2026-12-30T23:13:49.284000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxo1wt/i_built_turbosave_an_opensource_windows_app_for/</id>
+    <title>I built TurboSave, an open-source Windows app for saving video and audio</title>
+    <updated>2026-12-30T23:01:26.389000+00:00</updated>
+    <author>
+      <name>/u/Individual_Carry1713</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxo1wt/i_built_turbosave_an_opensource_windows_app_for/"&gt;I built TurboSave, an open-source Windows app for saving video and audio&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxo1wt/i_built_turbosave_an_opensource_windows_app_for/"/>
+    <published>2026-12-30T23:01:26.389000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxnqup/cat_cursor_for_linux/</id>
     <title>Cat Cursor for Linux</title>
@@ -214,71 +280,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxikn5/i_built_relaydeck_a_set_of_15_react_components/"&gt;I built Relaydeck, a set of 15 React components that look like audio gear&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxikn5/i_built_relaydeck_a_set_of_15_react_components/"/>
     <published>2026-12-30T19:09:37.796000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxikls/kuromi_settings_v153_recommended_graphics/</id>
-    <title>Kuromi Settings v1.53 – recommended graphics settings for 559 games, matched to your hardware (free Windows app)</title>
-    <updated>2026-12-30T19:09:34.740000+00:00</updated>
-    <author>
-      <name>/u/foxxi1337</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxikls/kuromi_settings_v153_recommended_graphics/"&gt;Kuromi Settings v1.53 – recommended graphics settings for 559 games, matched to your hardware (free Windows app)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxikls/kuromi_settings_v153_recommended_graphics/"/>
-    <published>2026-12-30T19:09:34.740000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxigv9/i_made_a_free_textonly_launcher_that_makes_a/</id>
-    <title>I made a free, text-only launcher that makes a normal Android phone feel more like a dumbphone</title>
-    <updated>2026-12-30T19:05:35.908000+00:00</updated>
-    <author>
-      <name>/u/Zestyahh3805</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxigv9/i_made_a_free_textonly_launcher_that_makes_a/"&gt;I made a free, text-only launcher that makes a normal Android phone feel more like a dumbphone&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxigv9/i_made_a_free_textonly_launcher_that_makes_a/"/>
-    <published>2026-12-30T19:05:35.908000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxhyun/sharing_a_project_of_mine_for_the_first_time_i/</id>
-    <title>Sharing a project of mine for the first time, I built Swoop</title>
-    <updated>2026-12-30T18:45:55.506000+00:00</updated>
-    <author>
-      <name>/u/this_hacker</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxhyun/sharing_a_project_of_mine_for_the_first_time_i/"&gt;Sharing a project of mine for the first time, I built Swoop&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxhyun/sharing_a_project_of_mine_for_the_first_time_i/"/>
-    <published>2026-12-30T18:45:55.506000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxhxvr/typhiv_mit_offline_typst_desktop_editor_with_live/</id>
-    <title>Typhiv (MIT): Offline Typst desktop editor with live PDF preview, built-in Git, and Office import/export (Tauri/Rust)</title>
-    <updated>2026-12-30T18:44:56.439000+00:00</updated>
-    <author>
-      <name>/u/InsideOk9675</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxhxvr/typhiv_mit_offline_typst_desktop_editor_with_live/"&gt;Typhiv (MIT): Offline Typst desktop editor with live PDF preview, built-in Git, and Office import/export (Tauri/Rust)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxhxvr/typhiv_mit_offline_typst_desktop_editor_with_live/"/>
-    <published>2026-12-30T18:44:56.439000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxhtbn/kvdiff_i_built_a_local_debugger_that_caught_a/</id>
-    <title>kvdiff: I built a local debugger that caught a timestamp changing the first message sent to llama.cpp</title>
-    <updated>2026-12-30T18:40:09.885000+00:00</updated>
-    <author>
-      <name>/u/BringinItDirty</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxhtbn/kvdiff_i_built_a_local_debugger_that_caught_a/"&gt;kvdiff: I built a local debugger that caught a timestamp changing the first message sent to llama.cpp&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxhtbn/kvdiff_i_built_a_local_debugger_that_caught_a/"/>
-    <published>2026-12-30T18:40:09.885000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yxhs3b/libre_arcade_about_80_old_opensource_and_freely/</id>
-    <title>Libre Arcade: about 80 old open-source and freely released games, playable in the browser</title>
-    <updated>2026-12-30T18:38:48.927000+00:00</updated>
-    <author>
-      <name>/u/Illustrious-Cell5129</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yxhs3b/libre_arcade_about_80_old_opensource_and_freely/"&gt;Libre Arcade: about 80 old open-source and freely released games, playable in the browser&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yxhs3b/libre_arcade_about_80_old_opensource_and_freely/"/>
-    <published>2026-12-30T18:38:48.927000+00:00</published>
   </entry>
 </feed>
