@@ -88,3 +88,29 @@ def should_refresh(state, subreddit):
 def feed_url(subreddit, base_url):
     """Return the published Pages URL for a subreddit's feed."""
     return f"{base_url.rstrip('/')}/{subreddit}.xml"
+
+
+def status_label(state, subreddit):
+    """Return a short human-readable label for a subreddit's current status."""
+    entry = state.get(subreddit, {})
+    status = entry.get("status", "active")
+    return {
+        "active": "Active",
+        "inactive": "Paused",
+        "banned": "Banned",
+        "private": "Private",
+        "quarantined": "Quarantined",
+        "not_found": "Not found",
+        "error": "Error",
+    }.get(status, "Active")
+
+
+def load_states(path=None):
+    """Return ordered (name, state-entry) pairs, de-duplicated case-insensitively."""
+    state = load_state(path)
+    names, seen = [], set()
+    for name, entry in state.items():
+        if name.lower() not in seen:
+            seen.add(name.lower())
+            names.append(name)
+    return [(name, state.get(name, {})) for name in names]

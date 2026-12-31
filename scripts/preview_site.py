@@ -44,12 +44,15 @@ def main():
     args = parser.parse_args()
 
     PREVIEW.mkdir(exist_ok=True)
+    sample_states = {name: {"status": "active"} for name in SAMPLE_SUBREDDITS}
     (PREVIEW / "subreddits.json").write_text(
-        json.dumps({name: {"status": "active"} for name in SAMPLE_SUBREDDITS}, indent=2) + "\n",
+        json.dumps(sample_states, indent=2) + "\n",
         encoding="utf-8",
     )
-    (PREVIEW / "FEEDS.md").write_text(feeds_index.render_markdown(SAMPLE_SUBREDDITS, args.base_url), encoding="utf-8")
-    (PREVIEW / "index.html").write_text(feeds_index.render_html(SAMPLE_SUBREDDITS, args.base_url), encoding="utf-8")
+    (PREVIEW / "FEEDS.md").write_text(
+        feeds_index.render_markdown(SAMPLE_SUBREDDITS, args.base_url, sample_states), encoding="utf-8")
+    (PREVIEW / "index.html").write_text(
+        feeds_index.render_html(SAMPLE_SUBREDDITS, args.base_url, sample_states), encoding="utf-8")
     (PREVIEW / ".nojekyll").touch()
     for name in SAMPLE_SUBREDDITS:
         (PREVIEW / f"{name}.xml").write_bytes(render_feed(sample_feed(name), name))

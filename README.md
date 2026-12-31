@@ -89,7 +89,7 @@ Notifications are skipped if the secret is not set.
 
 ### RSS Feeds
 
-`FEEDS.md` is regenerated automatically whenever a subreddit is added or removed. The published feed URLs use `https://<owner>.github.io/<repo>/<subreddit>.xml` by default; set a repository variable `PAGES_BASE_URL` to override the base URL.
+`FEEDS.md` is regenerated automatically whenever a subreddit is added or removed. The published feed URLs use `https://<owner>.github.io/<repo>/<subreddit>.xml` by default; set a repository variable `PAGES_BASE_URL` to override the base URL. Both the published `index.html` page and `FEEDS.md` show each subreddit's status (Active, Paused, Banned, etc.) as a badge.
 
 ## Credits
 

@@ -18,9 +18,19 @@ BASE = "https://example.github.io/reddit-rss"
 class IndexTests(unittest.TestCase):
     def test_feed_url_and_markdown_index(self):
         self.assertEqual(feed_url("mcp", BASE + "/"), f"{BASE}/mcp.xml")
-        markdown = feeds_index.render_markdown(["mcp", "ollama"], BASE)
-        self.assertIn("| r/mcp | https://example.github.io/reddit-rss/mcp.xml |", markdown)
-        self.assertIn("| r/ollama | https://example.github.io/reddit-rss/ollama.xml |", markdown)
+        states = {"mcp": {"status": "active"}, "ollama": {"status": "banned", "reason": "copyright"}}
+        markdown = feeds_index.render_markdown(["mcp", "ollama"], BASE, states)
+        self.assertIn("| r/mcp | https://example.github.io/reddit-rss/mcp.xml | Active (active) |", markdown)
+        self.assertIn("| r/ollama | https://example.github.io/reddit-rss/ollama.xml | Banned (banned) |", markdown)
+
+    def test_markdown_shows_status_for_all_states(self):
+        states = {
+            "test": {"status": "inactive"},
+            "other": {},
+        }
+        markdown = feeds_index.render_markdown(["test", "other"], BASE, states)
+        self.assertIn("Paused (inactive)", markdown)
+        self.assertIn("Active (active)", markdown)  # missing status defaults to active
 
     def test_empty_index(self):
         self.assertIn("No subreddits configured yet", feeds_index.render_markdown([], BASE))
@@ -40,6 +50,16 @@ class IndexTests(unittest.TestCase):
         self.assertIn("Want another subreddit? Ask in", html)
         self.assertNotIn("<footer>", html)
         self.assertNotIn("Generated from <code>subreddits.txt</code>", html)
+
+    def test_html_index_shows_status_badge(self):
+        states = {"mcp": {"status": "banned", "reason": "copyright"}}
+        html = feeds_index.render_html(["mcp"], BASE, states)
+        self.assertIn("status-badge badge-banned", html)
+        self.assertIn("Banned", html)
+        states = {"mcp": {"status": "inactive"}}
+        html = feeds_index.render_html(["mcp"], BASE, states)
+        self.assertIn("status-badge badge-inactive", html)
+        self.assertIn("Paused", html)
 
     def test_cli_writes_requested_kind(self):
         with tempfile.TemporaryDirectory() as directory:

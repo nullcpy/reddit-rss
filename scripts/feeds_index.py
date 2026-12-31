@@ -5,12 +5,22 @@ from html import escape
 from pathlib import Path
 
 try:
-    from scripts.subreddits import feed_url, load_subreddits
+    from scripts.subreddits import feed_url, load_subreddits, load_states, status_label
 except ModuleNotFoundError:
-    from subreddits import feed_url, load_subreddits
+    from subreddits import feed_url, load_subreddits, load_states, status_label
 
 
 DISCORD_URL = "https://discord.gg/8ek9e9yMfb"
+
+STATUS_CLASSES = {
+    "active": "badge-active",
+    "inactive": "badge-inactive",
+    "banned": "badge-banned",
+    "private": "badge-private",
+    "quarantined": "badge-quarantined",
+    "not_found": "badge-not-found",
+    "error": "badge-error",
+}
 
 HTML_HEAD = """<!doctype html>
 <html lang="en">
@@ -84,9 +94,21 @@ HTML_HEAD = """<!doctype html>
     }
     .feed-card:hover { transform: translateY(-1px); box-shadow: var(--shadow-hover); }
     .asset-left { min-width: 0; flex: 1; }
-    .asset-title { font-weight: 700; font-size: 1.05rem; }
+    .asset-title { font-weight: 700; font-size: 1.05rem; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
     .asset-subtitle { display: block; font-size: 0.82rem; color: var(--text-muted); overflow-wrap: anywhere; }
     .asset-right { display: flex; gap: 10px; flex-shrink: 0; }
+    .status-badge {
+      display: inline-block; padding: 2px 10px; border-radius: 999px;
+      font-size: 0.68rem; font-weight: 700; letter-spacing: 0.02em;
+      border: 1px solid transparent; vertical-align: middle;
+    }
+    .badge-active { background: rgba(26, 127, 55, 0.12); color: var(--accent-stable); border-color: rgba(26, 127, 55, 0.3); }
+    .badge-inactive { background: rgba(122, 110, 100, 0.12); color: var(--text-muted); border-color: rgba(122, 110, 100, 0.3); }
+    .badge-banned { background: rgba(188, 76, 0, 0.12); color: var(--accent-beta); border-color: rgba(188, 76, 0, 0.3); }
+    .badge-private { background: rgba(9, 105, 218, 0.12); color: var(--accent); border-color: rgba(9, 105, 218, 0.3); }
+    .badge-quarantined { background: rgba(188, 76, 0, 0.12); color: var(--accent-beta); border-color: rgba(188, 76, 0, 0.3); }
+    .badge-not-found { background: rgba(188, 76, 0, 0.12); color: var(--accent-beta); border-color: rgba(188, 76, 0, 0.3); }
+    .badge-error { background: rgba(188, 76, 0, 0.12); color: var(--accent-beta); border-color: rgba(188, 76, 0, 0.3); }
     .copy-btn, .add-btn {
       padding: 8px 16px; border-radius: var(--radius-sm); font-size: 0.82rem;
       font-weight: 700; text-decoration: none; white-space: nowrap; cursor: pointer;
@@ -153,7 +175,7 @@ HTML_FOOT = """    </ul>
 """
 
 
-def render_markdown(subreddits, base_url):
+def render_markdown(subreddits, base_url, states=None):
     lines = [
         "# Subreddit Feeds",
         "",
@@ -161,26 +183,36 @@ def render_markdown(subreddits, base_url):
         "",
     ]
     if subreddits:
-        lines += ["| Subreddit | Feed URL |", "| --- | --- |"]
-        lines += [f"| r/{name} | {feed_url(name, base_url)} |" for name in subreddits]
+        lines += ["| Subreddit | Feed URL | Status |", "| --- | --- | --- |"]
+        for name in subreddits:
+            entry = (states or {}).get(name, {})
+            status = entry.get("status", "active")
+            label = status_label(states or {}, name)
+            lines.append(f"| r/{name} | {feed_url(name, base_url)} | {label} ({status}) |")
     else:
         lines.append("_No subreddits configured yet._")
     return "\n".join(lines) + "\n"
 
 
-def render_html(subreddits, base_url):
+def render_html(subreddits, base_url, states=None):
+    states = states or {}
     if subreddits:
         rows = "\n".join(
             """      <li class="feed-card">
         <div class="asset-left">
-          <div class="asset-title">r/{name}</div>
+          <div class="asset-title">r/{name} <span class="status-badge {badge_class}">{status_label}</span></div>
           <code class="asset-subtitle">{url}</code>
         </div>
         <div class="asset-right">
           <button type="button" class="copy-btn" data-url="{url}">Copy</button>
           <a class="add-btn" href="{url}" rel="alternate" type="application/atom+xml" title="Add r/{name} to your RSS reader">Add</a>
         </div>
-      </li>""".format(name=escape(name), url=escape(feed_url(name, base_url), quote=True))
+      </li>""".format(
+                name=escape(name),
+                url=escape(feed_url(name, base_url), quote=True),
+                badge_class=STATUS_CLASSES.get(states.get(name, {}).get("status", "active"), "badge-active"),
+                status_label=escape(status_label(states, name)),
+            )
             for name in subreddits
         )
     else:
@@ -197,12 +229,13 @@ def main():
     args = parser.parse_args()
 
     subreddits = load_subreddits(args.subreddits)
+    states = load_states(args.subreddits)
     output = Path(args.output_dir)
     output.mkdir(parents=True, exist_ok=True)
     if args.kind in ("all", "markdown"):
-        (output / "FEEDS.md").write_text(render_markdown(subreddits, args.base_url), encoding="utf-8")
+        (output / "FEEDS.md").write_text(render_markdown(subreddits, args.base_url, dict(states)), encoding="utf-8")
     if args.kind in ("all", "html"):
-        (output / "index.html").write_text(render_html(subreddits, args.base_url), encoding="utf-8")
+        (output / "index.html").write_text(render_html(subreddits, args.base_url, dict(states)), encoding="utf-8")
     return 0
 
 
