@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/MorpheApp/.rss</id>
   <title>r/MorpheApp</title>
-  <updated>2026-12-31T20:37:34.955000+00:00</updated>
+  <updated>2026-12-31T21:35:55.586000+00:00</updated>
   <link href="https://www.reddit.com/r/MorpheApp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/MorpheApp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yyeq7t/anyone_having_trouble_with_netflix_aurora/</id>
+    <title>Anyone having trouble with Netflix Aurora?</title>
+    <updated>2026-12-31T21:35:55.586000+00:00</updated>
+    <author>
+      <name>/u/Vegemite420</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/buiye4j1syai1.jpeg" alt="Anyone having trouble with Netflix Aurora?" loading="lazy"&gt; &lt;a href="https://i.redd.it/buiye4j1syai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyeq7t/anyone_having_trouble_with_netflix_aurora/"/>
+    <link href="https://i.redd.it/buiye4j1syai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T21:35:55.586000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/MorpheApp/comments/1yydj2g/anyway_to_revert_these_buttons_to_their_old_style/</id>
     <title>Anyway to revert these buttons to their old style on Youtube Morphe?</title>
@@ -27,16 +39,5 @@
     <content type="html">I have a ai box in my car, it&amp;#x27;s just basically a android tablet plugged in to my car&amp;#x27;s infotainment system. I have patched YT, YT music on it and it works great. My problem is that its built in Google map isn&amp;#x27;t good at all. Without using it to navigate, it won&amp;#x27;t going against where I am driving. &lt;br&gt;&lt;br&gt;I can also of course, use my phone&amp;#x27;s android auto to my car, i can have all patched apps showing up on android auto but thats the whole point I got this ai box for my car. &lt;br&gt;&lt;br&gt;I remember back then, android auto was a standalone app that we can turn it on and off on our phones until Google decided to kill it with connected with car&amp;#x27;s only. &lt;br&gt;&lt;br&gt;So my question is, is there any patched up android auto that&amp;#x27;s standalone or any alternative for it at all? &lt;br&gt;&lt;br&gt;Thank you so much</content>
     <link href="https://www.reddit.com/r/MorpheApp/comments/1yydbvm/standalone_android_auto_app/"/>
     <published>2026-12-31T20:27:25.806000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yyc0e7/will_my_ig_acc_gets_banned_if_i_used_morphe/</id>
-    <title>Will my IG acc gets banned if I used morphe modded instagram?</title>
-    <updated>2026-12-31T19:25:44.734000+00:00</updated>
-    <author>
-      <name>/u/KochiMachan69</name>
-    </author>
-    <content type="html">What the title mentions</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyc0e7/will_my_ig_acc_gets_banned_if_i_used_morphe/"/>
-    <published>2026-12-31T19:25:44.734000+00:00</published>
   </entry>
 </feed>

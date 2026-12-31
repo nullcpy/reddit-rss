@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/linuxquestions/.rss</id>
   <title>r/linuxquestions</title>
-  <updated>2026-12-31T20:37:15.158000+00:00</updated>
+  <updated>2026-12-31T22:23:49.468000+00:00</updated>
   <link href="https://www.reddit.com/r/linuxquestions/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/linuxquestions</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yyfo2n/why_is_audio_still_so_awful_on_linux/</id>
+    <title>Why is audio still so awful on linux?</title>
+    <updated>2026-12-31T22:23:49.468000+00:00</updated>
+    <author>
+      <name>/u/th00ht</name>
+    </author>
+    <content type="html">pulseaudio? pipewire? wireplumber? alsa? why in 2027 is audio on linux still such a mess? On my intel audio system audio still freezes the desktop on reboot. as does youtube video. Can I assist you clueless developers getting this sorted out?</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyfo2n/why_is_audio_still_so_awful_on_linux/"/>
+    <published>2026-12-31T22:23:49.468000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yydiu7/mint_223_kernel_70056_hangs_on_boot_logo_70043/</id>
     <title>Mint 22.3: kernel 7.0.0-56 hangs on boot logo, 7.0.0-43 works (Inspiron 5558, Intel + GeForce 920M)</title>
@@ -269,16 +280,5 @@
     <content type="html">Already tried to update and install using Bazaar, and re installed Debian (and updated) to have a fresh slate &lt;a href="https://www.reddit.com/r/Kiwix/comments/1ywy2in/absolute_noob_nothing_shows_up_in_kiwix/"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yxtor2/absolute_noob_nothing_shows_up_in_kiwix/"/>
     <published>2026-12-31T03:24:44.233000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yxtgbg/help_w_options_internal_ssd_for_linuxexternal_ssd/</id>
-    <title>Help w/ options: Internal SSD for Linux/External SSD for Windows?</title>
-    <updated>2026-12-31T03:13:04.686000+00:00</updated>
-    <author>
-      <name>/u/Normal-Variation8921</name>
-    </author>
-    <content type="html">(Incredibly new to all of this FYI) &lt;a href="https://www.reddit.com/r/linuxfornoobs/comments/1yxtdrj/help_w_options_internal_ssd_for_linuxexternal_ssd/"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxtgbg/help_w_options_internal_ssd_for_linuxexternal_ssd/"/>
-    <published>2026-12-31T03:13:04.686000+00:00</published>
   </entry>
 </feed>

@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/archlinux/.rss</id>
   <title>r/archlinux</title>
-  <updated>2026-12-31T15:28:38.443000+00:00</updated>
+  <updated>2026-12-31T21:54:02.525000+00:00</updated>
   <link href="https://www.reddit.com/r/archlinux/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/archlinux</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1yyf356/new_to_arch_data_fabric_sync_flood_resets_on/</id>
+    <title>New to Arch: "data fabric sync flood" resets on Rembrandt, 3 days in and out of ideas</title>
+    <updated>2026-12-31T21:54:02.525000+00:00</updated>
+    <author>
+      <name>/u/Aj_Networks</name>
+    </author>
+    <content type="html">ASUS G14 GA402RK (6900HS, 680M + 6800S), BIOS 319. Stable for 3 years on Windows and Kali. Installed Arch Dec 27, then about 9 instant resets. &lt;br&gt;&lt;br&gt;Pattern: survives 30 min full stress, then resets at idle or during boot. &lt;br&gt;&lt;br&gt;Ruled out (each still crashed):&lt;br&gt;&lt;br&gt;linux-lts 6.18 instead of 7.3.11&lt;br&gt;&lt;br&gt;linux-firmware-amdgpu 20261124 instead of 20261224&lt;br&gt;&lt;br&gt;dis_ucode_ldr (BIOS microcode)&lt;br&gt;&lt;br&gt;chargers / Dell TB4 dock, RAM&lt;br&gt;&lt;br&gt;Now testing: processor.max_cstate=1 pcie_aspm=off amdgpu.runpm=0 &lt;br&gt;&lt;br&gt;Honestly frustrated. Maybe Arch isn&amp;#x27;t for me. Before I switch: what am I missing? Logs on request.&lt;br&gt;Hardware thread: GA402RK</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yyf356/new_to_arch_data_fabric_sync_flood_resets_on/"/>
+    <published>2026-12-31T21:54:02.525000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/archlinux/comments/1yy6m5p/vfs491rs_userspace_vfs491_138a003d_experimental/</id>
     <title>vfs491-rs: userspace VFS491 (138a:003d) / experimental VFS495 (138a:003f) daemon bridged to fprintd via virtual_image</title>
@@ -269,16 +280,5 @@
     <content type="html">Is there any aur helper that automaticly scans packages for virusses?</content>
     <link href="https://www.reddit.com/r/archlinux/comments/1yuzm4n/anti_virus_aur_helper/"/>
     <published>2026-12-27T18:42:40.911000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/archlinux/comments/1yus3vi/my_first_week_with_arch_linux_my_experience/</id>
-    <title>My first week with Arch Linux: my experience</title>
-    <updated>2026-12-27T13:11:01.764000+00:00</updated>
-    <author>
-      <name>/u/FeatureResident9203</name>
-    </author>
-    <content type="html">(Not a native English speaker, I tried my best ok?) &lt;br&gt;&lt;br&gt;One week ago I switched from MacOS to Arch Linux. I always used MacOS for personal use and Windows for work. I already have a little bit of experience with linux, I manage my homelab with 3 ubuntu servers. &lt;br&gt;&lt;br&gt;After a long consideration, I decided to switch to Linux taking advantage of Black Friday deals to buy a new Thinkpad E16 Gen 4 with an I7 and 32gb of ram. &lt;br&gt;&lt;br&gt;I decided to completely switch to Linux because I wanted more personalisation, macOs felt super tight to me, especially his window manager. &lt;br&gt;&lt;br&gt;The most difficult part was finding alternatives for the apple ecosystem, for example I switched from iCloud to Dropbox and from aidrop to localsend. &lt;br&gt;&lt;br&gt;I’ve installed arch with hyprland, and yes, the learning curve was very high. I saw some YouTube videos about hyprland and how it works but I didn’t expect this level of complexity. &lt;br&gt;&lt;br&gt;But literally after 2-3 days of using it daily I got accustomed, I’ve installed a dotfile (ML4W) and I started using it without any problem. &lt;br&gt;&lt;br&gt;Choosing a pre-built dotfile was the right move for me, I needed my laptop asap and I couldn’t lose time by downloading every single component. Other than that, how can I rice hyprland without knowing anything about it? So when I’ll have time I will create a new dotfile with my personal preferences. &lt;br&gt;&lt;br&gt;During this week I’ve encountered a lot of “problems” (but in reality they’re not problems, it is just how Linux works) , and I solved them thanks to the help of AI. When I got stuck I’ve just asked to explain the problem and the trade off of the solution. I always say to not run any command, but to write it and explain how it works. And in the end I will write it by myself on the terminal. &lt;br&gt;&lt;br&gt;For example I didn’t know that I needed to install the bluetooth (blueman) , so I lost 5 minutes trying to understand how to connect my keyboard to the laptop, and with the help of the AI I’ve solved this issue. Yes I’m a completely arch noob lol. &lt;br&gt;&lt;br&gt;But at the end I’m very satisfied with this experience, I’ve learnt a lot of things during my first week. The only downside is that I can’t develop iOS applications… so I need to connect via screen mirroring to my MacBook for launching emulator and signing the app with xcode… but I can live with that.</content>
-    <link href="https://www.reddit.com/r/archlinux/comments/1yus3vi/my_first_week_with_arch_linux_my_experience/"/>
-    <published>2026-12-27T13:11:01.764000+00:00</published>
   </entry>
 </feed>

@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/ActuallyOpenSource/.rss</id>
   <title>r/ActuallyOpenSource</title>
-  <updated>2026-12-31T19:29:04.407000+00:00</updated>
+  <updated>2026-12-31T21:37:29.453000+00:00</updated>
   <link href="https://www.reddit.com/r/ActuallyOpenSource/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/ActuallyOpenSource</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yyerec/i_wanted_a_better_tv_experience_so_i_started/</id>
+    <title>I wanted a better TV experience, so I started developing my own enhanced open-source player</title>
+    <updated>2026-12-31T21:37:29.453000+00:00</updated>
+    <author>
+      <name>/u/Brilliant_Box_689</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yyerec/i_wanted_a_better_tv_experience_so_i_started/"&gt;I wanted a better TV experience, so I started developing my own enhanced open-source player&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yyerec/i_wanted_a_better_tv_experience_so_i_started/"/>
+    <published>2026-12-31T21:37:29.453000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yyc2yb/i_built_a_6_mb_youtube_desktop_app_for_windows_in/</id>
     <title>I built a ~6 MB YouTube desktop app for Windows in Rust with ad blocking, PiP, and downloads (alpha, open source)</title>
@@ -27,21 +38,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yy67om/posta_selfhosted_webmail_for_all_your_imap/"&gt;Posta: self-hosted webmail for all your IMAP mailboxes, with native Android, Windows and Linux apps (AGPL-3.0)&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yy67om/posta_selfhosted_webmail_for_all_your_imap/"/>
     <published>2026-12-31T15:10:46.280000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yy4tb4/openbar_gpl30_swift_and_rust_three_open_issues/</id>
-    <title>Openbar (GPL-3.0, Swift and Rust): three open issues where help would make a real difference</title>
-    <updated>2026-12-31T14:05:59.448000+00:00</updated>
-    <author>
-      <name>/u/Significant-Sea-7238</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/62hy5czojwai1.gif" alt="Openbar (GPL-3.0, Swift and Rust): three open issues where help would make a real difference" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yy4tb4"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yy4tb4/openbar_gpl30_swift_and_rust_three_open_issues/"/>
-    <link href="https://i.redd.it/62hy5czojwai1.gif" rel="enclosure" type="image/gif"/>
-    <link href="https://i.redd.it/o63k1czojwai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/s16e5czojwai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/kqem5czojwai1.gif" rel="enclosure" type="image/gif"/>
-    <link href="https://i.redd.it/pdzf3dzojwai1.gif" rel="enclosure" type="image/gif"/>
-    <published>2026-12-31T14:05:59.448000+00:00</published>
   </entry>
 </feed>

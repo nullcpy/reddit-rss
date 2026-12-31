@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/degoogle/.rss</id>
   <title>r/degoogle</title>
-  <updated>2026-12-31T21:04:28.242000+00:00</updated>
+  <updated>2026-12-31T22:19:11.924000+00:00</updated>
   <link href="https://www.reddit.com/r/degoogle/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/degoogle</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yyfkza/man_fuck_google/</id>
+    <title>man FUCK Google</title>
+    <updated>2026-12-31T22:19:11.924000+00:00</updated>
+    <author>
+      <name>/u/One_Rush_2845</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/ahtic9arzyai1.png" alt="man FUCK Google" loading="lazy"&gt; &lt;a href="https://i.redd.it/ahtic9arzyai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yyfkza/man_fuck_google/"/>
+    <link href="https://i.redd.it/ahtic9arzyai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-31T22:19:11.924000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/degoogle/comments/1yye329/i_dont_know_how_but_somehow_i_have_2_google/</id>
     <title>I don't know how, but somehow I have 2 Google accounts. One I pay extra for storage for photos and such. The other says i need to say for storage. What should I do?</title>
@@ -273,16 +285,5 @@
     <content type="html">Is there any way to bypass/spoof permission that app requires WITHOUT root? Like phone permission, sms permission, location permission etc. I saw it somewhere but scrolled it cuz I thought it&amp;#x27;s not useful. But eventually I need it. If someone knows, please share it. Thanks.</content>
     <link href="https://www.reddit.com/r/degoogle/comments/1yxw91l/is_there_any_way_to_bypass_permission/"/>
     <published>2026-12-31T05:39:22.108000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yxvp3u/uninstalling_system_apps/</id>
-    <title>Uninstalling system apps</title>
-    <updated>2026-12-31T05:09:41.221000+00:00</updated>
-    <author>
-      <name>/u/psysilex</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/degoogle/comments/1yxvp3u/uninstalling_system_apps/"&gt;Uninstalling system apps&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yxvp3u/uninstalling_system_apps/"/>
-    <published>2026-12-31T05:09:41.221000+00:00</published>
   </entry>
 </feed>
