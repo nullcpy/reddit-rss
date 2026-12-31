@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/archlinux/.rss</id>
   <title>r/archlinux</title>
-  <updated>2026-12-31T14:15:55.345000+00:00</updated>
+  <updated>2026-12-31T15:28:38.443000+00:00</updated>
   <link href="https://www.reddit.com/r/archlinux/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/archlinux</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/archlinux/comments/1yy50vg/unpopular_opinion_i_hate_omarchy_yet_it/</id>
-    <title>Unpopular opinion: I hate Omarchy, yet it understood Linux better than 90% of the Linux community in 2026</title>
-    <updated>2026-12-31T14:15:55.345000+00:00</updated>
+    <id>https://www.reddit.com/r/archlinux/comments/1yy6m5p/vfs491rs_userspace_vfs491_138a003d_experimental/</id>
+    <title>vfs491-rs: userspace VFS491 (138a:003d) / experimental VFS495 (138a:003f) daemon bridged to fprintd via virtual_image</title>
+    <updated>2026-12-31T15:28:38.443000+00:00</updated>
     <author>
-      <name>/u/confused_guy12c</name>
+      <name>/u/NablaShell</name>
     </author>
-    <content type="html">Don’t get me wrong. I’d never actually use Omarchy, and the whole &amp;quot;Agentic OS&amp;quot; nonsense pitch makes my eyes roll. I’ve been happily running Arch for years because it’s a blank sheet of paper: no guardrails, no opinionated bloat, just whatever you build out of it. &lt;br&gt;&lt;br&gt;But you gotta admit one thing. While the rest of the Linux community were busy arguing and having distro wars, farming aura with fancy widgets and theme switchers, or pasting someone else’s config just to call Linux &amp;quot;easy&amp;quot; (or complain that it sucks), Omarchy actually remembered what Linux is supposed to be: bending your OS to your workflow. &lt;br&gt;&lt;br&gt;Ironically, its demos reminded me how much mileage you can get out of small scripts and simple configs, the kind of stuff you wouldn&amp;#x27;t even think of doing on another OS. I’ve stolen a few of those ideas for my own setup and loved every bit of it. Even worse, I was genuinely impressed by how effortlessly it handled setting up dev environments and troubleshooting real, annoying problems. &lt;br&gt;&lt;br&gt;I hate the agentic approach, but I don’t want to hate on people who are genuinely trying to make Linux better for everybody. People have opinions but I just expect a lot more from the Linux community.</content>
-    <link href="https://www.reddit.com/r/archlinux/comments/1yy50vg/unpopular_opinion_i_hate_omarchy_yet_it/"/>
-    <published>2026-12-31T14:15:55.345000+00:00</published>
+    <content type="html">Tested on HP EliteBook 2570p running Arch Linux (8470p/8570p should share the same VFS491 family/USB protocol).&lt;br&gt;&lt;br&gt;​Replaces the old proprietary Validity userspace stack (OpenSSL 0.9.8) with a small Rust daemon that talks to the sensor over USB and feeds frames into the standard fprintd / D-Bus stack through libfprint&amp;#x27;s virtual_image driver over a Unix socket. No custom matcher—matching stays in libfprint.&lt;br&gt;&lt;br&gt;​Current branch / device detection:&lt;br&gt;&lt;br&gt;​VFS491 (138a:003d) — tested.&lt;br&gt;&lt;br&gt;​VFS495 (138a:003f) — experimental branch; shares the protocol, patch blobs, TLS suites/keys, and frame layout seen in the vendor binary, not field-tested yet.&lt;br&gt;&lt;br&gt;​Auto-detects 138a:003d / 138a:003f on the USB bus (--device vfs491|vfs495 overrides).&lt;br&gt;&lt;br&gt;​Raw swipe pipeline:&lt;br&gt;&lt;br&gt;​Runs vendor prelude assets (E13 warmup, calibration/run patches, config).&lt;br&gt;&lt;br&gt;​Tries plaintext capture first, falls back to a runtime AES-CBC security blob if rejected.&lt;br&gt;&lt;br&gt;​Polls GetFingerState, drains EP 0x82, splits 208/272/288-byte frames, filters inactive/background and stationary rows, resamples active raster to &amp;lt;= 300 rows.&lt;br&gt;&lt;br&gt;​Known caveats (being upfront):&lt;br&gt;&lt;br&gt;​Known theoretical panic/crash bug in the current pushed commit (haven&amp;#x27;t hit it in practice yet).&lt;br&gt;&lt;br&gt;​Local Kani-checked subset exists for bounds/frame handling, not pushed yet.&lt;br&gt;&lt;br&gt;​Untested Zig draft exists locally, not part of this.&lt;br&gt;&lt;br&gt;​Mainly posting to see if anyone with an EliteBook / 138a:003f wants to sanity-check the experimental branch, or has notes on virtual_image socket lifecycle / fprintd reconnect behavior after suspend.&lt;br&gt;&lt;br&gt;​Repo: https://github.com/NablaShell/vfs491-rs</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yy6m5p/vfs491rs_userspace_vfs491_138a003d_experimental/"/>
+    <published>2026-12-31T15:28:38.443000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/archlinux/comments/1yy4kmx/trying_arch_for_the_first_time/</id>

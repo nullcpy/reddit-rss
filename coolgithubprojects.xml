@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-31T14:17:25.977000+00:00</updated>
+  <updated>2026-12-31T15:34:01.643000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy520q/iphonetidy_i_made_a_free_tool_that_lets_claude/</id>
-    <title>iphone-tidy - I made a free tool that lets Claude Code organise your iPhone Home Screen over USB, with a one-command undo</title>
-    <updated>2026-12-31T14:17:25.977000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy6qn5/starox_teamspace_selfhosted_task_boards_and_team/</id>
+    <title>STAROX Teamspace: self-hosted task boards and team chat in one app (TypeScript, AGPL-3.0)</title>
+    <updated>2026-12-31T15:34:01.643000+00:00</updated>
     <author>
-      <name>/u/AllenJ1337</name>
+      <name>/u/rkushal_mr</name>
     </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yy520q/iphonetidy_i_made_a_free_tool_that_lets_claude/"&gt;iphone-tidy - I made a free tool that lets Claude Code organise your iPhone Home Screen over USB, with a one-command undo&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy520q/iphonetidy_i_made_a_free_tool_that_lets_claude/"/>
-    <published>2026-12-31T14:17:25.977000+00:00</published>
+    <content type="html">I&amp;#x27;m one of the makers. It has boards, sprints, roadmaps, channels and threads, and imports from Jira, Linear, Asana and Slack. React, Node and MongoDB, started with Docker Compose. AI tools (Claude) were used in development. Feedback and issues welcome &lt;a href="https://github.com/kushal-byte/STAROX-teamspace"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy6qn5/starox_teamspace_selfhosted_task_boards_and_team/"/>
+    <published>2026-12-31T15:34:01.643000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy4wov/i_built_vesper_cloud_music_stream_your_own_mega/</id>
-    <title>I built Vesper Cloud Music — stream your own MEGA music with synced lyrics</title>
-    <updated>2026-12-31T14:10:21.950000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy6o6i/phone_preview_studio_lightweight_mobile_preview/</id>
+    <title>Phone Preview Studio: lightweight mobile preview, DOM inspector, and WCAG audit plugin for Google Antigravity</title>
+    <updated>2026-12-31T15:31:04.699000+00:00</updated>
     <author>
-      <name>/u/No_Direction_327</name>
+      <name>/u/Nutellll4</name>
     </author>
-    <content type="html">Vesper Cloud Music for people who keep their albums on MEGA. Add your own MEGA account or share links and stream your music with album art, line-by-line glowing synced lyrics, bass controls, repeat/shuffle, 20 themes, Light/Dark/Extra Dark modes, and 13 languages. Available for Android and Windows. feedback and bug reports. 😍🥰 &lt;a href="https://github.com/morganlucasking-gif/Vesper-Mega-Cloud-Music-Player-Android/releases/tag/v2.5-android"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy4wov/i_built_vesper_cloud_music_stream_your_own_mega/"/>
-    <published>2026-12-31T14:10:21.950000+00:00</published>
+    <content type="html">I built an open-source (MIT) mobile preview and debugging studio that runs inside Google Antigravity using only the Python 3 standard library and vanilla HTML/CSS/JS (zero external dependencies):&lt;br&gt;&lt;br&gt;Side-by-side device comparison (10 presets + custom W×H) with synced scroll&lt;br&gt;&lt;br&gt;Hover/click DOM &amp;amp; box-model inspector ($0) + live console &amp;amp; mini JS REPL&lt;br&gt;&lt;br&gt;Automated mobile &amp;amp; WCAG AA audit (horizontal overflow, tap targets, &amp;lt;16px iOS input zoom, contrast ratio, missing alt/ARIA)&lt;br&gt;&lt;br&gt;Safe-area, virtual keyboard, thumb-reachability heatmap, network throttling (Slow 3G / Offline), and vision-deficiency filters&lt;br&gt;&lt;br&gt;Optional standalone Chrome server with live reload + --lan Wi-Fi testing&lt;br&gt;&lt;br&gt;Repo: https://github.com/peppeilmigliore2606-star/phone-preview-studio &lt;a href="https://github.com/peppeilmigliore2606-star/phone-preview-studio"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy6o6i/phone_preview_studio_lightweight_mobile_preview/"/>
+    <published>2026-12-31T15:31:04.699000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy4nic/any_disc_golf_fans_here/</id>
-    <title>Any disc golf fans here?</title>
-    <updated>2026-12-31T13:58:45.296000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy6kqy/rigscope_pc_diagnostics/</id>
+    <title>Rigscope- PC Diagnostics</title>
+    <updated>2026-12-31T15:26:50.249000+00:00</updated>
     <author>
-      <name>/u/kronikheadband</name>
+      <name>/u/YourTGTurkey</name>
     </author>
-    <content type="html">If anyone would be interested in trying out this app I&amp;#x27;d greatly appreciate any feedback. Its all on your device no internet permissions. It only needs gps to measure throws. Just a little project for fun, but still would be cool to finish. &lt;a href="https://github.com/MrWaid-N/DiscFlight3D"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy4nic/any_disc_golf_fans_here/"/>
-    <published>2026-12-31T13:58:45.296000+00:00</published>
+    <content type="html">Hey all! This is RigScope, a Windows app that shows what your PC is actually doing: CPU load per core, memory, drive space and, on NVIDIA cards, load, temperature, VRAM, clocks and power.&lt;br&gt;&lt;br&gt;It’s built with Rust, Tauri and React. MIT licensed, no account, no ads, no tracking. If it can’t read a sensor, it says “Not available” instead of guessing.&lt;br&gt;&lt;br&gt;**Fair warning: this is an early alpha**&lt;br&gt;&lt;br&gt;- It hasn’t been verified on real Windows hardware yet&lt;br&gt;&lt;br&gt;- The installer is unsigned, so Windows may warn you&lt;br&gt;&lt;br&gt;- No CPU temperature, AMD/Intel GPU load or benchmarks yet&lt;br&gt;&lt;br&gt;**What I’d love to know**&lt;br&gt;&lt;br&gt;- Do your CPU and memory numbers match Task Manager?&lt;br&gt;&lt;br&gt;- NVIDIA users: do the GPU readings match nvidia-smi?&lt;br&gt;&lt;br&gt;- AMD/Intel users: are your GPU name and VRAM right?&lt;br&gt;&lt;br&gt;If something’s off, open **About RigScope**, hit **Copy report** and paste it in a comment or GitHub issue.&lt;br&gt;&lt;br&gt;Download and code: https://github.com/RacingJJ/RigScope&lt;br&gt;&lt;br&gt;I built it with a little of help from AI, so honest code reviews are very welcome too. Roast it gently. 🙂 &lt;a href="https://github.com/RacingJJ/RigScope/releases/tag/Main"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy6kqy/rigscope_pc_diagnostics/"/>
+    <published>2026-12-31T15:26:50.249000+00:00</published>
   </entry>
 </feed>

@@ -2,20 +2,53 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-31T13:48:21.165000+00:00</updated>
+  <updated>2026-12-31T15:16:37.626000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yy4fxi/me_ha_aparecido_airpods_de_x_en_buscar_en_familia/</id>
-    <title>Me ha aparecido «AirPods de [X]» en Buscar en familia hace 1 día ¿de dónde puede salir?</title>
-    <updated>2026-12-31T13:48:21.165000+00:00</updated>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yy6cde/whatsapp_last_seen_issue/</id>
+    <title>whatsapp last seen issue</title>
+    <updated>2026-12-31T15:16:37.626000+00:00</updated>
     <author>
-      <name>/u/SadShelter6788</name>
+      <name>/u/Chance-Ocelot2501</name>
     </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1yy4fxi/me_ha_aparecido_airpods_de_x_en_buscar_en_familia/"&gt;Me ha aparecido «AirPods de [X]» en Buscar en familia hace 1 día ¿de dónde puede salir?&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yy4fxi/me_ha_aparecido_airpods_de_x_en_buscar_en_familia/"/>
-    <published>2026-12-31T13:48:21.165000+00:00</published>
+    <content type="html">my frnd saw my text today at 4.40 pm on whatsapp which i sent earlier. but her last seen still showing &amp;quot;last seen Mon 11.28 am&amp;quot; &lt;br&gt;&lt;br&gt;This has happened 1–2 times... but whenever she messages me, the last seen updates correctly. However, once earlier and today this happened. What could be the reason? &lt;br&gt;&lt;br&gt;edit: She didn&amp;#x27;t reply to me... the message was just seen</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yy6cde/whatsapp_last_seen_issue/"/>
+    <published>2026-12-31T15:16:37.626000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yy5wwy/my_account_has_been_compromised/</id>
+    <title>My account has been compromised</title>
+    <updated>2026-12-31T14:57:48.527000+00:00</updated>
+    <author>
+      <name>/u/Reasonable_Net_5812</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1yy5wwy/my_account_has_been_compromised/"&gt;My account has been compromised&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yy5wwy/my_account_has_been_compromised/"/>
+    <published>2026-12-31T14:57:48.527000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yy5vgl/deceased_group_member/</id>
+    <title>Deceased group member</title>
+    <updated>2026-12-31T14:55:55.961000+00:00</updated>
+    <author>
+      <name>/u/boysweek</name>
+    </author>
+    <content type="html">We are a group of close friends using WhatsApp to keep in touch. One has sadly just passed away and his phone is being monitored by his family. If we remove him from our group to avoid the family getting our messages at a difficult time for them, will we lose all his chat history? We definitely don’t want to do that!</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yy5vgl/deceased_group_member/"/>
+    <published>2026-12-31T14:55:55.961000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yy5mi1/whatsapp_automatically_opens_a_channel_when/</id>
+    <title>WhatsApp automatically opens a Channel when viewing any image containing its QR code — zero confirmation or preview (terrible UX for flyers)</title>
+    <updated>2026-12-31T14:44:09.295000+00:00</updated>
+    <author>
+      <name>/u/lost_alien_112</name>
+    </author>
+    <content type="html">If you send a flyer or poster(image) in a WhatsApp chat that has a WhatsApp Channel QR code tucked in the corner, tapping to view the image immediately launches the Channel feed—no preview, no confirmation, and no chance to actually read the image first. &lt;br&gt;&lt;br&gt;Even worse: &lt;br&gt;&lt;br&gt;It triggers even when the QR code is small in the corner. &lt;br&gt;&lt;br&gt;It happens every single time the person reopens the photo. &lt;br&gt;&lt;br&gt;There’s no setting to turn off auto-scan on regular photos (unless you send it as a Document). &lt;br&gt;&lt;br&gt;I get that Meta wants frictionless channel joins, but hijacking the screen every time someone opens a photo is terrible UX. Has anyone found a workaround for sharing posters with Channel QR codes?</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yy5mi1/whatsapp_automatically_opens_a_channel_when/"/>
+    <published>2026-12-31T14:44:09.295000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yy2l5r/my_suspended_whatsapp_account_added_my_other/</id>
@@ -256,38 +289,5 @@
     <link href="https://www.reddit.com/r/whatsapp/comments/1yxdxfb/what_happened/"/>
     <link href="https://i.redd.it/6kwlvbwd0qai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-30T16:06:40.166000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yxdcp2/username_in_eu/</id>
-    <title>Username in EU ?</title>
-    <updated>2026-12-30T15:44:22.701000+00:00</updated>
-    <author>
-      <name>/u/HalfCenturyHero</name>
-    </author>
-    <content type="html">Anyone know when username option will be available in EU (Denmark) &lt;br&gt;&lt;br&gt;In the app it just says it on the way</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yxdcp2/username_in_eu/"/>
-    <published>2026-12-30T15:44:22.701000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yxcgdi/update_i_got_my_whatsapp_account_back_after_60/</id>
-    <title>UPDATE: I GOT MY WHATSAPP ACCOUNT BACK AFTER 60 DAYS! 🎉</title>
-    <updated>2026-12-30T15:07:44.305000+00:00</updated>
-    <author>
-      <name>/u/Equivalent-Year-6967</name>
-    </author>
-    <content type="html">I just wanted to share my experience in case it can help someone who&amp;#x27;s going through the same situation. &lt;br&gt;&lt;br&gt;My WhatsApp account was permanently banned, and I honestly thought I had lost it for good. &lt;br&gt;&lt;br&gt;I had to wait around 60 days, and today, December 30th, I finally managed to recover my account! &lt;br&gt;&lt;br&gt;I had seen several people on Reddit talking about getting their accounts back after 60 days, so I kept hoping it would work for me too. &lt;br&gt;&lt;br&gt;And guess what? IT WORKED!! &lt;br&gt;&lt;br&gt;So if your account has been banned, don&amp;#x27;t lose hope. My account was eventually restored after 60 days. &lt;br&gt;&lt;br&gt;I hope this gives some hope to others waiting for their accounts to come back. &lt;br&gt;&lt;br&gt;Good luck everyone! ❤️ &lt;br&gt;&lt;br&gt;If un need help come in the comments or in m&amp;#x27;y prívate messages!!!</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yxcgdi/update_i_got_my_whatsapp_account_back_after_60/"/>
-    <published>2026-12-30T15:07:44.305000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yxbl1m/does_this_mean_someone_has_unblocked_me_on/</id>
-    <title>Does this mean someone has unblocked me on WhatsApp?</title>
-    <updated>2026-12-30T14:30:39.291000+00:00</updated>
-    <author>
-      <name>/u/second_clue</name>
-    </author>
-    <content type="html">Hey guys, someone blocked me on WhatsApp a while ago, and I couldn’t see their name under their profile number. However, a few days ago, their name suddenly started appearing as ~XXXX &lt;br&gt;&lt;br&gt;What’s interesting is that when I check their profile from my other WhatsApp Business account, I still can’t see their name. &lt;br&gt;&lt;br&gt;Does this mean they’ve unblocked me on my personal number and possibly still have my number saved? Or is there another explanation for this? &lt;br&gt;&lt;br&gt;Has anyone else experienced something similar?</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yxbl1m/does_this_mean_someone_has_unblocked_me_on/"/>
-    <published>2026-12-30T14:30:39.291000+00:00</published>
   </entry>
 </feed>

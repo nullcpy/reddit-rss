@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-31T14:23:35.824000+00:00</updated>
+  <updated>2026-12-31T14:29:10.395000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yy5ayt/downloading_question/</id>
+    <title>Downloading Question</title>
+    <updated>2026-12-31T14:29:10.395000+00:00</updated>
+    <author>
+      <name>/u/tigers_3</name>
+    </author>
+    <content type="html">Sorry if this is the wrong place to post this but I&amp;#x27;m trying to download some video files and I keep running into problems. First Spectrum blocked pirate bay, so I installed a VPN. But it still won&amp;#x27;t download. It won&amp;#x27;t even fully load the page, it just keeps spinning that little wheel. I&amp;#x27;m using a chromebook (because I never do anything important on it so its less bad if I get a virus) and Proton VPN. &lt;br&gt;&lt;br&gt;Do i need a new VPN? Or will the Chromebook not work? Any advice would help</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yy5ayt/downloading_question/"/>
+    <published>2026-12-31T14:29:10.395000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yy56rb/has_archivebate_moved_to_a_new_address/</id>
     <title>Has archivebate moved to a new address?</title>
@@ -274,16 +285,5 @@
     <content type="html">So I currently run a cracked version of a video editing software on my computer, before I got a warning saying I can’t use it anymore because it’s not legitimate, but I just blocked the softwares Internet connection and it works perfectly again. &lt;br&gt;&lt;br&gt;But since I’m going to film school soon they give you a free subscription to the softwares.&lt;br&gt;Now I wanna continue using my main PC and don’t wanna have to get a laptop, would I be able to use another software from that company that’s legitimate on the same pc? Or would it detect the unlicensed version somehow again. &lt;br&gt;&lt;br&gt;Even though it’s connection is blocked in firewall. Let me know thanks everyone.</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yxpasu/cracked_editing_software_question/"/>
     <published>2026-12-30T23:57:56.315000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yxnfwo/is_there_currently_any_way_to_bypass_deviantart/</id>
-    <title>Is there currently any way to bypass Deviantart paywalls?</title>
-    <updated>2026-12-30T22:34:15.027000+00:00</updated>
-    <author>
-      <name>/u/axbycz2</name>
-    </author>
-    <content type="html">Pawchive doesn&amp;#x27;t seem to support it, Deviantart gallery downloaders can&amp;#x27;t seem to get them, most &amp;quot;paywall blocker&amp;quot; sites are either for articles or don&amp;#x27;t work, archivebuttons almost worked, but to see &amp;quot;mature&amp;quot; content, you have to be logged in but even tho I am on all other pages, in the embedded page doesn&amp;#x27;t seem to be signed in or let me do so. Not sure what else to try, and I know Deviant art is notorious for locking down these kinds of things, but I wish you luck on your search</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yxnfwo/is_there_currently_any_way_to_bypass_deviantart/"/>
-    <published>2026-12-30T22:34:15.027000+00:00</published>
   </entry>
 </feed>

@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/InternetPiracy/.rss</id>
   <title>r/InternetPiracy</title>
-  <updated>2026-12-31T14:23:42.449000+00:00</updated>
+  <updated>2026-12-31T14:53:32.995000+00:00</updated>
   <link href="https://www.reddit.com/r/InternetPiracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/InternetPiracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/InternetPiracy/comments/1yy5tlz/fastest_piracy_websites_for_games/</id>
+    <title>Fastest piracy websites for games</title>
+    <updated>2026-12-31T14:53:32.995000+00:00</updated>
+    <author>
+      <name>/u/Zyphrys107</name>
+    </author>
+    <content type="html">My closest servers are sg and Indian servers &lt;br&gt;&lt;br&gt;I was looking to pirate video games which has a fast download speed and is safe. Mostly looking for reliable ones that doesn&amp;#x27;t make ur game crash because of missing files midpoint</content>
+    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yy5tlz/fastest_piracy_websites_for_games/"/>
+    <published>2026-12-31T14:53:32.995000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/InternetPiracy/comments/1yy56uh/anyone_know_any_good_audio_books_sites/</id>
     <title>Anyone know any good audio books sites?</title>
@@ -273,16 +284,5 @@
     <content type="html">Can sombody crack Voice Assist 2.0 from Noiseworks Audio &lt;br&gt;&lt;br&gt;Orginal Site : https://noiseworksaudio.com/products/voiceassist/#voiceassist-price-tables &lt;br&gt;&lt;br&gt;for mac ?</content>
     <link href="https://www.reddit.com/r/InternetPiracy/comments/1yx895h/audio_plugin_vst/"/>
     <published>2026-12-30T11:46:04.696000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/InternetPiracy/comments/1yx84em/nerve_2016_real_movie/</id>
-    <title>nerve 2016 real? movie</title>
-    <updated>2026-12-30T11:38:13.551000+00:00</updated>
-    <author>
-      <name>/u/girlylolli</name>
-    </author>
-    <content type="html">is there a illegal site or dark web that is like this movie? watcher or player</content>
-    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yx84em/nerve_2016_real_movie/"/>
-    <published>2026-12-30T11:38:13.551000+00:00</published>
   </entry>
 </feed>

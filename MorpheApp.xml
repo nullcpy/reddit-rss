@@ -2,10 +2,35 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/MorpheApp/.rss</id>
   <title>r/MorpheApp</title>
-  <updated>2026-12-31T14:27:20.182000+00:00</updated>
+  <updated>2026-12-31T15:29:43.349000+00:00</updated>
   <link href="https://www.reddit.com/r/MorpheApp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/MorpheApp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yy6n1z/cant_install_morphe_microg/</id>
+    <title>Can't install Morphe MicroG</title>
+    <updated>2026-12-31T15:29:43.349000+00:00</updated>
+    <author>
+      <name>/u/safi-ar</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/5x1a7b9pywai1.jpeg" alt="Can&amp;#x27;t install Morphe MicroG" loading="lazy"&gt; &lt;a href="https://i.redd.it/5x1a7b9pywai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy6n1z/cant_install_morphe_microg/"/>
+    <link href="https://i.redd.it/5x1a7b9pywai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T15:29:43.349000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yy5hti/issue_with_save_to_button_in_youtube_shorts_to/</id>
+    <title>Issue with save to... button in youtube shorts to save in any Playlist.</title>
+    <updated>2026-12-31T14:37:59.114000+00:00</updated>
+    <author>
+      <name>/u/omarfarooq96</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/dagv2twgpwai1.jpeg" alt="Issue with save to... button in youtube shorts to save in any Playlist." loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yy5hti"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy5hti/issue_with_save_to_button_in_youtube_shorts_to/"/>
+    <link href="https://i.redd.it/dagv2twgpwai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/narzho4hpwai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T14:37:59.114000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/MorpheApp/comments/1yy59n4/snapchat_ghost_mode_with_ads_off/</id>
     <title>Snapchat ghost mode with ads off</title>
@@ -43,18 +68,6 @@
     <link href="https://i.redd.it/gc0wjr0ifwai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <link href="https://i.redd.it/2mjehyk1gwai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-31T13:46:29.442000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yy47yv/after_the_update_there_is_no_auto_hide_control/</id>
-    <title>After the update there is no auto hide control option.</title>
-    <updated>2026-12-31T13:37:23.963000+00:00</updated>
-    <author>
-      <name>/u/omarfarooq96</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/78ltguvnewai1.jpeg" alt="After the update there is no auto hide control option." loading="lazy"&gt; &lt;a href="https://i.redd.it/78ltguvnewai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy47yv/after_the_update_there_is_no_auto_hide_control/"/>
-    <link href="https://i.redd.it/78ltguvnewai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-31T13:37:23.963000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/MorpheApp/comments/1yy377d/rooted_finally_managed_to_login_to_morphe_reddit/</id>
@@ -292,17 +305,5 @@
     <link href="https://www.reddit.com/r/MorpheApp/comments/1yxxg9d/youtube_and_yt_music_both_show_this_ive_followed/"/>
     <link href="https://i.redd.it/35ifr0vfduai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-31T06:46:59.139000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yxx8z6/is_it_possible_to_reorder_these_shorts_buttons_in/</id>
-    <title>Is it possible to reorder these shorts buttons in shorts?</title>
-    <updated>2026-12-31T06:35:07.469000+00:00</updated>
-    <author>
-      <name>/u/twatriider</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/fns5cymbbuai1.png" alt="Is it possible to reorder these shorts buttons in shorts?" loading="lazy"&gt; &lt;a href="https://i.redd.it/fns5cymbbuai1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxx8z6/is_it_possible_to_reorder_these_shorts_buttons_in/"/>
-    <link href="https://i.redd.it/fns5cymbbuai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-31T06:35:07.469000+00:00</published>
   </entry>
 </feed>

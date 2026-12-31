@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/linuxquestions/.rss</id>
   <title>r/linuxquestions</title>
-  <updated>2026-12-31T14:26:42.126000+00:00</updated>
+  <updated>2026-12-31T15:24:12.352000+00:00</updated>
   <link href="https://www.reddit.com/r/linuxquestions/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/linuxquestions</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yy6ij8/debian_on_macbook_pro_2017/</id>
+    <title>Debian on MacBook Pro 2017</title>
+    <updated>2026-12-31T15:24:12.352000+00:00</updated>
+    <author>
+      <name>/u/reallysickofit</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/linuxquestions/comments/1yy6ij8/debian_on_macbook_pro_2017/"&gt;Debian on MacBook Pro 2017&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yy6ij8/debian_on_macbook_pro_2017/"/>
+    <published>2026-12-31T15:24:12.352000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yy596l/new_to_linux_intel_cpu_power_limits/</id>
     <title>NEW TO LINUX, Intel CPU power limits</title>
@@ -269,16 +280,5 @@
     <content type="html">Hi, I&amp;#x27;ve recently bought a Verbatim Vx500 to install Linux on it so my welded 256GB internal storage won&amp;#x27;t suffer from dual-boot. Unfortunately, I tried installing many distros on it (OpenSUSE, MX Linux, Mint, Artix, ...) and absolutely nothing works. I&amp;#x27;ve tried partitionning the storage myself manually, diable AUS filter but it won&amp;#x27;t work aswell. Apparently the ASMedia system is known for not being OS-friendly. Everytime I tried unblocking it and install Linux, everytime it switched it&amp;#x27;s name from /dev/sdc through /dev/sdf. So I wondered if someone already fixed that somehow</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yxnv65/external_ssd_problem/"/>
     <published>2026-12-30T22:53:17.265000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yxmwze/what_confused_you_most_when_you_first_started/</id>
-    <title>What confused you most when you first started using Linux?</title>
-    <updated>2026-12-30T22:11:15.184000+00:00</updated>
-    <author>
-      <name>/u/Sad-Cartographer7023</name>
-    </author>
-    <content type="html">I teach Linux, and someone told me my lessons start too far ahead for a complete beginner. They were right, so I&amp;#x27;m working on that. &lt;br&gt;&lt;br&gt;What did you get stuck on in your first few weeks? The terminal, permissions, vi, installing things, anything. And what finally made it click?</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxmwze/what_confused_you_most_when_you_first_started/"/>
-    <published>2026-12-30T22:11:15.184000+00:00</published>
   </entry>
 </feed>
