@@ -2,10 +2,25 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/degoogle/.rss</id>
   <title>r/degoogle</title>
-  <updated>2026-12-31T22:19:11.924000+00:00</updated>
+  <updated>2026-12-31T22:32:08.428000+00:00</updated>
   <link href="https://www.reddit.com/r/degoogle/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/degoogle</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yyfto1/redmi_note_4_snapdragon_android_17_vanilla_build/</id>
+    <title>Redmi Note 4 Snapdragon, Android 17 vanilla build</title>
+    <updated>2026-12-31T22:32:08.428000+00:00</updated>
+    <author>
+      <name>/u/Orange_Kittens7172</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/mojyezt12zai1.png" alt="Redmi Note 4 Snapdragon, Android 17 vanilla build" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yyfto1"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yyfto1/redmi_note_4_snapdragon_android_17_vanilla_build/"/>
+    <link href="https://i.redd.it/mojyezt12zai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/p0sbdu122zai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/amwcpy822zai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/zvdgh6g22zai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-31T22:32:08.428000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/degoogle/comments/1yyfkza/man_fuck_google/</id>
     <title>man FUCK Google</title>
@@ -274,16 +289,5 @@
     <link href="https://www.reddit.com/r/degoogle/comments/1yxwctc/izzyondroids_reproducible_build_has_not_been/"/>
     <link href="https://i.redd.it/63sv3max1uai1.png" rel="enclosure" type="image/png"/>
     <published>2026-12-31T05:45:09.441000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yxw91l/is_there_any_way_to_bypass_permission/</id>
-    <title>Is there any way to bypass permission?</title>
-    <updated>2026-12-31T05:39:22.108000+00:00</updated>
-    <author>
-      <name>/u/idkwhothefuckareyou</name>
-    </author>
-    <content type="html">Is there any way to bypass/spoof permission that app requires WITHOUT root? Like phone permission, sms permission, location permission etc. I saw it somewhere but scrolled it cuz I thought it&amp;#x27;s not useful. But eventually I need it. If someone knows, please share it. Thanks.</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yxw91l/is_there_any_way_to_bypass_permission/"/>
-    <published>2026-12-31T05:39:22.108000+00:00</published>
   </entry>
 </feed>
