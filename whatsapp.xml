@@ -54,18 +54,6 @@
     <published>2026-12-31T11:25:09.029000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yy07se/a_gui_native_whatsapp_client_just_dropped_for/</id>
-    <title>A GUI native WhatsApp client just dropped for windows and linux based on the multidevice API 👀</title>
-    <updated>2026-12-31T09:40:27.437000+00:00</updated>
-    <author>
-      <name>/u/MeanUsual2965</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/jtr5upa7huai1.png" alt="A GUI native WhatsApp client just dropped for windows and linux based on the multidevice API 👀" loading="lazy"&gt; &lt;a href="https://www.reddit.com/r/developersIndia/comments/1yxxuvx/whats4linux_a_native_whatsapp_desktop_client/"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yy07se/a_gui_native_whatsapp_client_just_dropped_for/"/>
-    <link href="https://i.redd.it/jtr5upa7huai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-31T09:40:27.437000+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yxyy3l/new_phone_notifications_not_leaving/</id>
     <title>new phone notifications not leaving</title>
     <updated>2026-12-31T08:17:08.980000+00:00</updated>
@@ -290,5 +278,16 @@
     <content type="html">Hey guys, someone blocked me on WhatsApp a while ago, and I couldn’t see their name under their profile number. However, a few days ago, their name suddenly started appearing as ~XXXX &lt;br&gt;&lt;br&gt;What’s interesting is that when I check their profile from my other WhatsApp Business account, I still can’t see their name. &lt;br&gt;&lt;br&gt;Does this mean they’ve unblocked me on my personal number and possibly still have my number saved? Or is there another explanation for this? &lt;br&gt;&lt;br&gt;Has anyone else experienced something similar?</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yxbl1m/does_this_mean_someone_has_unblocked_me_on/"/>
     <published>2026-12-30T14:30:39.291000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yxawsa/took_a_new_sim_registered_on_whatsapp_and_now_i/</id>
+    <title>Took a new Sim, registered on WhatsApp and now I am facing a new problem</title>
+    <updated>2026-12-30T14:00:53.267000+00:00</updated>
+    <author>
+      <name>/u/daddyb4ever</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1yxawsa/took_a_new_sim_registered_on_whatsapp_and_now_i/"&gt;Took a new Sim, registered on WhatsApp and now I am facing a new problem&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yxawsa/took_a_new_sim_registered_on_whatsapp_and_now_i/"/>
+    <published>2026-12-30T14:00:53.267000+00:00</published>
   </entry>
 </feed>

@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-31T12:37:25.772000+00:00</updated>
+  <updated>2026-12-31T13:18:17.094000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yy3ujg/i_have_never_used_torrents_before_please_tell_me/</id>
+    <title>I have never used torrents before. Please tell me what software i need to download,  what is the current best website for downloading movies using torrents, and how to download movies using torrent?</title>
+    <updated>2026-12-31T13:18:17.094000+00:00</updated>
+    <author>
+      <name>/u/Forward-Thought-7778</name>
+    </author>
+    <content type="html">Plijj</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yy3ujg/i_have_never_used_torrents_before_please_tell_me/"/>
+    <published>2026-12-31T13:18:17.094000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yy3k4m/where_can_i_read_comics_online/</id>
+    <title>Where can I read comics online?</title>
+    <updated>2026-12-31T13:03:10.422000+00:00</updated>
+    <author>
+      <name>/u/warlockzekrom</name>
+    </author>
+    <content type="html">I used to read many comics in readcomicsonline but now I can&amp;#x27;t find any other site, is there any site where they have the library of works that readcomicsonline kept cuz in terms of movie sites one dies, another new site shows up but for comics I can&amp;#x27;t find any</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yy3k4m/where_can_i_read_comics_online/"/>
+    <published>2026-12-31T13:03:10.422000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yy338x/sony_being_scummy_no_it_cant_be/</id>
     <title>Sony? Being scummy? No it can't be!</title>
@@ -83,7 +105,7 @@
     <author>
       <name>/u/LighteningOneIN</name>
     </author>
-    <content type="html">What a year 2026 has been. Anna&amp;#x27;s Archive went dark, the Supreme Court sided with Internet provider Cox in its billion-dollar piracy battle, and HiAnime&amp;#x27;s operators were sentenced to prison.&lt;br&gt;&lt;br&gt;Elsewhere, several DNS resolvers decided to pull their services over blocking orders, while AI companies had to explain their torrenting habits in court.&lt;br&gt;&lt;br&gt;Anna’s Archive Goes Dark&lt;br&gt;Supreme Court Sides With Cox&lt;br&gt;&lt;br&gt;In March, the U.S. Supreme Court reversed the piracy verdict against Internet provider Cox, which originally came with $1 billion in damages. Knowing that some subscribers pirate isn’t enough to hold an ISP liable, the Court ruled. The provider has to intend for its service to be used for infringement.&lt;br&gt;&lt;br&gt;The effects were soon felt elsewhere. In April, the record labels dropped their lawsuits against Verizon and Altice, where billions of dollars in potential damages were at stake.&lt;br&gt;&lt;br&gt;They were also ready to walk away from their case against Grande, but the Texas ISP wouldn’t let them. This month, the Fifth Circuit ruled that the labels have to pay Grande’s appeal costs.&lt;br&gt;&lt;br&gt;How much that will be has yet to be decided.&lt;br&gt;&lt;br&gt;AI Giants and Their Torrents&lt;br&gt;DNS Resolvers Head for the Exit&lt;br&gt;HiAnime: From Goodbye to Prison&lt;br&gt;World Cup Crackdown&lt;br&gt;Pirate Giants Fall&lt;br&gt;Denuvo Hunts ‘voices38’&lt;br&gt;&lt;br&gt;And that&amp;#x27;s just the tip of the iceberg. &lt;a href="https://torrentfreak.com/2026-in-review-annas-archive-cox-hianime-ai-torrents-and-dns-piracy-blocking/"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">What a year 2026 has been. Anna&amp;#x27;s Archive went dark, the Supreme Court sided with Internet provider Cox in its billion-dollar piracy battle, and HiAnime&amp;#x27;s operators were sentenced to prison.&lt;br&gt;&lt;br&gt;Elsewhere, several DNS resolvers decided to pull their services over blocking orders, while AI companies had to explain their torrenting habits in court.&lt;br&gt;&lt;br&gt;Anna’s Archive Goes Dark&lt;br&gt;Supreme Court Sides With Cox&lt;br&gt;&lt;br&gt;In March, the U.S. Supreme Court reversed the piracy verdict against Internet provider Cox, which originally came with $1 billion in damages. Knowing that some subscribers pirate isn’t enough to hold an ISP liable, the Court ruled. The provider has to intend for its service to be used for infringement.&lt;br&gt;&lt;br&gt;The effects were soon felt elsewhere. In April, the record labels dropped their lawsuits against Verizon and Altice, where billions of dollars in potential damages were at stake.&lt;br&gt;&lt;br&gt;They were also ready to walk away from their case against Grande, but the Texas ISP wouldn’t let them. This month, the Fifth Circuit ruled that the labels have to pay Grande’s appeal costs.&lt;br&gt;&lt;br&gt;How much that will be has yet to be decided.&lt;br&gt;&lt;br&gt;AI Giants and Their Torrents&lt;br&gt;DNS Resolvers Head for the Exit&lt;br&gt;HiAnime: From Goodbye to Prison&lt;br&gt;World Cup Crackdown&lt;br&gt;Pirate Giants Fall&lt;br&gt;Denuvo Hunts ‘voices38’ (but ofc fails miserably)&lt;br&gt;&lt;br&gt;And that&amp;#x27;s just the tip of the iceberg. &lt;a href="https://torrentfreak.com/2026-in-review-annas-archive-cox-hianime-ai-torrents-and-dns-piracy-blocking/"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yxym1z/2026_in_review_annas_archive_cox_hianime_ai/"/>
     <published>2026-12-31T07:57:12.176000+00:00</published>
   </entry>
@@ -265,28 +287,5 @@
     <content type="html">or is there another way to download a video from a website?</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yxm0uu/any_way_to_bypass_this/"/>
     <published>2026-12-30T21:32:31.265000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yxldll/help_with_installing_ps54_pkgs_via_usb_on_latest/</id>
-    <title>Help with installing PS5/4 PKGs via usb on latest firmware?</title>
-    <updated>2026-12-30T21:04:42.016000+00:00</updated>
-    <author>
-      <name>/u/jojilion</name>
-    </author>
-    <content type="html">Hi there! First time PS5 jailbreaker here. &lt;br&gt;&lt;br&gt;Whenever I try to install a game (for the PS4, Persona 3 Reload and PS5, SH2 remake) it gives me the error that it’s corrupted for persona 3 and just…doesn’t install for silent hill 2, no error at all. I’m running on the latest jailbreak able firmware and using etaHEN’s package installer with a default cluster size 900+ GB USB formatted in EXFAT. &lt;br&gt;&lt;br&gt;With P3R, the error occurs at 2% and with Silent Hill 2, it’s instant &lt;br&gt;&lt;br&gt;I got the games from Super-PSX, so if that’s an issue I apologise for being oblivious lmao, but any help would be very much appreciated! &lt;br&gt;&lt;br&gt;I just wanna play SH2 for the first time, man.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yxldll/help_with_installing_ps54_pkgs_via_usb_on_latest/"/>
-    <published>2026-12-30T21:04:42.016000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yxl70v/how_it_mustve_felt_using_keygens/</id>
-    <title>How it must've felt using keygens</title>
-    <updated>2026-12-30T20:56:59.661000+00:00</updated>
-    <author>
-      <name>/u/ajbjc</name>
-    </author>
-    <content type="html">&lt;img src="https://v.redd.it/eza7r7l6grai1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder%2Cvp9%2ChlsMatchRes&amp;amp;v=1&amp;amp;a=1801312672%2CNTZhMWRmYjFlYzZiYjkyZGJlNjBmYzY1YmIyZWQ3Nzc1NmEyMjUwYmY1ZGI0MDdkNzdhNDRiY2EzMGYzMmExMA%3D%3D" alt="How it must&amp;#x27;ve felt using keygens" loading="lazy"&gt; &lt;a href="https://v.redd.it/eza7r7l6grai1"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yxl70v/how_it_mustve_felt_using_keygens/"/>
-    <link href="https://v.redd.it/eza7r7l6grai1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder%2Cvp9%2ChlsMatchRes&amp;v=1&amp;a=1801312672%2CNTZhMWRmYjFlYzZiYjkyZGJlNjBmYzY1YmIyZWQ3Nzc1NmEyMjUwYmY1ZGI0MDdkNzdhNDRiY2EzMGYzMmExMA%3D%3D"/>
-    <published>2026-12-30T20:56:59.661000+00:00</published>
   </entry>
 </feed>

@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/archlinux/.rss</id>
   <title>r/archlinux</title>
-  <updated>2026-12-31T06:27:35.591000+00:00</updated>
+  <updated>2026-12-31T13:39:10.223000+00:00</updated>
   <link href="https://www.reddit.com/r/archlinux/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/archlinux</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1yy499r/grub_breaking_because_of_physically_swapping/</id>
+    <title>Grub breaking because of physically swapping laptop drives from Linux to windows 10</title>
+    <updated>2026-12-31T13:39:10.223000+00:00</updated>
+    <author>
+      <name>/u/HappinessNihaya04</name>
+    </author>
+    <content type="html">Hello there I have a bit of an annoying issue with grub breaking after switching from my SATA SSD that has arch to my HDD with windows 10 in my laptop. &lt;br&gt;&lt;br&gt;First I want to make it clear that I am still somewhat of a noob so if I missed something obvious don&amp;#x27;t hesitate to make fun of me (though do pls share the answer :) &lt;br&gt;&lt;br&gt;....... &lt;br&gt;&lt;br&gt;So I daily drive my arch install on my SSD, however I also own a printer that doesn&amp;#x27;t have official Linux support that I use semi-often. Now I tried to make it work with cups but to no avail. The simplest solution I found was to just use my install and switch to an HDD that has windows 10 and the printers official driver support, print/scan there and once I am finished reinstall my SSD. &lt;br&gt;&lt;br&gt;I found this solution to be the best since I don&amp;#x27;t mind physically swapping when I need to print. I don&amp;#x27;t do it that often. Also I don&amp;#x27;t want to dual boot since I only have 256GB of storage space. &lt;br&gt;&lt;br&gt;However the issue is that even though it worked for a time and to some extent still does, it always has a high chance of breaking my grub boot partition. &lt;br&gt;&lt;br&gt;Meaning I would start my laptop and find a &amp;quot;no bootable device detected&amp;quot; message. &lt;br&gt;&lt;br&gt;Once in bios I would see that while the SSD is physically detected the efi section is empty. &lt;br&gt;&lt;br&gt;Like unless I am lucky it will always break it. &lt;br&gt;&lt;br&gt;Now I always manage to fix it by:&lt;br&gt;&lt;br&gt;Booting into the live usb iso&lt;br&gt;&lt;br&gt;Mounting the partitions&lt;br&gt;&lt;br&gt;chroot&lt;br&gt;&lt;br&gt;reconfigure grub&lt;br&gt;&lt;br&gt;However problem is the fix is completely random. Sometimes it takes one try, and sometimes it takes multiple for it to be fixed. &lt;br&gt;&lt;br&gt;Sometimes I just give up and reinstall arch altogether. &lt;br&gt;&lt;br&gt;If the fix was consistent I would be able to live with it but ngl it gets old fast. It can take anywhere from a few minutes if I can solve it inside the live iso to losing a half or a whole hour+ if I reinstall arch plus all my personal files and games. &lt;br&gt;&lt;br&gt;So I wanted to ask if I made some kind of stupid mistake when installing arch, and if so how to fix it (preferably already from my current session I would like to avoid reinstalling but I am not against it). &lt;br&gt;&lt;br&gt;Also maybe something I can do before swapping the drives each time. &lt;br&gt;&lt;br&gt;I&amp;#x27;ll provide how I usually install arch (for the sake of simplicity and to not make this a long read I&amp;#x27;ll only include the parts I think are relevant to grub but if anyone needs any more information just tell me) &lt;br&gt;&lt;br&gt;Install:&lt;br&gt;&lt;br&gt;Make 3 partitions of : 1G Efi system, 16G Linux filesystem, and remaining disk space Linux filesystem.&lt;br&gt;&lt;br&gt;Format them to fat, swap and ext4.&lt;br&gt;&lt;br&gt;mount /dev/sda3 /mnt &lt;br&gt;&lt;br&gt;mkdir -p /mnt/boot &lt;br&gt;&lt;br&gt;mount /dev/sda1 /mnt/boot &lt;br&gt;&lt;br&gt;swapon /dev/sda2&lt;br&gt;&lt;br&gt;Installing grub and efibootmgr with pacstrap -K /mnt&lt;br&gt;&lt;br&gt;Finally configure grub:&lt;br&gt;&lt;br&gt;grub-install --target=x86_64-efi --efi-directory=/boot --bootloader-id=GRUB &lt;br&gt;&lt;br&gt;grub-mkconfig -o /boot/grub/grub.cfg &lt;br&gt;&lt;br&gt;6. exit, unmount -R /mnt, swapoff /dev/sda2 and finally reboot. &lt;br&gt;&lt;br&gt;When it breaks I fix it by using the live iso and do part 3 then part 5 and 6, sometimes I have to do it multiple times and reboots before it works.</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yy499r/grub_breaking_because_of_physically_swapping/"/>
+    <published>2026-12-31T13:39:10.223000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/archlinux/comments/1yxx48j/sigterm_when_changing_theme_sddm/</id>
     <title>SIGTERM when changing theme (SDDM)</title>
@@ -269,16 +280,5 @@
     <content type="html">¿Cómo mantienen organizado su Home en arch? &lt;br&gt;&lt;br&gt;Llevo unos meses usando Linux y en tan poco tiempo si uno no mantiene una estructura limpia o cada tanto se pone a organizar entonces todo se vuelve un lío rápidamente, ¿existe alguna forma de automatizar las cosas? O que tipo de &amp;quot;Estructura limpia&amp;quot; se debería hacer con las cosas</content>
     <link href="https://www.reddit.com/r/archlinux/comments/1yui2tu/el_home/"/>
     <published>2026-12-27T03:18:13.525000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/archlinux/comments/1yucnx0/crontab_mounts_are_silently_umounted_by_systemd/</id>
-    <title>crontab mounts are silently umounted, by systemd?</title>
-    <updated>2026-12-26T22:46:30.877000+00:00</updated>
-    <author>
-      <name>/u/BigSappari</name>
-    </author>
-    <content type="html">Is there a new systemd shenanigan in a recent update since couple days ago? &lt;br&gt;&lt;br&gt;My mounts issued via cron no longer work. Or rather they do (all commands run successfully when debugged) but they get silently umounted for reasons unknown. &lt;br&gt;&lt;br&gt;I have this in fstab: &lt;br&gt;&lt;br&gt;tmpfs /home/user/SomeGame/AppData tmpfs noauto,user,size=1G &lt;br&gt;&lt;br&gt;I have this in my users crontab: &lt;br&gt;&lt;br&gt;@reboot sleep 60 &amp;amp;&amp;amp; mount ~/SomeGame/AppData &amp;amp;&amp;amp; rsync -a ~/SomeGame/AppData.local/. ~/SomeGame/AppData/. &lt;br&gt;&lt;br&gt;*/15 * * * * rsync -a ~/SomeGame/AppData/. ~/SomeGame/AppData.local/. &lt;br&gt;&lt;br&gt;The @reboot job mounts tmpfs and populates with data from a local dir. &lt;br&gt;&lt;br&gt;The */15 job syncs only changes to disk every 15 mins. &lt;br&gt;&lt;br&gt;So what is supposed to happen, and what used to work, is this mounts a tmpfs for a game that constantly writes a shitton of savegame data while playing, but still store the data persistently at regular intervals. &lt;br&gt;&lt;br&gt;And twas fine except it stopped working couple days ago. The mount succeeds. But then it just silently vanishes. There is no log message. Even with systemd log_level debug I can&amp;#x27;t find any. &lt;br&gt;&lt;br&gt;Not sure how to find out what&amp;#x27;s doing the umount, any suggestion welcome</content>
-    <link href="https://www.reddit.com/r/archlinux/comments/1yucnx0/crontab_mounts_are_silently_umounted_by_systemd/"/>
-    <published>2026-12-26T22:46:30.877000+00:00</published>
   </entry>
 </feed>

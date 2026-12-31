@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/linuxquestions/.rss</id>
   <title>r/linuxquestions</title>
-  <updated>2026-12-31T12:31:51.867000+00:00</updated>
+  <updated>2026-12-31T13:35:01.796000+00:00</updated>
   <link href="https://www.reddit.com/r/linuxquestions/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/linuxquestions</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yy46ah/why_are_linux_fonts_so_skinny_and_hard_to_read_on/</id>
+    <title>Why are Linux fonts so skinny and hard to read on dark mode?</title>
+    <updated>2026-12-31T13:35:01.796000+00:00</updated>
+    <author>
+      <name>/u/Tee-hee64</name>
+    </author>
+    <content type="html">I go back and forth between Linux and Windows every now with the intention to eventually migrate to Linux for good, but there&amp;#x27;s one thing that frustrates me to no end and my eyes can never adjust to it and that&amp;#x27;s how fonts render on Linux, especially on dark mode. &lt;br&gt;&lt;br&gt;I&amp;#x27;m on a 1440p panel and mainly use KDE based distros usually Bazzite for the better Nvidia support out the box. Here are my issues:&lt;br&gt;&lt;br&gt;Fonts looking too skinny and fuzzy? I should of saved a screenshot, but compared to windows the fonts kinda look like a bad print from a book for example. Barely readable. Windows fonts are nice and thick and sharp. I prefer this.&lt;br&gt;&lt;br&gt;Text colours on dark mode aren&amp;#x27;t true white and more of an off-white darker colour making it contrast less with the background. This is a huge problem for dark mode as the text nearly blends in and causes more eye strain compared to Windows pure white and bright fonts.&lt;br&gt;&lt;br&gt;Those are two areas that hold it back and I did try the env FREETYPE_PROPERTIES=&amp;quot;cff:no-stem-darkening=0 autofitter:no-stem-darkening=0&amp;quot;. But it didn&amp;#x27;t boost it enough and I don&amp;#x27;t think worked on my chromium browser.</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yy46ah/why_are_linux_fonts_so_skinny_and_hard_to_read_on/"/>
+    <published>2026-12-31T13:35:01.796000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yy2zsd/what_linux_distro_should_i_use_for_dualbooting/</id>
     <title>What Linux distro should I use for dualbooting with windows</title>
@@ -16,17 +27,6 @@
     <content type="html">I have tiny11 on my computer and I want to dualboot with Linux but what Linux should i use</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yy2zsd/what_linux_distro_should_i_use_for_dualbooting/"/>
     <published>2026-12-31T12:31:51.867000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yy2tg4/ultramarine_45_not_working_on_raspberry_pi_5500/</id>
-    <title>Ultramarine 45 not working on Raspberry Pi 5/500</title>
-    <updated>2026-12-31T12:21:40.631000+00:00</updated>
-    <author>
-      <name>/u/buttersugartoastLP</name>
-    </author>
-    <content type="html">I just got a Raspberry Pi 500 for Christmas and I&amp;#x27;ve been in-between distros to use on it. I want to use Ultramarine 45 (which supports the Pi 5) and have used Raspberry Pi Imager to flash it to my microSD card but I&amp;#x27;m having a problem when my computer boots it. &lt;br&gt;&lt;br&gt;When I&amp;#x27;m in the GRUB menu to select which version of ultramarine I&amp;#x27;d like to boot, my keyboard doesn&amp;#x27;t respond, and once I&amp;#x27;m booted in my mouse doesn&amp;#x27;t respond either. So I&amp;#x27;m stuck on its accessibility options screen when you first boot into it. &lt;br&gt;&lt;br&gt;I&amp;#x27;d love to try this distro out so I&amp;#x27;d like to figure out what the issue is if anyone has any insight for me. Thank you!</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yy2tg4/ultramarine_45_not_working_on_raspberry_pi_5500/"/>
-    <published>2026-12-31T12:21:40.631000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yy1rul/which_linux_command_did_you_use_for_years_before/</id>

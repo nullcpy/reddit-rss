@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/MorpheApp/.rss</id>
   <title>r/MorpheApp</title>
-  <updated>2026-12-31T12:44:04.379000+00:00</updated>
+  <updated>2026-12-31T13:37:23.963000+00:00</updated>
   <link href="https://www.reddit.com/r/MorpheApp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/MorpheApp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yy47yv/after_the_update_there_is_no_auto_hide_control/</id>
+    <title>After the update there is no auto hide control option.</title>
+    <updated>2026-12-31T13:37:23.963000+00:00</updated>
+    <author>
+      <name>/u/omarfarooq96</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/78ltguvnewai1.jpeg" alt="After the update there is no auto hide control option." loading="lazy"&gt; &lt;a href="https://i.redd.it/78ltguvnewai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy47yv/after_the_update_there_is_no_auto_hide_control/"/>
+    <link href="https://i.redd.it/78ltguvnewai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T13:37:23.963000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/MorpheApp/comments/1yy377d/rooted_finally_managed_to_login_to_morphe_reddit/</id>
     <title>[ROOTED] Finally managed to login to Morphe reddit after trying literally everything!</title>
@@ -288,16 +300,5 @@
     <content type="html">I recently downloaded some videos so I could watch them on a trip where I wouldn&amp;#x27;t have internet. It turns out the morphe youtube app won&amp;#x27;t even load without wifi. Am I missing a setting or something or do you have to export every individual video?</content>
     <link href="https://www.reddit.com/r/MorpheApp/comments/1yxvopw/how_do_i_access_my_downloaded_youtube_videos/"/>
     <published>2026-12-31T05:09:06.367000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yxvnhz/how_do_i_use_morphe/</id>
-    <title>How do I use morphe?</title>
-    <updated>2026-12-31T05:07:25.926000+00:00</updated>
-    <author>
-      <name>/u/drizzydrooze</name>
-    </author>
-    <content type="html">I&amp;#x27;ve recently been using YouTube revanced but I stumbled onto morphe. I have it downloaded but I&amp;#x27;m not entirely sure how to use it properly. If anyone can help me out, would be much appreciated. Thank you🫡👍</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxvnhz/how_do_i_use_morphe/"/>
-    <published>2026-12-31T05:07:25.926000+00:00</published>
   </entry>
 </feed>

@@ -132,17 +132,6 @@
     <published>2026-12-31T07:48:16.602000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yxxkfn/dev_looking_for_open_source_dialers/</id>
-    <title>[DEV] Looking for open source dialers - ShizuCallRecorder-API</title>
-    <updated>2026-12-31T06:53:46.845000+00:00</updated>
-    <author>
-      <name>/u/kitsumed</name>
-    </author>
-    <content type="html">This is about Android. &lt;br&gt;&lt;br&gt;[DEV] (For rule 3) I am the dev. I&amp;#x27;m asking for recommendations for dialers, though it could be seen as promoting my library, so feel free to delete if that&amp;#x27;s the case. I assume r/degoogle users often use custom or open-source Android dialers instead of the Google/OEM one, so they probably know more. That&amp;#x27;s why I thought of crossposting in this sub. &lt;a href="https://www.reddit.com/r/fossdroid/comments/1yxx824/looking_for_open_source_dialers/"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yxxkfn/dev_looking_for_open_source_dialers/"/>
-    <published>2026-12-31T06:53:46.845000+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.reddit.com/r/degoogle/comments/1yxwctc/izzyondroids_reproducible_build_has_not_been/</id>
     <title>IzzyOnDroid's reproducible build has not been working for nearly a month.</title>
     <updated>2026-12-31T05:45:09.441000+00:00</updated>
@@ -299,5 +288,16 @@
     <content type="html">Hello, &lt;br&gt;&lt;br&gt;i&amp;#x27;m almost done degoogling my email and i also want to stop feeding my existing google account (with which i have a long history) to create a new one with fake name, date of birth, a dedicated email alias and everything, just to watch youtube and have the personalized feed and history. &lt;br&gt;&lt;br&gt;i tried creating it under a vpn but it requires me handing over my phone number to do the verification (account based in the eu). &lt;br&gt;&lt;br&gt;is there a way to create an account without phone number? i don&amp;#x27;t want them associating my number with the previous accounts. &lt;br&gt;&lt;br&gt;Thanks</content>
     <link href="https://www.reddit.com/r/degoogle/comments/1yxm7nf/help_creating_goolag_account_for_yt/"/>
     <published>2026-12-30T21:40:53.854000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yxlw4t/using_a_local_llm_to_migrate_out_of_gmail/</id>
+    <title>Using a local llm to migrate out of Gmail</title>
+    <updated>2026-12-30T21:26:43.599000+00:00</updated>
+    <author>
+      <name>/u/CasteNoBar</name>
+    </author>
+    <content type="html">Has anyone written a guide or even better a tool that employs an ai running on your own machine to sort thru all your Gmail and report which addressees probably need to be notified (accounts, friends, etc). &lt;br&gt;&lt;br&gt;Step one: takeout.Google.com to request your data. They send you download links in a day or so. Then you have your complete Gmail archive in mbox format (zipped) which is perfectly readable and processable by a local model. It might be slow but that doesn’t matter. &lt;br&gt;&lt;br&gt;Has anyone gone this route? Any suggestions to fill in?</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yxlw4t/using_a_local_llm_to_migrate_out_of_gmail/"/>
+    <published>2026-12-30T21:26:43.599000+00:00</published>
   </entry>
 </feed>
