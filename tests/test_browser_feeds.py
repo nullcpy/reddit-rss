@@ -1,3 +1,4 @@
+import json
 import os
 from pathlib import Path
 import shutil
@@ -12,15 +13,18 @@ from scripts import update_feeds as updater
 
 
 USER = '<shreddit-app user-logged-in="true"></shreddit-app>'
-POST = """<shreddit-post permalink="/r/test/comments/abc/hello/" author="writer"
+POST = """<shreddit-post post-type="text" permalink="/r/test/comments/abc/hello/" author="writer"
 post-title="Hello" created-timestamp="2026-11-19T08:00:00.000+0000"
 content-href="https://example.org/"><div slot="text-body">Test body</div></shreddit-post>"""
-IMAGE_POST = """<shreddit-post permalink="/r/test/comments/img1/photo-only/" author="photog"
+IMAGE_POST = """<shreddit-post post-type="multi_media" permalink="/r/test/comments/img1/photo-only/" author="photog"
  post-title="Photo only" created-timestamp="2026-11-19T09:00:00.000+0000"
  content-href="https://i.redd.it/one.jpg">
  <img src="https://i.redd.it/one.jpg" alt="Photo only">
  <img src="https://i.redd.it/two.webp" alt="Second image">
 </shreddit-post>"""
+LINK_POST = """<shreddit-post post-type="link" permalink="/r/test/comments/link1/example/" author="writer"
+post-title="Link post title" created-timestamp="2026-11-19T10:00:00.000+0000"
+content-href="https://example.com/target"><div slot="post-media-container">Media</div></shreddit-post>"""
 
 
 class BrowserFeedTests(unittest.TestCase):
@@ -104,6 +108,18 @@ class BrowserFeedTests(unittest.TestCase):
         data = self.scrape(USER, POST + lazy)
         self.assertEqual([entry.link.split("/")[-3] for entry in data.entries], ["abc", "def"])
 
+    @patch.object(updater, "detail_body", return_value="Recovered link body text")
+    def test_link_post_fetches_detail_body_for_text(self, detail):
+        data = self.scrape(USER, LINK_POST)
+        detail.assert_called_once()
+        self.assertIn("Recovered link body text", data.entries[0].content)
+
+    @patch.object(updater, "detail_body")
+    def test_text_post_uses_listing_body_without_extra_fetch(self, detail):
+        data = self.scrape(USER, POST)
+        detail.assert_not_called()
+        self.assertIn("Test body", data.entries[0].content)
+
     @patch.object(updater, "SELECTOR_TIMEOUT", 250)
     def test_signed_out_or_empty_listing_fails(self):
         for user, posts in [("", POST), (USER, "")]:
@@ -112,8 +128,8 @@ class BrowserFeedTests(unittest.TestCase):
 
     def test_malformed_session_fails_before_public_fetch(self):
         with tempfile.TemporaryDirectory() as directory:
-            source = Path(directory) / "subreddits.txt"
-            source.write_text("test\n", encoding="utf-8")
+            source = Path(directory) / "subreddits.json"
+            source.write_text(json.dumps({"test": {"status": "active"}}), encoding="utf-8")
             with (patch.dict(os.environ, REDDIT_STORAGE_STATE="invalid"),
                   patch.object(updater, "SUBREDDITS_FILE", source),
                   patch.object(updater, "scrape_listing") as scrape):

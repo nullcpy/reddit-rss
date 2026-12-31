@@ -103,12 +103,30 @@ jobs:
           python scripts/detect_changes.py --base-url "$PAGES_BASE_URL" --site-dir site >> "$GITHUB_OUTPUT"
 
       - name: Refresh feeds
+        id: refresh
         env:
           REDDIT_STORAGE_STATE: ${{ secrets.REDDIT_STORAGE_STATE }}
           REDDIT_BROWSER_EXECUTABLE: /usr/bin/brave-browser
         run: |
           test -n "$REDDIT_STORAGE_STATE" || { echo "Missing REDDIT_STORAGE_STATE"; exit 1; }
           xvfb-run -a python scripts/update_feeds.py
+
+      - name: Notify Discord of skipped feeds
+        if: success() && steps.refresh.outputs.failed != '[]' && steps.refresh.outputs.failed != ''
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          FAILED: ${{ steps.refresh.outputs.failed }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          python -c '
+          import json, os
+          failed = json.loads(os.environ["FAILED"])
+          lines = ["Skipped unreachable feeds:"]
+          lines += ["r/{}: {}".format(x["name"], x["reason"]) for x in failed]
+          print("\n".join(lines))
+          print()
+          print(os.environ["RUN_URL"])
+          ' | python scripts/notify_discord.py
 
       - name: Publish feeds branch
         env:

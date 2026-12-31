@@ -28,7 +28,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--site-dir", default="site", help="Checkout of the feeds branch")
     parser.add_argument("--base-url", required=True, help="GitHub Pages base URL")
-    parser.add_argument("--subreddits", default=None, help="Path to subreddits.txt")
+    parser.add_argument("--subreddits", default=None, help="Path to subreddits.json")
     args = parser.parse_args()
 
     subreddits = load_subreddits(args.subreddits)

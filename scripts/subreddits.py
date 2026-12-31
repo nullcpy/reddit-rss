@@ -1,26 +1,80 @@
-"""Load the list of subreddit names from subreddits.txt."""
+"""Load and update subreddit state from subreddits.json."""
 
+import json
 import re
+from datetime import datetime, timezone
 from pathlib import Path
 
-SUBREDDITS_FILE = Path(__file__).resolve().parent.parent / "subreddits.txt"
+SUBREDDITS_FILE = Path(__file__).resolve().parent.parent / "subreddits.json"
 NAME_PATTERN = re.compile(r"[A-Za-z0-9_]+")
+
+VALID_STATUSES = {"active", "banned", "private", "quarantined", "not_found", "error"}
 
 
 def load_subreddits(path=None):
-    """Return unique subreddit names; ignore blank lines and # comments."""
+    """Return unique subreddit names from the JSON file, preserving order."""
     source = Path(path or SUBREDDITS_FILE)
-    names, seen = [], set()
-    for line_no, raw in enumerate(source.read_text(encoding="utf-8").splitlines(), start=1):
-        name = raw.split("#", 1)[0].strip()
-        if not name:
-            continue
+    data = json.loads(source.read_text(encoding="utf-8"))
+    if not isinstance(data, dict):
+        raise ValueError(f"{source.name} must contain a JSON object, got {type(data).__name__}")
+    names = []
+    for name in data:
         if not NAME_PATTERN.fullmatch(name):
-            raise ValueError(f"Invalid subreddit name on line {line_no} of {source.name}: {name!r}")
-        if name.lower() not in seen:
-            seen.add(name.lower())
+            raise ValueError(f"Invalid subreddit name in {source.name}: {name!r}")
+        if name.lower() not in {n.lower() for n in names}:
             names.append(name)
     return names
+
+
+def load_state(path=None):
+    """Return the full state dict from subreddits.json."""
+    source = Path(path or SUBREDDITS_FILE)
+    data = json.loads(source.read_text(encoding="utf-8"))
+    if not isinstance(data, dict):
+        raise ValueError(f"{source.name} must contain a JSON object")
+    return data
+
+
+def save_state(state, path=None):
+    """Write the state dict back to subreddits.json."""
+    source = Path(path or SUBREDDITS_FILE)
+    source.write_text(json.dumps(state, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def record_refresh(state, subreddit, now=None):
+    """Mark a subreddit as successfully refreshed."""
+    now = now or datetime.now(timezone.utc).isoformat()
+    state[subreddit] = {
+        "status": "active",
+        "last_refreshed": now,
+    }
+    return state
+
+
+def record_failure(state, subreddit, reason):
+    """Record a failed/unavailable subreddit with a reason."""
+    status = "error"
+    if "banned" in reason.lower():
+        status = "banned"
+    elif "private" in reason.lower():
+        status = "private"
+    elif "quarantin" in reason.lower():
+        status = "quarantined"
+    elif "doesn't exist" in reason.lower() or "not found" in reason.lower():
+        status = "not_found"
+    state[subreddit] = {
+        "status": status,
+        "reason": reason,
+        "last_refreshed": state.get(subreddit, {}).get("last_refreshed"),
+    }
+    return state
+
+
+def should_refresh(state, subreddit):
+    """Return True if the subreddit should be refreshed (not banned/quarantined/etc)."""
+    entry = state.get(subreddit, {})
+    status = entry.get("status", "active")
+    return status in ("active", "error")
 
 
 def feed_url(subreddit, base_url):

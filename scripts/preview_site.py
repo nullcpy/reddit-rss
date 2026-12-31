@@ -1,6 +1,7 @@
 """Generate preview/ with sample subreddits, feed XML, FEEDS.md and index.html."""
 
 import argparse
+import json
 from datetime import datetime, timezone
 from pathlib import Path
 from types import SimpleNamespace
@@ -43,7 +44,10 @@ def main():
     args = parser.parse_args()
 
     PREVIEW.mkdir(exist_ok=True)
-    (PREVIEW / "subreddits.txt").write_text("\n".join(SAMPLE_SUBREDDITS) + "\n", encoding="utf-8")
+    (PREVIEW / "subreddits.json").write_text(
+        json.dumps({name: {"status": "active"} for name in SAMPLE_SUBREDDITS}, indent=2) + "\n",
+        encoding="utf-8",
+    )
     (PREVIEW / "FEEDS.md").write_text(feeds_index.render_markdown(SAMPLE_SUBREDDITS, args.base_url), encoding="utf-8")
     (PREVIEW / "index.html").write_text(feeds_index.render_html(SAMPLE_SUBREDDITS, args.base_url), encoding="utf-8")
     (PREVIEW / ".nojekyll").touch()

@@ -1,0 +1,23 @@
+{
+  "PiratingWebsites": {
+    "status": "banned",
+    "reason": "banned for violating Reddit's Copyright Policy",
+    "last_refreshed": "2026-12-31T01:49:53+00:00"
+  },
+  "coolgithubprojects": {
+    "status": "active",
+    "last_refreshed": "2026-12-31T01:49:53+00:00"
+  },
+  "Piracy": {
+    "status": "active",
+    "last_refreshed": "2026-12-31T01:49:53+00:00"
+  },
+  "whatsapp": {
+    "status": "active",
+    "last_refreshed": "2026-12-31T01:49:53+00:00"
+  },
+  "signal": {
+    "status": "active",
+    "last_refreshed": "2026-12-31T01:49:53+00:00"
+  }
+}

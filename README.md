@@ -13,7 +13,7 @@ You can copy the available feed URLs from [here](https://nullcpy.github.io/reddi
 ## Host your own copy
 
 - Fork the repo
-- List the subreddit names you want in `subreddits.txt` (one per line; blank lines and `#` comments are ignored)
+- Update `subreddits.json` to add or remove subreddits (JSON object with subreddit names as keys and state objects as values)
 - Give GitHub Actions Read/Write permissions on your repo in: https://github.com/yourusername/reddit-rss/settings/actions
 - In **Settings → Pages → Build and deployment**, choose **Deploy from a branch** with branch `feeds` and folder `/(root)`. The workflow creates and updates that branch automatically.
 - GitHub Actions schedules a refresh at minute 17 of every hour (UTC). Scheduled jobs wait a random 0–120 seconds before starting work. Manual runs skip this delay.
@@ -47,7 +47,10 @@ REDDIT_BRAVE_PROFILE=playwright/.auth/brave-test python scripts/update_feeds.py
 
 The scraper opens each modern Reddit `/r/<subreddit>/new/` listing in a
 visible browser and scrolls for up to 25 unique posts. It preserves discussion
-permalinks as Atom entry IDs and writes the batch to `feeds/`.
+permalinks as Atom entry IDs and writes the batch to `feeds/`. Feed state
+(status, last refresh time, and unavailability reasons) is recorded in
+`subreddits.json`. Banned or quarantined subreddits are skipped on subsequent
+refreshes until their state changes.
 
 ### GitHub Actions session
 
@@ -78,7 +81,7 @@ installing the requirements.
 Create a repository secret named `DISCORD_WEBHOOK_URL` with a Discord channel webhook to receive:
 
 - An alert with the Actions run link whenever the refresh workflow fails (for example, when the Reddit session expires)
-- A message containing the feed URL whenever a subreddit is added to or removed from `subreddits.txt`
+- A message containing the feed URL whenever a subreddit is added to or removed from `subreddits.json`
 
 Notifications are skipped if the secret is not set.
 

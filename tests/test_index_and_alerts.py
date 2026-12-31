@@ -43,8 +43,8 @@ class IndexTests(unittest.TestCase):
 
     def test_cli_writes_requested_kind(self):
         with tempfile.TemporaryDirectory() as directory:
-            source = Path(directory) / "subreddits.txt"
-            source.write_text("mcp\n", encoding="utf-8")
+            source = Path(directory) / "subreddits.json"
+            source.write_text(json.dumps({"mcp": {"status": "active"}}), encoding="utf-8")
             out = Path(directory) / "site"
             with patch("sys.argv", ["feeds_index.py", "--base-url", BASE,
                                     "--output-dir", str(out), "--subreddits", str(source)]):

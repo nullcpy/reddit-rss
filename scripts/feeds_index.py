@@ -157,7 +157,7 @@ def render_markdown(subreddits, base_url):
     lines = [
         "# Subreddit Feeds",
         "",
-        "Auto-generated from `subreddits.txt`. Copy a URL into your RSS reader:",
+        "Auto-generated from `subreddits.json`. Copy a URL into your RSS reader:",
         "",
     ]
     if subreddits:
@@ -193,7 +193,7 @@ def main():
     parser.add_argument("--base-url", required=True, help="GitHub Pages base URL")
     parser.add_argument("--output-dir", default=".", help="Directory for FEEDS.md and index.html")
     parser.add_argument("--kind", choices=("all", "markdown", "html"), default="all")
-    parser.add_argument("--subreddits", default=None, help="Path to subreddits.txt")
+    parser.add_argument("--subreddits", default=None, help="Path to subreddits.json")
     args = parser.parse_args()
 
     subreddits = load_subreddits(args.subreddits)

@@ -25,9 +25,15 @@ from feedgen.feed import FeedGenerator
 from playwright.sync_api import Error as BrowserError, TimeoutError as BrowserTimeout, sync_playwright
 
 try:
-    from scripts.subreddits import SUBREDDITS_FILE, load_subreddits
+    from scripts.subreddits import (
+        SUBREDDITS_FILE, load_subreddits, load_state, save_state,
+        record_refresh, record_failure, should_refresh,
+    )
 except ModuleNotFoundError:
-    from subreddits import SUBREDDITS_FILE, load_subreddits
+    from subreddits import (
+        SUBREDDITS_FILE, load_subreddits, load_state, save_state,
+        record_refresh, record_failure, should_refresh,
+    )
 
 ROOT = Path(__file__).resolve().parent.parent
 FEEDS_DIR = ROOT / "feeds"
@@ -112,6 +118,47 @@ def render_feed(feed_data, subreddit):
     return xml_str.encode("utf-8")
 
 
+DETAIL_BODY_JS = """() => {
+    const post = document.querySelector('shreddit-post[permalink]');
+    return post?.querySelector('[slot="text-body"]')?.innerText || '';
+}"""
+
+
+def detail_body(page, link):
+    """Fetch a post's detail page to recover text-body the listing omits for link posts."""
+    try:
+        page.goto(link, wait_until="domcontentloaded", timeout=45000)
+        page.locator("shreddit-post[permalink]").first.wait_for(timeout=SELECTOR_TIMEOUT)
+        return page.evaluate(DETAIL_BODY_JS).strip()
+    except (BrowserError, BrowserTimeout):
+        return ""
+
+
+def listing_post_text(page, link, text):
+    """Listing cards omit text-body for link posts; fetch the post page to recover it."""
+    if text.strip():
+        return text
+    return detail_body(page, link)
+
+
+def listing_notice(page, subreddit):
+    """Return the notice Reddit shows instead of posts (for example a ban)."""
+    try:
+        text = page.locator("body").inner_text(timeout=2000)
+    except BrowserError:
+        return ""
+    lines = [line.strip() for line in text.splitlines() if line.strip()]
+    for index, line in enumerate(lines):
+        lowered = line.lower()
+        if lowered.startswith(f"r/{subreddit.lower()} ") and any(
+                state in lowered for state in ("banned", "private", "quarantined", "doesn't exist")):
+            notice = line
+            if index + 1 < len(lines):
+                notice = f"{notice} {lines[index + 1]}"
+            return notice
+    return ""
+
+
 def scrape_listing(page, subreddit):
     """Collect unique posts as the modern new-post listing loads on scroll."""
     url = f"{FEED_BASE_URL}/r/{subreddit}/new/"
@@ -129,6 +176,9 @@ def scrape_listing(page, subreddit):
     try:
         page.wait_for_selector("shreddit-post[permalink]", state="attached", timeout=SELECTOR_TIMEOUT)
     except BrowserTimeout:
+        notice = listing_notice(page, subreddit)
+        if notice:
+            raise ValueError(f"Listing unavailable: {notice}") from None
         raise ValueError("No posts found in the signed-in subreddit listing") from None
 
     entries = []
@@ -141,6 +191,7 @@ def scrape_listing(page, subreddit):
             timestamp: post.getAttribute('created-timestamp'),
             author: post.getAttribute('author'),
             target: post.getAttribute('content-href'),
+            postType: post.getAttribute('post-type') || '',
             text: post.querySelector('[slot="text-body"]')?.innerText || '',
             images: Array.from(post.querySelectorAll('img, source, faceplate-image, shreddit-image'))
                 .filter(el => {
@@ -213,13 +264,18 @@ def scrape_listing(page, subreddit):
                 if key not in seen_keys:
                     seen_keys.add(key)
                     images.append(url)
-            content = escape(post["text"].strip()).replace("\n", "<br>")
+            post_type = (post["postType"] or "").lower()
+            if post_type == "link" and not (post["text"] or "").strip():
+                body = detail_body(page, link)
+            else:
+                body = post["text"] or ""
+            content = escape(body.strip()).replace("\n", "<br>")
             if images:
                 first = images[0]
                 content += f' <img src="{escape(first, quote=True)}" alt="{escape(title, quote=True)}" loading="lazy">'
             if urlparse(target).scheme in {"http", "https"} and target.rstrip("/") != link.rstrip("/"):
                 content += f' <a href="{escape(target, quote=True)}">[link]</a>'
-            if not post["text"].strip() and not images:
+            if not body and not images:
                 content = f'<a href="{escape(link, quote=True)}">{escape(title)}</a>'
             entries.append(SimpleNamespace(
                 title=title, id=link, link=link, author=f"/u/{post['author'] or '[deleted]'}",
@@ -293,15 +349,26 @@ def main():
                 except BrowserError:
                     raise ValueError("Could not load REDDIT_STORAGE_STATE. Renew the saved login.") from None
                 page = context.new_page()
-            return refresh_feeds(page)
+            state = load_state(SUBREDDITS_FILE)
+            return refresh_feeds(page, subreddits_file=SUBREDDITS_FILE)
     except (BrowserError, ValueError, OSError) as error:
         print(f"Feed refresh failed: {error}", file=sys.stderr)
         return 1
 
 
+def report_failures(failures):
+    """Expose skipped feeds to the workflow so it can report them to Discord."""
+    path = os.environ.get("GITHUB_OUTPUT")
+    if not path:
+        return
+    with open(path, "a", encoding="utf-8") as output:
+        output.write(f"failed={json.dumps(failures)}\n")
+
+
 def refresh_feeds(page, subreddits_file=None, feeds_dir=None):
-    """Refresh feeds only after every source has been fetched and validated."""
-    subreddits = load_subreddits(subreddits_file or SUBREDDITS_FILE)
+    """Refresh each feed independently; unreachable ones keep their previous XML."""
+    state = load_state(subreddits_file or SUBREDDITS_FILE)
+    subreddits = list(state.keys())
     if not subreddits:
         return 0
     destination_dir = Path(feeds_dir or FEEDS_DIR)
@@ -309,27 +376,39 @@ def refresh_feeds(page, subreddits_file=None, feeds_dir=None):
     pending = {}
     failures = []
     for index, subreddit in enumerate(subreddits):
+        if not should_refresh(state, subreddit):
+            print(f"Skipping r/{subreddit} (status: {state[subreddit].get('status', 'unknown')})")
+            continue
         if index:
             time.sleep(SUBREDDIT_DELAY)
         print(f"Processing r/{subreddit}", flush=True)
         try:
             feed_data = scrape_listing(page, subreddit)
             pending[subreddit] = render_feed(feed_data, subreddit)
+            record_refresh(state, subreddit)
             print(f"Validated {len(feed_data.entries)} entries for r/{subreddit}", flush=True)
         except (BrowserError, ValueError) as error:
-            print(f"Error updating r/{subreddit}: {error}", file=sys.stderr)
-            failures.append(subreddit)
+            print(f"::warning::Skipping r/{subreddit}: {error}", file=sys.stderr)
+            record_failure(state, subreddit, str(error))
+            failures.append({"name": subreddit, "reason": str(error)})
+
+    save_state(state, subreddits_file or SUBREDDITS_FILE)
+    report_failures(failures)
+
+    if pending:
+        destination_dir.mkdir(parents=True, exist_ok=True)
+        for subreddit, content in pending.items():
+            destination = destination_dir / f"{subreddit}.xml"
+            temporary = destination.with_suffix(".xml.tmp")
+            temporary.write_bytes(content)
+            os.replace(temporary, destination)
 
     if failures:
-        print("Keeping existing feeds; failed: " + ", ".join(failures), file=sys.stderr)
+        print("Skipped unreachable feeds (previous XML kept): "
+              + ", ".join(failure["name"] for failure in failures), file=sys.stderr)
+    if not pending:
+        print("No feeds could be refreshed.", file=sys.stderr)
         return 1
-
-    destination_dir.mkdir(parents=True, exist_ok=True)
-    for subreddit, content in pending.items():
-        destination = destination_dir / f"{subreddit}.xml"
-        temporary = destination.with_suffix(".xml.tmp")
-        temporary.write_bytes(content)
-        os.replace(temporary, destination)
     return 0
 
 
