@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-31T01:00:03.606000+00:00</updated>
+  <updated>2026-12-31T01:33:00.133000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yxrezv/whatsapp_deleted_media_is_coming_back/</id>
+    <title>WhatsApp deleted media is coming back</title>
+    <updated>2026-12-31T01:33:00.133000+00:00</updated>
+    <author>
+      <name>/u/Prayag-13</name>
+    </author>
+    <content type="html">So I had my old phone it has chat from 2019 so before switching to a new phone I deleted WhatsApp images, videos, and documents from the files app in android. &lt;br&gt;&lt;br&gt;I went to android/media/com.whatsapp/WhatsApp/ media and deleted everything older than 6 months. &lt;br&gt;&lt;br&gt;Then I back up my WhatsApp from the app and uninstall it. &lt;br&gt;&lt;br&gt;In my new phone when I installed whatsapp and recovered my backup all media that I deleted again came back 😮‍💨 &lt;br&gt;&lt;br&gt;What&amp;#x27;s the solution to this ?</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yxrezv/whatsapp_deleted_media_is_coming_back/"/>
+    <published>2026-12-31T01:33:00.133000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yxqqhl/whatsapp_rolled_out_usernames_improved_security/</id>
     <title>WhatsApp rolled out usernames, improved security, and new design in 2026!</title>
@@ -275,16 +286,5 @@
     <content type="html">Solved by ok mongoose in the comments. &lt;br&gt;&lt;br&gt;If you want to test the below maybe make a new group and test it with someone that is curious too or a second number you have during vaccation. &lt;br&gt;&lt;br&gt;, &lt;br&gt;&lt;br&gt;I have a group chat with me alone so I can send texts that I can then use on my laptop. And then I delete them a week later. Will this, if I embed someone to the chat by accident, will he be able to see those messages despite me deleting them? And does WhatsApp still have them? &lt;br&gt;&lt;br&gt;I think this is a pointless question, but I&amp;#x27;m curious what happens. As I do not permanently delete it for all. &lt;br&gt;&lt;br&gt;I assume WhatsApp does not store it, so if no member does have the local data, it will be gone after maybe a month or so. This is my assumption.</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yx7k5w/what_happens_to_the_chat_messages_when_i_delete/"/>
     <published>2026-12-30T11:04:29.460000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yx5mqu/telegram_hilfe_video_speichern/</id>
-    <title>Telegram Hilfe Video speichern</title>
-    <updated>2026-12-30T09:03:41.027000+00:00</updated>
-    <author>
-      <name>/u/OldDevelopment4389</name>
-    </author>
-    <content type="html">Hallo, ich hab eine sehr wichtige Frage über Telegram. Leider kenne ich mich gar nicht damit aus. Über telegram hat mir jemand Fotos geschickt und Videos geschickt. Normalerweise wurden alle in meiner Fotogalerie automatisch abgespeichert, weil ich das so eingestellt hatte unter den Einstellungen. Es ist kein geheimer Chat, weil ich sehe kein Schloss neben seinem Namen. Allerdings hatte er mir danach ein Video geschickt und das wurde nicht in meiner Fotogalerie abgespeichert. Ich weiß leider nicht warum wenn ich jetzt auf das Video drauf gehe im Chat und unter die drei Punkte Videos in der Galerie speichern klicke, sieht die Person dann, dass ich es abgespeichert habe?? Ich würde mich wirklich sehr blamieren wenn die Person das irgendwo sehen kann bitte um Hilfe.</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yx5mqu/telegram_hilfe_video_speichern/"/>
-    <published>2026-12-30T09:03:41.027000+00:00</published>
   </entry>
 </feed>
