@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/MorpheApp/.rss</id>
   <title>r/MorpheApp</title>
-  <updated>2026-12-31T17:30:43.004000+00:00</updated>
+  <updated>2026-12-31T17:55:06.057000+00:00</updated>
   <link href="https://www.reddit.com/r/MorpheApp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/MorpheApp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yy9zbj/issues_with_the_latest_patches/</id>
+    <title>Issues with the latest patches</title>
+    <updated>2026-12-31T17:55:06.057000+00:00</updated>
+    <author>
+      <name>/u/CuppaSippingPenguin</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/5cojjg79oxai1.png" alt="Issues with the latest patches" loading="lazy"&gt; &lt;a href="https://i.redd.it/5cojjg79oxai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy9zbj/issues_with_the_latest_patches/"/>
+    <link href="https://i.redd.it/5cojjg79oxai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-31T17:55:06.057000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/MorpheApp/comments/1yy9fvp/background_playing_in_youtube_morphe_issue/</id>
     <title>Background playing in youtube morphe issue 🤔</title>
@@ -289,17 +301,5 @@
     <content type="html">Hi Morphe team! &lt;br&gt;&lt;br&gt;Currently, users have to scroll all the way to the bottom of the Apps list to reach the “More apps” option. As the list grows, it takes longer to access. &lt;br&gt;&lt;br&gt;Could you replace the “More apps” card with a floating + button that stays visible while scrolling? Tapping it could open the same community patches page. &lt;br&gt;&lt;br&gt;The button could use the app’s existing dark blue and teal theme. I’ve attached a before-and-after mockup to show how it could look. &lt;br&gt;&lt;br&gt;Would love to see this in a future update! What do you think?</content>
     <link href="https://www.reddit.com/r/MorpheApp/comments/1yy0rbk/replace_the_more_apps_card_with_a_floating_button/"/>
     <published>2026-12-31T10:15:32.054000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yy06ok/youtube_morphe_always_resume_downloaded_videos/</id>
-    <title>youtube morphe always resume downloaded videos</title>
-    <updated>2026-12-31T09:38:23.433000+00:00</updated>
-    <author>
-      <name>/u/Realistic_Map4144</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/gocfadjw7vai1.jpeg" alt="youtube morphe always resume downloaded videos" loading="lazy"&gt; &lt;a href="https://i.redd.it/gocfadjw7vai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy06ok/youtube_morphe_always_resume_downloaded_videos/"/>
-    <link href="https://i.redd.it/gocfadjw7vai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-31T09:38:23.433000+00:00</published>
   </entry>
 </feed>

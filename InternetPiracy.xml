@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/InternetPiracy/.rss</id>
   <title>r/InternetPiracy</title>
-  <updated>2026-12-31T16:47:31.008000+00:00</updated>
+  <updated>2026-12-31T18:07:37.341000+00:00</updated>
   <link href="https://www.reddit.com/r/InternetPiracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/InternetPiracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/InternetPiracy/comments/1yya9mv/is_there_any_app_alternative_to_x/</id>
+    <title>Is there any app alternative to X?</title>
+    <updated>2026-12-31T18:07:37.341000+00:00</updated>
+    <author>
+      <name>/u/Dh40t</name>
+    </author>
+    <content type="html">I&amp;#x27;m looking for an app that&amp;#x27;s alternative to X but in a different UI because i use X for news and its notifications have become grouping the older notifications and making me miss important news.</content>
+    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yya9mv/is_there_any_app_alternative_to_x/"/>
+    <published>2026-12-31T18:07:37.341000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/InternetPiracy/comments/1yy8fpz/guys_need_a_website_to_watch_movies_with_my_girl/</id>
     <title>Guys need a website to watch movies with my girl online long distance</title>
@@ -273,16 +284,5 @@
     <content type="html">My dad has these streaming apps that he has downloaded onto the tv. They don’t really have like proper names and when you search up their names nothing comes up. My dad had this downloaded through his work friends and partners. These apps are genuinely unbelievable. It is a bit pricey for subscription but is so worth it. Genuinely every single movie you could ever think of is in it. And the quality is really good. It has every single movie ever made. My dad will not tell me anything about these or let me download but I really want one of these apps. If anyone uses these or knows where to find them please help me!</content>
     <link href="https://www.reddit.com/r/InternetPiracy/comments/1yxd67n/how_do_i_find_and_get_the_super_exclusive/"/>
     <published>2026-12-30T15:37:00.217000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/InternetPiracy/comments/1yxcco7/fmhy/</id>
-    <title>FMHY</title>
-    <updated>2026-12-30T15:03:28.892000+00:00</updated>
-    <author>
-      <name>/u/CoyoteIll1427</name>
-    </author>
-    <content type="html">How reliable is the live streams on fmhy?</content>
-    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yxcco7/fmhy/"/>
-    <published>2026-12-30T15:03:28.892000+00:00</published>
   </entry>
 </feed>

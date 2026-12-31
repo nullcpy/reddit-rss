@@ -2,10 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/signal/.rss</id>
   <title>r/signal</title>
-  <updated>2026-12-31T04:14:47.603000+00:00</updated>
+  <updated>2026-12-31T17:47:22.161000+00:00</updated>
   <link href="https://www.reddit.com/r/signal/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/signal</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/signal/comments/1yy9t77/why_is_signal_detecting_screenshots/</id>
+    <title>Why is signal detecting screenshots?</title>
+    <updated>2026-12-31T17:47:22.161000+00:00</updated>
+    <author>
+      <name>/u/jbaba_glasses</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/fi1m9o39nxai1.png" alt="Why is signal detecting screenshots?" loading="lazy"&gt; &lt;a href="https://i.redd.it/fi1m9o39nxai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/signal/comments/1yy9t77/why_is_signal_detecting_screenshots/"/>
+    <link href="https://i.redd.it/fi1m9o39nxai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T17:47:22.161000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/signal/comments/1yxunj6/we_need_a_hide_messages_from_user_feature/</id>
     <title>We Need a “Hide Messages From User” Feature</title>
@@ -295,17 +308,5 @@
     <link href="https://www.reddit.com/r/signal/comments/1yqb6eg/custom_notification_sounds_for_contacts_not/"/>
     <link href="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-21T16:32:24.008000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/signal/comments/1yptmbc/why_everyone_get_so_much_trouble_with_backup/</id>
-    <title>Why everyone get so much trouble with backup?</title>
-    <updated>2026-12-21T00:43:30.165000+00:00</updated>
-    <author>
-      <name>/u/nwadnoraa</name>
-    </author>
-    <content type="html">Why everyone get so much trouble with backup? And should I be worried? Because I&amp;#x27;m moving to Signal and everyone around me too but I change devices too often and I don&amp;#x27;t wanna mess things up. Can someone explain why I see at least one post about backup issues every time I open Reddit? &lt;img src="https://emoji.redditmedia.com/hxrobn3pfax11_t5_2s9g5/speech" alt="Why everyone get so much trouble with backup?" loading="lazy"&gt;</content>
-    <link href="https://www.reddit.com/r/signal/comments/1yptmbc/why_everyone_get_so_much_trouble_with_backup/"/>
-    <link href="https://emoji.redditmedia.com/hxrobn3pfax11_t5_2s9g5/speech" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-21T00:43:30.165000+00:00</published>
   </entry>
 </feed>
