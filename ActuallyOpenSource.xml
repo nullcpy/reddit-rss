@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/ActuallyOpenSource/.rss</id>
   <title>r/ActuallyOpenSource</title>
-  <updated>2026-12-31T15:10:46.280000+00:00</updated>
+  <updated>2026-12-31T19:29:04.407000+00:00</updated>
   <link href="https://www.reddit.com/r/ActuallyOpenSource/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/ActuallyOpenSource</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yyc2yb/i_built_a_6_mb_youtube_desktop_app_for_windows_in/</id>
+    <title>I built a ~6 MB YouTube desktop app for Windows in Rust with ad blocking, PiP, and downloads (alpha, open source)</title>
+    <updated>2026-12-31T19:29:04.407000+00:00</updated>
+    <author>
+      <name>/u/H3LL0xASH</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yyc2yb/i_built_a_6_mb_youtube_desktop_app_for_windows_in/"&gt;I built a ~6 MB YouTube desktop app for Windows in Rust with ad blocking, PiP, and downloads (alpha, open source)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yyc2yb/i_built_a_6_mb_youtube_desktop_app_for_windows_in/"/>
+    <published>2026-12-31T19:29:04.407000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yy67om/posta_selfhosted_webmail_for_all_your_imap/</id>
     <title>Posta: self-hosted webmail for all your IMAP mailboxes, with native Android, Windows and Linux apps (AGPL-3.0)</title>
@@ -32,16 +43,5 @@
     <link href="https://i.redd.it/kqem5czojwai1.gif" rel="enclosure" type="image/gif"/>
     <link href="https://i.redd.it/pdzf3dzojwai1.gif" rel="enclosure" type="image/gif"/>
     <published>2026-12-31T14:05:59.448000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yy0uuo/3_tiny_opensource_windows_tools_to_fix_virtual/</id>
-    <title>3 tiny open-source Windows tools to fix virtual desktop &amp; keyboard annoyances</title>
-    <updated>2026-12-31T10:21:45.120000+00:00</updated>
-    <author>
-      <name>/u/inmorsecode</name>
-    </author>
-    <content type="html">I made these 3 tools for windows that I use a lot. I know they&amp;#x27;re like super-niche and for windows power users, but really useful if you happen to be one of the 3 people in the world that may need them (all open source, do whatever you want with them): &lt;br&gt;&lt;br&gt;DesktopTie - Apps open on the virtual desktop where you start them not on the desktop you jumped to. https://github.com/0RuiAlvel0/desktoptie &lt;br&gt;&lt;br&gt;Desktop Indicator - Know which virtual desktop you are in at all times with this handy always on taskbar indicator (no, this is not a thing you can do on stock windows). https://github.com/0RuiAlvel0/desktopindicator &lt;br&gt;&lt;br&gt;Desktop Scroll - Scroll with your keyboard (because I try to never use the mouse - other apps for mouse navigation already exist, so no need to make those - I use neverclick - but for scrolling there was nothing). https://github.com/0RuiAlvel0/destktopscroll &lt;br&gt;&lt;br&gt;Enjoy</content>
-    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yy0uuo/3_tiny_opensource_windows_tools_to_fix_virtual/"/>
-    <published>2026-12-31T10:21:45.120000+00:00</published>
   </entry>
 </feed>

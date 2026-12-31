@@ -2,10 +2,67 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/MorpheApp/.rss</id>
   <title>r/MorpheApp</title>
-  <updated>2026-12-31T18:48:37.957000+00:00</updated>
+  <updated>2026-12-31T20:27:25.806000+00:00</updated>
   <link href="https://www.reddit.com/r/MorpheApp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/MorpheApp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yydbvm/standalone_android_auto_app/</id>
+    <title>Standalone android auto app?</title>
+    <updated>2026-12-31T20:27:25.806000+00:00</updated>
+    <author>
+      <name>/u/lynwoodchino</name>
+    </author>
+    <content type="html">I have a ai box in my car, it&amp;#x27;s just basically a android tablet plugged in to my car&amp;#x27;s infotainment system. I have patched YT, YT music on it and it works great. My problem is that its built in Google map isn&amp;#x27;t good at all. Without using it to navigate, it won&amp;#x27;t going against where I am driving. &lt;br&gt;&lt;br&gt;I can also of course, use my phone&amp;#x27;s android auto to my car, i can have all patched apps showing up on android auto but thats the whole point I got this ai box for my car. &lt;br&gt;&lt;br&gt;I remember back then, android auto was a standalone app that we can turn it on and off on our phones until Google decided to kill it with connected with car&amp;#x27;s only. &lt;br&gt;&lt;br&gt;So my question is, is there any patched up android auto that&amp;#x27;s standalone or any alternative for it at all? &lt;br&gt;&lt;br&gt;Thank you so much</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yydbvm/standalone_android_auto_app/"/>
+    <published>2026-12-31T20:27:25.806000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yyc0ol/how_to_use_multiple_patche_sources_into_a_single/</id>
+    <title>How to use multiple patche sources into a single app.</title>
+    <updated>2026-12-31T19:26:06.622000+00:00</updated>
+    <author>
+      <name>/u/NazatrixLol</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/5uap5pfv4yai1.jpeg" alt="How to use multiple patche sources into a single app." loading="lazy"&gt; &lt;a href="https://i.redd.it/5uap5pfv4yai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyc0ol/how_to_use_multiple_patche_sources_into_a_single/"/>
+    <link href="https://i.redd.it/5uap5pfv4yai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T19:26:06.622000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yyc0e7/will_my_ig_acc_gets_banned_if_i_used_morphe/</id>
+    <title>Will my IG acc gets banned if I used morphe modded instagram?</title>
+    <updated>2026-12-31T19:25:44.734000+00:00</updated>
+    <author>
+      <name>/u/KochiMachan69</name>
+    </author>
+    <content type="html">What the title mentions</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyc0e7/will_my_ig_acc_gets_banned_if_i_used_morphe/"/>
+    <published>2026-12-31T19:25:44.734000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yybxar/small_tip_in_case_your_youtube_captionssubtitles/</id>
+    <title>Small tip in case your Youtube captions/subtitles stop working on Youtube Morphe.</title>
+    <updated>2026-12-31T19:21:44.880000+00:00</updated>
+    <author>
+      <name>/u/Zonimity</name>
+    </author>
+    <content type="html">Sometimes your ISP will block you from seeing captions on YouTube if it deems your connection to be suspicious. In order to fix this, simply reboot your router by unplugging it from the faucet, waiting 30 seconds, and plugging it back in. Huge thanks to this guy for helping me figure this out!</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yybxar/small_tip_in_case_your_youtube_captionssubtitles/"/>
+    <published>2026-12-31T19:21:44.880000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yybpby/how_to_delete_whole_search_history_in_one_click/</id>
+    <title>How to delete whole search history in one click ? 😭</title>
+    <updated>2026-12-31T19:11:32.799000+00:00</updated>
+    <author>
+      <name>/u/Disastrous-Fuel8925</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/c36ufa2a2yai1.jpeg" alt="How to delete whole search history in one click ? 😭" loading="lazy"&gt; &lt;a href="https://i.redd.it/c36ufa2a2yai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yybpby/how_to_delete_whole_search_history_in_one_click/"/>
+    <link href="https://i.redd.it/c36ufa2a2yai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T19:11:32.799000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/MorpheApp/comments/1yyb6wg/802_issues_with_micro_g/</id>
     <title>8.0.2 issues with micro G</title>
@@ -219,17 +276,6 @@
     <published>2026-12-31T12:35:37.518000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yy30pi/need_help_boosting_to_get_an_app_patched/</id>
-    <title>Need help boosting to get an app patched</title>
-    <updated>2026-12-31T12:33:18.902000+00:00</updated>
-    <author>
-      <name>/u/AnuDroid</name>
-    </author>
-    <content type="html">I found a android head unit launcher which is the best I have tried so far but some themes are behind paywall so I am trying to get this patched. &lt;br&gt;&lt;br&gt;App name - StradaOS: Car Launcher &lt;br&gt;&lt;br&gt;Link - https://play.google.com/store/apps/details?id=com.stradaos.launcher &lt;br&gt;&lt;br&gt;Help me up vote it in the app request list.</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy30pi/need_help_boosting_to_get_an_app_patched/"/>
-    <published>2026-12-31T12:33:18.902000+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.reddit.com/r/MorpheApp/comments/1yy2wgp/no_option_to_filter_search_results_on_youtube/</id>
     <title>no option to filter search results on youtube</title>
     <updated>2026-12-31T12:26:33.309000+00:00</updated>
@@ -251,56 +297,5 @@
     <link href="https://www.reddit.com/r/MorpheApp/comments/1yy2rtg/southstar21_patches_preview_of_new_download/"/>
     <link href="https://cf.preview.redd.it/x0qkc8yn0wai1.gif?width=800&amp;format=mp4&amp;s=625e2b023d7e32a640af4b610ee2b8ed31dc6e9c"/>
     <published>2026-12-31T12:18:58.428000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yy1xvn/issue_with_highest_quality/</id>
-    <title>Issue with highest quality</title>
-    <updated>2026-12-31T11:29:38.616000+00:00</updated>
-    <author>
-      <name>/u/Suspicious_Jury_6755</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/6jokdbgvrvai1.jpeg" alt="Issue with highest quality" loading="lazy"&gt; &lt;a href="https://i.redd.it/6jokdbgvrvai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy1xvn/issue_with_highest_quality/"/>
-    <link href="https://i.redd.it/6jokdbgvrvai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-31T11:29:38.616000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yy1s9n/can_translated_original_be_added_for_comment/</id>
-    <title>Can "(Translated) Original" be added for Comment translations?</title>
-    <updated>2026-12-31T11:20:05.293000+00:00</updated>
-    <author>
-      <name>/u/Substantial-Meat-417</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/krnemcs5qvai1.jpeg" alt="Can &amp;quot;(Translated) Original&amp;quot; be added for Comment translations?" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yy1s9n"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy1s9n/can_translated_original_be_added_for_comment/"/>
-    <link href="https://i.redd.it/krnemcs5qvai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/681bxqz5qvai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-31T11:20:05.293000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yy1eau/microg_update_issue/</id>
-    <title>MicroG update issue</title>
-    <updated>2026-12-31T10:56:45.057000+00:00</updated>
-    <author>
-      <name>/u/CarlOrff</name>
-    </author>
-    <content type="html">I have the install permissions for microg set to always ask, however the update only works if I change it to always allow. Does anyone know why? &lt;br&gt;&lt;br&gt;Using pixel 9pro, I want to update from 8 to 8.0.0.2.</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy1eau/microg_update_issue/"/>
-    <published>2026-12-31T10:56:45.057000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yy1d5i/speed_aware_remaining_time_youtube_patch_awaiting/</id>
-    <title>Speed aware remaining time, YouTube patch awaiting approval</title>
-    <updated>2026-12-31T10:54:47.138000+00:00</updated>
-    <author>
-      <name>/u/Sioscottecs23</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/1gi3xo4klvai1.png" alt="Speed aware remaining time, YouTube patch awaiting approval" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yy1d5i"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy1d5i/speed_aware_remaining_time_youtube_patch_awaiting/"/>
-    <link href="https://i.redd.it/1gi3xo4klvai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/rs7lk2qklvai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/pw0rtyxklvai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/bjmzxmlllvai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-31T10:54:47.138000+00:00</published>
   </entry>
 </feed>

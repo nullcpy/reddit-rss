@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-31T18:38:34.908000+00:00</updated>
+  <updated>2026-12-31T20:23:16.193000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yyd8sl/recently_switched_internet_providers_do_we_need/</id>
+    <title>Recently switched internet providers, do we need to worry about this?</title>
+    <updated>2026-12-31T20:23:16.193000+00:00</updated>
+    <author>
+      <name>/u/CourtClarkMusic</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/lzbrbau2fyai1.jpeg" alt="Recently switched internet providers, do we need to worry about this?" loading="lazy"&gt; &lt;a href="https://i.redd.it/lzbrbau2fyai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yyd8sl/recently_switched_internet_providers_do_we_need/"/>
+    <link href="https://i.redd.it/lzbrbau2fyai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T20:23:16.193000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yyayj7/steamrip_iirc_hacktoolwin32gamehackmsr_in_risk_of/</id>
     <title>(SteamRip iirc) HackTool:Win32/GameHack!MSR in Risk of Rain Returns. I've had the game for years now, it works, and I haven't noticed anything off about my PC. More in body...</title>
@@ -274,16 +286,5 @@
     <link href="https://www.reddit.com/r/Piracy/comments/1yxrwjp/anybody_have_any_information_on_the_black_box/"/>
     <link href="https://i.redd.it/omr42c5pxsai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-31T01:56:56.942000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yxqyyf/meta_insiders_admitted_that_ai_is_a_huge_theft/</id>
-    <title>Meta Insiders Admitted That AI Is a Huge Theft From Human Creatives, Court Documents Show</title>
-    <updated>2026-12-31T01:10:59.409000+00:00</updated>
-    <author>
-      <name>/u/gvufhidjo</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/Piracy/comments/1yxqyyf/meta_insiders_admitted_that_ai_is_a_huge_theft/"&gt;Meta Insiders Admitted That AI Is a Huge Theft From Human Creatives, Court Documents Show&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yxqyyf/meta_insiders_admitted_that_ai_is_a_huge_theft/"/>
-    <published>2026-12-31T01:10:59.409000+00:00</published>
   </entry>
 </feed>
