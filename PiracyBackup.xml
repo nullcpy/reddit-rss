@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/PiracyBackup/.rss</id>
   <title>r/PiracyBackup</title>
-  <updated>2026-12-31T13:44:33.377000+00:00</updated>
+  <updated>2026-12-31T14:34:01.657000+00:00</updated>
   <link href="https://www.reddit.com/r/PiracyBackup/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/PiracyBackup</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yy4d6y/any_decent_live_tv_movie_streaming_service/</id>
-    <title>Any decent live TV &amp; movie streaming service working smoothly on Apple TV right now?</title>
-    <updated>2026-12-31T13:44:33.377000+00:00</updated>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yy5eqe/iptv_channels_where_to_find_them/</id>
+    <title>IPTV channels &amp; where to find them</title>
+    <updated>2026-12-31T14:34:01.657000+00:00</updated>
     <author>
-      <name>/u/unphumas</name>
+      <name>/u/TurnNBurn1986</name>
     </author>
-    <content type="html">I&amp;#x27;ve been trying out a few streaming options lately since cable got too expensive. Switched to 4KlVO on my living room TV this week and the picture quality has been solid so far, though I&amp;#x27;m still figuring out the best player app to use with it. &lt;br&gt;&lt;br&gt;Anyone here using it on Apple TV or LG WebOS? Curious which app gives the cleanest interface and fastest channel switching.</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yy4d6y/any_decent_live_tv_movie_streaming_service/"/>
-    <published>2026-12-31T13:44:33.377000+00:00</published>
+    <content type="html">I’m looking at expanding my Jellyfin server but I’m looking for M3u playlists or links that work. I come across a lot of dead links with dispatcher. &lt;br&gt;&lt;br&gt;Any idea where I can find the good ones? Maybe I’m doing something wrong in dispatcharr? Some links I found worked but most are dead or die quick. &lt;br&gt;&lt;br&gt;Thanks.</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yy5eqe/iptv_channels_where_to_find_them/"/>
+    <published>2026-12-31T14:34:01.657000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/PiracyBackup/comments/1yy4a94/unofficial_genp_removed_from_codefloe_due_to_dmca/</id>
@@ -232,9 +232,9 @@
     <author>
       <name>/u/Ok-Consequence9647</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/zcctih8kzsai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801316760%2COWVhNWI2ZDdlOTU2ZGQxMzQ0ZjVmMDY3M2I1Y2ZjZTc4YWRmOTQwYWM4YWFhYjUxZjRjYTUxMGY4YTYxNmM3OQ%3D%3D" alt="after effects 2024 crashing on splash screen (even after fresh install and plugins/scripts removed" loading="lazy"&gt; &lt;a href="https://v.redd.it/zcctih8kzsai1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/zcctih8kzsai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801319700%2COGE1MmM2OTg4YzJlZWZiOWU2NzU1NjQxZWVkZDNhYWU4MjNmNDFjNDMxODgzNTM4NDdmYWUxMDVlNDBiYTczZA%3D%3D" alt="after effects 2024 crashing on splash screen (even after fresh install and plugins/scripts removed" loading="lazy"&gt; &lt;a href="https://v.redd.it/zcctih8kzsai1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/PiracyBackup/comments/1yxs7fp/after_effects_2024_crashing_on_splash_screen_even/"/>
-    <link href="https://v.redd.it/zcctih8kzsai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801316760%2COWVhNWI2ZDdlOTU2ZGQxMzQ0ZjVmMDY3M2I1Y2ZjZTc4YWRmOTQwYWM4YWFhYjUxZjRjYTUxMGY4YTYxNmM3OQ%3D%3D"/>
+    <link href="https://v.redd.it/zcctih8kzsai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801319700%2COGE1MmM2OTg4YzJlZWZiOWU2NzU1NjQxZWVkZDNhYWU4MjNmNDFjNDMxODgzNTM4NDdmYWUxMDVlNDBiYTczZA%3D%3D"/>
     <published>2026-12-31T02:11:14.218000+00:00</published>
   </entry>
   <entry>

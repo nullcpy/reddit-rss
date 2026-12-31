@@ -2,10 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-31T13:18:17.094000+00:00</updated>
+  <updated>2026-12-31T14:23:35.824000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yy56rb/has_archivebate_moved_to_a_new_address/</id>
+    <title>Has archivebate moved to a new address?</title>
+    <updated>2026-12-31T14:23:35.824000+00:00</updated>
+    <author>
+      <name>/u/MisterMeoww</name>
+    </author>
+    <content type="html">I wanted to download a video from archivebate. For some reason i kept procastinating to download the video till over a year later. Now that i looked at archivebate the whole site is gone. there was so much stuff on there! &lt;br&gt;&lt;br&gt;Now it says &amp;quot;404 not found&amp;quot; &lt;br&gt;&lt;br&gt;Could it be that the site got deleted and found a new address, like what happened to the infamous motherless site a few times? The only site that has the video i want is on recur.me but i need to pay a subscription to download it. Its so ironic they dont want you to pirate a stream that pirated. &lt;br&gt;&lt;br&gt;I tried a google chrome addon called FetchV - M3U8/HLS-videodownloader, but it couldnt download it when i clicked play. It said something like error or something. A vpn didn&amp;#x27;t work to try it again, but maybe there is some workaround to maybe get through or block the paywall? Or to download it anyway?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yy56rb/has_archivebate_moved_to_a_new_address/"/>
+    <published>2026-12-31T14:23:35.824000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yy4a85/getting_a_502_bad_gateway_error_from_lookmovie/</id>
+    <title>Getting a 502 Bad Gateway error from LookMovie</title>
+    <updated>2026-12-31T13:40:27.652000+00:00</updated>
+    <author>
+      <name>/u/wivn</name>
+    </author>
+    <content type="html">I know access has been unstable and people have been using workarounds, until this week it was still up for me, apparently they&amp;#x27;ve been under DDOS attacks, that&amp;#x27;s what they announced on the site a few days ago, but today is the first time I see a 502 error, which seems pretty concerning. Anyone else seeing this?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yy4a85/getting_a_502_bad_gateway_error_from_lookmovie/"/>
+    <published>2026-12-31T13:40:27.652000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yy477e/randomly_connecting_to_fmovies_even_when_im_not/</id>
+    <title>Randomly connecting to fmovies even when I'm not trying to?</title>
+    <updated>2026-12-31T13:36:19.331000+00:00</updated>
+    <author>
+      <name>/u/Puzzled_Employer605</name>
+    </author>
+    <content type="html">I been using fmovies recently, but I got this popup on bitdefender when I was not even on the fmovies website or had a fmovies tab open, should I be concerned?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yy477e/randomly_connecting_to_fmovies_even_when_im_not/"/>
+    <published>2026-12-31T13:36:19.331000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yy3ujg/i_have_never_used_torrents_before_please_tell_me/</id>
     <title>I have never used torrents before. Please tell me what software i need to download,  what is the current best website for downloading movies using torrents, and how to download movies using torrent?</title>
@@ -39,19 +72,6 @@
     <link href="https://www.reddit.com/r/Piracy/comments/1yy338x/sony_being_scummy_no_it_cant_be/"/>
     <link href="https://i.redd.it/au003osy3wai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-31T12:37:25.772000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yy2i45/was_bored_so_i_downloaded_these_in_my_hard_drive/</id>
-    <title>was bored so i downloaded these in my hard drive</title>
-    <updated>2026-12-31T12:03:19.070000+00:00</updated>
-    <author>
-      <name>/u/PurpleDurian7220</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/z0sfr5uqxvai1.png" alt="was bored so i downloaded these in my hard drive" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yy2i45"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yy2i45/was_bored_so_i_downloaded_these_in_my_hard_drive/"/>
-    <link href="https://i.redd.it/z0sfr5uqxvai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/z5b91khuxvai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-31T12:03:19.070000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yy1u05/title_kobo_epub_drm_vs_social_drm_how/</id>
@@ -265,27 +285,5 @@
     <content type="html">Pawchive doesn&amp;#x27;t seem to support it, Deviantart gallery downloaders can&amp;#x27;t seem to get them, most &amp;quot;paywall blocker&amp;quot; sites are either for articles or don&amp;#x27;t work, archivebuttons almost worked, but to see &amp;quot;mature&amp;quot; content, you have to be logged in but even tho I am on all other pages, in the embedded page doesn&amp;#x27;t seem to be signed in or let me do so. Not sure what else to try, and I know Deviant art is notorious for locking down these kinds of things, but I wish you luck on your search</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yxnfwo/is_there_currently_any_way_to_bypass_deviantart/"/>
     <published>2026-12-30T22:34:15.027000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yxmm2b/parents_want_me_to_hit_and_run/</id>
-    <title>Parents want me to hit and run..</title>
-    <updated>2026-12-30T21:58:31.956000+00:00</updated>
-    <author>
-      <name>/u/Frequent_Annual9775</name>
-    </author>
-    <content type="html">Heya all, I&amp;#x27;m 17, live with my parents, and today we had a heated discussion about torrenting. &lt;br&gt;&lt;br&gt;I made the mistake of proudly showing my dad I set up an uptime monitor, which would notify me if my upload speed went questionably low. &lt;br&gt;&lt;br&gt;He rightfully asked, &amp;quot;Are there any risks we could have because you are torrenting?&amp;quot;. I tried to explain that the chance would be really small to almost not exist. I have my vpn rightfully bound to qbit and seed like 100 torrents with a fraction of our total bandwidth to not create any inconveniences. &lt;br&gt;&lt;br&gt;Then my mom came in and started firing about how it was illegal, and suddenly, both my mom and dad were convinced the whole world was against me and tracking every move. Mind you, they have 0 knowledge about how this all works, yet they think I&amp;#x27;m fully traceable just because I seed some torrents and that the police can show up at any moment. They are now really angry that I take part in an &amp;quot;illegal network&amp;quot;. I tried to explain I&amp;#x27;m not fully traceable because I seed some torrents, but they are really really convinced I am. &lt;br&gt;&lt;br&gt;They make such a big deal of it, yet they admit pirating in the early ages (copying cds from libraries and all that stuff). But the difference was &amp;quot;that was for personal use only, I&amp;#x27;m seeding my movies, so I&amp;#x27;m not using it for personal ends.&amp;quot; I tried explaining to them if no one seeded, no one can download anything. But to them, that&amp;#x27;s only good. They&amp;#x27;re saying it&amp;#x27;s fine if I download a movie here and there, but I must not seed because it&amp;#x27;s keeping this &amp;quot;illegal network&amp;quot; active. &lt;br&gt;&lt;br&gt;I&amp;#x27;m absolutely lost, like sharing is caring. I&amp;#x27;m not going to hit and run. They just unplugged my NAS, and I&amp;#x27;m just angry.. I can&amp;#x27;t have a good conversation with them about it because they&amp;#x27;re not willing to take any information from my side. I&amp;#x27;ve tried my best to explain everything as simple as possible, yet they just keep repeating the same arguments. &lt;br&gt;&lt;br&gt;EDIT: I&amp;#x27;m not trying to disobey, it&amp;#x27;s their house. They&amp;#x27;re responsible for me, so it is what it is. I just feel unheard. They&amp;#x27;re so convinced about themselves and their arguments.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yxmm2b/parents_want_me_to_hit_and_run/"/>
-    <published>2026-12-30T21:58:31.956000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yxm0uu/any_way_to_bypass_this/</id>
-    <title>any way to bypass this?</title>
-    <updated>2026-12-30T21:32:31.265000+00:00</updated>
-    <author>
-      <name>/u/StrawberryKey9102</name>
-    </author>
-    <content type="html">or is there another way to download a video from a website?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yxm0uu/any_way_to_bypass_this/"/>
-    <published>2026-12-30T21:32:31.265000+00:00</published>
   </entry>
 </feed>

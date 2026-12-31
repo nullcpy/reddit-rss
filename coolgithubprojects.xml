@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-31T13:25:16.768000+00:00</updated>
+  <updated>2026-12-31T14:17:25.977000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy3zfv/levia_a_light_native_macos_app_for_reviewing_the/</id>
-    <title>Levia: a light, native macOS app for reviewing the code Claude Code or Codex writes (Swift, MIT)</title>
-    <updated>2026-12-31T13:25:16.768000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy520q/iphonetidy_i_made_a_free_tool_that_lets_claude/</id>
+    <title>iphone-tidy - I made a free tool that lets Claude Code organise your iPhone Home Screen over USB, with a one-command undo</title>
+    <updated>2026-12-31T14:17:25.977000+00:00</updated>
     <author>
-      <name>/u/butfunny63</name>
+      <name>/u/AllenJ1337</name>
     </author>
-    <content type="html">Levia shows every change in a git repository as a diff, with Claude Code or Codex running in a terminal beside it. You can correct a line right in the diff, or select some code and send it to the agent.&lt;br&gt;&lt;br&gt;It also does commits, branches and pull requests from GitHub, GitLab and Bitbucket, and there is a page for your phone where you can answer the agent when it asks something.&lt;br&gt;&lt;br&gt;It&amp;#x27;s written in Swift with AppKit, without Electron. With one project open it took 70 MB of RAM on my M1 Pro, and 299 MB with ten. That is Levia alone, since Claude Code and Codex run as their own processes.&lt;br&gt;&lt;br&gt;It needs a Mac with Apple silicon and macOS 14.4 or later. The download isn&amp;#x27;t notarized by Apple, so macOS blocks the first launch. The README explains how to open it, or you can build it yourself with `make app`.&lt;br&gt;&lt;br&gt;Claude Code wrote most of the code. Issues and feedback are welcome. &lt;a href="https://github.com/cuongnm63/Levia"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy3zfv/levia_a_light_native_macos_app_for_reviewing_the/"/>
-    <published>2026-12-31T13:25:16.768000+00:00</published>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yy520q/iphonetidy_i_made_a_free_tool_that_lets_claude/"&gt;iphone-tidy - I made a free tool that lets Claude Code organise your iPhone Home Screen over USB, with a one-command undo&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy520q/iphonetidy_i_made_a_free_tool_that_lets_claude/"/>
+    <published>2026-12-31T14:17:25.977000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy3bbw/i_built_blodo_a_native_linux_file_manager_written/</id>
-    <title>I built Blodo, a native Linux file manager written in Blood (100k files in 93ms / 37MB RAM)</title>
-    <updated>2026-12-31T12:50:45.745000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy4wov/i_built_vesper_cloud_music_stream_your_own_mega/</id>
+    <title>I built Vesper Cloud Music — stream your own MEGA music with synced lyrics</title>
+    <updated>2026-12-31T14:10:21.950000+00:00</updated>
     <author>
-      <name>/u/itsSogik</name>
+      <name>/u/No_Direction_327</name>
     </author>
-    <content type="html">I built Blodo, an open-source native Linux file manager written in Blood.&lt;br&gt;&lt;br&gt;A few highlights:&lt;br&gt;&lt;br&gt;- Speed: 84 ms startup, 100,000 files in 93 ms, ~37 MB RAM (measured against Flea, Maia, Strata, OpenXplorer &amp;amp; Folio on Omarchy / Hyprland)&lt;br&gt;&lt;br&gt;- Features: tabs &amp;amp; dual panes, Quick Look with Space, search as you type, bulk rename with live preview, built-in archive support, undo&lt;br&gt;&lt;br&gt;- Themes: dark/light + follows Omarchy themes live&lt;br&gt;&lt;br&gt;Update: Blodo 0.2.0 is now out! 🚀&lt;br&gt;&lt;br&gt;Since the initial release, Blodo has gained network folder support, resizable thumbnails, 10 languages and significant improvements to SMB directory loading.&lt;br&gt;&lt;br&gt;Available for Linux (x86_64 &amp;amp; ARM64).&lt;br&gt;&lt;br&gt;See what&amp;#x27;s new in v0.2.0&lt;br&gt;&lt;br&gt;Benchmarks and full changelog in the repo. Feedback is always welcome! &lt;a href="https://github.com/sogik/blodo"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy3bbw/i_built_blodo_a_native_linux_file_manager_written/"/>
-    <published>2026-12-31T12:50:45.745000+00:00</published>
+    <content type="html">Vesper Cloud Music for people who keep their albums on MEGA. Add your own MEGA account or share links and stream your music with album art, line-by-line glowing synced lyrics, bass controls, repeat/shuffle, 20 themes, Light/Dark/Extra Dark modes, and 13 languages. Available for Android and Windows. feedback and bug reports. 😍🥰 &lt;a href="https://github.com/morganlucasking-gif/Vesper-Mega-Cloud-Music-Player-Android/releases/tag/v2.5-android"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy4wov/i_built_vesper_cloud_music_stream_your_own_mega/"/>
+    <published>2026-12-31T14:10:21.950000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy2ybo/i_made_a_small_desktop_app_that_keeps_all_my_ai/</id>
-    <title>I made a small desktop app that keeps all my AI chats in one window (open source, Linux + Windows)</title>
-    <updated>2026-12-31T12:29:34.830000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy4nic/any_disc_golf_fans_here/</id>
+    <title>Any disc golf fans here?</title>
+    <updated>2026-12-31T13:58:45.296000+00:00</updated>
     <author>
-      <name>/u/pur3TEK</name>
+      <name>/u/kronikheadband</name>
     </author>
-    <content type="html">I use several AI tools and became frustrated with switching between web browser tabs. I then developed ‘AI Dock’ a single window containing separate tabs for each AI tool. Up to four tabs can be displayed and you can move dividers to help analyse responses from different AIs to the same question.&lt;br&gt;&lt;br&gt;Features&lt;br&gt;&lt;br&gt;Each tab has its own login allowing both a work and personal account (for the same service) to be open at the same time.&lt;br&gt;&lt;br&gt;A tab will flash to indicate that a response has been completed allowing you to carry out other tasks.&lt;br&gt;&lt;br&gt;Links open in your web browser.&lt;br&gt;&lt;br&gt;If you accidentally close a tab then you can reverse this action and remain logged in.&lt;br&gt;&lt;br&gt;Colours can be changed.&lt;br&gt;&lt;br&gt;Initially Gemini, ChatGPT, Claude and Muse are included in AI Dock and any website can be added (by entering its URL). Note that AI Dock is based on Electron it displays regular web sites and you use your own logins (no API keys are used). Tabs can be put ‘to sleep’ if they consume too much memory. However, ‘response completed’ is determined by analysing whether a web page is quiet so occasionally AI Dock will make an incorrect determination. Furthermore, the Windows version of AI Dock is not digitally signed and Windows may give a warning.&lt;br&gt;&lt;br&gt;AI Dock is freely available and is MIT licensed. AppImage, .deb and a pacman package (for Arch and CachyOS) and a Windows installer are available.&lt;br&gt;&lt;br&gt;I didn&amp;#x27;t pay the license in the windows app so it detects as wierd software, feel free to scan my code if you doubt. &lt;a href="https://github.com/AlvOps/ai-dock"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy2ybo/i_made_a_small_desktop_app_that_keeps_all_my_ai/"/>
-    <published>2026-12-31T12:29:34.830000+00:00</published>
+    <content type="html">If anyone would be interested in trying out this app I&amp;#x27;d greatly appreciate any feedback. Its all on your device no internet permissions. It only needs gps to measure throws. Just a little project for fun, but still would be cool to finish. &lt;a href="https://github.com/MrWaid-N/DiscFlight3D"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy4nic/any_disc_golf_fans_here/"/>
+    <published>2026-12-31T13:58:45.296000+00:00</published>
   </entry>
 </feed>

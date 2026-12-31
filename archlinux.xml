@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/archlinux/.rss</id>
   <title>r/archlinux</title>
-  <updated>2026-12-31T13:39:10.223000+00:00</updated>
+  <updated>2026-12-31T14:15:55.345000+00:00</updated>
   <link href="https://www.reddit.com/r/archlinux/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/archlinux</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1yy50vg/unpopular_opinion_i_hate_omarchy_yet_it/</id>
+    <title>Unpopular opinion: I hate Omarchy, yet it understood Linux better than 90% of the Linux community in 2026</title>
+    <updated>2026-12-31T14:15:55.345000+00:00</updated>
+    <author>
+      <name>/u/confused_guy12c</name>
+    </author>
+    <content type="html">Don’t get me wrong. I’d never actually use Omarchy, and the whole &amp;quot;Agentic OS&amp;quot; nonsense pitch makes my eyes roll. I’ve been happily running Arch for years because it’s a blank sheet of paper: no guardrails, no opinionated bloat, just whatever you build out of it. &lt;br&gt;&lt;br&gt;But you gotta admit one thing. While the rest of the Linux community were busy arguing and having distro wars, farming aura with fancy widgets and theme switchers, or pasting someone else’s config just to call Linux &amp;quot;easy&amp;quot; (or complain that it sucks), Omarchy actually remembered what Linux is supposed to be: bending your OS to your workflow. &lt;br&gt;&lt;br&gt;Ironically, its demos reminded me how much mileage you can get out of small scripts and simple configs, the kind of stuff you wouldn&amp;#x27;t even think of doing on another OS. I’ve stolen a few of those ideas for my own setup and loved every bit of it. Even worse, I was genuinely impressed by how effortlessly it handled setting up dev environments and troubleshooting real, annoying problems. &lt;br&gt;&lt;br&gt;I hate the agentic approach, but I don’t want to hate on people who are genuinely trying to make Linux better for everybody. People have opinions but I just expect a lot more from the Linux community.</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yy50vg/unpopular_opinion_i_hate_omarchy_yet_it/"/>
+    <published>2026-12-31T14:15:55.345000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1yy4kmx/trying_arch_for_the_first_time/</id>
+    <title>Trying arch for the first time</title>
+    <updated>2026-12-31T13:54:48.850000+00:00</updated>
+    <author>
+      <name>/u/Alternative-Rub-1616</name>
+    </author>
+    <content type="html">I just got a new pc, so I decided to boot arch on my old one. Coming from Bazzite, what should i expect?</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yy4kmx/trying_arch_for_the_first_time/"/>
+    <published>2026-12-31T13:54:48.850000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/archlinux/comments/1yy499r/grub_breaking_because_of_physically_swapping/</id>
     <title>Grub breaking because of physically swapping laptop drives from Linux to windows 10</title>
@@ -258,27 +280,5 @@
     <content type="html">(Not a native English speaker, I tried my best ok?) &lt;br&gt;&lt;br&gt;One week ago I switched from MacOS to Arch Linux. I always used MacOS for personal use and Windows for work. I already have a little bit of experience with linux, I manage my homelab with 3 ubuntu servers. &lt;br&gt;&lt;br&gt;After a long consideration, I decided to switch to Linux taking advantage of Black Friday deals to buy a new Thinkpad E16 Gen 4 with an I7 and 32gb of ram. &lt;br&gt;&lt;br&gt;I decided to completely switch to Linux because I wanted more personalisation, macOs felt super tight to me, especially his window manager. &lt;br&gt;&lt;br&gt;The most difficult part was finding alternatives for the apple ecosystem, for example I switched from iCloud to Dropbox and from aidrop to localsend. &lt;br&gt;&lt;br&gt;I’ve installed arch with hyprland, and yes, the learning curve was very high. I saw some YouTube videos about hyprland and how it works but I didn’t expect this level of complexity. &lt;br&gt;&lt;br&gt;But literally after 2-3 days of using it daily I got accustomed, I’ve installed a dotfile (ML4W) and I started using it without any problem. &lt;br&gt;&lt;br&gt;Choosing a pre-built dotfile was the right move for me, I needed my laptop asap and I couldn’t lose time by downloading every single component. Other than that, how can I rice hyprland without knowing anything about it? So when I’ll have time I will create a new dotfile with my personal preferences. &lt;br&gt;&lt;br&gt;During this week I’ve encountered a lot of “problems” (but in reality they’re not problems, it is just how Linux works) , and I solved them thanks to the help of AI. When I got stuck I’ve just asked to explain the problem and the trade off of the solution. I always say to not run any command, but to write it and explain how it works. And in the end I will write it by myself on the terminal. &lt;br&gt;&lt;br&gt;For example I didn’t know that I needed to install the bluetooth (blueman) , so I lost 5 minutes trying to understand how to connect my keyboard to the laptop, and with the help of the AI I’ve solved this issue. Yes I’m a completely arch noob lol. &lt;br&gt;&lt;br&gt;But at the end I’m very satisfied with this experience, I’ve learnt a lot of things during my first week. The only downside is that I can’t develop iOS applications… so I need to connect via screen mirroring to my MacBook for launching emulator and signing the app with xcode… but I can live with that.</content>
     <link href="https://www.reddit.com/r/archlinux/comments/1yus3vi/my_first_week_with_arch_linux_my_experience/"/>
     <published>2026-12-27T13:11:01.764000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/archlinux/comments/1yuif8b/new_arch_user_guide/</id>
-    <title>new arch user guide</title>
-    <updated>2026-12-27T03:37:04.563000+00:00</updated>
-    <author>
-      <name>/u/Fuzzy-Art2129</name>
-    </author>
-    <content type="html">so basically guys i installed arch on my new laptop with hyperland but idk what i do next what i learn and how to learn and why i installed linux (i hate windows for blotware and bg apps or ads many more ) 🙃 and whereto learn if somnone is professional in this feild or arch user pls help me or guide me i am very glad for this and what i do with terminal i open terminal and only look at the terminal without doing anything so i am interested in cybersecurity</content>
-    <link href="https://www.reddit.com/r/archlinux/comments/1yuif8b/new_arch_user_guide/"/>
-    <published>2026-12-27T03:37:04.563000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/archlinux/comments/1yui2tu/el_home/</id>
-    <title>El home</title>
-    <updated>2026-12-27T03:18:13.525000+00:00</updated>
-    <author>
-      <name>/u/Actionadicter</name>
-    </author>
-    <content type="html">¿Cómo mantienen organizado su Home en arch? &lt;br&gt;&lt;br&gt;Llevo unos meses usando Linux y en tan poco tiempo si uno no mantiene una estructura limpia o cada tanto se pone a organizar entonces todo se vuelve un lío rápidamente, ¿existe alguna forma de automatizar las cosas? O que tipo de &amp;quot;Estructura limpia&amp;quot; se debería hacer con las cosas</content>
-    <link href="https://www.reddit.com/r/archlinux/comments/1yui2tu/el_home/"/>
-    <published>2026-12-27T03:18:13.525000+00:00</published>
   </entry>
 </feed>
