@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-31T15:34:01.643000+00:00</updated>
+  <updated>2026-12-31T16:24:38.142000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy6qn5/starox_teamspace_selfhosted_task_boards_and_team/</id>
-    <title>STAROX Teamspace: self-hosted task boards and team chat in one app (TypeScript, AGPL-3.0)</title>
-    <updated>2026-12-31T15:34:01.643000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy7wy5/therminal_customize_windows_terminal_visually/</id>
+    <title>Therminal: customize Windows Terminal visually, then apply it with one command</title>
+    <updated>2026-12-31T16:24:38.142000+00:00</updated>
     <author>
-      <name>/u/rkushal_mr</name>
+      <name>/u/nullmuathdev</name>
     </author>
-    <content type="html">I&amp;#x27;m one of the makers. It has boards, sprints, roadmaps, channels and threads, and imports from Jira, Linear, Asana and Slack. React, Node and MongoDB, started with Docker Compose. AI tools (Claude) were used in development. Feedback and issues welcome &lt;a href="https://github.com/kushal-byte/STAROX-teamspace"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy6qn5/starox_teamspace_selfhosted_task_boards_and_team/"/>
-    <published>2026-12-31T15:34:01.643000+00:00</published>
+    <content type="html">i&amp;#x27;m not much of a terminal guy, but i made a tool called Therminal that makes customizing windows terminal easy for me with simple features.&lt;br&gt;&lt;br&gt;with the studio, you can change colors, fonts, the prompt, the startup picture, effects. then you copy one command and paste it in your terminal.&lt;br&gt;&lt;br&gt;the small features i use every day:&lt;br&gt;&lt;br&gt;suggestions while you type&lt;br&gt;&lt;br&gt;history search with ctrl+r&lt;br&gt;&lt;br&gt;a / menu for commands you save&lt;br&gt;&lt;br&gt;To be clear: this is a vibe coded tool. I built it with AI, for myself. It&amp;#x27;s free and open source, so you can read the code before you run anything, and it backs up your settings before every change.&lt;br&gt;&lt;br&gt;GitHub: https://github.com/nullMuath/Therminal&lt;br&gt;&lt;br&gt;Website, with guides and a studio for creating your own themes: https://therminal-dev.vercel.app/&lt;br&gt;&lt;br&gt;i&amp;#x27;m open to any suggestions :) &lt;a href="https://github.com/nullMuath/Therminal"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy7wy5/therminal_customize_windows_terminal_visually/"/>
+    <published>2026-12-31T16:24:38.142000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy6o6i/phone_preview_studio_lightweight_mobile_preview/</id>
-    <title>Phone Preview Studio: lightweight mobile preview, DOM inspector, and WCAG audit plugin for Google Antigravity</title>
-    <updated>2026-12-31T15:31:04.699000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy7vhu/pencil_1dependency_ai_skill_that_compiles_any/</id>
+    <title>Pencil: 1-dependency AI skill that compiles any question, PDF, or photo into a narrated 2D whiteboard or 3D HTML lesson (no diffusion model)</title>
+    <updated>2026-12-31T16:22:58.747000+00:00</updated>
     <author>
-      <name>/u/Nutellll4</name>
+      <name>/u/kushagarwal2907</name>
     </author>
-    <content type="html">I built an open-source (MIT) mobile preview and debugging studio that runs inside Google Antigravity using only the Python 3 standard library and vanilla HTML/CSS/JS (zero external dependencies):&lt;br&gt;&lt;br&gt;Side-by-side device comparison (10 presets + custom W×H) with synced scroll&lt;br&gt;&lt;br&gt;Hover/click DOM &amp;amp; box-model inspector ($0) + live console &amp;amp; mini JS REPL&lt;br&gt;&lt;br&gt;Automated mobile &amp;amp; WCAG AA audit (horizontal overflow, tap targets, &amp;lt;16px iOS input zoom, contrast ratio, missing alt/ARIA)&lt;br&gt;&lt;br&gt;Safe-area, virtual keyboard, thumb-reachability heatmap, network throttling (Slow 3G / Offline), and vision-deficiency filters&lt;br&gt;&lt;br&gt;Optional standalone Chrome server with live reload + --lan Wi-Fi testing&lt;br&gt;&lt;br&gt;Repo: https://github.com/peppeilmigliore2606-star/phone-preview-studio &lt;a href="https://github.com/peppeilmigliore2606-star/phone-preview-studio"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy6o6i/phone_preview_studio_lightweight_mobile_preview/"/>
-    <published>2026-12-31T15:31:04.699000+00:00</published>
+    <content type="html">Author here. Pencil compiles a compact 2D drawing XML or Three.js script into a single offline `lesson.html` (~100–850 KB) synced to browser speech synthesis, using headless Chromium contact sheets so the LLM visually inspects and fixes its own frames.&lt;br&gt;&lt;br&gt;Stack: Node 22.18+, Chrome/Edge/Chromium, 1 npm dependency (``pdfjs-dist``), no API key.&lt;br&gt;&lt;br&gt;Desktop / CLI (Claude Code, Cursor, Codex, Gemini CLI, Antigravity): `npx skills add kushagarwal2910-lang/pencil`&lt;br&gt;&lt;br&gt;Mobile (only works in Gemini Task Mode due to Node + Chromium requirement): paste this prompt:&lt;br&gt;&lt;br&gt;Download and install the Pencil skill from https://github.com/kushagarwal2910-lang/pencil safely so I can use it here to explain [topic/PDF/photo].&lt;br&gt;&lt;br&gt;Repo: https://github.com/kushagarwal2910-lang/pencil &lt;a href="https://github.com/kushagarwal2910-lang/pencil"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy7vhu/pencil_1dependency_ai_skill_that_compiles_any/"/>
+    <published>2026-12-31T16:22:58.747000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy6kqy/rigscope_pc_diagnostics/</id>
-    <title>Rigscope- PC Diagnostics</title>
-    <updated>2026-12-31T15:26:50.249000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yy7moc/three_linux_desktops_share_custody_of_my_terminal/</id>
+    <title>three linux desktops share custody of my terminal</title>
+    <updated>2026-12-31T16:12:16.797000+00:00</updated>
     <author>
-      <name>/u/YourTGTurkey</name>
+      <name>/u/SelectivelyCivil</name>
     </author>
-    <content type="html">Hey all! This is RigScope, a Windows app that shows what your PC is actually doing: CPU load per core, memory, drive space and, on NVIDIA cards, load, temperature, VRAM, clocks and power.&lt;br&gt;&lt;br&gt;It’s built with Rust, Tauri and React. MIT licensed, no account, no ads, no tracking. If it can’t read a sensor, it says “Not available” instead of guessing.&lt;br&gt;&lt;br&gt;**Fair warning: this is an early alpha**&lt;br&gt;&lt;br&gt;- It hasn’t been verified on real Windows hardware yet&lt;br&gt;&lt;br&gt;- The installer is unsigned, so Windows may warn you&lt;br&gt;&lt;br&gt;- No CPU temperature, AMD/Intel GPU load or benchmarks yet&lt;br&gt;&lt;br&gt;**What I’d love to know**&lt;br&gt;&lt;br&gt;- Do your CPU and memory numbers match Task Manager?&lt;br&gt;&lt;br&gt;- NVIDIA users: do the GPU readings match nvidia-smi?&lt;br&gt;&lt;br&gt;- AMD/Intel users: are your GPU name and VRAM right?&lt;br&gt;&lt;br&gt;If something’s off, open **About RigScope**, hit **Copy report** and paste it in a comment or GitHub issue.&lt;br&gt;&lt;br&gt;Download and code: https://github.com/RacingJJ/RigScope&lt;br&gt;&lt;br&gt;I built it with a little of help from AI, so honest code reviews are very welcome too. Roast it gently. 🙂 &lt;a href="https://github.com/RacingJJ/RigScope/releases/tag/Main"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy6kqy/rigscope_pc_diagnostics/"/>
-    <published>2026-12-31T15:26:50.249000+00:00</published>
+    <content type="html">video&amp;#x27;s here, first handover&amp;#x27;s at 0:34 :) https://youtu.be/MEZRqcl4o7Y&lt;br&gt;&lt;br&gt;it&amp;#x27;s xmonad, niri and hyprland on arch linux (wayland). terminals survive the switch, everything else closes and comes back. a script presses the keys, i&amp;#x27;m not that fast :)&lt;br&gt;&lt;br&gt;and yeah, claude writes most of the code, on purpose. i decide how it looks and moves, then try it and send it back till it feels right.&lt;br&gt;&lt;br&gt;mgsloan and code-affinity got xmonad on wayland started. i brought it to this state. &lt;a href="https://github.com/NeshHari/Kazahana"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yy7moc/three_linux_desktops_share_custody_of_my_terminal/"/>
+    <published>2026-12-31T16:12:16.797000+00:00</published>
   </entry>
 </feed>

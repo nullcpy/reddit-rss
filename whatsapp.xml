@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-31T15:16:37.626000+00:00</updated>
+  <updated>2026-12-31T16:31:05.591000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yy82ah/whatsapp_api_tier_upgrade_stuck_at_2k_since/</id>
+    <title>WhatsApp API Tier Upgrade Stuck at 2K Since December 24 – Anyone Else?</title>
+    <updated>2026-12-31T16:31:05.591000+00:00</updated>
+    <author>
+      <name>/u/vitorpcpc</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/45jq3d1n9xai1.png" alt="WhatsApp API Tier Upgrade Stuck at 2K Since December 24 – Anyone Else?" loading="lazy"&gt; &lt;a href="https://i.redd.it/45jq3d1n9xai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yy82ah/whatsapp_api_tier_upgrade_stuck_at_2k_since/"/>
+    <link href="https://i.redd.it/45jq3d1n9xai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-31T16:31:05.591000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yy7wy6/is_everything_good_with_whatsapp/</id>
+    <title>Is everything good with whatsapp?</title>
+    <updated>2026-12-31T16:24:38.163000+00:00</updated>
+    <author>
+      <name>/u/Jazzlike-Piece1183</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/qmn3bt2i8xai1.jpeg" alt="Is everything good with whatsapp?" loading="lazy"&gt; &lt;a href="https://i.redd.it/qmn3bt2i8xai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yy7wy6/is_everything_good_with_whatsapp/"/>
+    <link href="https://i.redd.it/qmn3bt2i8xai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T16:24:38.163000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yy6cde/whatsapp_last_seen_issue/</id>
     <title>whatsapp last seen issue</title>
@@ -266,28 +290,5 @@
     <content type="html">I&amp;#x27;m trying to make a second WhatsApp account as WhatsApp allows two accounts per device, but each time I try get a verification code to create the account, it tells me to wait an hour or a few hours and try again saying &amp;quot;You recently connected, please wait x many hours before trying again&amp;quot;. I tried verification code via call and it worked. Why is this?</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yxequi/cant_activate_a_second_whatsapp_account_via_text/"/>
     <published>2026-12-30T16:39:23.172000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yxemyo/i_got_hacked_and_whatsapp_is_being_useless/</id>
-    <title>I got hacked and WhatsApp is being useless</title>
-    <updated>2026-12-30T16:35:08.074000+00:00</updated>
-    <author>
-      <name>/u/19bux</name>
-    </author>
-    <content type="html">So recently, WhatsApp changed it so that to log back in, you need a password. You can&amp;#x27;t get an SMS. &lt;br&gt;&lt;br&gt;I randomly got logged out on every single device I own, and literally the only options are to either reset my account in 6 days or input some sort of imaginary password I never set. &lt;br&gt;&lt;br&gt;The help center just takes me to an incompetent AI that won&amp;#x27;t send me an SMS, and says I have to wait the 6 days. I&amp;#x27;m freaking out now since my phone number is listed as some stupid business account with the name &amp;quot;chika&amp;quot; &lt;br&gt;&lt;br&gt;I ALSO can&amp;#x27;t just delete and reinstall the app! Because weirdly enough, it just gives me the same prompt, and resets the timer for the reset.</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yxemyo/i_got_hacked_and_whatsapp_is_being_useless/"/>
-    <published>2026-12-30T16:35:08.074000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yxdxfb/what_happened/</id>
-    <title>What happened???</title>
-    <updated>2026-12-30T16:06:40.166000+00:00</updated>
-    <author>
-      <name>/u/NoRabbit4793</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/6kwlvbwd0qai1.jpeg" alt="What happened???" loading="lazy"&gt; &lt;a href="https://i.redd.it/6kwlvbwd0qai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yxdxfb/what_happened/"/>
-    <link href="https://i.redd.it/6kwlvbwd0qai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-30T16:06:40.166000+00:00</published>
   </entry>
 </feed>

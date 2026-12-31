@@ -2,10 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/InternetPiracy/.rss</id>
   <title>r/InternetPiracy</title>
-  <updated>2026-12-31T14:53:32.995000+00:00</updated>
+  <updated>2026-12-31T16:01:09.362000+00:00</updated>
   <link href="https://www.reddit.com/r/InternetPiracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/InternetPiracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/InternetPiracy/comments/1yy7d6v/vivarium/</id>
+    <title>Vivarium</title>
+    <updated>2026-12-31T16:01:09.362000+00:00</updated>
+    <author>
+      <name>/u/CoyoteIll1427</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/d3hieqdb4xai1.jpeg" alt="Vivarium" loading="lazy"&gt; &lt;a href="https://i.redd.it/d3hieqdb4xai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yy7d6v/vivarium/"/>
+    <link href="https://i.redd.it/d3hieqdb4xai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T16:01:09.362000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/InternetPiracy/comments/1yy799t/best_app_for_movies_and_series/</id>
+    <title>Best app for movies and series</title>
+    <updated>2026-12-31T15:56:50.259000+00:00</updated>
+    <author>
+      <name>/u/dayim55</name>
+    </author>
+    <content type="html">I am currently using nuvio but I am using http streams and it is not working for me properly and I need a plug and play app &lt;br&gt;&lt;br&gt;The ui should be good and customisable &lt;br&gt;&lt;br&gt;and it should have hindi language support</content>
+    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yy799t/best_app_for_movies_and_series/"/>
+    <published>2026-12-31T15:56:50.259000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/InternetPiracy/comments/1yy5tlz/fastest_piracy_websites_for_games/</id>
     <title>Fastest piracy websites for games</title>
@@ -261,28 +284,5 @@
     <content type="html">I have been using moviebox for 2 years but now it got some problems in downloading and most of the content is not available in 1080p . Any other app for streaming and downloading?</content>
     <link href="https://www.reddit.com/r/InternetPiracy/comments/1yx97mc/any_moviebox_like_app/"/>
     <published>2026-12-30T12:38:30.768000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/InternetPiracy/comments/1yx8zo0/movie_box_pro/</id>
-    <title>Movie box pro</title>
-    <updated>2026-12-30T12:26:28.634000+00:00</updated>
-    <author>
-      <name>/u/chit-_-chat</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/jio0yxk3xoai1.jpeg" alt="Movie box pro" loading="lazy"&gt; &lt;a href="https://i.redd.it/jio0yxk3xoai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yx8zo0/movie_box_pro/"/>
-    <link href="https://i.redd.it/jio0yxk3xoai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-30T12:26:28.634000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/InternetPiracy/comments/1yx895h/audio_plugin_vst/</id>
-    <title>Audio Plugin VST</title>
-    <updated>2026-12-30T11:46:04.696000+00:00</updated>
-    <author>
-      <name>/u/Jolly-Experience10</name>
-    </author>
-    <content type="html">Can sombody crack Voice Assist 2.0 from Noiseworks Audio &lt;br&gt;&lt;br&gt;Orginal Site : https://noiseworksaudio.com/products/voiceassist/#voiceassist-price-tables &lt;br&gt;&lt;br&gt;for mac ?</content>
-    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yx895h/audio_plugin_vst/"/>
-    <published>2026-12-30T11:46:04.696000+00:00</published>
   </entry>
 </feed>
