@@ -2,10 +2,46 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/degoogle/.rss</id>
   <title>r/degoogle</title>
-  <updated>2026-12-31T06:53:46.845000+00:00</updated>
+  <updated>2026-12-31T07:57:33.628000+00:00</updated>
   <link href="https://www.reddit.com/r/degoogle/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/degoogle</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yxym94/built_an_opensource_zerocloud_alternative_to/</id>
+    <title>Built an open-source, zero-cloud alternative to Microsoft Phone Link that needs no Microsoft account and zero Google Play Services</title>
+    <updated>2026-12-31T07:57:33.628000+00:00</updated>
+    <author>
+      <name>/u/lullba</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/ytyz25lzpuai1.png" alt="Built an open-source, zero-cloud alternative to Microsoft Phone Link that needs no Microsoft account and zero Google Play Services" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yxym94"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yxym94/built_an_opensource_zerocloud_alternative_to/"/>
+    <link href="https://i.redd.it/ytyz25lzpuai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/aygiz3lzpuai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/2p9jw2lzpuai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/hzjp45lzpuai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/rnh833lzpuai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/xfxsr3lzpuai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/qgd364lzpuai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/ynob74lzpuai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/b9qwg3lzpuai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/4zgsp5lzpuai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/rkm1w4lzpuai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/qlqap4lzpuai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/o6ccd4lzpuai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/a8w5t690quai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-31T07:57:33.628000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yxygyo/need_alternatives_what_are_roots/</id>
+    <title>need alternatives + what are roots?</title>
+    <updated>2026-12-31T07:48:16.602000+00:00</updated>
+    <author>
+      <name>/u/trashsoup__frogman</name>
+    </author>
+    <content type="html">urgently need android alternatives for Play Games and Gboard. I&amp;#x27;m also not sure how to transfer my data from Play Games withiut losing my progress in the game. Also, what are roots? please explain like i&amp;#x27;m five and don&amp;#x27;t understand anything... because i don&amp;#x27;t understand anything.</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yxygyo/need_alternatives_what_are_roots/"/>
+    <published>2026-12-31T07:48:16.602000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/degoogle/comments/1yxxkfn/dev_looking_for_open_source_dialers/</id>
     <title>[DEV] Looking for open source dialers - ShizuCallRecorder-API</title>
@@ -262,27 +298,5 @@
     <content type="html">Its either, error code 502 or you are rate limited wtff</content>
     <link href="https://www.reddit.com/r/degoogle/comments/1yxiwd6/what_is_up_with_aurora_store/"/>
     <published>2026-12-30T19:22:29.041000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yxidps/medical_apps_now_whitelist_keyboards_and_forces/</id>
-    <title>Medical apps now whitelist Keyboards and forces me to use gboard</title>
-    <updated>2026-12-30T19:02:11.928000+00:00</updated>
-    <author>
-      <name>/u/NoStudy3384</name>
-    </author>
-    <content type="html">So I stumbled across one ridiculous issue and that&amp;#x27;s being apps checking which keyboards are active and forcing me to use the default one, which is gboard. No, SwiftKey is also prohibited. And my FOSS Helium board without ANY telemetry is prohibited. It&amp;#x27;s completely okay to redirect my data to Google but helium is bad. Wtf?!?!?! Is there a workaround like spoofing?</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yxidps/medical_apps_now_whitelist_keyboards_and_forces/"/>
-    <published>2026-12-30T19:02:11.928000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yxhm41/how_to_report_this_issue_with_my_google_account/</id>
-    <title>How to report this issue with my google account? And what is the most efficient way to migrate my gmail and services to another email service</title>
-    <updated>2026-12-30T18:31:57.048000+00:00</updated>
-    <author>
-      <name>/u/pieceofpeaceofpi</name>
-    </author>
-    <content type="html">Ive had an issue with someone or something attaching itself to my google accounts. &lt;br&gt;&lt;br&gt;When I try to unlink a unknown device that is shown in my state but has no specific device information. I shows the city as a single letter with my state next to it and will show as a PC, Android(generic) or ios (I haven&amp;#x27;t used iPhone in months, and I closed my iCloud account). &lt;br&gt;&lt;br&gt;I tried to remove the unknown devices but get an error message google webpage. I refreshed the page and it still does the same thing. &lt;br&gt;&lt;br&gt;The URL for the error page has 25,000 characters. I used the google official page to manage my account information and navigate to the device list on my account, so I know I&amp;#x27;m not on a phishing site. it does the same thing on my phone when I manage my account from the settings. and that session on the device list auto-deletes when I close it. &lt;br&gt;&lt;br&gt;It is still there and will not go away, even if I log out and log back in, refresh the page, or try a different device. None of my devices show as &amp;quot;current device&amp;quot; when I try to remove it. and there is nowhere to report to google. &lt;br&gt;&lt;br&gt;It would help anyway because last time I reported something to google, they basically told me to fuck off, it was no reason to report this. That was for a phishing ad that was showing in my Gmail app. they said it was legitimate even though it had the classic &amp;quot;your account was hacked&amp;quot; phishing webpage. &lt;br&gt;&lt;br&gt;If anyone wants to see the link, I can send see if I can post the screenshot here or send a screenshot of the URL and how it looks in a text editor. &lt;br&gt;&lt;br&gt;Ive tried for 2 years to get it to stop linking to my account and altering my telemetry data.&lt;br&gt;I plan to stop using google services and already have in most cases, but my issue is migrating all my emails and services to a more secure service without spending days contacts merchants, contacts, clients, &amp;amp; etc.. If anyone has advice on this as well that would help. &lt;br&gt;&lt;br&gt;Setting up a forwarding address in Gmail would defeat the purpose of transitioning my important accounts to the other email service. &lt;br&gt;&lt;br&gt;How do I report this and what is the most efficient way to migrate my information away from Gmail and google services</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yxhm41/how_to_report_this_issue_with_my_google_account/"/>
-    <published>2026-12-30T18:31:57.048000+00:00</published>
   </entry>
 </feed>

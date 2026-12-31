@@ -70,9 +70,21 @@
     }
     .feed-card:hover { transform: translateY(-1px); box-shadow: var(--shadow-hover); }
     .asset-left { min-width: 0; flex: 1; }
-    .asset-title { font-weight: 700; font-size: 1.05rem; }
+    .asset-title { font-weight: 700; font-size: 1.05rem; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
     .asset-subtitle { display: block; font-size: 0.82rem; color: var(--text-muted); overflow-wrap: anywhere; }
     .asset-right { display: flex; gap: 10px; flex-shrink: 0; }
+    .status-badge {
+      display: inline-block; padding: 2px 10px; border-radius: 999px;
+      font-size: 0.68rem; font-weight: 700; letter-spacing: 0.02em;
+      border: 1px solid transparent; vertical-align: middle;
+    }
+    .badge-active { background: rgba(26, 127, 55, 0.12); color: var(--accent-stable); border-color: rgba(26, 127, 55, 0.3); }
+    .badge-inactive { background: rgba(122, 110, 100, 0.12); color: var(--text-muted); border-color: rgba(122, 110, 100, 0.3); }
+    .badge-banned { background: rgba(188, 76, 0, 0.12); color: var(--accent-beta); border-color: rgba(188, 76, 0, 0.3); }
+    .badge-private { background: rgba(9, 105, 218, 0.12); color: var(--accent); border-color: rgba(9, 105, 218, 0.3); }
+    .badge-quarantined { background: rgba(188, 76, 0, 0.12); color: var(--accent-beta); border-color: rgba(188, 76, 0, 0.3); }
+    .badge-not-found { background: rgba(188, 76, 0, 0.12); color: var(--accent-beta); border-color: rgba(188, 76, 0, 0.3); }
+    .badge-error { background: rgba(188, 76, 0, 0.12); color: var(--accent-beta); border-color: rgba(188, 76, 0, 0.3); }
     .copy-btn, .add-btn {
       padding: 8px 16px; border-radius: var(--radius-sm); font-size: 0.82rem;
       font-weight: 700; text-decoration: none; white-space: nowrap; cursor: pointer;
@@ -102,7 +114,7 @@
     <ul class="feed-list">
       <li class="feed-card">
         <div class="asset-left">
-          <div class="asset-title">r/PiratingWebsites</div>
+          <div class="asset-title">r/PiratingWebsites <span class="status-badge badge-banned">Banned</span></div>
           <code class="asset-subtitle">https://nullcpy.github.io/reddit-rss/PiratingWebsites.xml</code>
         </div>
         <div class="asset-right">
@@ -112,7 +124,7 @@
       </li>
       <li class="feed-card">
         <div class="asset-left">
-          <div class="asset-title">r/coolgithubprojects</div>
+          <div class="asset-title">r/coolgithubprojects <span class="status-badge badge-active">Active</span></div>
           <code class="asset-subtitle">https://nullcpy.github.io/reddit-rss/coolgithubprojects.xml</code>
         </div>
         <div class="asset-right">
@@ -122,7 +134,7 @@
       </li>
       <li class="feed-card">
         <div class="asset-left">
-          <div class="asset-title">r/Piracy</div>
+          <div class="asset-title">r/Piracy <span class="status-badge badge-active">Active</span></div>
           <code class="asset-subtitle">https://nullcpy.github.io/reddit-rss/Piracy.xml</code>
         </div>
         <div class="asset-right">
@@ -132,7 +144,7 @@
       </li>
       <li class="feed-card">
         <div class="asset-left">
-          <div class="asset-title">r/whatsapp</div>
+          <div class="asset-title">r/whatsapp <span class="status-badge badge-active">Active</span></div>
           <code class="asset-subtitle">https://nullcpy.github.io/reddit-rss/whatsapp.xml</code>
         </div>
         <div class="asset-right">
@@ -142,7 +154,7 @@
       </li>
       <li class="feed-card">
         <div class="asset-left">
-          <div class="asset-title">r/signal</div>
+          <div class="asset-title">r/signal <span class="status-badge badge-active">Active</span></div>
           <code class="asset-subtitle">https://nullcpy.github.io/reddit-rss/signal.xml</code>
         </div>
         <div class="asset-right">
@@ -152,7 +164,7 @@
       </li>
       <li class="feed-card">
         <div class="asset-left">
-          <div class="asset-title">r/ActuallyOpenSource</div>
+          <div class="asset-title">r/ActuallyOpenSource <span class="status-badge badge-active">Active</span></div>
           <code class="asset-subtitle">https://nullcpy.github.io/reddit-rss/ActuallyOpenSource.xml</code>
         </div>
         <div class="asset-right">
@@ -162,7 +174,7 @@
       </li>
       <li class="feed-card">
         <div class="asset-left">
-          <div class="asset-title">r/degoogle</div>
+          <div class="asset-title">r/degoogle <span class="status-badge badge-active">Active</span></div>
           <code class="asset-subtitle">https://nullcpy.github.io/reddit-rss/degoogle.xml</code>
         </div>
         <div class="asset-right">
@@ -172,7 +184,7 @@
       </li>
       <li class="feed-card">
         <div class="asset-left">
-          <div class="asset-title">r/InternetPiracy</div>
+          <div class="asset-title">r/InternetPiracy <span class="status-badge badge-active">Active</span></div>
           <code class="asset-subtitle">https://nullcpy.github.io/reddit-rss/InternetPiracy.xml</code>
         </div>
         <div class="asset-right">
@@ -182,7 +194,7 @@
       </li>
       <li class="feed-card">
         <div class="asset-left">
-          <div class="asset-title">r/MorpheApp</div>
+          <div class="asset-title">r/MorpheApp <span class="status-badge badge-active">Active</span></div>
           <code class="asset-subtitle">https://nullcpy.github.io/reddit-rss/MorpheApp.xml</code>
         </div>
         <div class="asset-right">
@@ -192,7 +204,7 @@
       </li>
       <li class="feed-card">
         <div class="asset-left">
-          <div class="asset-title">r/archlinux</div>
+          <div class="asset-title">r/archlinux <span class="status-badge badge-active">Active</span></div>
           <code class="asset-subtitle">https://nullcpy.github.io/reddit-rss/archlinux.xml</code>
         </div>
         <div class="asset-right">
@@ -202,7 +214,7 @@
       </li>
       <li class="feed-card">
         <div class="asset-left">
-          <div class="asset-title">r/linuxquestions</div>
+          <div class="asset-title">r/linuxquestions <span class="status-badge badge-active">Active</span></div>
           <code class="asset-subtitle">https://nullcpy.github.io/reddit-rss/linuxquestions.xml</code>
         </div>
         <div class="asset-right">
@@ -212,7 +224,7 @@
       </li>
       <li class="feed-card">
         <div class="asset-left">
-          <div class="asset-title">r/PiracyBackup</div>
+          <div class="asset-title">r/PiracyBackup <span class="status-badge badge-active">Active</span></div>
           <code class="asset-subtitle">https://nullcpy.github.io/reddit-rss/PiracyBackup.xml</code>
         </div>
         <div class="asset-right">
@@ -222,7 +234,7 @@
       </li>
       <li class="feed-card">
         <div class="asset-left">
-          <div class="asset-title">r/HowToMen</div>
+          <div class="asset-title">r/HowToMen <span class="status-badge badge-active">Active</span></div>
           <code class="asset-subtitle">https://nullcpy.github.io/reddit-rss/HowToMen.xml</code>
         </div>
         <div class="asset-right">
