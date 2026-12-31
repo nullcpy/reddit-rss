@@ -2,10 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/MorpheApp/.rss</id>
   <title>r/MorpheApp</title>
-  <updated>2026-12-31T07:36:14.194000+00:00</updated>
+  <updated>2026-12-31T09:38:23.433000+00:00</updated>
   <link href="https://www.reddit.com/r/MorpheApp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/MorpheApp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yy06ok/youtube_morphe_always_resume_downloaded_videos/</id>
+    <title>youtube morphe always resume downloaded videos</title>
+    <updated>2026-12-31T09:38:23.433000+00:00</updated>
+    <author>
+      <name>/u/Realistic_Map4144</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/gocfadjw7vai1.jpeg" alt="youtube morphe always resume downloaded videos" loading="lazy"&gt; &lt;a href="https://i.redd.it/gocfadjw7vai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy06ok/youtube_morphe_always_resume_downloaded_videos/"/>
+    <link href="https://i.redd.it/gocfadjw7vai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T09:38:23.433000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yy00qi/spotify_kazexor_patch/</id>
+    <title>Spotify KazeXor patch</title>
+    <updated>2026-12-31T09:27:39.394000+00:00</updated>
+    <author>
+      <name>/u/typinguser</name>
+    </author>
+    <content type="html">Hi everyone&lt;br&gt;I&amp;#x27;ve installed KazeXor patch on Spotify and am using the recommended Spotify version.&lt;br&gt;I am looking for the KazeXor settings (Aurora) in the app but cannot find them anywhere.&lt;br&gt;Can anyone guide me where the KazeXor settings are in the Spotify app? &lt;br&gt;&lt;br&gt;Thanks</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy00qi/spotify_kazexor_patch/"/>
+    <published>2026-12-31T09:27:39.394000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/MorpheApp/comments/1yxya3g/the_audio_of_downloaded_videos_is_almost_random/</id>
     <title>The audio of downloaded videos is almost random</title>
@@ -30,14 +53,246 @@
     <published>2026-12-31T07:28:13.277000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yxxseq/im_not_able_to_search_normally/</id>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yxxovp/will_my_google_photos_backups_be_safe_if_i/</id>
+    <title>Will My Google Photos Backups Be Safe If I Uninstall or Switch Patched Google Photos?</title>
+    <updated>2026-12-31T07:00:54.422000+00:00</updated>
+    <author>
+      <name>/u/Ok-Balance6208</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/ll27sk5xfuai1.jpeg" alt="Will My Google Photos Backups Be Safe If I Uninstall or Switch Patched Google Photos?" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yxxovp"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxxovp/will_my_google_photos_backups_be_safe_if_i/"/>
+    <link href="https://i.redd.it/ll27sk5xfuai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/uk7h6ccxfuai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T07:00:54.422000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yxxopw/how_to_disable_this_shitty_new_ui_in_reddit_tablet/</id>
+    <title>How to disable this shitty new UI in reddit tablet</title>
+    <updated>2026-12-31T07:00:42.865000+00:00</updated>
+    <author>
+      <name>/u/Prime_Twister</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/yj5xmmsvfuai1.jpeg" alt="How to disable this shitty new UI in reddit tablet" loading="lazy"&gt; &lt;a href="https://i.redd.it/yj5xmmsvfuai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxxopw/how_to_disable_this_shitty_new_ui_in_reddit_tablet/"/>
+    <link href="https://i.redd.it/yj5xmmsvfuai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T07:00:42.865000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yxxll1/im_not_able_to_search_normally/</id>
     <title>Im not able to search normally</title>
-    <updated>2026-12-31T07:06:48.882000+00:00</updated>
+    <updated>2026-12-31T06:55:35.328000+00:00</updated>
     <author>
       <name>/u/Slow-Pound4239</name>
     </author>
-    <content type="html">It only shows search downloads and im not able to find any setting to revert this . &lt;a href="https://i.redd.it/8kv3506zeuai1"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxxseq/im_not_able_to_search_normally/"/>
-    <published>2026-12-31T07:06:48.882000+00:00</published>
+    <content type="html">&lt;img src="https://i.redd.it/8kv3506zeuai1.jpeg" alt="Im not able to search normally" loading="lazy"&gt; &lt;a href="https://i.redd.it/8kv3506zeuai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxxll1/im_not_able_to_search_normally/"/>
+    <link href="https://i.redd.it/8kv3506zeuai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T06:55:35.328000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yxxiqr/add_burn_in_protection_to_the_shorts_in_yt_morphe/</id>
+    <title>Add burn in protection to the shorts in Yt morphe just like in hushgram.</title>
+    <updated>2026-12-31T06:51:00.540000+00:00</updated>
+    <author>
+      <name>/u/Rehanq900</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/og2as0p5euai1.jpeg" alt="Add burn in protection to the shorts in Yt morphe just like in hushgram." loading="lazy"&gt; &lt;a href="https://i.redd.it/og2as0p5euai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxxiqr/add_burn_in_protection_to_the_shorts_in_yt_morphe/"/>
+    <link href="https://i.redd.it/og2as0p5euai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T06:51:00.540000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yxxg9d/youtube_and_yt_music_both_show_this_ive_followed/</id>
+    <title>YouTube and yt music both show this, I've followed all the steps, help.</title>
+    <updated>2026-12-31T06:46:59.139000+00:00</updated>
+    <author>
+      <name>/u/Fluid-Pie-4042</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/35ifr0vfduai1.jpeg" alt="YouTube and yt music both show this, I&amp;#x27;ve followed all the steps, help." loading="lazy"&gt; &lt;a href="https://i.redd.it/35ifr0vfduai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxxg9d/youtube_and_yt_music_both_show_this_ive_followed/"/>
+    <link href="https://i.redd.it/35ifr0vfduai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T06:46:59.139000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yxx8z6/is_it_possible_to_reorder_these_shorts_buttons_in/</id>
+    <title>Is it possible to reorder these shorts buttons in shorts?</title>
+    <updated>2026-12-31T06:35:07.469000+00:00</updated>
+    <author>
+      <name>/u/twatriider</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/fns5cymbbuai1.png" alt="Is it possible to reorder these shorts buttons in shorts?" loading="lazy"&gt; &lt;a href="https://i.redd.it/fns5cymbbuai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxx8z6/is_it_possible_to_reorder_these_shorts_buttons_in/"/>
+    <link href="https://i.redd.it/fns5cymbbuai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-31T06:35:07.469000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yxw7cm/first_time_dont_know_how_to_resolve_this_tried/</id>
+    <title>First time don't know how to resolve this. Tried everything. k4z3x0r patches.</title>
+    <updated>2026-12-31T05:36:45.270000+00:00</updated>
+    <author>
+      <name>/u/draskoo</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/zx8m5oww0uai1.jpeg" alt="First time don&amp;#x27;t know how to resolve this. Tried everything. k4z3x0r patches." loading="lazy"&gt; &lt;a href="https://i.redd.it/zx8m5oww0uai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxw7cm/first_time_dont_know_how_to_resolve_this_tried/"/>
+    <link href="https://i.redd.it/zx8m5oww0uai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T05:36:45.270000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yxvopw/how_do_i_access_my_downloaded_youtube_videos/</id>
+    <title>How do I access my downloaded youtube videos without wifi?</title>
+    <updated>2026-12-31T05:09:06.367000+00:00</updated>
+    <author>
+      <name>/u/ThatGuyWithSomeSubs</name>
+    </author>
+    <content type="html">I recently downloaded some videos so I could watch them on a trip where I wouldn&amp;#x27;t have internet. It turns out the morphe youtube app won&amp;#x27;t even load without wifi. Am I missing a setting or something or do you have to export every individual video?</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxvopw/how_do_i_access_my_downloaded_youtube_videos/"/>
+    <published>2026-12-31T05:09:06.367000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yxvnhz/how_do_i_use_morphe/</id>
+    <title>How do I use morphe?</title>
+    <updated>2026-12-31T05:07:25.926000+00:00</updated>
+    <author>
+      <name>/u/drizzydrooze</name>
+    </author>
+    <content type="html">I&amp;#x27;ve recently been using YouTube revanced but I stumbled onto morphe. I have it downloaded but I&amp;#x27;m not entirely sure how to use it properly. If anyone can help me out, would be much appreciated. Thank you🫡👍</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxvnhz/how_do_i_use_morphe/"/>
+    <published>2026-12-31T05:07:25.926000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yxup0m/remove_black_oval_shaped_background_on_overlay/</id>
+    <title>Remove black oval shaped background on overlay buttons at the bottom of YouTube player</title>
+    <updated>2026-12-31T04:16:53.932000+00:00</updated>
+    <author>
+      <name>/u/ukesh_shrestha</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/gfu573wnmtai1.jpeg" alt="Remove black oval shaped background on overlay buttons at the bottom of YouTube player" loading="lazy"&gt; &lt;a href="https://i.redd.it/gfu573wnmtai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxup0m/remove_black_oval_shaped_background_on_overlay/"/>
+    <link href="https://i.redd.it/gfu573wnmtai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T04:16:53.932000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yxu5co/is_there_an_easy_way_to_toggle_mono_audio_in/</id>
+    <title>Is there an easy way to toggle mono audio in YouTube?</title>
+    <updated>2026-12-31T03:48:31.199000+00:00</updated>
+    <author>
+      <name>/u/Adorable_Risk_4324</name>
+    </author>
+    <content type="html">I watch some videos where the audio is split poorly. For example, voices only come through the left channel while sound effects come through the right. I know I can manually switch to mono audio in my phone&amp;#x27;s accessibility settings, but it&amp;#x27;s a hassle to constantly toggle it on and off. Is there a faster way or a built-in feature to do this directly in the app?</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxu5co/is_there_an_easy_way_to_toggle_mono_audio_in/"/>
+    <published>2026-12-31T03:48:31.199000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yxt362/cant_open_twitterx_posts_via_links/</id>
+    <title>Can't open twitter/x posts via links</title>
+    <updated>2026-12-31T02:55:20.989000+00:00</updated>
+    <author>
+      <name>/u/MrqsGioGio</name>
+    </author>
+    <content type="html">Title, links just take me to the home feed. Also &amp;quot;open in app&amp;quot; on browsers does not work and takes me to the main feed as well.</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxt362/cant_open_twitterx_posts_via_links/"/>
+    <published>2026-12-31T02:55:20.989000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yxsp4t/youtube_search_filters_absolutely_suck/</id>
+    <title>YouTube search filters absolutely suck</title>
+    <updated>2026-12-31T02:36:01.390000+00:00</updated>
+    <author>
+      <name>/u/Soggy-Library7222</name>
+    </author>
+    <content type="html">YouTube&amp;#x27;s search feature is garbage. Any way for Morphe to improve it? &lt;br&gt;&lt;br&gt;More duration and upload date options, searching the video id or url would actually pull that video in search results, ability to search by video title directly. &lt;br&gt;&lt;br&gt;Thanks!</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxsp4t/youtube_search_filters_absolutely_suck/"/>
+    <published>2026-12-31T02:36:01.390000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yxrx1l/having_issues_with_the_new_phone_and_the_64_arm/</id>
+    <title>Having issues with the new phone and the 64 arm</title>
+    <updated>2026-12-31T01:57:39.628000+00:00</updated>
+    <author>
+      <name>/u/FresnosFinest559</name>
+    </author>
+    <content type="html">So maybe somebody can help me out with a workaround, or maybe there&amp;#x27;s not a workaround. Long story short, I got a Google Pixel 11 Pro XL. It&amp;#x27;s not rooted or anything. &lt;br&gt;&lt;br&gt;But recently, I&amp;#x27;ve been having issues with apps that I&amp;#x27;ve already had on my old phone because I had a Google Pixel 9a, which was a cheaper version. Now it&amp;#x27;s telling me that 32-bit&amp;#x27;s the only one that&amp;#x27;s available. How do I go about this? Please.</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxrx1l/having_issues_with_the_new_phone_and_the_64_arm/"/>
+    <published>2026-12-31T01:57:39.628000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yxrba8/hushgram_ig_account_ban/</id>
+    <title>HushGram ig account ban</title>
+    <updated>2026-12-31T01:27:47.976000+00:00</updated>
+    <author>
+      <name>/u/Business_Space798</name>
+    </author>
+    <content type="html">Hello, i just wanna know if it&amp;#x27;s safe to install the ig hushgram or whether it might get an account banned? i wanna ask if anyone faced any issues with that patch. thanks</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxrba8/hushgram_ig_account_ban/"/>
+    <published>2026-12-31T01:27:47.976000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yxqxp8/how_do_i_pause_youtube_when_switching_to_another/</id>
+    <title>How do I pause youtube when switching to another app or when i close picture in picture?</title>
+    <updated>2026-12-31T01:09:19.023000+00:00</updated>
+    <author>
+      <name>/u/ChikyScaresYou</name>
+    </author>
+    <content type="html">I had been using revanced, but i finally gave up and used morphe to get youtube, and one thing that&amp;#x27;s bothering me is fhat the video resumes playing as soon as i reopen youtube. I can&amp;#x27;t find any way to fix that. Anyone knows how?</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxqxp8/how_do_i_pause_youtube_when_switching_to_another/"/>
+    <published>2026-12-31T01:09:19.023000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yxqeh2/morphe_thinksapk_is_already_patched_even_though/</id>
+    <title>morphe thinks"apk is already patched" even though its from apkmirror</title>
+    <updated>2026-12-31T00:44:15.206000+00:00</updated>
+    <author>
+      <name>/u/Ok_Conference4794</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/z3cbnmbqksai1.jpeg" alt="morphe thinks&amp;quot;apk is already patched&amp;quot; even though its from apkmirror" loading="lazy"&gt; &lt;a href="https://i.redd.it/z3cbnmbqksai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxqeh2/morphe_thinksapk_is_already_patched_even_though/"/>
+    <link href="https://i.redd.it/z3cbnmbqksai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T00:44:15.206000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yxntfz/hush_messenger_cant_create_pin_for_fb/</id>
+    <title>Hush messenger can't create pin for fb</title>
+    <updated>2026-12-30T22:51:02.014000+00:00</updated>
+    <author>
+      <name>/u/Dylan9705</name>
+    </author>
+    <content type="html">I am currently using Hush Messenger and I also am using a patched version of Facebook. When I try to get muse connect Messenger, it&amp;#x27;s making me have a required pin, but I cannot make a pin or anything. It will not load the page??</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxntfz/hush_messenger_cant_create_pin_for_fb/"/>
+    <published>2026-12-30T22:51:02.014000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yxnn22/best_google_photos_patch_right_now_background/</id>
+    <title>Best Google Photos patch right now? Background backup isn't working</title>
+    <updated>2026-12-30T22:43:02.441000+00:00</updated>
+    <author>
+      <name>/u/Taedium_offlciel</name>
+    </author>
+    <content type="html">Hey everyone, &lt;br&gt;&lt;br&gt;What&amp;#x27;s currently the best patch for Google Photos? I&amp;#x27;ve already tried a few different ones, but none of them back up my photos in the background. &lt;br&gt;&lt;br&gt;If anyone has a working version/patch combo or knows a fix to get background backup working properl I&amp;#x27;d really appreciate it! &lt;br&gt;&lt;br&gt;Thanks in advance.</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxnn22/best_google_photos_patch_right_now_background/"/>
+    <published>2026-12-30T22:43:02.441000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yxnjwe/anyone_got_the_20_apk_couldnt_find_it/</id>
+    <title>Anyone got the 2.0 apk? Couldn't find it</title>
+    <updated>2026-12-30T22:39:12.662000+00:00</updated>
+    <author>
+      <name>/u/mostafa_moussaa</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/m7j753zeyrai1.jpeg" alt="Anyone got the 2.0 apk? Couldn&amp;#x27;t find it" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yxnjwe"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxnjwe/anyone_got_the_20_apk_couldnt_find_it/"/>
+    <link href="https://i.redd.it/m7j753zeyrai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/qzfrq83fyrai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-30T22:39:12.662000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yxmwf7/about_a_cut_in_the_very_few_seconds_of_videos/</id>
+    <title>About a cut in the very few seconds of videos.</title>
+    <updated>2026-12-30T22:10:39.082000+00:00</updated>
+    <author>
+      <name>/u/ulyssesfiuza</name>
+    </author>
+    <content type="html">Some time ago I post about YT clipping few seconds in the beginning of the video. Find the problem and solution. &lt;br&gt;&lt;br&gt;First, I need to download videos because I stay a lot of time in an environment without signal. And automatically playing the selected video was enabled. So, when I got to play the video, these seconds between selecting the video and deciding to dl them are accounted for, and the video appears to be cropped. Disabling autoplay when selected resolved the question. Nothing to do with filtering segments. Thanks for the help.</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxmwf7/about_a_cut_in_the_very_few_seconds_of_videos/"/>
+    <published>2026-12-30T22:10:39.082000+00:00</published>
   </entry>
 </feed>

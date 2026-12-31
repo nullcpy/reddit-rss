@@ -2,10 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/InternetPiracy/.rss</id>
   <title>r/InternetPiracy</title>
-  <updated>2026-12-31T03:51:49.688000+00:00</updated>
+  <updated>2026-12-31T09:44:53.757000+00:00</updated>
   <link href="https://www.reddit.com/r/InternetPiracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/InternetPiracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/InternetPiracy/comments/1yy0a65/is_there_a_sever_like_watchedcx/</id>
+    <title>Is there a sever like watched;cx?</title>
+    <updated>2026-12-31T09:44:53.757000+00:00</updated>
+    <author>
+      <name>/u/Vast-Psychology-1675</name>
+    </author>
+    <content type="html">i am looking for a sever so I can freely download Brand New Day extended. version</content>
+    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yy0a65/is_there_a_sever_like_watchedcx/"/>
+    <published>2026-12-31T09:44:53.757000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/InternetPiracy/comments/1yxz5lq/i_made_melo_a_free_opensource_youtube_music/</id>
+    <title>I made Melo, a free open-source YouTube Music player for Android and iphone</title>
+    <updated>2026-12-31T08:30:53.115000+00:00</updated>
+    <author>
+      <name>/u/7_7w</name>
+    </author>
+    <content type="html">Hi! I&amp;#x27;m a high school student from France, and I made Melo, a free music player that plays from YouTube and YouTube Music.&lt;br&gt;What it does:&lt;br&gt;- Import your playlists from Spotify, Deezer, Apple Music, SoundCloud or YouTube&lt;br&gt;- Download playlists and listen offline&lt;br&gt;- Background playback, synced lyrics and sleep timer&lt;br&gt;- Equalizer, crossfade and volume normalization&lt;br&gt;- Live radio from around the world&lt;br&gt;- Play your own audio files, or your Navidrome / Jellyfin server (iPhone only for now)&lt;br&gt;- Widgets, listening recap and a blind test with your own playlists&lt;br&gt;It also has 18 themes if you like changing how your player looks.&lt;br&gt;iPhone (iOS 17+): install with SideStore or AltStore&lt;br&gt;Android (8.0+): APK on GitHub&lt;br&gt;Website (in French): https://toussaintrgn.github.io/Melo-&lt;br&gt;website/&lt;br&gt;Code and downloads (MIT): https://github.com/ toussaintrgn/Melo&lt;br&gt;It&amp;#x27;s a personal project, built with a lot of help from Al. It isn&amp;#x27;t affiliated with YouTube or Google, and it uses unofficial endpoints, so it can break at any time.&lt;br&gt;Feedback and bug reports are welcome. What&amp;#x27;s missing for you to use it every day?</content>
+    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yxz5lq/i_made_melo_a_free_opensource_youtube_music/"/>
+    <published>2026-12-31T08:30:53.115000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/InternetPiracy/comments/1yxz0n4/where_to_watch_the_pasta_detectives_2/</id>
+    <title>Where to Watch "The Pasta Detectives 2"?</title>
+    <updated>2026-12-31T08:21:44.651000+00:00</updated>
+    <author>
+      <name>/u/SylvieSerene</name>
+    </author>
+    <content type="html">I&amp;#x27;ve been searching for this movie for a bit now as I believe it might be the movie I&amp;#x27;m looking for and the same one I saw as a kid and remember just glimpses. I&amp;#x27;ve looking for it but couldn&amp;#x27;t find it.</content>
+    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yxz0n4/where_to_watch_the_pasta_detectives_2/"/>
+    <published>2026-12-31T08:21:44.651000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/InternetPiracy/comments/1yxu7ll/rpirateingwebsites_down/</id>
     <title>R/pirateingwebsites down?</title>
@@ -83,22 +116,6 @@
     <content type="html">I am looking for a good Pirate website. Website about the pirates life on the ocean, pirate food, sea shanties, pirate fashion, homosexual pirate relationships, ship types and models, pirate chat rooms/places to meet other pirates, YARG!, ect ect. &lt;br&gt;&lt;br&gt;Just wanting to get into the pirate lifestyle, let me know if you have any websites to recommend me</content>
     <link href="https://www.reddit.com/r/InternetPiracy/comments/1yxndj0/good_pirate_website/"/>
     <published>2026-12-30T22:31:17.304000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/InternetPiracy/comments/1yxkbgd/i_built_an_anime_streaming_site_and_just_released/</id>
-    <title>I built an anime streaming site and just released its biggest update yet! — KOI anime 2.0 (koianime,lol)</title>
-    <updated>2026-12-30T20:19:27.052000+00:00</updated>
-    <author>
-      <name>/u/xenus1235</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/8mouxi3g9rai1.png" alt="I built an anime streaming site and just released its biggest update yet! — KOI anime 2.0 (koianime,lol)" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yxkbgd"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yxkbgd/i_built_an_anime_streaming_site_and_just_released/"/>
-    <link href="https://i.redd.it/8mouxi3g9rai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/e9fb2pfg9rai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/taiefspg9rai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/iox7o30h9rai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/d0330y8h9rai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-30T20:19:27.052000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/InternetPiracy/comments/1yxjxhi/how_to_download_school_spirits_season_3_need_help/</id>
@@ -268,27 +285,5 @@
     <content type="html">as the title says, I&amp;#x27;m rlly can&amp;#x27;t seem to find a crack for cubism v5. I&amp;#x27;ve searched almost all the major sites and the megathread to no avail. Any help would be appreciated. Thanks</content>
     <link href="https://www.reddit.com/r/InternetPiracy/comments/1yx2kv4/any_ways_to_get_live2d_cubism_v5/"/>
     <published>2026-12-30T05:59:05.421000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/InternetPiracy/comments/1ywy72y/dropshipping_courses/</id>
-    <title>Dropshipping courses</title>
-    <updated>2026-12-30T02:13:42.610000+00:00</updated>
-    <author>
-      <name>/u/LTUAdventurer</name>
-    </author>
-    <content type="html">Hey does anyone know where I can find some genuinely good organic (or not) pirated dropshipping courses?</content>
-    <link href="https://www.reddit.com/r/InternetPiracy/comments/1ywy72y/dropshipping_courses/"/>
-    <published>2026-12-30T02:13:42.610000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/InternetPiracy/comments/1ywx1r3/recurbate_bypass/</id>
-    <title>Recurbate bypass</title>
-    <updated>2026-12-30T01:17:23.637000+00:00</updated>
-    <author>
-      <name>/u/Hopeful_Back_6273</name>
-    </author>
-    <content type="html">Is there a way to go through the pay wall or a glitch to watch unlimited videos without having to subscribe</content>
-    <link href="https://www.reddit.com/r/InternetPiracy/comments/1ywx1r3/recurbate_bypass/"/>
-    <published>2026-12-30T01:17:23.637000+00:00</published>
   </entry>
 </feed>
