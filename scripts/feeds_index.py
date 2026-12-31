@@ -185,10 +185,7 @@ def render_markdown(subreddits, base_url, states=None):
     if subreddits:
         lines += ["| Subreddit | Feed URL | Status |", "| --- | --- | --- |"]
         for name in subreddits:
-            entry = (states or {}).get(name, {})
-            status = entry.get("status", "active")
-            label = status_label(states or {}, name)
-            lines.append(f"| r/{name} | {feed_url(name, base_url)} | {label} ({status}) |")
+            lines.append(f"| r/{name} | {feed_url(name, base_url)} | {status_label(states or {}, name)} |")
     else:
         lines.append("_No subreddits configured yet._")
     return "\n".join(lines) + "\n"

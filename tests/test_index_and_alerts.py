@@ -20,8 +20,8 @@ class IndexTests(unittest.TestCase):
         self.assertEqual(feed_url("mcp", BASE + "/"), f"{BASE}/mcp.xml")
         states = {"mcp": {"status": "active"}, "ollama": {"status": "banned", "reason": "copyright"}}
         markdown = feeds_index.render_markdown(["mcp", "ollama"], BASE, states)
-        self.assertIn("| r/mcp | https://example.github.io/reddit-rss/mcp.xml | Active (active) |", markdown)
-        self.assertIn("| r/ollama | https://example.github.io/reddit-rss/ollama.xml | Banned (banned) |", markdown)
+        self.assertIn("| r/mcp | https://example.github.io/reddit-rss/mcp.xml | Active |", markdown)
+        self.assertIn("| r/ollama | https://example.github.io/reddit-rss/ollama.xml | Banned |", markdown)
 
     def test_markdown_shows_status_for_all_states(self):
         states = {
@@ -29,8 +29,8 @@ class IndexTests(unittest.TestCase):
             "other": {},
         }
         markdown = feeds_index.render_markdown(["test", "other"], BASE, states)
-        self.assertIn("Paused (inactive)", markdown)
-        self.assertIn("Active (active)", markdown)  # missing status defaults to active
+        self.assertIn("Paused", markdown)
+        self.assertIn("Active", markdown)  # missing status defaults to active
 
     def test_empty_index(self):
         self.assertIn("No subreddits configured yet", feeds_index.render_markdown([], BASE))
