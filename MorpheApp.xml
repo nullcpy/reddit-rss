@@ -2,10 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/MorpheApp/.rss</id>
   <title>r/MorpheApp</title>
-  <updated>2026-12-31T07:06:48.882000+00:00</updated>
+  <updated>2026-12-31T07:36:14.194000+00:00</updated>
   <link href="https://www.reddit.com/r/MorpheApp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/MorpheApp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yxya3g/the_audio_of_downloaded_videos_is_almost_random/</id>
+    <title>The audio of downloaded videos is almost random</title>
+    <updated>2026-12-31T07:36:14.194000+00:00</updated>
+    <author>
+      <name>/u/DarkChaos1786</name>
+    </author>
+    <content type="html">When I download videos they usually get downloaded with original sound because those are my video specifications, but some multi language videos are downloaded with those terrible ai voices in other languages as chinese, arabic or others without giving me an option to keep the original audio. &lt;br&gt;&lt;br&gt;Some option that I&amp;#x27;m missing here?</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxya3g/the_audio_of_downloaded_videos_is_almost_random/"/>
+    <published>2026-12-31T07:36:14.194000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yxy5cz/whats_the_fix_lr_mobile_issue/</id>
+    <title>What's the fix? LR Mobile issue</title>
+    <updated>2026-12-31T07:28:13.277000+00:00</updated>
+    <author>
+      <name>/u/Street-Economy-6154</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/ct0fodoskuai1.jpeg" alt="What&amp;#x27;s the fix? LR Mobile issue" loading="lazy"&gt; &lt;a href="https://i.redd.it/ct0fodoskuai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxy5cz/whats_the_fix_lr_mobile_issue/"/>
+    <link href="https://i.redd.it/ct0fodoskuai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T07:28:13.277000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/MorpheApp/comments/1yxxseq/im_not_able_to_search_normally/</id>
     <title>Im not able to search normally</title>
@@ -16,30 +39,5 @@
     <content type="html">It only shows search downloads and im not able to find any setting to revert this . &lt;a href="https://i.redd.it/8kv3506zeuai1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/MorpheApp/comments/1yxxseq/im_not_able_to_search_normally/"/>
     <published>2026-12-31T07:06:48.882000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yxxovp/will_my_google_photos_backups_be_safe_if_i/</id>
-    <title>Will My Google Photos Backups Be Safe If I Uninstall or Switch Patched Google Photos?</title>
-    <updated>2026-12-31T07:00:54.422000+00:00</updated>
-    <author>
-      <name>/u/Ok-Balance6208</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/ll27sk5xfuai1.jpeg" alt="Will My Google Photos Backups Be Safe If I Uninstall or Switch Patched Google Photos?" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yxxovp"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxxovp/will_my_google_photos_backups_be_safe_if_i/"/>
-    <link href="https://i.redd.it/ll27sk5xfuai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/uk7h6ccxfuai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-31T07:00:54.422000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yxxopw/how_to_disable_this_shitty_new_ui_in_reddit_tablet/</id>
-    <title>How to disable this shitty new UI in reddit tablet</title>
-    <updated>2026-12-31T07:00:42.865000+00:00</updated>
-    <author>
-      <name>/u/Prime_Twister</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/yj5xmmsvfuai1.jpeg" alt="How to disable this shitty new UI in reddit tablet" loading="lazy"&gt; &lt;a href="https://i.redd.it/yj5xmmsvfuai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yxxopw/how_to_disable_this_shitty_new_ui_in_reddit_tablet/"/>
-    <link href="https://i.redd.it/yj5xmmsvfuai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-31T07:00:42.865000+00:00</published>
   </entry>
 </feed>
