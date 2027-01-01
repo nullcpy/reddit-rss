@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2027-01-01T17:27:06.676000+00:00</updated>
+  <updated>2027-01-01T18:24:40.288000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyzmf7/i_made_a_tiktok_for_research_papers_android_app/</id>
-    <title>I made a "TikTok for research papers" Android app (free, open source, no account)</title>
-    <updated>2027-01-01T17:27:06.676000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz10b8/i_made_a_free_open_source_frame_generation_app/</id>
+    <title>I made a free, open source frame generation app for Windows, and it's out now</title>
+    <updated>2027-01-01T18:24:40.288000+00:00</updated>
     <author>
-      <name>/u/riasad_alvi</name>
+      <name>/u/Accurate_Event_4590</name>
     </author>
-    <content type="html">Keeping up with new papers felt like a chore, so I made PaperReel.&lt;br&gt;&lt;br&gt;- Swipe through new papers, one per screen&lt;br&gt;&lt;br&gt;- See the key figure and short problem / method / result lines&lt;br&gt;&lt;br&gt;- Read the PDF inside the app&lt;br&gt;&lt;br&gt;- Select a hard line and tap Explain (opens Google AI Mode in a small panel)&lt;br&gt;&lt;br&gt;There is no LLM in the feed: the summary lines are sentences picked from the abstract by simple rules, so nothing is made up. They can sometimes land under the wrong label.&lt;br&gt;&lt;br&gt;Explain sends the selected text and paper title to Google. Likes, saves and history stay on the phone.&lt;br&gt;&lt;br&gt;Needs Android 8+. Text selection and Explain need Android 15, or 12 to 14 with an updated system PDF module.&lt;br&gt;&lt;br&gt;Credits: Aftergleam by Jakob Kreft, PaperScroll by Kunyu Yang.&lt;br&gt;&lt;br&gt;Feedback is welcome, especially on what would make it useful for daily reading. &lt;a href="https://github.com/alvi-uiu/PaperReel"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyzmf7/i_made_a_tiktok_for_research_papers_android_app/"/>
-    <published>2027-01-01T17:27:06.676000+00:00</published>
+    <content type="html">Hi everyone,&lt;br&gt;&lt;br&gt;I have been working on Tween, a free frame generation app for Windows 10 and 11. It draws extra frames between the real ones so games look smoother.&lt;br&gt;&lt;br&gt;What it does:&lt;br&gt;&lt;br&gt;- Works from outside the game, in windowed or borderless mode. Nothing is injected into the game.&lt;br&gt;&lt;br&gt;- x2, x3, x4, or a target FPS&lt;br&gt;&lt;br&gt;- A smooth mode and a low delay mode&lt;br&gt;&lt;br&gt;- A small motion model that runs on your graphics card, not tied to one brand&lt;br&gt;&lt;br&gt;Anti-cheat rules differ per game, so check before using it online&lt;br&gt;&lt;br&gt;It&amp;#x27;s out now and open source: https://tweenfps.app &lt;a href="https://github.com/Twelex/Tween"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz10b8/i_made_a_free_open_source_frame_generation_app/"/>
+    <published>2027-01-01T18:24:40.288000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyz7xx/i_was_playing_daft_punk_event_in_fortnite_and_the/</id>
-    <title>I was playing daft punk event in fortnite and the dream chamber got me thinking if I can build something similiar with help of AI (Claude)</title>
-    <updated>2027-01-01T17:10:14.336000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz0afs/i_built_a_tool_that_cleans_up_after_ai_coding/</id>
+    <title>I built a tool that cleans up after AI coding agents without spending a single token</title>
+    <updated>2027-01-01T17:55:18.937000+00:00</updated>
     <author>
-      <name>/u/Legitimate_Joke_1713</name>
+      <name>/u/ygrxwzs</name>
     </author>
-    <content type="html">The mashing of different stemms was very cool for me and I wanted to make it for any kind of music.&lt;br&gt;&lt;br&gt;So I built Sinter, you just have to give it a mp3 file and it splits the music into vocals drums bass and other with the help of demcus and Mel-Roformer models while using ur own RTX/Nvidia gpu.&lt;br&gt;&lt;br&gt;demo : https://www.youtube.com/watch?v=GYJm41g2cJM&lt;br&gt;&lt;br&gt;You can try it out here for free its just a smaller version of actual app:&lt;br&gt;&lt;br&gt;https://aniyow07.github.io/Sinter/&lt;br&gt;&lt;br&gt;If anyone downloads /builds it please use updated Nvidia drivers and the app will install the models for splitting, Specifically these model:&lt;br&gt;&lt;br&gt;Mel-Band RoFormer (Kimberley Jensen&amp;#x27;s model) pulls out the vocals and HT Demucs splits the drums, bass and other.&lt;br&gt;&lt;br&gt;Beat This! finds the beats, drone finds the key, and&lt;br&gt;&lt;br&gt;SongFormer finds the verses and choruses, using MuQ and MusicFM. &lt;a href="https://github.com/aniyow07/Sinter"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyz7xx/i_was_playing_daft_punk_event_in_fortnite_and_the/"/>
-    <published>2027-01-01T17:10:14.336000+00:00</published>
+    <content type="html">Ever finished a coding session with an AI agent and wondered how many files it left behind?&lt;br&gt;&lt;br&gt;Debug logs, temporary files, abandoned caches, leftover build directories. They accumulate across projects, and asking another AI agent to clean them up costs even more tokens.&lt;br&gt;&lt;br&gt;So I built BloodCleaner.&lt;br&gt;&lt;br&gt;A lightweight Windows CLI and MCP server written in Blood that handles cleanup using deterministic, local rules.&lt;br&gt;&lt;br&gt;Zero tokens. Zero API calls. No AI inference.&lt;br&gt;&lt;br&gt;What does it do?&lt;br&gt;&lt;br&gt;Agent cleanup — Detects logs and temporary artifacts from tools like Claude Code, Codex, Gemini and Aider.&lt;br&gt;&lt;br&gt;Cache detection — Finds build outputs, Python caches, Next.js caches and more.&lt;br&gt;&lt;br&gt;Git awareness — Checks for tracked files before collecting candidates.&lt;br&gt;&lt;br&gt;Custom exclusions — Keep specific files and projects out of future scans.&lt;br&gt;&lt;br&gt;Background automation — Schedule cleanup through Windows Task Scheduler.&lt;br&gt;&lt;br&gt;MCP integration — Expose scanning, storage inspection and cleanup to compatible clients.&lt;br&gt;&lt;br&gt;A little test&lt;br&gt;&lt;br&gt;I created a folder with four files:&lt;br&gt;&lt;br&gt;File	Scan result&lt;br&gt;&lt;br&gt;codex-debug.log	Agent log&lt;br&gt;draft.tmp	Temporary file&lt;br&gt;portfolio.bak	Temporary file&lt;br&gt;notes.md	Ignored&lt;br&gt;&lt;br&gt;I wanted to keep the backup, so I added its path to whitelist.txt and scanned again.&lt;br&gt;&lt;br&gt;Three matches became two. All four files stayed intact.&lt;br&gt;&lt;br&gt;Try it yourself&lt;br&gt;&lt;br&gt;Start with a read-only scan:&lt;br&gt;&lt;br&gt;bloodcleaner scan&lt;br&gt;&lt;br&gt;Inspect the collected files:&lt;br&gt;&lt;br&gt;bloodcleaner status&lt;br&gt;&lt;br&gt;Important: Running BloodCleaner without arguments moves matching files and can permanently delete up to 10 stored items. Always review a scan first.&lt;br&gt;&lt;br&gt;GitHub: github.com/ygorxwzs-ui/bloodcleaner&lt;br&gt;&lt;br&gt;I&amp;#x27;m curious what other developers are finding left behind by their coding agents.&lt;br&gt;&lt;br&gt;Which files or directories would you add to the cleanup rules? &lt;a href="https://github.com/ygorxwzs-ui/bloodcleaner"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz0afs/i_built_a_tool_that_cleans_up_after_ai_coding/"/>
+    <published>2027-01-01T17:55:18.937000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyz6gb/openpanda_free_open_source_language_learning_app/</id>
-    <title>OpenPanda: free, open source language learning app for iPhone and Android</title>
-    <updated>2027-01-01T17:08:31.821000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz04sj/lyriccanvas_spicy_lyricsstyle_animated_lyrics_as/</id>
+    <title>lyric-canvas: Spicy Lyrics-style animated lyrics as a Rust library, no GPU or browser (AGPL, my project, mostly AI-written)</title>
+    <updated>2027-01-01T17:48:47.306000+00:00</updated>
     <author>
-      <name>/u/TheRealMeki</name>
+      <name>/u/Mediocre-Market1246</name>
     </author>
-    <content type="html">I&amp;#x27;m the developer. My father kept paying for language apps and still wasn&amp;#x27;t learning English, so I built him one and open sourced it under MIT.&lt;br&gt;&lt;br&gt;Free, no account: flashcards you answer out loud, grammar lessons and live races against a friend&lt;br&gt;&lt;br&gt;Optional AI tutor: lessons from your own mistakes, role-plays, writing corrections and exams, on your own OpenRouter key&lt;br&gt;&lt;br&gt;Languages: German, Spanish, Italian, French and Danish from English, and English from Hungarian&lt;br&gt;&lt;br&gt;Built with: React Native and Expo for the app, Rust and SQLite for the server&lt;br&gt;&lt;br&gt;Adding a language is mostly word lists and lessons in JSON, so you don&amp;#x27;t need to code much to contribute. Native speakers haven&amp;#x27;t checked the courses from English yet, so corrections are very welcome.&lt;br&gt;&lt;br&gt;AI disclosure: I used AI coding tools to build this, and most of the menu translations are machine made. The app&amp;#x27;s tutor also uses AI, through your own OpenRouter key. &lt;a href="https://github.com/Zeroupper/openpanda"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyz6gb/openpanda_free_open_source_language_learning_app/"/>
-    <published>2027-01-01T17:08:31.821000+00:00</published>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yz04sj/lyriccanvas_spicy_lyricsstyle_animated_lyrics_as/"&gt;lyric-canvas: Spicy Lyrics-style animated lyrics as a Rust library, no GPU or browser (AGPL, my project, mostly AI-written)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz04sj/lyriccanvas_spicy_lyricsstyle_animated_lyrics_as/"/>
+    <published>2027-01-01T17:48:47.306000+00:00</published>
   </entry>
 </feed>

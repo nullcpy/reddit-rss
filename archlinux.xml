@@ -24,7 +24,7 @@
     <author>
       <name>/u/hexagon411</name>
     </author>
-    <content type="html">My intel laptop started throttling after hitting 80 degrees and pushing down frequencies to the base level(2,4ghz), i tested archlinux iso and everything was fine there. I have checked almost everything, every systemd service, tried both linux and linux-zen kernels, used an agent to find any clues - no result so far. &lt;br&gt;&lt;br&gt;What happened to my system??????</content>
+    <content type="html">My intel laptop started throttling after hitting 80 degrees and pushing down frequencies to the base level(2,4ghz), i tested archlinux iso and everything was fine there. I have checked almost everything, every systemd service, tried both linux and linux-zen kernels, used an agent to find any clues - no result so far. &lt;br&gt;&lt;br&gt;What happened to my system??? &lt;br&gt;&lt;br&gt;TL;DR: /sys/class/powercap/intel-rapl-mmio:0/constraint_0_power_limit_uw was set to 25W for some reason, the fix is installing and enabling thermald. I would love it if someone could tell how power mode switching(using fn+q) worked before even though i didnt have thermald installed, also why it broke in the recent updates...</content>
     <link href="https://www.reddit.com/r/archlinux/comments/1yyvbkf/throttling_problem/"/>
     <published>2027-01-01T14:15:46.307000+00:00</published>
   </entry>

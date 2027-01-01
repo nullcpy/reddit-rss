@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/degoogle/.rss</id>
   <title>r/degoogle</title>
-  <updated>2027-01-01T15:51:57.233000+00:00</updated>
+  <updated>2027-01-01T18:23:47.007000+00:00</updated>
   <link href="https://www.reddit.com/r/degoogle/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/degoogle</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yz0zkp/wm_keyboard/</id>
+    <title>Wm keyboard</title>
+    <updated>2027-01-01T18:23:47.007000+00:00</updated>
+    <author>
+      <name>/u/Extra3-</name>
+    </author>
+    <content type="html">I downloaded the no internet version of WMkeyboard and I want to use romanized urdu for swipe typing and voice typing &amp;quot;locally&amp;quot; if that&amp;#x27;s possible if so how? &lt;br&gt;&lt;br&gt;(Note: I am quite slow so I would appreciate a step by step guide, thanks!)</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yz0zkp/wm_keyboard/"/>
+    <published>2027-01-01T18:23:47.007000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/degoogle/comments/1yyxdfe/google_treated_consent_as_a_speed_bump_in_the_ai/</id>
     <title>Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation</title>
@@ -27,16 +38,5 @@
     <content type="html">What is you guys opinion of morphe modded apps as a viable alternative to try and degoogle?</content>
     <link href="https://www.reddit.com/r/degoogle/comments/1yywl4s/morphe_app/"/>
     <published>2027-01-01T15:15:55.321000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yywgm3/looking_for_a_foss_calendar_app_which_stores_data/</id>
-    <title>looking for a FOSS calendar app which stores data locally &amp; can be exported to be synced to my other devices via P2P</title>
-    <updated>2027-01-01T15:10:09.949000+00:00</updated>
-    <author>
-      <name>/u/jjaemu</name>
-    </author>
-    <content type="html">at the moment im using Proton Calendar, which is fine but it stores data on Proton&amp;#x27;s server and very restrictive unless I pay for premium. almost all of my other apps are FOSS &amp;amp; saved data can be synced via Syncthing (Obsidian for Notes, DecSync CC for Contacts, Aegis for MFA, etc)</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yywgm3/looking_for_a_foss_calendar_app_which_stores_data/"/>
-    <published>2027-01-01T15:10:09.949000+00:00</published>
   </entry>
 </feed>

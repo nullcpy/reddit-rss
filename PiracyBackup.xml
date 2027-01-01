@@ -2,20 +2,53 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/PiracyBackup/.rss</id>
   <title>r/PiracyBackup</title>
-  <updated>2027-01-01T17:27:23.415000+00:00</updated>
+  <updated>2027-01-01T18:31:23.670000+00:00</updated>
   <link href="https://www.reddit.com/r/PiracyBackup/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/PiracyBackup</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yyzmme/looking_for_a_free_website_to_download_an_entire/</id>
-    <title>Looking for a free website to download an entire Spotify playlist (200+ songs)</title>
-    <updated>2027-01-01T17:27:23.415000+00:00</updated>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yz1671/nvidia_shield_and_living_in_canada/</id>
+    <title>Nvidia shield and living in Canada</title>
+    <updated>2027-01-01T18:31:23.670000+00:00</updated>
     <author>
-      <name>/u/Time_Cloud_9057</name>
+      <name>/u/local831</name>
     </author>
-    <content type="html">I&amp;#x27;m looking for a free website that lets me download an entire Spotify playlist at once. My playlist has around 200 songs, and I don&amp;#x27;t have Spotify Premium. &lt;br&gt;&lt;br&gt;Are there any websites that allow me to paste a Spotify playlist link and download all the songs in one go, preferably without having to download each song individually? &lt;br&gt;&lt;br&gt;Any recommendations would be appreciated!</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yyzmme/looking_for_a_free_website_to_download_an_entire/"/>
-    <published>2027-01-01T17:27:23.415000+00:00</published>
+    <content type="html">What is the best streaming for live tv and sports? Some people talk about tv pro or something and buying a box that has the same software as Shield. I have Stremio already, great for movies Thanks for you help</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yz1671/nvidia_shield_and_living_in_canada/"/>
+    <published>2027-01-01T18:31:23.670000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yz10ug/got_hold_of_paid_yt_videos_how_should_i_share_them/</id>
+    <title>Got hold of paid YT videos, how should I share them?</title>
+    <updated>2027-01-01T18:25:14.428000+00:00</updated>
+    <author>
+      <name>/u/Dry-Bullfrog-4138</name>
+    </author>
+    <content type="html">Was looking to watch some channel&amp;#x27;s paid videos for free, but couldn&amp;#x27;t find anything except for the dysfunctional kemono, so I started a free month of their paid subscription on YT, and downloaded all the videos through yt-dlp. Now, I wanted to share those videos with others who might be in a situation similar to mine, but I am not sure how to do it really. I could make a torrent on rutracker with all those videos (the channel is Russophone), but not sure as to how appropriate moderators will consider it, plus I don&amp;#x27;t seed much. I could also make a telegram group and dump all the vids there, but then my account could be taken down and there&amp;#x27;s a lot tied to it. How would you share this content? Thank you all in advance!</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yz10ug/got_hold_of_paid_yt_videos_how_should_i_share_them/"/>
+    <published>2027-01-01T18:25:14.428000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yz0q58/courseslibrary_has_recently_been_taken_down_are/</id>
+    <title>courseslibrary has recently been taken down. Are there any other alternatives?</title>
+    <updated>2027-01-01T18:12:50.929000+00:00</updated>
+    <author>
+      <name>/u/Holiday-Trip9956</name>
+    </author>
+    <content type="html">what happened to courseslibrary and is there any alternative for cheap online courses?</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yz0q58/courseslibrary_has_recently_been_taken_down_are/"/>
+    <published>2027-01-01T18:12:50.929000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yz0p2a/about_megathread_and_how_we_can_use_brave_instead/</id>
+    <title>About megathread and how we can use Brave instead of Firefox and uBlock</title>
+    <updated>2027-01-01T18:11:36.869000+00:00</updated>
+    <author>
+      <name>/u/Sufficient_Meat_8771</name>
+    </author>
+    <content type="html">Hi, I am a new user/member and have read the megathread, but I have seen that you guys recommend using only Firefox and uBlock. I have been personally using Brave solo for multiple years as a pirate, and it has worked better for me since it has a built-in ad blocker and also has pretty much the same privacy standards, maybe even higher. I could not post this on the main, so I am posting it on the backup.</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yz0p2a/about_megathread_and_how_we_can_use_brave_instead/"/>
+    <published>2027-01-01T18:11:36.869000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/PiracyBackup/comments/1yyzhsc/would_you_guys_recommend_using_a_custom_epg_with/</id>
@@ -253,38 +286,5 @@
     <content type="html">i want to watch this movie tn, the main villian wears green, please give me a website which has this in 4k</content>
     <link href="https://www.reddit.com/r/PiracyBackup/comments/1yyl911/i_want_to_watch_a_certain_new_movie_in_4k_it_was/"/>
     <published>2027-01-01T03:43:51.604000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yyl2f6/any_option_that_brings_together_netflix_usa_and/</id>
-    <title>Any option that brings together netflix ( usa and international), apple, paramount, amazon, hulu , disney, hbo , and showtime?</title>
-    <updated>2027-01-01T03:32:29.669000+00:00</updated>
-    <author>
-      <name>/u/TangoWango4th</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/PiracyBackup/comments/1yyl2f6/any_option_that_brings_together_netflix_usa_and/"&gt;Any option that brings together netflix ( usa and international), apple, paramount, amazon, hulu , disney, hbo , and showtime?&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yyl2f6/any_option_that_brings_together_netflix_usa_and/"/>
-    <published>2027-01-01T03:32:29.669000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yyko69/trustworthy_iptv_and_best_for_new_movie/</id>
-    <title>Trustworthy IPTV and best for new movie releases/shows?</title>
-    <updated>2027-01-01T03:08:31.109000+00:00</updated>
-    <author>
-      <name>/u/Commercial-Carrot347</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/PiracyBackup/comments/1yyko69/trustworthy_iptv_and_best_for_new_movie/"&gt;Trustworthy IPTV and best for new movie releases/shows?&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yyko69/trustworthy_iptv_and_best_for_new_movie/"/>
-    <published>2027-01-01T03:08:31.109000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yykdvl/paying_for_convenient_piracy_is_slowly_killing/</id>
-    <title>Paying for "convenient piracy" is slowly killing the P2P ecosystem that powers it</title>
-    <updated>2027-01-01T02:51:32.262000+00:00</updated>
-    <author>
-      <name>/u/Sensitive-Profit-434</name>
-    </author>
-    <content type="html">Piracy feels like it&amp;#x27;s split into two completely different worlds lately.&lt;br&gt;&lt;br&gt;​You still have the old-school crowd sticking to P2P torrents, seeding to keep swarms alive, free DDLs, and open-source tools. The whole point was always sharing, access, and keeping media preserved, with a basic understanding that you don&amp;#x27;t try to make money off someone else&amp;#x27;s work.&lt;br&gt;&lt;br&gt;​Then you have the paid piracy economy that&amp;#x27;s blown up alongside it. Paid IPTV resellers, paid Plex and Emby shares, paywalled mods and cracks, and filehosters throttling free users just to push premium keys. On top of that, tons of people are moving to debrid services to get a clean, Netflix-like setup for a few bucks a month, usually without ever seeding a single byte back to the swarm.&lt;br&gt;&lt;br&gt;​Everyone loves bringing up that Gabe Newell quote about piracy being a service problem. Legal streaming got greedy and fragmented, so people came back. The irony is that now people are paying middlemen just to fix piracy&amp;#x27;s clunky UX. None of that money goes to the actual creators, and a lot of it doesn&amp;#x27;t even support the P2P ecosystem underneath. It just goes straight to resellers and ad-heavy middlemen.&lt;br&gt;&lt;br&gt;​I do get the other side of it, though. Paying for a VPN, Usenet, a seedbox, or a debrid account is really just paying for servers, bandwidth, and privacy. Most people don&amp;#x27;t have the time or patience to babysit a home server, protect private tracker ratios, or troubleshoot torrents just to watch a show after work.&lt;br&gt;&lt;br&gt;​So where do you actually draw the line? Is paying for infrastructure (VPNs, seedboxes, Usenet, debrid) totally fine while paid IPTV, Plex shares, and paywalled releases cross into cash-grab territory? Or is any kind of monetization slowly killing the P2P culture that makes piracy work in the first place?</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yykdvl/paying_for_convenient_piracy_is_slowly_killing/"/>
-    <published>2027-01-01T02:51:32.262000+00:00</published>
   </entry>
 </feed>
