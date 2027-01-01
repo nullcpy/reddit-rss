@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2027-01-01T20:20:47.017000+00:00</updated>
+  <updated>2027-01-01T20:52:32.763000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yz4ir1/why_is_there_no_mention_of_a_way_to_watch/</id>
+    <title>Why is there no mention of a way to watch motorsports?</title>
+    <updated>2027-01-01T20:52:32.763000+00:00</updated>
+    <author>
+      <name>/u/NoWheel3140</name>
+    </author>
+    <content type="html">Checked megathread, checked past posts i simply cannot find something definitive to watch motorsports like GT3 or lehmansmor WRC or Rallycross moto gp etc etc</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yz4ir1/why_is_there_no_mention_of_a_way_to_watch/"/>
+    <published>2027-01-01T20:52:32.763000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yz3sfd/batcave_bug/</id>
     <title>Batcave bug!!</title>
@@ -284,16 +295,5 @@
     <content type="html">Hollywood studios and broadcasters have added nearly 300 entries to Canada&amp;#x27;s pirate site blocklist since July, without a new court order.&lt;br&gt;&lt;br&gt;These are the first additions under the &amp;quot;expanded scope&amp;quot; framework, which covers existing piracy brands as well as pirate sites and brands that have yet to be created. &lt;a href="https://torrentfreak.com/canadas-pirate-site-blocklist-quietly-expands-without-a-new-court-order/"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yyrt4u/canadas_pirate_site_blocklist_quietly_expands/"/>
     <published>2027-01-01T10:50:46.636000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yyqx96/csrinru_wont_load_for_the_past_20_hours/</id>
-    <title>csrinru won't load for the past 20 hours</title>
-    <updated>2027-01-01T09:51:48.702000+00:00</updated>
-    <author>
-      <name>/u/Erectile0Dysfunction</name>
-    </author>
-    <content type="html">I&amp;#x27;m having trouble with opening csrinru. browser window shows it loading, but after a few seconds i get a firefox error. worked just fine less than a day ago. &lt;br&gt;&lt;br&gt;i&amp;#x27;ve tried setting up 1.1.1.1 dns, switching to chrome and edge and clearing cookies, didn&amp;#x27;t work</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yyqx96/csrinru_wont_load_for_the_past_20_hours/"/>
-    <published>2027-01-01T09:51:48.702000+00:00</published>
   </entry>
 </feed>

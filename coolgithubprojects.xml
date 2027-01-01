@@ -2,20 +2,31 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2027-01-01T20:40:32.431000+00:00</updated>
+  <updated>2027-01-01T20:58:30.067000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz48t5/rusteam_opensource_rust_mod_for_the_steam_client/</id>
-    <title>RuSteam – open-source Rust mod for the Steam client (themes, game tools, lower RAM while gaming)</title>
-    <updated>2027-01-01T20:40:32.431000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz4nne/torinao_click_through_your_web_app_once_get_a/</id>
+    <title>Torinao - click through your web app once, get a live demo that runs with no server</title>
+    <updated>2027-01-01T20:58:30.067000+00:00</updated>
     <author>
-      <name>/u/RuSteamDev</name>
+      <name>/u/Own_Shake2930</name>
     </author>
-    <content type="html">I made RuSteam, a free GPL-3.0 mod for the official Steam client on Windows. It adds themes, save backups, PCGamingWiki info, custom artwork and a Sleep Mode that shrinks the Steam UI&amp;#x27;s physical memory while a game runs (about 480 → 90 MB on my PC; private memory doesn&amp;#x27;t drop).&lt;br&gt;&lt;br&gt;It doesn&amp;#x27;t inject DLLs or touch game processes. It uses Steam&amp;#x27;s CEF debug port, which any local program can reach while it&amp;#x27;s open, so please read the Security section first. The binaries aren&amp;#x27;t code-signed yet, so Windows may warn you.&lt;br&gt;&lt;br&gt;Feedback and bug reports are very welcome. &lt;a href="https://github.com/RuSteamDev/RuSteam"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz48t5/rusteam_opensource_rust_mod_for_the_steam_client/"/>
-    <published>2027-01-01T20:40:32.431000+00:00</published>
+    <content type="html">My demos kept breaking because the free backend went to sleep or people had to log in. So I built Torinao.&lt;br&gt;&lt;br&gt;Try a live demo, the server is off&lt;br&gt;&lt;br&gt;Run this, use your app once, and press stop:&lt;br&gt;&lt;br&gt;npx torinao record demo&lt;br&gt;&lt;br&gt;That one recording gives you:&lt;br&gt;&lt;br&gt;A live demo with no backend. People click and type in your real app. It runs free on GitHub Pages, with no signup and no AI bill per visitor.&lt;br&gt;&lt;br&gt;README videos that refilm themselves. Change your design, push, and the same clicks are filmed again, even if the button moved.&lt;br&gt;&lt;br&gt;Old and new side by side on pull requests. Click in one version and the other follows.&lt;br&gt;&lt;br&gt;Demos of apps behind a login. You sign in once while recording. Visitors never have to.&lt;br&gt;&lt;br&gt;Private data swapped out. Passwords, emails, phone and card numbers it recognises are replaced before anything is saved.&lt;br&gt;&lt;br&gt;It all runs on your own computer. No account, no tracking. Works on macOS, Linux and Windows.&lt;br&gt;&lt;br&gt;Good to know: live demos need an app that builds to static files, and they only answer what you recorded. Anything else says so instead of faking it.&lt;br&gt;&lt;br&gt;Free and MIT licensed: https://github.com/Ninjax26/torinao &lt;a href="https://github.com/Ninjax26/torinao"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz4nne/torinao_click_through_your_web_app_once_get_a/"/>
+    <published>2027-01-01T20:58:30.067000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz4k6z/sentinel_an_mitlicensed_secrets_vault_in_rust/</id>
+    <title>Sentinel: an MIT-licensed secrets vault in Rust, built with AI help, looking for testers and reviewers</title>
+    <updated>2027-01-01T20:54:20.260000+00:00</updated>
+    <author>
+      <name>/u/muaaztasawar</name>
+    </author>
+    <content type="html">I&amp;#x27;ve been building a small secrets vault for the passwords and API keys that usually end up in .env files. It&amp;#x27;s free, MIT licensed and fully self-hosted, with no account or cloud service needed.&lt;br&gt;&lt;br&gt;It isn&amp;#x27;t production ready. It has had no outside security audit, so please test it with made-up secrets only.&lt;br&gt;&lt;br&gt;What it does:&lt;br&gt;&lt;br&gt;Runs on three machines and keeps working if one dies&lt;br&gt;&lt;br&gt;Needs two of three people (or passphrases) to unlock after a restart&lt;br&gt;&lt;br&gt;Locks every node when secrets are suddenly read much faster than usual&lt;br&gt;&lt;br&gt;Keeps an audit log that shows if someone edited it&lt;br&gt;&lt;br&gt;Has a small status dashboard, but secrets are managed from the command line or HTTP API&lt;br&gt;&lt;br&gt;You can try all three nodes on one x86-64 machine with Docker:&lt;br&gt;&lt;br&gt;git clone https://github.com/MuaazTasawar/sentinel&lt;br&gt;cd sentinel/deploy/try&lt;br&gt;docker compose up -d --build&lt;br&gt;docker compose exec client bash   # then type: vault&lt;br&gt;&lt;br&gt;The test setup opens no ports. docker compose down -v --rmi all removes its containers, data and images.&lt;br&gt;&lt;br&gt;Good to know: there&amp;#x27;s no ARM Linux build yet, so no Raspberry Pi. It also isn&amp;#x27;t a password manager like Vaultwarden. It&amp;#x27;s for secrets that apps and scripts use.&lt;br&gt;&lt;br&gt;I&amp;#x27;d especially like help with:&lt;br&gt;&lt;br&gt;Reviewing the security design and its known limitations (docs/security.md)&lt;br&gt;&lt;br&gt;Reviewing the Raft code (crates/consensus)&lt;br&gt;&lt;br&gt;Telling me what would stop you from contributing&lt;br&gt;&lt;br&gt;There&amp;#x27;s a 2-minute video in the README: https://github.com/MuaazTasawar/sentinel &lt;a href="https://github.com/MuaazTasawar/sentinel"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz4k6z/sentinel_an_mitlicensed_secrets_vault_in_rust/"/>
+    <published>2027-01-01T20:54:20.260000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz467f/desktop_goose_unleashed_she_steals_your_mouse_but/</id>
@@ -27,16 +38,5 @@
     <content type="html">Remember Desktop Goose? This one still grabs your pointer and lays an egg right where you wanted to click. But you can also click her, type something like &amp;quot;why is my computer so slow&amp;quot; and she goes and has a look. She asks before she changes a file or runs anything.&lt;br&gt;&lt;br&gt;You have to bring the brain yourself. Claude Code, Codex, a key for some cloud model, or something local with Ollama. And if geese aren&amp;#x27;t your thing there&amp;#x27;s a ghost and a raccoon.&lt;br&gt;&lt;br&gt;It&amp;#x27;s only been out since December, so there&amp;#x27;s probably stuff I haven&amp;#x27;t found yet. Windows will warn you because it&amp;#x27;s not signed, and on Wayland she only notices apps that run through XWayland.&lt;br&gt;&lt;br&gt;I&amp;#x27;m the dev, it&amp;#x27;s free (AGPL), and AI helped me with the code. The idea is samperson&amp;#x27;s, but it&amp;#x27;s my own code and art and there&amp;#x27;s no connection to the original. &lt;a href="https://github.com/junkerderprovinz/desktop-goose-unleashed"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz467f/desktop_goose_unleashed_she_steals_your_mouse_but/"/>
     <published>2027-01-01T20:37:27.984000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz3xd9/contextflow_a_local_windows_workspace_switcher/</id>
-    <title>ContextFlow: a local Windows workspace switcher that restores your apps, tabs, folders, and the note you left yourself (Rust, MIT/Apache-2.0)</title>
-    <updated>2027-01-01T20:26:42.659000+00:00</updated>
-    <author>
-      <name>/u/Maximusking12</name>
-    </author>
-    <content type="html">After I shared an earlier version of my project ContextFlow on Reddit, someone pointed out that reopening the right browser tab doesn&amp;#x27;t help much if you still can&amp;#x27;t remember what you meant to do with it—and that a short return note (like a reminder to reply to a pricing objection) would be more useful than a perfectly restored window.&lt;br&gt;&lt;br&gt;ContextFlow already let you leave a note when switching away, but you had to open the app afterward to see it. Now the note box asks &amp;quot;What&amp;#x27;s next?&amp;quot; as you leave, and the note you left pops up on the corner card when you switch back (including via Park/Resume).&lt;br&gt;&lt;br&gt;What it does&lt;br&gt;&lt;br&gt;ContextFlow is a free, open-source (MIT / Apache-2.0) Windows 10/11 workspace switcher built with Rust, Tauri, and React. Everything stays local in SQLite—no account, no cloud, no telemetry.&lt;br&gt;&lt;br&gt;Press Ctrl+Alt+W, type a few letters of a workspace name, and press Enter (or set a per-workspace hotkey with F2, or use a desktop shortcut). Your current desk is saved and minimized to the taskbar rather than closed, and the other workspace comes back in place:&lt;br&gt;&lt;br&gt;Chrome &amp;amp; Edge: tabs, pinned tabs, tab groups, and profiles&lt;br&gt;&lt;br&gt;Dev tools &amp;amp; files: VS Code folders, Visual Studio solutions, JetBrains projects, and File Explorer folders&lt;br&gt;&lt;br&gt;Windows Terminal: tabs and working folders (optional PowerShell hook for cd tracking)&lt;br&gt;&lt;br&gt;Also included: layout preview before switching (optional local window pictures are off by default), snapshot history/compare, opt-in local Word/Excel/PowerPoint reopen, Focus rules to close chosen distractions, and per-workspace start/stop commands&lt;br&gt;&lt;br&gt;Caveats&lt;br&gt;&lt;br&gt;Windows 10/11 only.&lt;br&gt;&lt;br&gt;Unsigned installer: Windows SmartScreen warns (More info → Run anyway); SHA256SUMS.txt is on Releases, or you can build from source.&lt;br&gt;&lt;br&gt;Browser extension is installed by hand: it isn&amp;#x27;t in the Chrome/Edge store yet, so restoring tabs requires loading it unpacked once (ContextFlow opens the extension folder from Settings).&lt;br&gt;&lt;br&gt;Unsaved work is never restored: save your files before closing apps or shutting down.&lt;br&gt;&lt;br&gt;AI disclosure: AI coding agents (Claude, ChatGPT, and Gemini) were used heavily to write and test the code under my direction.&lt;br&gt;&lt;br&gt;GitHub: https://github.com/MaxMil45/ContextFlow&lt;br&gt;&lt;br&gt;When you get pulled off a task and come back hours later, what slows you down more—reopening the apps and tabs, or remembering what you were about to do next? &lt;a href="https://github.com/MaxMil45/ContextFlow"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz3xd9/contextflow_a_local_windows_workspace_switcher/"/>
-    <published>2027-01-01T20:26:42.659000+00:00</published>
   </entry>
 </feed>

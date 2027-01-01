@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/linuxquestions/.rss</id>
   <title>r/linuxquestions</title>
-  <updated>2027-01-01T20:29:28.784000+00:00</updated>
+  <updated>2027-01-01T21:03:06.585000+00:00</updated>
   <link href="https://www.reddit.com/r/linuxquestions/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/linuxquestions</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yz4rob/teléfono_con_linux/</id>
+    <title>¿Teléfono con Linux?</title>
+    <updated>2027-01-01T21:03:06.585000+00:00</updated>
+    <author>
+      <name>/u/nina5rdt</name>
+    </author>
+    <content type="html">En mi PC de escritorio puse Debian y actualmente tengo un iPhone, pero me gustaría saber cómo puedo hacer o qué teléfono comprar para poder hacer esto. He visto que hay Debian&amp;#x27;s para teléfono o otras ROM? no recuerdo cómo se llama, no estoy muy enterada de eso. Leí que pueden fallar las Apps de Banco y las llamadas, la verdad no quisiera eso. ¿Alguna idea de qué debería hacer? Cualquier cosa me servirá. ¡Gracias! &lt;a href="https://www.reddit.com/r/linuxquestions/comments/1yz4rob/tel%C3%A9fono_con_linux/"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yz4rob/teléfono_con_linux/"/>
+    <published>2027-01-01T21:03:06.585000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yz3znl/game_disappear_on_linux_steam/</id>
     <title>Game disappear on linux ( steam)</title>
@@ -269,16 +280,5 @@
     <content type="html">Hello, as per title I&amp;#x27;d like to migrate from Proton Pass to pass, the default unix password manager, following latest news regarding Proton, but I can&amp;#x27;t find a tool to do that (I have too many passwords to do it manually). &lt;br&gt;&lt;br&gt;The pass-import tool supports 60-ish password managers, except for Proton of course, (and I&amp;#x27;ve tried anyways, unsuccessfully, with all three export methods available on Proton Pass). Even some script of some sort would help, thanks!</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yykk7z/proton_pass_to_unix_pass_migration/"/>
     <published>2027-01-01T03:01:58.235000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yyk8l0/i_cannot_interrupt_a_print_job/</id>
-    <title>I cannot interrupt a print job</title>
-    <updated>2027-01-01T02:42:45.523000+00:00</updated>
-    <author>
-      <name>/u/macacolouco</name>
-    </author>
-    <content type="html">[MX LINUX - PRINTER PROBLEM] I got a Brother HL-L1232W and it is simply impossible to cancel a print job. I tried all the scripts and IA recommendations and nothing works unless I unplug the machine. When I try to print something new, it randomly reprints pages I print long before and don&amp;#x27;t evev need anyjore. I am at loos as to why such basically is absence. I am using MX Linux KDE Plasma, which has a printer widget, but again it produces no effect whatsover. Anyone has any tips for me? I particulary enjoy printing both sides of a page and that has proven impossible as well. THanks for the help! &lt;br&gt;&lt;br&gt;Here&amp;#x27;s my fastfetch: &lt;br&gt;&lt;br&gt;OS: MX 25.4 Infinity x86_64&lt;br&gt;Kernel: Linux 7.3.8-1-liquorix-amd64&lt;br&gt;DE: KDE Plasma 6.3.6&lt;br&gt;WM: KWin (Wayland)&lt;br&gt;CPU: AMD Ryzen 5 2400G (8) @ 3.90 GHz&lt;br&gt;GPU: NVIDIA GeForce RTX 2060 12GB [Discrete]&lt;br&gt;Memory: 5.09 GiB / 62.67 GiB (8%)&lt;br&gt;Monitor (ED320QR S): 1920x1080 px @ 144.001 Hz - 609x348 mm (27.61 inches, 79.77 ppi)&lt;br&gt;OpenGL: 4.6.0 NVIDIA 580.178.04&lt;br&gt;Physical Disk (ATA ST31000528AS): 931.51 GiB [HDD, Fixed]&lt;br&gt;Physical Disk (KINGSTON SKC3000D2048G): 1.86 TiB [SSD, Fixed]&lt;br&gt;Physical Disk (SanDisk Cruzer Blade): 14.34 GiB [HDD, Removable]</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyk8l0/i_cannot_interrupt_a_print_job/"/>
-    <published>2027-01-01T02:42:45.523000+00:00</published>
   </entry>
 </feed>
