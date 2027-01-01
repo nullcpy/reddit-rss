@@ -2,10 +2,35 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/MorpheApp/.rss</id>
   <title>r/MorpheApp</title>
-  <updated>2027-01-01T16:47:05.006000+00:00</updated>
+  <updated>2027-01-01T17:47:44.767000+00:00</updated>
   <link href="https://www.reddit.com/r/MorpheApp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/MorpheApp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yz03vp/youtube_smart_tv_activity_running_on_the/</id>
+    <title>YouTube smart TV activity running on the background</title>
+    <updated>2027-01-01T17:47:44.767000+00:00</updated>
+    <author>
+      <name>/u/mhn89013</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/y8zjt1o8s4bi1.jpeg" alt="YouTube smart TV activity running on the background" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yz03vp"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yz03vp/youtube_smart_tv_activity_running_on_the/"/>
+    <link href="https://i.redd.it/y8zjt1o8s4bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/dow31mr8s4bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T17:47:44.767000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yyzp4q/what_does_this_setting_do_in_yt/</id>
+    <title>What does this setting do in YT?</title>
+    <updated>2027-01-01T17:30:17.153000+00:00</updated>
+    <author>
+      <name>/u/hotice890</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/i85o0qj4p4bi1.jpeg" alt="What does this setting do in YT?" loading="lazy"&gt; &lt;a href="https://i.redd.it/i85o0qj4p4bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyzp4q/what_does_this_setting_do_in_yt/"/>
+    <link href="https://i.redd.it/i85o0qj4p4bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T17:30:17.153000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/MorpheApp/comments/1yyynn8/button_like_invisible/</id>
     <title>Button Like Invisible</title>
@@ -210,7 +235,7 @@
     <author>
       <name>/u/Ready-Hunt-2419</name>
     </author>
-    <content type="html">I wanna morphe Instagram but I also dont wanna get banned. Anyone know any patches or ways to morphe it without getting banned or near 0 risk</content>
+    <content type="html">I wanna morphe Instagram but I also dont wanna get banned. Anyone know any patches or ways to morphe it without getting banned or near 0 risk &lt;br&gt;&lt;br&gt;Edit: I download hushgram and made sure anything related to meta was disabled for them.to detect</content>
     <link href="https://www.reddit.com/r/MorpheApp/comments/1yyrcd4/morphing_instagram/"/>
     <published>2027-01-01T10:19:44.746000+00:00</published>
   </entry>
@@ -282,28 +307,5 @@
     <content type="html">hey i used hushgram patches to patch my Instagram, but I couldn&amp;#x27;t find a solution to change the app font not just story font, please help me</content>
     <link href="https://www.reddit.com/r/MorpheApp/comments/1yypho6/hushgram_patch_solution/"/>
     <published>2027-01-01T08:15:09.284000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yype13/which_patch_can_i_pair_my_spotify_premium_with/</id>
-    <title>which patch can i pair my Spotify premium with?</title>
-    <updated>2027-01-01T08:08:30.423000+00:00</updated>
-    <author>
-      <name>/u/rozvck</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/78enuk9ww1bi1.jpeg" alt="which patch can i pair my Spotify premium with?" loading="lazy"&gt; &lt;a href="https://i.redd.it/78enuk9ww1bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yype13/which_patch_can_i_pair_my_spotify_premium_with/"/>
-    <link href="https://i.redd.it/78enuk9ww1bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2027-01-01T08:08:30.423000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yyobc9/ultrons_patches_an_opensource_morphe_patch/</id>
-    <title>Ultron's Patches – An open-source Morphe patch collection (2 Player Games, Instagram and more to come)</title>
-    <updated>2027-01-01T06:57:32.885000+00:00</updated>
-    <author>
-      <name>/u/DangerVirat1767</name>
-    </author>
-    <content type="html">Hey everyone! &lt;br&gt;&lt;br&gt;I recently started working on my own Morphe patch collection called Ultron&amp;#x27;s Patches, focused on ad removal, privacy, quality-of-life improvements and additional features for Android apps. &lt;br&gt;&lt;br&gt;One of the reasons I started this was because 2 Player Games by JindoBlu has these annoying built-in promotional ads for its other games that appear even when you&amp;#x27;re completely offline. &lt;br&gt;&lt;br&gt;The collection currently contains 13 patches across 2 apps. &lt;br&gt;&lt;br&gt;2 Player Games (10 patches) &lt;br&gt;&lt;br&gt;- Remove offline house ads – Removes built-in cross-promotional ads, even when offline. &lt;br&gt;&lt;br&gt;- Block online ads – Blocks regular banner and interstitial ads. &lt;br&gt;&lt;br&gt;- Force offline – Prevents the game from accessing the internet. &lt;br&gt;&lt;br&gt;- Report network as online – Makes the game report an active network connection even when offline. &lt;br&gt;&lt;br&gt;- Skip rewarded ads – Skips rewarded ads while still granting local rewards. &lt;br&gt;&lt;br&gt;- Skip to main menu – Skips unnecessary startup screens and animations. &lt;br&gt;&lt;br&gt;- Disable review prompts – Removes rating and review popups. &lt;br&gt;&lt;br&gt;- Disable telemetry – Disables analytics, automatic crash reporting and telemetry uploads without forcing offline mode. &lt;br&gt;&lt;br&gt;- Skip ad SDK initialization – Prevents advertising SDKs from initializing at startup. &lt;br&gt;&lt;br&gt;- Keep screen awake – Prevents the screen from timing out while playing. &lt;br&gt;&lt;br&gt;All patches can be selected individually. Successful patch application has been verified on version 7.22.3, including multi-ABI packages. &lt;br&gt;&lt;br&gt;Instagram (3 patches) &lt;br&gt;&lt;br&gt;- Save Instants – Optional local saving of received Instants, with bulk downloads, favourites, backup and restore. &lt;br&gt;&lt;br&gt;- Instants Download Button – Adds a download button directly to the Instants viewer. &lt;br&gt;&lt;br&gt;- Instants Camera Gallery Button – Adds a gallery picker for posting photos and short videos as Instants. &lt;br&gt;&lt;br&gt;Everything is open source, available as a single Morphe patch source and listed on the Morphe Community Patches website. &lt;br&gt;&lt;br&gt;GitHub: https://github.com/AAK1767/ultron-patches &lt;br&gt;&lt;br&gt;Add directly to Morphe: https://morphe.software/add-source?github=AAK1767/ultron-patches &lt;br&gt;&lt;br&gt;I&amp;#x27;m planning to expand the collection with support for more apps and additional patches over time. &lt;br&gt;&lt;br&gt;Feel free to suggest improvements, request features or report bugs!</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyobc9/ultrons_patches_an_opensource_morphe_patch/"/>
-    <published>2027-01-01T06:57:32.885000+00:00</published>
   </entry>
 </feed>

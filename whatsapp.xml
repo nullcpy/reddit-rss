@@ -2,10 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2027-01-01T16:53:27.276000+00:00</updated>
+  <updated>2027-01-01T17:21:12.776000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yyzh8u/i_made_an_iphone_app_for_messaging_a_number_on/</id>
+    <title>I made an iPhone app for messaging a number on WhatsApp without saving it as a contact</title>
+    <updated>2027-01-01T17:21:12.776000+00:00</updated>
+    <author>
+      <name>/u/shamim-ict</name>
+    </author>
+    <content type="html">My contacts kept filling up with people I only needed to message once: a delivery driver, a seller, a plumber. So I made ChatLink. &lt;br&gt;&lt;br&gt;You type or paste a number, write your message if you want, pick an app, and the chat opens. No contact saved.&lt;br&gt;&lt;br&gt;Works with WhatsApp, Telegram, Viber and Signal&lt;br&gt;&lt;br&gt;You can queue several numbers and go through them one by one&lt;br&gt;&lt;br&gt;It can turn a number into a QR code&lt;br&gt;&lt;br&gt;A few honest limits: it&amp;#x27;s iPhone only, and you still press Send yourself. On Viber and Signal, you have to paste the message in. &lt;br&gt;&lt;br&gt;It&amp;#x27;s free with ads, including one before you open a chat. Premium removes that step, and the yearly plan has a 7-day free trial. &lt;br&gt;&lt;br&gt;https://apps.apple.com/app/id6584749785 &lt;br&gt;&lt;br&gt;What would make this more useful to you? I&amp;#x27;d also like to hear what&amp;#x27;s annoying about it.</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yyzh8u/i_made_an_iphone_app_for_messaging_a_number_on/"/>
+    <published>2027-01-01T17:21:12.776000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yyyz65/everyone_having_issues_with_whatsapp_rn/</id>
+    <title>Everyone having issues with WhatsApp rn ??</title>
+    <updated>2027-01-01T17:00:35.352000+00:00</updated>
+    <author>
+      <name>/u/Possible-Isopod2094</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/9ezisaxtj4bi1.png" alt="Everyone having issues with WhatsApp rn ??" loading="lazy"&gt; &lt;a href="https://i.redd.it/9ezisaxtj4bi1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yyyz65/everyone_having_issues_with_whatsapp_rn/"/>
+    <link href="https://i.redd.it/9ezisaxtj4bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-01T17:00:35.352000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yyyt47/bm_100k_ou_ilimitada_restrita/</id>
     <title>Bm 100k ou ilimitada restrita</title>
@@ -269,28 +292,5 @@
     <link href="https://www.reddit.com/r/whatsapp/comments/1yy8bft/update_and_what_to_do_next/"/>
     <link href="https://i.redd.it/ryehp9knbxai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-31T16:42:18.106000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yy89o7/urgent_need_help/</id>
-    <title>Urgent need help</title>
-    <updated>2026-12-31T16:40:00.235000+00:00</updated>
-    <author>
-      <name>/u/Alert-Sprinkles9312</name>
-    </author>
-    <content type="html">I changed phones and took a backup but to access it I need the E2E key but I do not have that is there any way I can restore the old chats it&amp;#x27;s very important if anyone knows or has suggestions please do help &lt;br&gt;&lt;br&gt;Thank you</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yy89o7/urgent_need_help/"/>
-    <published>2026-12-31T16:40:00.235000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yy82ah/whatsapp_api_tier_upgrade_stuck_at_2k_since/</id>
-    <title>WhatsApp API Tier Upgrade Stuck at 2K Since December 24 – Anyone Else?</title>
-    <updated>2026-12-31T16:31:05.591000+00:00</updated>
-    <author>
-      <name>/u/vitorpcpc</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/45jq3d1n9xai1.png" alt="WhatsApp API Tier Upgrade Stuck at 2K Since December 24 – Anyone Else?" loading="lazy"&gt; &lt;a href="https://i.redd.it/45jq3d1n9xai1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yy82ah/whatsapp_api_tier_upgrade_stuck_at_2k_since/"/>
-    <link href="https://i.redd.it/45jq3d1n9xai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-31T16:31:05.591000+00:00</published>
   </entry>
 </feed>

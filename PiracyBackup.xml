@@ -2,10 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/PiracyBackup/.rss</id>
   <title>r/PiracyBackup</title>
-  <updated>2027-01-01T16:36:06.174000+00:00</updated>
+  <updated>2027-01-01T17:27:23.415000+00:00</updated>
   <link href="https://www.reddit.com/r/PiracyBackup/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/PiracyBackup</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yyzmme/looking_for_a_free_website_to_download_an_entire/</id>
+    <title>Looking for a free website to download an entire Spotify playlist (200+ songs)</title>
+    <updated>2027-01-01T17:27:23.415000+00:00</updated>
+    <author>
+      <name>/u/Time_Cloud_9057</name>
+    </author>
+    <content type="html">I&amp;#x27;m looking for a free website that lets me download an entire Spotify playlist at once. My playlist has around 200 songs, and I don&amp;#x27;t have Spotify Premium. &lt;br&gt;&lt;br&gt;Are there any websites that allow me to paste a Spotify playlist link and download all the songs in one go, preferably without having to download each song individually? &lt;br&gt;&lt;br&gt;Any recommendations would be appreciated!</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yyzmme/looking_for_a_free_website_to_download_an_entire/"/>
+    <published>2027-01-01T17:27:23.415000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yyzhsc/would_you_guys_recommend_using_a_custom_epg_with/</id>
+    <title>Would you guys recommend using a custom epg with my iptv provider and if so which one</title>
+    <updated>2027-01-01T17:21:49.276000+00:00</updated>
+    <author>
+      <name>/u/vulqhz_</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/PiracyBackup/comments/1yyzhsc/would_you_guys_recommend_using_a_custom_epg_with/"&gt;Would you guys recommend using a custom epg with my iptv provider and if so which one&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yyzhsc/would_you_guys_recommend_using_a_custom_epg_with/"/>
+    <published>2027-01-01T17:21:49.276000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yyz9s5/je_cherche_un_site_comme_bodlav_netaklap/</id>
+    <title>Je cherche un site comme bodlav netaklap</title>
+    <updated>2027-01-01T17:12:25.560000+00:00</updated>
+    <author>
+      <name>/u/Aurelyejim</name>
+    </author>
+    <content type="html">Bonjour, &lt;br&gt;&lt;br&gt;Depuis aujourd&amp;#x27;hui je ne peux plus regarder de film sur bodlav. Quelqu&amp;#x27;un aurait il un site du style bodlav, netaklap movbor etc..... Merci d&amp;#x27;avance</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yyz9s5/je_cherche_un_site_comme_bodlav_netaklap/"/>
+    <published>2027-01-01T17:12:25.560000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/PiracyBackup/comments/1yyyedk/audio_book_site_that_is_safe_and_reliable_for/</id>
     <title>Audio book site that is safe and reliable for regular fiction and non fiction books</title>
@@ -253,39 +286,5 @@
     <content type="html">Piracy feels like it&amp;#x27;s split into two completely different worlds lately.&lt;br&gt;&lt;br&gt;​You still have the old-school crowd sticking to P2P torrents, seeding to keep swarms alive, free DDLs, and open-source tools. The whole point was always sharing, access, and keeping media preserved, with a basic understanding that you don&amp;#x27;t try to make money off someone else&amp;#x27;s work.&lt;br&gt;&lt;br&gt;​Then you have the paid piracy economy that&amp;#x27;s blown up alongside it. Paid IPTV resellers, paid Plex and Emby shares, paywalled mods and cracks, and filehosters throttling free users just to push premium keys. On top of that, tons of people are moving to debrid services to get a clean, Netflix-like setup for a few bucks a month, usually without ever seeding a single byte back to the swarm.&lt;br&gt;&lt;br&gt;​Everyone loves bringing up that Gabe Newell quote about piracy being a service problem. Legal streaming got greedy and fragmented, so people came back. The irony is that now people are paying middlemen just to fix piracy&amp;#x27;s clunky UX. None of that money goes to the actual creators, and a lot of it doesn&amp;#x27;t even support the P2P ecosystem underneath. It just goes straight to resellers and ad-heavy middlemen.&lt;br&gt;&lt;br&gt;​I do get the other side of it, though. Paying for a VPN, Usenet, a seedbox, or a debrid account is really just paying for servers, bandwidth, and privacy. Most people don&amp;#x27;t have the time or patience to babysit a home server, protect private tracker ratios, or troubleshoot torrents just to watch a show after work.&lt;br&gt;&lt;br&gt;​So where do you actually draw the line? Is paying for infrastructure (VPNs, seedboxes, Usenet, debrid) totally fine while paid IPTV, Plex shares, and paywalled releases cross into cash-grab territory? Or is any kind of monetization slowly killing the P2P culture that makes piracy work in the first place?</content>
     <link href="https://www.reddit.com/r/PiracyBackup/comments/1yykdvl/paying_for_convenient_piracy_is_slowly_killing/"/>
     <published>2027-01-01T02:51:32.262000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yyk7ya/gmeh_is_not_safe_despite_so_many_people_in/</id>
-    <title>G-MEH is NOT SAFE, despite so many people in comments claiming so</title>
-    <updated>2027-01-01T02:41:36.438000+00:00</updated>
-    <author>
-      <name>/u/Dependent-Book-679</name>
-    </author>
-    <content type="html">A lot of people on the subreddits swear by gmeh so I downloaded Logic Pro from there, making sure I followed the megathread. Then I used clamav to scan the read only mounted file and this is what it showed. i&amp;#x27;m gonna try being helpful to others by spreading the word about this, since defenders of the site are many and very vocal about it. im glad i didnt just take their words for it and took the time to verify it myself. this gets to show you should always check files yourself</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yyk7ya/gmeh_is_not_safe_despite_so_many_people_in/"/>
-    <published>2027-01-01T02:41:36.438000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yyjckl/best_free_fire_tv_stick_apps_for_streaming_movies/</id>
-    <title>Best free Fire TV Stick apps for streaming movies and TV shows?</title>
-    <updated>2027-01-01T01:48:44.872000+00:00</updated>
-    <author>
-      <name>/u/MonadOZ</name>
-    </author>
-    <content type="html">Im looking for an app for my Amazon Fire TV Stick 4K (2nd Generation) that works similarly to websites like 1waves. &lt;br&gt;&lt;br&gt;Ideally something with a Netflix like interface where I can search for practically any film or TV show and just watch it. &lt;br&gt;&lt;br&gt;I&amp;#x27;m also a bit worried about legal problems as usually when torrenting stuff I know you should use a vpn but I&amp;#x27;m not sure if that&amp;#x27;s an option on firesticks, im quite new and uninformed on how all this works so i would appreciate any help or info.</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yyjckl/best_free_fire_tv_stick_apps_for_streaming_movies/"/>
-    <published>2027-01-01T01:48:44.872000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yyis22/one_of_the_best_streaming_appaddons_for_movies/</id>
-    <title>One of the best streaming app+addons for movies</title>
-    <updated>2027-01-01T01:14:14.270000+00:00</updated>
-    <author>
-      <name>/u/Mozukidude</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/vvbgv6dhuzai1.png" alt="One of the best streaming app+addons for movies" loading="lazy"&gt; &lt;a href="https://i.redd.it/vvbgv6dhuzai1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yyis22/one_of_the_best_streaming_appaddons_for_movies/"/>
-    <link href="https://i.redd.it/vvbgv6dhuzai1.png" rel="enclosure" type="image/png"/>
-    <published>2027-01-01T01:14:14.270000+00:00</published>
   </entry>
 </feed>
