@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/PiracyBackup/.rss</id>
   <title>r/PiracyBackup</title>
-  <updated>2027-01-01T15:50:10.860000+00:00</updated>
+  <updated>2027-01-01T16:36:06.174000+00:00</updated>
   <link href="https://www.reddit.com/r/PiracyBackup/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/PiracyBackup</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yyyedk/audio_book_site_that_is_safe_and_reliable_for/</id>
+    <title>Audio book site that is safe and reliable for regular fiction and non fiction books</title>
+    <updated>2027-01-01T16:36:06.174000+00:00</updated>
+    <author>
+      <name>/u/Complete_Client9759</name>
+    </author>
+    <content type="html">Wanted to find audio book to listen during free time and commute, for instance books like courage to be disliked, ikigai, psycho cybernetics and hence forth kindly help me good guys.</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yyyedk/audio_book_site_that_is_safe_and_reliable_for/"/>
+    <published>2027-01-01T16:36:06.174000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/PiracyBackup/comments/1yyxbvg/i_ported_cloudstream_to_native_macos_and_windows/</id>
     <title>I ported CloudStream to native macOS and Windows: a free, open-source desktop media app with a built-in player</title>
@@ -276,16 +287,5 @@
     <link href="https://www.reddit.com/r/PiracyBackup/comments/1yyis22/one_of_the_best_streaming_appaddons_for_movies/"/>
     <link href="https://i.redd.it/vvbgv6dhuzai1.png" rel="enclosure" type="image/png"/>
     <published>2027-01-01T01:14:14.270000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yyillb/iptvgroupbuy_archive_online/</id>
-    <title>Iptvgroupbuy archive online---</title>
-    <updated>2027-01-01T01:03:37.464000+00:00</updated>
-    <author>
-      <name>/u/14_03_1994</name>
-    </author>
-    <content type="html">https://ihsoyct.github.io/?backend=pullpush&amp;amp;mode=submissions&amp;amp;subreddit=Iptvgroupbuy&amp;amp;sort_type=created_utc&amp;amp;sort=asc&amp;amp;limit=50 &lt;br&gt;&lt;br&gt;I&amp;#x27;ll leave this here, this sub was the go-to resource for IPTV world , You can search for posts and even read the comments.</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yyillb/iptvgroupbuy_archive_online/"/>
-    <published>2027-01-01T01:03:37.464000+00:00</published>
   </entry>
 </feed>

@@ -2,10 +2,44 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2027-01-01T15:15:33.339000+00:00</updated>
+  <updated>2027-01-01T16:48:43.979000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yyyp0d/this_is_crazy/</id>
+    <title>This is crazy!</title>
+    <updated>2027-01-01T16:48:43.979000+00:00</updated>
+    <author>
+      <name>/u/letsdestroyok</name>
+    </author>
+    <content type="html">This has been up for 3 days!</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yyyp0d/this_is_crazy/"/>
+    <published>2027-01-01T16:48:43.979000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yyy56o/never_spent_a_dollar_on_video_games_now_i_can/</id>
+    <title>NEVER spent a dollar on video games, now i can spend pennies to generate exactly the games i want</title>
+    <updated>2027-01-01T16:24:58.472000+00:00</updated>
+    <author>
+      <name>/u/pikuray</name>
+    </author>
+    <content type="html">&lt;img src="https://cf.preview.redd.it/lr6wzoacd4bi1.gif?width=360&amp;amp;format=mp4&amp;amp;s=1f98e46def0f5194eee96a462630a7d1132b683f" alt="NEVER spent a dollar on video games, now i can spend pennies to generate exactly the games i want" loading="lazy"&gt; &lt;a href="https://i.redd.it/lr6wzoacd4bi1.gif"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yyy56o/never_spent_a_dollar_on_video_games_now_i_can/"/>
+    <link href="https://cf.preview.redd.it/lr6wzoacd4bi1.gif?width=360&amp;format=mp4&amp;s=1f98e46def0f5194eee96a462630a7d1132b683f"/>
+    <published>2027-01-01T16:24:58.472000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yyxy3c/best_youtube_downloader_that_still_works/</id>
+    <title>Best YouTube downloader that still works?</title>
+    <updated>2027-01-01T16:16:26.034000+00:00</updated>
+    <author>
+      <name>/u/iApple111</name>
+    </author>
+    <content type="html">Apart from yt-dlp, are there any YouTube downloaders that still work reliably? Ideally desktop/android app and not a website. The past few weeks a lot of downloaders I&amp;#x27;ve been using are having issues..</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yyxy3c/best_youtube_downloader_that_still_works/"/>
+    <published>2027-01-01T16:16:26.034000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yywku3/cinebyrocks_is_down_in_the_uk_any_safe/</id>
     <title>Cineby.rocks is down in the UK. Any safe alternatives?</title>
@@ -252,38 +286,5 @@
     <content type="html">I remember there basically always being at least a tolerable english language cam within a couple days of a release and now it&amp;#x27;s like weeks of only a russian or other language cam. Some big crackdown happen at US theaters or something?</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yyig6q/is_it_me_or_have_english_cams_diminished_lately/"/>
     <published>2027-01-01T00:55:22.412000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yyhrb4/what_do_you_guys_use_to_check_for_potential/</id>
-    <title>What do you guys use to check for potential viruses?</title>
-    <updated>2027-01-01T00:15:44.418000+00:00</updated>
-    <author>
-      <name>/u/AralusShadow</name>
-    </author>
-    <content type="html">Let’s say I download something from DownloadPirate, FileCR, or any other website. What precautions do you guys take before opening or running the downloaded file? How do you check if it’s safe, and what steps do you take afterward to ensure your computer is secure and hasn’t been compromised?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yyhrb4/what_do_you_guys_use_to_check_for_potential/"/>
-    <published>2027-01-01T00:15:44.418000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yyhpgt/live_feeds_for_cnn_tonight/</id>
-    <title>Live feeds for CNN tonight?</title>
-    <updated>2027-01-01T00:12:49.946000+00:00</updated>
-    <author>
-      <name>/u/Upstairs-Chicken592</name>
-    </author>
-    <content type="html">Wanna see Andy and Andy :/ help me out please</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yyhpgt/live_feeds_for_cnn_tonight/"/>
-    <published>2027-01-01T00:12:49.946000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yyhcvs/my_country_starting_antipiracy_laws_mexico/</id>
-    <title>my country starting antipiracy laws (mexico)</title>
-    <updated>2026-12-31T23:57:22.436000+00:00</updated>
-    <author>
-      <name>/u/Kindly-List-1886</name>
-    </author>
-    <content type="html">hi, my country will start doing that on jan 1 and it seems similar to the us and canada but my issue is that because nobody cared about fighting piracy here i never got to learn how to do it correctly (i just went to download a game or a movie/series or software and that&amp;#x27;s it) &lt;br&gt;&lt;br&gt;i read the FAQ about it and from what i understand direct links don&amp;#x27;t usually trigger anything and if i use a vpn i should be fine, and that known distributors are the ones more likely to get hit than the usual person, and that one could just ignore the notices and ask to re-enable the service &lt;br&gt;&lt;br&gt;but i wanted to know what else should i keep into account or not to do and i wonder if you had some tips or knowledge that i didn&amp;#x27;t take into account if that&amp;#x27;s ok</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yyhcvs/my_country_starting_antipiracy_laws_mexico/"/>
-    <published>2026-12-31T23:57:22.436000+00:00</published>
   </entry>
 </feed>

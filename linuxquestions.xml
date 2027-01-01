@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/linuxquestions/.rss</id>
   <title>r/linuxquestions</title>
-  <updated>2027-01-01T16:13:23.349000+00:00</updated>
+  <updated>2027-01-01T16:40:06.066000+00:00</updated>
   <link href="https://www.reddit.com/r/linuxquestions/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/linuxquestions</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yyyhpl/random_sigmachip_usb_device_detected_on_my_pc/</id>
+    <title>Random "Sigmachip USB device detected" on my pc?</title>
+    <updated>2027-01-01T16:40:06.066000+00:00</updated>
+    <author>
+      <name>/u/wou_nou</name>
+    </author>
+    <content type="html">I was going to ask about this yesterday but I couldn&amp;#x27;t get a screenshot of the notification about this &amp;quot;sigmachip&amp;quot; usb. I&amp;#x27;m asking about this now because I&amp;#x27;m concerned on what this is and if anybody else got notifications like that. I&amp;#x27;m on bazzite by the way. &lt;br&gt;&lt;br&gt;I&amp;#x27;m wondering if anyone has ever gotten something like this whereas someone may be trying to access your computer.</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyyhpl/random_sigmachip_usb_device_detected_on_my_pc/"/>
+    <published>2027-01-01T16:40:06.066000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yyxvl0/what_is_the_best_opensource_game_youve_played_on/</id>
     <title>what is the best opensource game you've played on linux(debian)</title>
@@ -13,7 +24,7 @@
     <author>
       <name>/u/mohamedibrahim456</name>
     </author>
-    <content type="html">what is the best opensource game you&amp;#x27;ve played on linux(debian)&lt;br&gt;that actually can compared with closed source game</content>
+    <content type="html">what is the best opensource game you&amp;#x27;ve played on linux(debian)&lt;br&gt;that actually can compared with closed source game &lt;br&gt;&lt;br&gt;any recommendations for shooter games?</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yyxvl0/what_is_the_best_opensource_game_youve_played_on/"/>
     <published>2027-01-01T16:13:23.349000+00:00</published>
   </entry>
@@ -269,16 +280,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/linuxquestions/comments/1yydiu7/mint_223_kernel_70056_hangs_on_boot_logo_70043/"&gt;Mint 22.3: kernel 7.0.0-56 hangs on boot logo, 7.0.0-43 works (Inspiron 5558, Intel + GeForce 920M)&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yydiu7/mint_223_kernel_70056_hangs_on_boot_logo_70043/"/>
     <published>2026-12-31T20:37:15.158000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yyb1fs/amd_debian_13_troubles/</id>
-    <title>AMD Debian 13 troubles</title>
-    <updated>2026-12-31T18:42:00.169000+00:00</updated>
-    <author>
-      <name>/u/costcoitem</name>
-    </author>
-    <content type="html">Hello all, &lt;br&gt;&lt;br&gt;I am trying to run Debian on my Asus Zenbook S16 UM5606GA, but my system keeps crashing, only making me able to move the mouse regularly. &lt;br&gt;&lt;br&gt;I am aware of the Arch page for this laptop, but it doesn’t work. I edited the grub to include amdgpu.dcdebugmask=0x610, previously using nomodeset, 0x600, 0x200, and 0x400, but all it did was give me false hope. I don’t really have an option to go back to windows because there is no device in my house running windows (except for my work laptop, but that is completely locked down). I don’t have friends so I can’t ask one of them to let me use their device to create a bootable usb. &lt;br&gt;&lt;br&gt;Does anyone else have the same cpu and igpu? How do I overcome this? I really don’t want to run windows but this $2,000 dollar laptop is basically a really pretty brick.</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyb1fs/amd_debian_13_troubles/"/>
-    <published>2026-12-31T18:42:00.169000+00:00</published>
   </entry>
 </feed>

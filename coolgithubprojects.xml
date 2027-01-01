@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2027-01-01T15:55:36.902000+00:00</updated>
+  <updated>2027-01-01T16:46:37.861000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyxgc1/what_if_you_could_play_against_your_own_chess_bot/</id>
-    <title>What if you could play against your own chess bot?</title>
-    <updated>2027-01-01T15:55:36.902000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyyn8n/i_told_my_coding_agent_not_to_read_secrets_it/</id>
+    <title>I told my coding agent not to read secrets. It read them anyway. Here's what I ended up building.</title>
+    <updated>2027-01-01T16:46:37.861000+00:00</updated>
     <author>
-      <name>/u/ElH_H</name>
+      <name>/u/-MasterX</name>
     </author>
-    <content type="html">OpenKnight learns the moves a player tends to make from their public games, trains a small style model, and lets you play against it in your browser. It runs locally with C++ and Stockfish — no cloud, no account, no data upload.&lt;br&gt;&lt;br&gt;Open source. Try it locally. &lt;a href="https://github.com/Hajjani/OpenKnight"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyxgc1/what_if_you_could_play_against_your_own_chess_bot/"/>
-    <published>2027-01-01T15:55:36.902000+00:00</published>
+    <content type="html">I ran into the same problem a lot of people here have probably hit: my coding agents kept reading files it had no business touching.&lt;br&gt;&lt;br&gt;I had rules telling it not to read secret files, and it still ignored them occasionally. The breaking point for me was when I literally told my agent not to read a specific file in the prompt. It went ahead, read the file anyway, and helpfully finished its reply by telling me I should &amp;quot;rotate the API key&amp;quot; 🥶&lt;br&gt;&lt;br&gt;Before building a standalone tool, I tried multiple approaches that all fell apart in practice:&lt;br&gt;&lt;br&gt;Harness-native hooks: Worked until the model bypassed them through shell commands or editor-specific tools. Felt like playing whack-a-mole.&lt;br&gt;&lt;br&gt;Egress proxy: Built a proxy that scanned all outbound traffic from the coding agent and blocked/masked secrets/PII on the fly. It was fragile, broke every time I switched harnesses (Copilot -&amp;gt; Codex -&amp;gt; Antigravity -&amp;gt; Pi), and turned into a maintenance treadmill.&lt;br&gt;&lt;br&gt;Eventually I realized I was solving the wrong layer. Trying to police every coding agent breaks the moment you switch tools or a harness updates. The only thing that actually held up was removing the plaintext secret from disk and from the child process environment altogether.&lt;br&gt;&lt;br&gt;So I built withhold, a harness-agnostic Go CLI (MIT, macOS/Linux/Windows) with no background daemon, no OS root CA install, and no editor patching:&lt;br&gt;&lt;br&gt;How it works day-to-day (solo &amp;amp; teams):&lt;br&gt;&lt;br&gt;No secrets on disk: withhold init moves .env values into your OS keychain, local encrypted vault, 1Password, or OpenBao, and writes a value-free withhold.toml you can commit to Git.&lt;br&gt;&lt;br&gt;Automatic output masking: Non-HTTP secrets stay in memory and are automatically scrubbed from stdout/stderr ([WITHHELD]) so they don&amp;#x27;t end up in terminal logs or agent context.&lt;br&gt;&lt;br&gt;API keys stay out of the process: HTTP keys are passed to your app or agent as throwaway placeholders. A temporary per-command proxy swaps in the real key only for allowlisted hosts (403 for anything else, plus AWS SigV4) and exits with the command. No daemon, no OS root CA.&lt;br&gt;&lt;br&gt;Safe offline tests: withhold run -p test &amp;lt;cmd&amp;gt; runs with fake values and never touches your keychain or network, so agents and CI can run tests freely.&lt;br&gt;&lt;br&gt;Safe for teams: Pulling a PR that edits withhold.toml or widens allowed hosts won&amp;#x27;t silently run or touch your keychain. You review the diff and approve it explicitly (withhold trust).&lt;br&gt;&lt;br&gt;MCP &amp;amp; leak cleanup: withhold mcp rescue moves plaintext tokens out of .mcp.json into your store, and withhold scan --home (read-only, zero setup) audits your shell history, dotfiles, and MCP configs for leaked keys.&lt;br&gt;&lt;br&gt;What it&amp;#x27;s not: It&amp;#x27;s not an OS/kernel sandbox (nowadays harnesses ship built-in sandbox).&lt;br&gt;Full transparency: I drove the architecture, threat model, CLI UX, and manual verification, while coding agents wrote most of the Go code.&lt;br&gt;&lt;br&gt;I&amp;#x27;ve been using this daily on macOS and Linux for weeks, so I&amp;#x27;m mainly looking for user feedback and edge cases I haven&amp;#x27;t hit yet, especially from anyone on Windows.&lt;br&gt;&lt;br&gt;Happy to answer questions or hear how you&amp;#x27;re handling secrets with agents right now. &lt;a href="https://github.com/cquark7/withhold"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyyn8n/i_told_my_coding_agent_not_to_read_secrets_it/"/>
+    <published>2027-01-01T16:46:37.861000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyx9rj/i_wanted_skydive_on_android_so_i_built_my_own/</id>
-    <title>I Wanted Skydive on Android, So I Built My Own 🔥</title>
-    <updated>2027-01-01T15:47:33.289000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyyh08/clamp_an_unzip_for_files_you_dont_trust_written/</id>
+    <title>Clamp: an unzip for files you don't trust, written in Rattle. It refuses anything that tries to escape the folder</title>
+    <updated>2027-01-01T16:39:15.178000+00:00</updated>
     <author>
-      <name>/u/Namai1</name>
+      <name>/u/scared_corgi_998</name>
     </author>
-    <content type="html">I’m Namai, the developer of Space Dive, an open-source Android voice agent. I used AI to draft this post.&lt;br&gt;&lt;br&gt;Space Dive uses the microphone and Android Accessibility. Speech recognition runs on the phone by default. Optional OpenAI voice correction sends the clip using a separately billed API key. In-app planning sends the request and relevant screen text to your chosen provider through your ChatGPT plan or a metered Claude API key.&lt;br&gt;&lt;br&gt;App demo https://youtube.com/shorts/kNsm3LqhmUc&lt;br&gt;&lt;br&gt;Source https://github.com/NamaiBest/space-dive &lt;a href="https://github.com/NamaiBest/space-dive"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyx9rj/i_wanted_skydive_on_android_so_i_built_my_own/"/>
-    <published>2027-01-01T15:47:33.289000+00:00</published>
+    <content type="html">I made a small command line tool for opening zip and tar files from people you don&amp;#x27;t know.&lt;br&gt;&lt;br&gt;If a file in the archive tries to land outside your folder, or the whole thing is a zip bomb, Clamp refuses that part and tells you why. clamp check file.zip shows what it would refuse without writing anything.&lt;br&gt;&lt;br&gt;The fun part is that the main safety rules are mathematically proved. It&amp;#x27;s written in Rattle, and it recently got added to the Rattle Foundation&amp;#x27;s README after one of their maintainers spent an evening trying to break it (he found real problems, they&amp;#x27;re fixed).&lt;br&gt;&lt;br&gt;If you have a weird archive lying around, please throw it at it. &lt;a href="https://github.com/mansoor-mamnoon/clamp"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyyh08/clamp_an_unzip_for_files_you_dont_trust_written/"/>
+    <published>2027-01-01T16:39:15.178000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyx7sa/i_built_frigginclean_mobile_an_opensource_android/</id>
-    <title>I built FrigginClean Mobile, an open-source Android storage explorer with a recoverable trash folder</title>
-    <updated>2027-01-01T15:45:04.920000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyyfs1/skydive_bridge_a_codex_skill_for_handing_mac_ui/</id>
+    <title>Skydive Bridge – a Codex skill for handing Mac UI tests to Skydive</title>
+    <updated>2027-01-01T16:37:45.874000+00:00</updated>
     <author>
-      <name>/u/Salt_Extreme8057</name>
+      <name>/u/Tatu-9</name>
     </author>
-    <content type="html">I’ve just released v1.0.0 of FrigginClean Mobile, the Android companion to my Windows project.&lt;br&gt;&lt;br&gt;I wanted a quick way to answer two questions on my phone. What’s taking up the most space, and when did I last use it?&lt;br&gt;&lt;br&gt;Sort apps, folders and files by size or last recorded use.&lt;br&gt;&lt;br&gt;Filter downloads and temporary files by age, then exclude extensions like png jpg jpeg.&lt;br&gt;&lt;br&gt;Select all matching files across pages or bundle selected files into a ZIP.&lt;br&gt;&lt;br&gt;Use Safe delete to move eligible files to a recoverable trash folder. It skips recognized images and requires both the last recorded access and modification to be at least a year old.&lt;br&gt;&lt;br&gt;Android can miss file reads, so you still get a confirmation prompt. Moving files to trash keeps them on your device until you delete them permanently.&lt;br&gt;&lt;br&gt;App is very small with apk being about 1.5 MB, and uses native Android APIs with no bundled third-party runtime libraries. So its a quick and easy install for anyone intrested ;)&lt;br&gt;&lt;br&gt;I tested the app on an Honor Magic V2. I’d love to hear how it behaves on other Android devices, especially whether the last-access dates look accurate.&lt;br&gt;&lt;br&gt;Any feedback is welcome. &lt;a href="https://github.com/s3bastianSt/frigginclean_mobile"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyx7sa/i_built_frigginclean_mobile_an_opensource_android/"/>
-    <published>2027-01-01T15:45:04.920000+00:00</published>
+    <content type="html">I kept opening my Mac app after a change in Codex to click through the same steps. I made a small bridge so Codex can ask Skydive to do that part and get a JSON report back.&lt;br&gt;&lt;br&gt;For a test, I asked Skydive to collect three stars in a game, save the score and export a ZIP. I left out the expected score. In the video, Codex replays that test and checks the original results. It reads 300 points back from the local server and tests the ZIP with unzip -tq &lt;a href="https://github.com/ta-061/skydive-bridge"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyyfs1/skydive_bridge_a_codex_skill_for_handing_mac_ui/"/>
+    <published>2027-01-01T16:37:45.874000+00:00</published>
   </entry>
 </feed>
