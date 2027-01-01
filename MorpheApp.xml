@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/MorpheApp/.rss</id>
   <title>r/MorpheApp</title>
-  <updated>2027-01-01T01:05:07.173000+00:00</updated>
+  <updated>2027-01-01T02:05:10.107000+00:00</updated>
   <link href="https://www.reddit.com/r/MorpheApp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/MorpheApp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yyjmey/restaurar_o_toque_na_barra_de_progresso/</id>
+    <title>Restaurar o toque na barra de progresso</title>
+    <updated>2027-01-01T02:05:10.107000+00:00</updated>
+    <author>
+      <name>/u/rsr123321</name>
+    </author>
+    <content type="html">Fui atualizar o Morphe Youtube e percebi q nas configurações removeram a opcao de toque na barra de progresso. Como restaurar esse recurso, eu acho mto fundamental. Que o admin veja esse erro</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyjmey/restaurar_o_toque_na_barra_de_progresso/"/>
+    <published>2027-01-01T02:05:10.107000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/MorpheApp/comments/1yyimhi/captions_on_by_default_for_every_video_after/</id>
     <title>Captions on by default for every video after update</title>
@@ -280,20 +291,5 @@
     <link href="https://www.reddit.com/r/MorpheApp/comments/1yy4uwe/i_think_morphe_patches_might_have_caused_my/"/>
     <link href="https://i.redd.it/qm7npxy4kwai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-31T14:08:03.910000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yy4elq/is_there_any_apppatch_that_will_block/</id>
-    <title>is there any app/patch that will block doomscroling and will not ban my account's?</title>
-    <updated>2026-12-31T13:46:29.442000+00:00</updated>
-    <author>
-      <name>/u/reddut_3003</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/73ikir0ifwai1.jpeg" alt="is there any app/patch that will block doomscroling and will not ban my account&amp;#x27;s?" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yy4elq"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy4elq/is_there_any_apppatch_that_will_block/"/>
-    <link href="https://i.redd.it/73ikir0ifwai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/1kglor0ifwai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/gc0wjr0ifwai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/2mjehyk1gwai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-31T13:46:29.442000+00:00</published>
   </entry>
 </feed>

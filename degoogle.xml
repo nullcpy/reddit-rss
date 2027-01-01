@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/degoogle/.rss</id>
   <title>r/degoogle</title>
-  <updated>2027-01-01T01:12:50.717000+00:00</updated>
+  <updated>2027-01-01T01:56:50.265000+00:00</updated>
   <link href="https://www.reddit.com/r/degoogle/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/degoogle</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yyjhc9/what_are_your_favorite_apps/</id>
+    <title>What are your favorite apps</title>
+    <updated>2027-01-01T01:56:50.265000+00:00</updated>
+    <author>
+      <name>/u/fsnufan</name>
+    </author>
+    <content type="html">Apps that don&amp;#x27;t -use google or google play services -not run or owned or benefit big tech -not self hosted (e.g location sharing) -are most similar to typical main stream options in terms of functionality an easeof use -no trackers &lt;br&gt;&lt;br&gt;I like or am using Graphene (OS) Brave (browser) Tidal (music, tried Boomplay, Audiosmack, and Bandcamp as well) Here we go (maps) A Better Route Planner (maps for EV) Proton (email) Aurora (Play Store) Futo (Speech to Text) Graphene (Text to Speech) Beatfile/Audile (music recognition) Open Camera Morphe (exploring this app for Reddit) Smartube (for YouTube client, tried libretube and freetube as well but they don&amp;#x27;t seem to work great) Loops (Tic Toc/Instagram) Other for social media - PeerTube, Pixelfed, Tusky, Mastadon</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yyjhc9/what_are_your_favorite_apps/"/>
+    <published>2027-01-01T01:56:50.265000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/degoogle/comments/1yyir8p/any_benefit_to_using_alternate_front_end_apps_for/</id>
     <title>Any benefit to using alternate front end apps for Google services?</title>
@@ -277,16 +288,5 @@
     <content type="html">Setting up a new phone and trying to figure out what alternatives to the default apps to use. So far I have: &lt;br&gt;&lt;br&gt;Google play store -&amp;gt; Aurora store &lt;br&gt;&lt;br&gt;Google Chrome -&amp;gt; Firefox with Ublock &lt;br&gt;&lt;br&gt;Gmail -&amp;gt; Proton Mail &lt;br&gt;&lt;br&gt;Google Calendar -&amp;gt; Proton Calendar &lt;br&gt;&lt;br&gt;Are there any reliable alternatives to other apps like Camera and Google photos apps without AI auto filters? &lt;br&gt;&lt;br&gt;And any other basic privacy focused alternatives to default or regular use android/google/samsung apps?</content>
     <link href="https://www.reddit.com/r/degoogle/comments/1yy0x1g/basic_alternatives_to_google_and_samsung_apps_for/"/>
     <published>2026-12-31T10:25:44.987000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yy0fk1/which_one_is_better_and_why_installer_xrevived/</id>
-    <title>which one is better (and why?) -Installer Xrevived -InstallWithOptions -Other(comments)</title>
-    <updated>2026-12-31T09:54:49.292000+00:00</updated>
-    <author>
-      <name>/u/Economy_Outside3583</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/degoogle/comments/1yy0fk1/which_one_is_better_and_why_installer_xrevived/"&gt;which one is better (and why?) -Installer Xrevived -InstallWithOptions -Other(comments)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yy0fk1/which_one_is_better_and_why_installer_xrevived/"/>
-    <published>2026-12-31T09:54:49.292000+00:00</published>
   </entry>
 </feed>

@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/linuxquestions/.rss</id>
   <title>r/linuxquestions</title>
-  <updated>2027-01-01T01:07:41.669000+00:00</updated>
+  <updated>2027-01-01T02:04:21.479000+00:00</updated>
   <link href="https://www.reddit.com/r/linuxquestions/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/linuxquestions</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yyjlxg/please_help/</id>
+    <title>Please Help!</title>
+    <updated>2027-01-01T02:04:21.479000+00:00</updated>
+    <author>
+      <name>/u/Biskotton</name>
+    </author>
+    <content type="html">Please help!&lt;br&gt;I just did the transition from Windows to Linux (specifically Antix) and i mistakenly selected the option to encrypt my disk, I remember the password and everything so I can access my PC.&lt;br&gt;But I don&amp;#x27;t want this encryption!&lt;br&gt;Is there any way to remove it? &lt;br&gt;&lt;br&gt;Also, sometimes my screen randomly blacks out for a second, is there a fix? &lt;br&gt;&lt;br&gt;Thanks in advance! :p</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyjlxg/please_help/"/>
+    <published>2027-01-01T02:04:21.479000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yyio1r/how_do_i_fix_this_issue_installing_howdy/</id>
     <title>How do i fix this issue installing Howdy?</title>
@@ -269,16 +280,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/linuxquestions/comments/1yxvvv6/linux_mint_coil_whine_issue/"&gt;Linux mint coil whine issue&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yxvvv6/linux_mint_coil_whine_issue/"/>
     <published>2026-12-31T05:19:18.854000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yxuzz7/drive_cloning/</id>
-    <title>Drive cloning</title>
-    <updated>2026-12-31T04:32:59.601000+00:00</updated>
-    <author>
-      <name>/u/Sufficient-Ask-1120</name>
-    </author>
-    <content type="html">Hey everybody &lt;br&gt;&lt;br&gt;I need some advice on cloning a drive. I have been using an old mechanical drive temporarily until I can afford a ssd. I am getting a ssd soon and would like to know what is the best way to clone a mechanical drive to a ssd. &lt;br&gt;&lt;br&gt;can I just use DD? &lt;br&gt;&lt;br&gt;Thank you</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxuzz7/drive_cloning/"/>
-    <published>2026-12-31T04:32:59.601000+00:00</published>
   </entry>
 </feed>
