@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/linuxquestions/.rss</id>
   <title>r/linuxquestions</title>
-  <updated>2027-01-01T09:23:59.541000+00:00</updated>
+  <updated>2027-01-01T10:51:55.489000+00:00</updated>
   <link href="https://www.reddit.com/r/linuxquestions/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/linuxquestions</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yyrtqy/what_are_non_mainstream_compared_to_linux_itself/</id>
+    <title>what are non mainstream (compared to linux itself) do you do on linux?</title>
+    <updated>2027-01-01T10:51:55.489000+00:00</updated>
+    <author>
+      <name>/u/Sudden_Ticket_</name>
+    </author>
+    <content type="html">i have a script to automate making appimages with glibc in them and using uruntime to avoid libfuse. i didn&amp;#x27;t use it a lot but did use it and liked it . i wanted to make it to make offline datahoarding of compiled software on linux. &lt;br&gt;&lt;br&gt;im curious to hear what others do.</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyrtqy/what_are_non_mainstream_compared_to_linux_itself/"/>
+    <published>2027-01-01T10:51:55.489000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yyqiq2/i_have_a_usb_that_i_cant_wipe_after_i_used_it_to/</id>
     <title>I have a USB that I can't wipe after I used it to install my OS, I'd like to use it for other things.</title>
@@ -16,17 +27,6 @@
     <content type="html">When I right click the USB that shows up in my file manager, under the removable devices section, it doesn&amp;#x27;t list the full 16gb (the size of the usb), and instead lists the size of the distro. The option to wipe (forgot the term) doesn&amp;#x27;t show up. But the full storage shows up in a software like Balena Etcher.</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yyqiq2/i_have_a_usb_that_i_cant_wipe_after_i_used_it_to/"/>
     <published>2027-01-01T09:23:59.541000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yyqgg0/do_you_think_appimages_will_rise_or_fall/</id>
-    <title>do you think appimages will rise or fall?</title>
-    <updated>2027-01-01T09:19:35.484000+00:00</updated>
-    <author>
-      <name>/u/Sudden_Ticket_</name>
-    </author>
-    <content type="html">like will more devs use it or less?</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyqgg0/do_you_think_appimages_will_rise_or_fall/"/>
-    <published>2027-01-01T09:19:35.484000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yyo46c/is_it_normal_for_displaylink_drivers_to_just/</id>

@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2027-01-01T10:00:57.781000+00:00</updated>
+  <updated>2027-01-01T10:50:46.636000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yyrt4u/canadas_pirate_site_blocklist_quietly_expands/</id>
+    <title>Canada's Pirate Site Blocklist Quietly Expands, Without a New Court Order * TorrentFreak</title>
+    <updated>2027-01-01T10:50:46.636000+00:00</updated>
+    <author>
+      <name>/u/LighteningOneIN</name>
+    </author>
+    <content type="html">Hollywood studios and broadcasters have added nearly 300 entries to Canada&amp;#x27;s pirate site blocklist since July, without a new court order.&lt;br&gt;&lt;br&gt;These are the first additions under the &amp;quot;expanded scope&amp;quot; framework, which covers existing piracy brands as well as pirate sites and brands that have yet to be created. &lt;a href="https://torrentfreak.com/canadas-pirate-site-blocklist-quietly-expands-without-a-new-court-order/"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yyrt4u/canadas_pirate_site_blocklist_quietly_expands/"/>
+    <published>2027-01-01T10:50:46.636000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yyrhnv/help_if_you_have_cuphead_steam/</id>
+    <title>HELP (if you have cuphead steam)</title>
+    <updated>2027-01-01T10:29:37.694000+00:00</updated>
+    <author>
+      <name>/u/Aromatic_Appeal4856</name>
+    </author>
+    <content type="html">can someone put in Cuphead for macOS, version 1.3.4 download_depot 268910 268912 and send me the folder. need it for a project, and before you say anything, i payed full price for the game on switch</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yyrhnv/help_if_you_have_cuphead_steam/"/>
+    <published>2027-01-01T10:29:37.694000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yyr27n/ps4_roms_knack_1_and_2/</id>
     <title>PS4 ROMs, Knack 1 and 2</title>
@@ -16,273 +38,5 @@
     <content type="html">I apologize if this has already been said before, but I can&amp;#x27;t find any ROM site that has these two games. If anyone could recommend one that does, I would appreciate it.</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yyr27n/ps4_roms_knack_1_and_2/"/>
     <published>2027-01-01T10:00:57.781000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yyqx96/csrinru_wont_load_for_the_past_20_hours/</id>
-    <title>csrinru won't load for the past 20 hours</title>
-    <updated>2027-01-01T09:51:48.702000+00:00</updated>
-    <author>
-      <name>/u/Erectile0Dysfunction</name>
-    </author>
-    <content type="html">I&amp;#x27;m having trouble with opening csrinru. browser window shows it loading, but after a few seconds i get a firefox error. worked just fine less than a day ago. &lt;br&gt;&lt;br&gt;i&amp;#x27;ve tried setting up 1.1.1.1 dns, switching to chrome and edge and clearing cookies, didn&amp;#x27;t work</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yyqx96/csrinru_wont_load_for_the_past_20_hours/"/>
-    <published>2027-01-01T09:51:48.702000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yyq4ga/made_for_10yr_olds_btw/</id>
-    <title>Made for 10yr olds btw</title>
-    <updated>2027-01-01T08:57:43.244000+00:00</updated>
-    <author>
-      <name>/u/ar_torres</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/gminvrjm52bi1.png" alt="Made for 10yr olds btw" loading="lazy"&gt; &lt;a href="https://i.redd.it/gminvrjm52bi1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yyq4ga/made_for_10yr_olds_btw/"/>
-    <link href="https://i.redd.it/gminvrjm52bi1.png" rel="enclosure" type="image/png"/>
-    <published>2027-01-01T08:57:43.244000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yypynj/i_just_tried_to_dl_mirc_since_1998/</id>
-    <title>I just tried to DL mIRC since 1998..</title>
-    <updated>2027-01-01T08:46:39.238000+00:00</updated>
-    <author>
-      <name>/u/kyree2</name>
-    </author>
-    <content type="html">why is it making me pay? is it legit?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yypynj/i_just_tried_to_dl_mirc_since_1998/"/>
-    <published>2027-01-01T08:46:39.238000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yypryr/is_it_possible_to_find_imax_1431_movies_digitally/</id>
-    <title>Is it possible to find IMAX 1.43:1 movies digitally?</title>
-    <updated>2027-01-01T08:33:53.634000+00:00</updated>
-    <author>
-      <name>/u/PuzzledChoice444</name>
-    </author>
-    <content type="html">Basically just the title, I want to know whether it exists</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yypryr/is_it_possible_to_find_imax_1431_movies_digitally/"/>
-    <published>2027-01-01T08:33:53.634000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yypox3/happy_new_years_doomsday_dcp_just_leaked/</id>
-    <title>Happy new years, Doomsday DCP just leaked</title>
-    <updated>2027-01-01T08:28:21.012000+00:00</updated>
-    <author>
-      <name>/u/Baumbauer1</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/np8ps3xf02bi1.jpeg" alt="Happy new years, Doomsday DCP just leaked" loading="lazy"&gt; &lt;a href="https://i.redd.it/np8ps3xf02bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yypox3/happy_new_years_doomsday_dcp_just_leaked/"/>
-    <link href="https://i.redd.it/np8ps3xf02bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2027-01-01T08:28:21.012000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yyou9z/irc_is_it_alive/</id>
-    <title>IRC! Is it alive?</title>
-    <updated>2027-01-01T07:31:48.474000+00:00</updated>
-    <author>
-      <name>/u/kyree2</name>
-    </author>
-    <content type="html">I was on IRC in the late 1990s, miss the chit chat aspect. Anywhere to experience that again?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yyou9z/irc_is_it_alive/"/>
-    <published>2027-01-01T07:31:48.474000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yynwok/sharing_fox_nation_subscription_for_raf/</id>
-    <title>Sharing Fox Nation subscription for RAF?</title>
-    <updated>2027-01-01T06:31:11.178000+00:00</updated>
-    <author>
-      <name>/u/Curb71</name>
-    </author>
-    <content type="html">I want to get Fox Nation for RAF just because I&amp;#x27;m tired of the streams that are always freezing up. I have a couple buddies willing to chip in on it but from what I can find online it only allows one stream at a time? any solutions for sharing a live stream?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yynwok/sharing_fox_nation_subscription_for_raf/"/>
-    <published>2027-01-01T06:31:11.178000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yynmd2/google_mullvad_vpn_ublock_lite/</id>
-    <title>Google + mullvad vpn + ublock lite</title>
-    <updated>2027-01-01T06:12:37.861000+00:00</updated>
-    <author>
-      <name>/u/Long_Personality_506</name>
-    </author>
-    <content type="html">I am a beginner but I am wondering if this is a good combination for pirating. So far, i’ve used sites such as himovies and steamrip.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yynmd2/google_mullvad_vpn_ublock_lite/"/>
-    <published>2027-01-01T06:12:37.861000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yyngi1/other_sites_like_f95zonepawchive_for/</id>
-    <title>Other sites like F95zone/Pawchive for fanbox/patreon content?</title>
-    <updated>2027-01-01T06:02:19.242000+00:00</updated>
-    <author>
-      <name>/u/Mission-Builder-1683</name>
-    </author>
-    <content type="html">I need to dig for old stuff that has been deleted by the artist themselves for various reasons (uncesored stuff deleted from fanbox, password protected stuff no longer distributed, etc) so I can complete a few of my archives. &lt;br&gt;&lt;br&gt;Are there alternatives to these?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yyngi1/other_sites_like_f95zonepawchive_for/"/>
-    <published>2027-01-01T06:02:19.242000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yylqrf/itchiogumroad_scraper/</id>
-    <title>Itch.io/gumroad scraper?</title>
-    <updated>2027-01-01T04:14:24.057000+00:00</updated>
-    <author>
-      <name>/u/Icy-Log-567</name>
-    </author>
-    <content type="html">I’ve been looking for a scraper/downloader for either/and itch.io and gumroad. Does anyone know any? (I’ve tried pawchive and kem ono (yes Ik it’s broken), but I can’t find them there). Any help would be appreciated, thanks!</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yylqrf/itchiogumroad_scraper/"/>
-    <published>2027-01-01T04:14:24.057000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yyj7zi/presumtive_tax_on_storage/</id>
-    <title>Presumtive tax on storage.</title>
-    <updated>2027-01-01T01:40:56.247000+00:00</updated>
-    <author>
-      <name>/u/Fanastik</name>
-    </author>
-    <content type="html">We have whats called a &amp;quot;Tape&amp;quot; tax sins the old days of recording from the radio or copy tapes.. &lt;br&gt;&lt;br&gt;Now it includes all media with a memory. That will distribute the money to media creators world wide. &lt;br&gt;&lt;br&gt;Is there then any way to get prosecuted for being in possession when i paid the so called &amp;quot;stim tax&amp;quot;(local name)?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yyj7zi/presumtive_tax_on_storage/"/>
-    <published>2027-01-01T01:40:56.247000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yyix9i/piracy_is_a_crime/</id>
-    <title>Piracy Is A Crime</title>
-    <updated>2027-01-01T01:22:47.661000+00:00</updated>
-    <author>
-      <name>/u/SpinachOver640</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/cl4ia5kiwzai1.jpeg" alt="Piracy Is A Crime" loading="lazy"&gt; &lt;a href="https://i.redd.it/cl4ia5kiwzai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yyix9i/piracy_is_a_crime/"/>
-    <link href="https://i.redd.it/cl4ia5kiwzai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2027-01-01T01:22:47.661000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yyig6q/is_it_me_or_have_english_cams_diminished_lately/</id>
-    <title>Is it me or have english cams diminished lately</title>
-    <updated>2027-01-01T00:55:22.412000+00:00</updated>
-    <author>
-      <name>/u/RedOnTheHead-86</name>
-    </author>
-    <content type="html">I remember there basically always being at least a tolerable english language cam within a couple days of a release and now it&amp;#x27;s like weeks of only a russian or other language cam. Some big crackdown happen at US theaters or something?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yyig6q/is_it_me_or_have_english_cams_diminished_lately/"/>
-    <published>2027-01-01T00:55:22.412000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yyhrb4/what_do_you_guys_use_to_check_for_potential/</id>
-    <title>What do you guys use to check for potential viruses?</title>
-    <updated>2027-01-01T00:15:44.418000+00:00</updated>
-    <author>
-      <name>/u/AralusShadow</name>
-    </author>
-    <content type="html">Let’s say I download something from DownloadPirate, FileCR, or any other website. What precautions do you guys take before opening or running the downloaded file? How do you check if it’s safe, and what steps do you take afterward to ensure your computer is secure and hasn’t been compromised?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yyhrb4/what_do_you_guys_use_to_check_for_potential/"/>
-    <published>2027-01-01T00:15:44.418000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yyhpgt/live_feeds_for_cnn_tonight/</id>
-    <title>Live feeds for CNN tonight?</title>
-    <updated>2027-01-01T00:12:49.946000+00:00</updated>
-    <author>
-      <name>/u/Upstairs-Chicken592</name>
-    </author>
-    <content type="html">Wanna see Andy and Andy :/ help me out please</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yyhpgt/live_feeds_for_cnn_tonight/"/>
-    <published>2027-01-01T00:12:49.946000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yyhcvs/my_country_starting_antipiracy_laws_mexico/</id>
-    <title>my country starting antipiracy laws (mexico)</title>
-    <updated>2026-12-31T23:57:22.436000+00:00</updated>
-    <author>
-      <name>/u/Kindly-List-1886</name>
-    </author>
-    <content type="html">hi, my country will start doing that on jan 1 and it seems similar to the us and canada but my issue is that because nobody cared about fighting piracy here i never got to learn how to do it correctly (i just went to download a game or a movie/series or software and that&amp;#x27;s it) &lt;br&gt;&lt;br&gt;i read the FAQ about it and from what i understand direct links don&amp;#x27;t usually trigger anything and if i use a vpn i should be fine, and that known distributors are the ones more likely to get hit than the usual person, and that one could just ignore the notices and ask to re-enable the service &lt;br&gt;&lt;br&gt;but i wanted to know what else should i keep into account or not to do and i wonder if you had some tips or knowledge that i didn&amp;#x27;t take into account if that&amp;#x27;s ok</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yyhcvs/my_country_starting_antipiracy_laws_mexico/"/>
-    <published>2026-12-31T23:57:22.436000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yygxz0/fitgirl_wishes_us_all_a_happy_new_year/</id>
-    <title>FitGirl wishes us all a Happy New Year</title>
-    <updated>2026-12-31T23:34:06.124000+00:00</updated>
-    <author>
-      <name>/u/BladePocok</name>
-    </author>
-    <content type="html">&lt;img src="https://i.ibb.co/nsGQDjcz/image.png" alt="FitGirl wishes us all a Happy New Year" loading="lazy"&gt; &lt;a href="https://i.ibb.co/nsGQDjcz/image.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yygxz0/fitgirl_wishes_us_all_a_happy_new_year/"/>
-    <link href="https://i.ibb.co/nsGQDjcz/image.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-31T23:34:06.124000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yye7rs/alternative_comic_sources_to_batcave_for_reader/</id>
-    <title>Alternative comic sources to Batcave for reader apps?</title>
-    <updated>2026-12-31T21:10:37.488000+00:00</updated>
-    <author>
-      <name>/u/Kaoskitteh</name>
-    </author>
-    <content type="html">Been using Mihon to download manga and comics to read, but comics have been troublesome. Batcave has the widest library, but has been malfunctioning for the past few days. XOXO Comics did have an equivalent selection, but it seems like a lot of their more obscure titles are still listed despite the images no longer being available. And ReadComicsOnline just doesn&amp;#x27;t have a big library in the first place when it comes to special issues and non-DC/Marvel. &lt;br&gt;&lt;br&gt;Any other big sources with functioning Mihon extensions, or am I SOL?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yye7rs/alternative_comic_sources_to_batcave_for_reader/"/>
-    <published>2026-12-31T21:10:37.488000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yydyvg/technology_books_and_courses/</id>
-    <title>Technology books and courses</title>
-    <updated>2026-12-31T20:59:23.733000+00:00</updated>
-    <author>
-      <name>/u/StatisticianStrict27</name>
-    </author>
-    <content type="html">Quais são as melhores fontes para baixar livros e cursos de tecnologia?Quais são as melhores fontes para baixar livros e cursos de tecnologia?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yydyvg/technology_books_and_courses/"/>
-    <published>2026-12-31T20:59:23.733000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yydeum/does_anyone_know_sites_or_apps_to_download_huge/</id>
-    <title>Does anyone know sites or apps  to download huge number of books?</title>
-    <updated>2026-12-31T20:31:36.359000+00:00</updated>
-    <author>
-      <name>/u/Vivid_Caregiver8804</name>
-    </author>
-    <content type="html">Does anyone know sites to download huge number of books?, I run a homelab server, and trying to get huge number of books downloaded onto it, I tried torrents but most of the links for them are dead, and aren&amp;#x27;t much torrents for them, and not much torrents for goosebumps books.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yydeum/does_anyone_know_sites_or_apps_to_download_huge/"/>
-    <published>2026-12-31T20:31:36.359000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yyayj7/steamrip_iirc_hacktoolwin32gamehackmsr_in_risk_of/</id>
-    <title>(SteamRip iirc) HackTool:Win32/GameHack!MSR in Risk of Rain Returns. I've had the game for years now, it works, and I haven't noticed anything off about my PC. More in body...</title>
-    <updated>2026-12-31T18:38:34.908000+00:00</updated>
-    <author>
-      <name>/u/Katops</name>
-    </author>
-    <content type="html">I did a full scan of my PC using Windows Defender just randomly and this is the only file that came up (it&amp;#x27;s currently quarantined.) Searching for it doesn&amp;#x27;t take me to the file however. I&amp;#x27;ve played the game in the past without issue (Steam wasn&amp;#x27;t required or anything), but now I&amp;#x27;m just trying to figure out if I&amp;#x27;ve had a bad file on my PC without realising it all this time? &lt;br&gt;&lt;br&gt;I&amp;#x27;m sure I saw it in the past considering that I scan and check everything after each download. I&amp;#x27;ve been away from pulling PC games for a good while now though, so I&amp;#x27;m looking to the experts to help me understand if I&amp;#x27;m good to keep it or not. &lt;br&gt;&lt;br&gt;Additional info on the file from Windows Defender: &lt;br&gt;&lt;br&gt;Container File - C:\Users\katops\Saved Games\Risk of Rain Returns\Risk of Rain Returns b13005567.7z &lt;br&gt;&lt;br&gt;File - C:\Users\katops\Saved Games\Risk of Rain Returns\Risk of Rain Returns b13005567.7z-&amp;gt;Risk of Rain Returns b13005567/OnlineFix64.dll &lt;br&gt;&lt;br&gt;Cheers, and happy new year!</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yyayj7/steamrip_iirc_hacktoolwin32gamehackmsr_in_risk_of/"/>
-    <published>2026-12-31T18:38:34.908000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yy8ocb/best_way_to_download_movies/</id>
-    <title>Best way to download movies?</title>
-    <updated>2026-12-31T16:58:19.843000+00:00</updated>
-    <author>
-      <name>/u/ActuatorOutside5256</name>
-    </author>
-    <content type="html">Let’s say I want to avoid the audio desync and constant buffering by downloading the movie instead. &lt;br&gt;&lt;br&gt;I go on HydraTV or Aether, download the movie to a USB stick, and then… what? The video is encoded in a format that only works on those platforms. &lt;br&gt;&lt;br&gt;Am I missing something here, or is that just how it works?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yy8ocb/best_way_to_download_movies/"/>
-    <published>2026-12-31T16:58:19.843000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yy5ayt/downloading_question/</id>
-    <title>Downloading Question</title>
-    <updated>2026-12-31T14:29:10.395000+00:00</updated>
-    <author>
-      <name>/u/tigers_3</name>
-    </author>
-    <content type="html">Sorry if this is the wrong place to post this but I&amp;#x27;m trying to download some video files and I keep running into problems. First Spectrum blocked pirate bay, so I installed a VPN. But it still won&amp;#x27;t download. It won&amp;#x27;t even fully load the page, it just keeps spinning that little wheel. I&amp;#x27;m using a chromebook (because I never do anything important on it so its less bad if I get a virus) and Proton VPN. &lt;br&gt;&lt;br&gt;Do i need a new VPN? Or will the Chromebook not work? Any advice would help</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yy5ayt/downloading_question/"/>
-    <published>2026-12-31T14:29:10.395000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yy56rb/has_archivebate_moved_to_a_new_address/</id>
-    <title>Has archivebate moved to a new address?</title>
-    <updated>2026-12-31T14:23:35.824000+00:00</updated>
-    <author>
-      <name>/u/MisterMeoww</name>
-    </author>
-    <content type="html">I wanted to download a video from archivebate. For some reason i kept procastinating to download the video till over a year later. Now that i looked at archivebate the whole site is gone. there was so much stuff on there! &lt;br&gt;&lt;br&gt;Now it says &amp;quot;404 not found&amp;quot; &lt;br&gt;&lt;br&gt;Could it be that the site got deleted and found a new address, like what happened to the infamous motherless site a few times? The only site that has the video i want is on recur.me but i need to pay a subscription to download it. Its so ironic they dont want you to pirate a stream that pirated. &lt;br&gt;&lt;br&gt;I tried a google chrome addon called FetchV - M3U8/HLS-videodownloader, but it couldnt download it when i clicked play. It said something like error or something. A vpn didn&amp;#x27;t work to try it again, but maybe there is some workaround to maybe get through or block the paywall? Or to download it anyway?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yy56rb/has_archivebate_moved_to_a_new_address/"/>
-    <published>2026-12-31T14:23:35.824000+00:00</published>
   </entry>
 </feed>

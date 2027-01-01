@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2027-01-01T10:06:28.730000+00:00</updated>
+  <updated>2027-01-01T10:39:31.727000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyrmzj/flutter_ui_peek_preview_flutter_screens_in_a/</id>
+    <title>Flutter UI Peek — preview Flutter screens in a phone frame in VS Code, no emulator (MIT)</title>
+    <updated>2027-01-01T10:39:31.727000+00:00</updated>
+    <author>
+      <name>/u/hidecard</name>
+    </author>
+    <content type="html">I made this because emulator boot time was eating my daily UI loop across many Flutter projects. You register screens by hand with sample data, the VS Code extension runs the preview entrypoint on Flutter Web and shows it in a phone frame beside your code; save = reload + refresh. Device sizes, light/dark, text scale 0.8–2.0x, all-devices grid, screenshot PNG. Honest limits: not an emulator replacement, native plugins need mocks, first start is slow, final test on a real phone. Marketplace: https://marketplace.visualstudio.com/items?itemName=ArkarYan.flutter-ui-peek — maker here, built with AI assistance, feedback welcome. &lt;a href="https://github.com/hidecard/flutter-ui-peek"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyrmzj/flutter_ui_peek_preview_flutter_screens_in_a/"/>
+    <published>2027-01-01T10:39:31.727000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyrhmn/infinity_bar_i_built_a_lightweight_opensource/</id>
+    <title>Infinity Bar — I built a lightweight, open-source macOS-inspired menu bar for Windows in Rust, with a built-in online music player.</title>
+    <updated>2027-01-01T10:29:33.652000+00:00</updated>
+    <author>
+      <name>/u/Normal_Passion_845</name>
+    </author>
+    <content type="html">I&amp;#x27;ve been working on a personal project called Infinity Bar, a lightweight, macOS-inspired menu bar for Windows built natively in Rust.&lt;br&gt;&lt;br&gt;I wanted to make the Windows desktop experience feel more modern and customizable without sacrificing performance.&lt;br&gt;&lt;br&gt;Key features:&lt;br&gt;&lt;br&gt;Built-in online music player — listen without opening another app or browser.&lt;br&gt;&lt;br&gt;Liquid glass effects and smooth animations.&lt;br&gt;&lt;br&gt;macOS-inspired Control Center.&lt;br&gt;&lt;br&gt;Spotlight-style search and app launcher.&lt;br&gt;&lt;br&gt;Clipboard history, screenshot tools, notes and Pomodoro timer.&lt;br&gt;&lt;br&gt;Weather and real-time system monitoring.&lt;br&gt;&lt;br&gt;Customizable themes and widgets.&lt;br&gt;&lt;br&gt;Lightweight standalone EXE (~5.4 MB).&lt;br&gt;&lt;br&gt;Automatic updates.&lt;br&gt;&lt;br&gt;It&amp;#x27;s completely free and open source, with no Electron or WebView.&lt;br&gt;&lt;br&gt;GitHub: https://github.com/harshverma-25/infinity-bar&lt;br&gt;&lt;br&gt;I&amp;#x27;ve attached a short demo video showing how it looks and works.&lt;br&gt;&lt;br&gt;I&amp;#x27;m still actively developing it and would love to hear your thoughts, especially on the design, performance, and features you&amp;#x27;d like to see in future updates.&lt;br&gt;&lt;br&gt;Feedback, suggestions, and contributions are always welcome! &lt;a href="https://github.com/harshverma-25/infinity-bar"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyrhmn/infinity_bar_i_built_a_lightweight_opensource/"/>
+    <published>2027-01-01T10:29:33.652000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyr5ce/i_forked_a_native_rust_discord_client_and_cut/</id>
     <title>I forked a native Rust Discord client and cut idle RAM from 573 MB to 154 MB</title>
@@ -16,27 +38,5 @@
     <content type="html">Official Discord idles at 573 MB across 6 processes on my machine and takes 4.28s to open a channel. I forked Discord Phoenix (Rust + GPUI, no Electron) and spent the last weeks making it daily-drivable on Windows:&lt;br&gt;&lt;br&gt;live wallpapers and GPU effects (comets, fireflies, snowfall) (6 procedural effects), custom backgrounds, themes, glass panels, Zen Mode;&lt;br&gt;&lt;br&gt;EN/RU interface and a RU↔EN keyboard layout fixer;&lt;br&gt;&lt;br&gt;memory passes: idle PrivateWS 302 → 154 MB median on a real account with wallpapers on, startup to channel 5.05s → 0.75s (removed a 2s startup timeout, allocator purge on Windows, tighter image caches).&lt;br&gt;&lt;br&gt;Benchmarks and methodology are in the repo. v0.1.4 builds for Windows, Linux and macOS: https://github.com/Naohie/aether&lt;br&gt;&lt;br&gt;Honest caveats: it&amp;#x27;s a fork, beta, and third-party clients violate Discord&amp;#x27;s Terms of Service, so there is account risk. Feedback especially welcome.&lt;br&gt;&lt;br&gt;AI disclosure: I used AI coding tools while building this fork; benchmarks were measured locally on my machine. &lt;a href="https://github.com/Naohie/aether"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyr5ce/i_forked_a_native_rust_discord_client_and_cut/"/>
     <published>2027-01-01T10:06:28.730000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyr326/1800_views_on_my_shorts_and_3_downloads_what_am_i/</id>
-    <title>1,800 views on my shorts and 3 downloads. What am I doing wrong?</title>
-    <updated>2027-01-01T10:02:17.495000+00:00</updated>
-    <author>
-      <name>/u/PictureTemporary9609</name>
-    </author>
-    <content type="html">I made a small launcher for Steam games because Steam takes forever to open on my laptop. Been posting shorts about it on YouTube since yesterday.&lt;br&gt;&lt;br&gt;One got 1k views, one got 500, one got 300. Out of all that I have 3 downloads, and at least one is probably me. My Discord has 6 people.&lt;br&gt;&lt;br&gt;The one with 1k was a little game where you pause the video to see what you have to play tonight. The ones that actually show the app did worse. So people like the videos, they just don&amp;#x27;t care about the app, or they don&amp;#x27;t know where to get it.&lt;br&gt;&lt;br&gt;I can&amp;#x27;t put clickable links in shorts, so right now it&amp;#x27;s a Discord code in the description.&lt;br&gt;&lt;br&gt;If this was yours, what would you change first? The videos, the way people get to the download, or is the app just not something people want?&lt;br&gt;&lt;br&gt;heres the project if anybody needs it https://github.com/SonditoOfficial/sondito&lt;br&gt;&lt;br&gt;tell me if the page is confusing, that&amp;#x27;s probably part of the problem &lt;a href="https://github.com/SonditoOfficial/sondito"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyr326/1800_views_on_my_shorts_and_3_downloads_what_am_i/"/>
-    <published>2027-01-01T10:02:17.495000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyqr12/honeywallpapers_a_cozy_simpler_way_to_find/</id>
-    <title>Honey-Wallpapers: a cozy, simpler way to find Wallpaper on Engine wallpapers</title>
-    <updated>2027-01-01T09:39:50.905000+00:00</updated>
-    <author>
-      <name>/u/Any_Mortgage_3982</name>
-    </author>
-    <content type="html">I kept having trouble finding wallpapers I liked in Wallpaper Engine, so I made this&lt;br&gt;&lt;br&gt;Pick a mood or type something like &amp;quot;rainy forest&amp;quot;, then press Get wallpaper and it subscribes through Steam. You can also like and dislike wallpapers to get picks closer to your taste. and there a thing for no ai wallpapers to be seen as well :)) &lt;a href="https://github.com/d4cayyy-dotcom/Honey-Wallpapers"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyqr12/honeywallpapers_a_cozy_simpler_way_to_find/"/>
-    <published>2027-01-01T09:39:50.905000+00:00</published>
   </entry>
 </feed>

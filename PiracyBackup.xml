@@ -2,10 +2,35 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/PiracyBackup/.rss</id>
   <title>r/PiracyBackup</title>
-  <updated>2027-01-01T09:34:05.827000+00:00</updated>
+  <updated>2027-01-01T10:50:07.094000+00:00</updated>
   <link href="https://www.reddit.com/r/PiracyBackup/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/PiracyBackup</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yyrss2/nabby_pro_got_taken_down_does_anyone_know_any/</id>
+    <title>Nabby Pro got taken down :( Does anyone know any similar sites?</title>
+    <updated>2027-01-01T10:50:07.094000+00:00</updated>
+    <author>
+      <name>/u/soapymerry</name>
+    </author>
+    <content type="html">I&amp;#x27;m devoed as it&amp;#x27;s genuinely been the best sites I&amp;#x27;ve ever used for watching stuff - it&amp;#x27;s just such a handy resource so I don&amp;#x27;t have to scroll between 5 different apps looking for what I want! Does anyone know of any similar sites that doesn&amp;#x27;t require a download or software?</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yyrss2/nabby_pro_got_taken_down_does_anyone_know_any/"/>
+    <published>2027-01-01T10:50:07.094000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yyrs5m/where_can_i_watch_pmmm_for_free/</id>
+    <title>Where can I watch pmmm for free?</title>
+    <updated>2027-01-01T10:49:00.648000+00:00</updated>
+    <author>
+      <name>/u/Impressive_Image_485</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/fnitc46gp2bi1.jpeg" alt="Where can I watch pmmm for free?" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yyrs5m"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yyrs5m/where_can_i_watch_pmmm_for_free/"/>
+    <link href="https://i.redd.it/fnitc46gp2bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/xu33wv6gp2bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/3t4v696gp2bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T10:49:00.648000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/PiracyBackup/comments/1yyqo1f/steamrip_es_100_seguro_gracias/</id>
     <title>¿SteamRip es 100% seguro? Gracias</title>
@@ -264,28 +289,5 @@
     <content type="html">Hi. I&amp;#x27;m new to this and i&amp;#x27;m looking for an italian audiobook. can someone tell me how can i get it and play? and if there is app for audiobooks for android like stremio?</content>
     <link href="https://www.reddit.com/r/PiracyBackup/comments/1yyc3au/how_can_i_get_language_audiobooks/"/>
     <published>2026-12-31T19:29:32.122000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yyc0xm/i_encountered_content_still_encrypted_while_using/</id>
-    <title>I encountered "content still encrypted" while using luatools to download Steam Workshop content. How should I resolve this?</title>
-    <updated>2026-12-31T19:26:27.243000+00:00</updated>
-    <author>
-      <name>/u/xbai114514</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/lyv7zxfx4yai1.png" alt="I encountered &amp;quot;content still encrypted&amp;quot; while using luatools to download Steam Workshop content. How should I resolve this?" loading="lazy"&gt; &lt;a href="https://i.redd.it/lyv7zxfx4yai1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yyc0xm/i_encountered_content_still_encrypted_while_using/"/>
-    <link href="https://i.redd.it/lyv7zxfx4yai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-31T19:26:27.243000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yybubs/help_to_download_movies_with_many_audio_tracks/</id>
-    <title>Help to download movies with many audio tracks</title>
-    <updated>2026-12-31T19:17:55.784000+00:00</updated>
-    <author>
-      <name>/u/Puzzleheaded-Gur5164</name>
-    </author>
-    <content type="html">I need help i want to download movies in mkv with subtitles in few languages and few voicetracks if someone knows sources where i can download those id be happy :D</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yybubs/help_to_download_movies_with_many_audio_tracks/"/>
-    <published>2026-12-31T19:17:55.784000+00:00</published>
   </entry>
 </feed>

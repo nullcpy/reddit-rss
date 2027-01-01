@@ -2,10 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/degoogle/.rss</id>
   <title>r/degoogle</title>
-  <updated>2027-01-01T10:10:22.964000+00:00</updated>
+  <updated>2027-01-01T10:44:47.088000+00:00</updated>
   <link href="https://www.reddit.com/r/degoogle/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/degoogle</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yyrpvx/chromium_vs_titanium_fdroid/</id>
+    <title>Chromium vs Titanium (F-Droid)</title>
+    <updated>2027-01-01T10:44:47.088000+00:00</updated>
+    <author>
+      <name>/u/Orange_Kittens7172</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/t0w7beyro2bi1.png" alt="Chromium vs Titanium (F-Droid)" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yyrpvx"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yyrpvx/chromium_vs_titanium_fdroid/"/>
+    <link href="https://i.redd.it/t0w7beyro2bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/e0llr96so2bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-01T10:44:47.088000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/degoogle/comments/1yyr7f7/fairphone_and_eos_rookie/</id>
     <title>Fairphone and /e/OS rookie</title>
@@ -290,16 +303,5 @@
     <content type="html">I don’t want a corporate to have all my data and all my history and activities on their hands. &lt;br&gt;&lt;br&gt;Any way to delete all that from their hands or all my info from the last 15/20 years or will I forever exist in their operational systems? &lt;br&gt;&lt;br&gt;I have at least three or four gmail accounts and I know for sure they are all triangulated as in, if they wanted to access my information, they could easily access them all at the same time.</content>
     <link href="https://www.reddit.com/r/degoogle/comments/1yy6h49/i_want_to_delete_all_my_google_information_if_i/"/>
     <published>2026-12-31T15:22:22.408000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yy5q8k/how_data_brokers_map_who_we_are/</id>
-    <title>How data brokers map who we are</title>
-    <updated>2026-12-31T14:49:09.052000+00:00</updated>
-    <author>
-      <name>/u/MadeInDexOfficial</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/degoogle/comments/1yy5q8k/how_data_brokers_map_who_we_are/"&gt;How data brokers map who we are&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yy5q8k/how_data_brokers_map_who_we_are/"/>
-    <published>2026-12-31T14:49:09.052000+00:00</published>
   </entry>
 </feed>
