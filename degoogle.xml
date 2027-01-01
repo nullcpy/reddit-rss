@@ -2,10 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/degoogle/.rss</id>
   <title>r/degoogle</title>
-  <updated>2027-01-01T06:44:46.812000+00:00</updated>
+  <updated>2027-01-01T10:10:22.964000+00:00</updated>
   <link href="https://www.reddit.com/r/degoogle/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/degoogle</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yyr7f7/fairphone_and_eos_rookie/</id>
+    <title>Fairphone and /e/OS rookie</title>
+    <updated>2027-01-01T10:10:22.964000+00:00</updated>
+    <author>
+      <name>/u/fingerimposexico</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/degoogle/comments/1yyr7f7/fairphone_and_eos_rookie/"&gt;Fairphone and /e/OS rookie&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yyr7f7/fairphone_and_eos_rookie/"/>
+    <published>2027-01-01T10:10:22.964000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yyquza/judge_rejects_google_meta_tiktok_bid_to_block/</id>
+    <title>Judge rejects Google, Meta, TikTok bid to block California youth social media law</title>
+    <updated>2027-01-01T09:47:23.690000+00:00</updated>
+    <author>
+      <name>/u/MadeInDexOfficial</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/degoogle/comments/1yyquza/judge_rejects_google_meta_tiktok_bid_to_block/"&gt;Judge rejects Google, Meta, TikTok bid to block California youth social media law&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yyquza/judge_rejects_google_meta_tiktok_bid_to_block/"/>
+    <published>2027-01-01T09:47:23.690000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yyqr3y/can_someone_articulate_the_actual_issue/</id>
+    <title>Can someone articulate the actual issue.</title>
+    <updated>2027-01-01T09:39:59.521000+00:00</updated>
+    <author>
+      <name>/u/eatprilosec67</name>
+    </author>
+    <content type="html">I keep asking and the best answer I got was &amp;quot;its enshitification&amp;quot; &lt;br&gt;&lt;br&gt;What is the actual issue with having to flip a switch or use shizuku or adb to install an unverified app &lt;br&gt;&lt;br&gt;When someone is upset about this, it RADIATES &amp;quot;I&amp;#x27;m a scammer and now it&amp;#x27;s hard to do my scams&amp;quot; or &amp;quot;now I can&amp;#x27;t spy on my significant other without a 24 hour wait or a computer&amp;quot; &lt;br&gt;&lt;br&gt;I do not trust Google, I do not trust big companies, but I&amp;#x27;m also not one to panic like a fucking child and get upset with the tide. &lt;br&gt;&lt;br&gt;Other than a 24 hour wait, articulate one, single, lone tangible DOWNFALL of the unverified apps restriction.&lt;br&gt;&lt;br&gt;&amp;quot;They are installing an app without my permission&amp;quot;&lt;br&gt;&lt;br&gt;Wait till you hear about the vendor partition, and cell radio and Bluetooth apps that carry over to custom roms. Are you mad at Verizon too? If you&amp;#x27;re in the US You most likely have a Verizon app on your phone, regardless of whether or not your carrier is Verizon&lt;br&gt;&lt;br&gt;&amp;quot;It&amp;#x27;s 1984 orwellian&amp;quot;&lt;br&gt;&lt;br&gt;Show me in 1984 where big brother said &lt;br&gt;&lt;br&gt;&amp;quot;go ahead and hook up your own device, you can make whatever changes you want from there&amp;quot; &lt;br&gt;&lt;br&gt;Or &lt;br&gt;&lt;br&gt;&amp;quot;If you go into settings you can disable the security big brother installed, it just takes 24 hrs&amp;quot;&lt;br&gt;&lt;br&gt;which chapter was that again??? 🤔&lt;br&gt;&lt;br&gt;I want a real, actual, articulated, tangible issue that this causes for the average person, or even the experienced dev, that isn&amp;#x27;t a 24 hour wait or an inconvenience because you have to run a command or two in adb to reverse this ORWELLIAN NIGHTMARE OF A RESTRICTION we can totally turn off. &lt;br&gt;&lt;br&gt;While you kids run off to chatgpt to try and find an explanation, I&amp;#x27;m going to say a very tangible benefit:&lt;br&gt;&lt;br&gt;Your grandma won&amp;#x27;t get scammed as easily.&lt;br&gt;what, you people don&amp;#x27;t have grandparents? Aunts/uncles?&lt;br&gt;&lt;br&gt;I have had to deal with malware apps, and remote control scams my family has got into, haven&amp;#x27;t you? Why would you not want to protect them from it???????? &lt;br&gt;&lt;br&gt;ITS NOT LIKE ITS GOING TO STAY IN YOUR CUSTOM ROM, ITS LITERALLY DISABLED WITH TWO ADB LINES ON A STOCK ROM &lt;br&gt;&lt;br&gt;SOMEONE EXPLAIN PLEASE WHY WE ARE MOUNTAINING THIS MOLEHILL &lt;br&gt;&lt;br&gt;happy new year</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yyqr3y/can_someone_articulate_the_actual_issue/"/>
+    <published>2027-01-01T09:39:59.521000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/degoogle/comments/1yyo4d3/degoog_and_low_results/</id>
     <title>Degoog and low results</title>
@@ -268,38 +301,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/degoogle/comments/1yy5q8k/how_data_brokers_map_who_we_are/"&gt;How data brokers map who we are&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/degoogle/comments/1yy5q8k/how_data_brokers_map_who_we_are/"/>
     <published>2026-12-31T14:49:09.052000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yy5grj/question_for_the_community_about_workspace_pls/</id>
-    <title>Question for the community about Workspace. Pls help.</title>
-    <updated>2026-12-31T14:36:39.865000+00:00</updated>
-    <author>
-      <name>/u/SovereignMaven</name>
-    </author>
-    <content type="html">I&amp;#x27;m not a tech person. I&amp;#x27;m a self-employed therapist in a small solo private practice atm, but I&amp;#x27;m about to hire one admin and if things go well, a couple of associates in the new year. &lt;br&gt;&lt;br&gt;I&amp;#x27;ve been using Google Workspace for two years for my small business. Only one license so far. It&amp;#x27;s been convenient up to now. I don&amp;#x27;t need much other than a space like Google Drive where I can store all my business material, and also share a couple of folders with clients so they can access resources directly without me having to email them each time. If I hire a couple of people, they&amp;#x27;ll each need their own Workspace license and access to my Drive. &lt;br&gt;&lt;br&gt;I haven&amp;#x27;t had any issues thus far. The 30GB are more than enough for my needs. Admin Console has been fairly easy to use. I ask Gemini to guide me if I get stuck with IT issues and so far that&amp;#x27;s worked fine. &lt;br&gt;&lt;br&gt;I&amp;#x27;ve been wanting to degoogle for some time. But I&amp;#x27;m not clear on what my options are for my business. I just rebranded and I want to keep my domain name and email. I also use the Calendar for everything. How hard is it for me to transfer everything to another provider? What provider is safer than Google? &lt;br&gt;&lt;br&gt;I know how to do Google Takeout and back everything up. I have an external drive and I&amp;#x27;ve already backed up everything I have and will continue to do that. I just don&amp;#x27;t know where to go and whether the new location will be safe given everything that&amp;#x27;s going on. &lt;br&gt;&lt;br&gt;I&amp;#x27;m not crazy about Microsoft products. I use a Mac and I have an iCloud account but I never use iCloud for anything other than to store everything that is not related to my work. That&amp;#x27;s where my photos are. I don&amp;#x27;t use Google Photos at all. I also don&amp;#x27;t use Google Passwords, but Apple Passwords instead, along with a separate password manager application that&amp;#x27;s offline. &lt;br&gt;&lt;br&gt;Any suggestions on what would be the best alternative to Workspace for my business? Thank you.</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yy5grj/question_for_the_community_about_workspace_pls/"/>
-    <published>2026-12-31T14:36:39.865000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yy4trb/does_anyone_use_threema_or_delta_chat/</id>
-    <title>Does anyone use Threema or Delta Chat?</title>
-    <updated>2026-12-31T14:06:34.419000+00:00</updated>
-    <author>
-      <name>/u/Analogski</name>
-    </author>
-    <content type="html">Hi, &lt;br&gt;&lt;br&gt;I am wondering if you guys use these alternative chat apps instead of whatsapp or even Signal? &lt;br&gt;&lt;br&gt;I&amp;#x27;m in the process of de-googling, but also de-meta. Or is this the wrong sub?</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yy4trb/does_anyone_use_threema_or_delta_chat/"/>
-    <published>2026-12-31T14:06:34.419000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yy4jyt/can_this_be_done/</id>
-    <title>Can this be done?</title>
-    <updated>2026-12-31T13:53:55.847000+00:00</updated>
-    <author>
-      <name>/u/kos25k</name>
-    </author>
-    <content type="html">Greetings guys.Afrer tried some ways but I can&amp;#x27;t uninstall android developer verifier on my Samsung tablet so to install the dumb one,I thought if this is possible: To download stock firmware,uncompress it,remove this specific file,recompress firmware, flash to tablet from PC,install the dumb file.</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yy4jyt/can_this_be_done/"/>
-    <published>2026-12-31T13:53:55.847000+00:00</published>
   </entry>
 </feed>

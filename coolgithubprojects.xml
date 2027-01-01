@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2027-01-01T08:00:57.626000+00:00</updated>
+  <updated>2027-01-01T10:06:28.730000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyp9pq/i_built_cutloom_an_mitlicensed_localfirst_browser/</id>
-    <title>I built Cutloom, an MIT-licensed, local-first browser video editor (CapCut alternative) — looking for feedback &amp; contributors</title>
-    <updated>2027-01-01T08:00:57.626000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyr5ce/i_forked_a_native_rust_discord_client_and_cut/</id>
+    <title>I forked a native Rust Discord client and cut idle RAM from 573 MB to 154 MB</title>
+    <updated>2027-01-01T10:06:28.730000+00:00</updated>
     <author>
-      <name>/u/YJ_GAMING12</name>
+      <name>/u/Mundane-Month-5525</name>
     </author>
-    <content type="html">I built Cutloom, an open-source, browser-based video editor inspired by CapCut&amp;#x27;s workflow. It runs completely locally with no accounts, watermarks, or cloud uploads.&lt;br&gt;&lt;br&gt;Live demo: https://yughcodesshi.github.io/cutloom/ Repo (MIT): https://github.com/yughcodesshi/cutloom&lt;br&gt;&lt;br&gt;What works right now (v1.1.0):&lt;br&gt;&lt;br&gt;Multi-track timeline (Video, Overlay, Effects, Text/Captions, Music, SFX) with drag/move across tracks, trim handles, magnetic snap, split, ripple delete, freeze frame, undo/redo, and waveform bars&lt;br&gt;&lt;br&gt;Real-time Canvas 2D preview (16:9, 9:16, 1:1, 4:5), on-canvas drag repositioning, color grading/filters, effects (grain, vignette, RGB fringe, 2.39:1 letterbox, halation, scanlines), and transitions&lt;br&gt;&lt;br&gt;Live Captions via the browser Web Speech API, paste-script auto-splitter, word-by-word karaoke highlight styles, and .srt / .vtt import &amp;amp; export&lt;br&gt;&lt;br&gt;10 built-in one-click editable templates + procedural starter clips and locally synthesized Web Audio loops/SFX so you can test immediately without uploading files&lt;br&gt;&lt;br&gt;Browser export via MediaRecorder (WebM / MP4 where supported) plus a generated local FFmpeg CLI command tab&lt;br&gt;&lt;br&gt;Known limitations (honest list):&lt;br&gt;&lt;br&gt;Browser MediaRecorder export runs in real time (not WebCodecs fast-encode yet)&lt;br&gt;&lt;br&gt;Live mic captions depend on browser Web Speech API support (Chrome/Edge/Safari)&lt;br&gt;&lt;br&gt;Imported local video files currently play silently until audio mixing is wired up&lt;br&gt;&lt;br&gt;I filed 20 real, scoped issues (8 tagged &amp;quot;good first issue&amp;quot;, 12 &amp;quot;help wanted&amp;quot;) with exact file/line pointers if anyone wants to jump in: https://github.com/yughcodesshi/cutloom/issues&lt;br&gt;&lt;br&gt;Happy to hear feedback on the UX, bugs you hit, or features you&amp;#x27;d want next. &lt;a href="https://github.com/yughcodesshi/cutloom"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyp9pq/i_built_cutloom_an_mitlicensed_localfirst_browser/"/>
-    <published>2027-01-01T08:00:57.626000+00:00</published>
+    <content type="html">Official Discord idles at 573 MB across 6 processes on my machine and takes 4.28s to open a channel. I forked Discord Phoenix (Rust + GPUI, no Electron) and spent the last weeks making it daily-drivable on Windows:&lt;br&gt;&lt;br&gt;live wallpapers and GPU effects (comets, fireflies, snowfall) (6 procedural effects), custom backgrounds, themes, glass panels, Zen Mode;&lt;br&gt;&lt;br&gt;EN/RU interface and a RU↔EN keyboard layout fixer;&lt;br&gt;&lt;br&gt;memory passes: idle PrivateWS 302 → 154 MB median on a real account with wallpapers on, startup to channel 5.05s → 0.75s (removed a 2s startup timeout, allocator purge on Windows, tighter image caches).&lt;br&gt;&lt;br&gt;Benchmarks and methodology are in the repo. v0.1.4 builds for Windows, Linux and macOS: https://github.com/Naohie/aether&lt;br&gt;&lt;br&gt;Honest caveats: it&amp;#x27;s a fork, beta, and third-party clients violate Discord&amp;#x27;s Terms of Service, so there is account risk. Feedback especially welcome.&lt;br&gt;&lt;br&gt;AI disclosure: I used AI coding tools while building this fork; benchmarks were measured locally on my machine. &lt;a href="https://github.com/Naohie/aether"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyr5ce/i_forked_a_native_rust_discord_client_and_cut/"/>
+    <published>2027-01-01T10:06:28.730000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyp3ii/whats4linux_a_native_whatsapp_desktop_client/</id>
-    <title>Whats4Linux - A native WhatsApp desktop client built with Go and GTK 4</title>
-    <updated>2027-01-01T07:49:50.065000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyr326/1800_views_on_my_shorts_and_3_downloads_what_am_i/</id>
+    <title>1,800 views on my shorts and 3 downloads. What am I doing wrong?</title>
+    <updated>2027-01-01T10:02:17.495000+00:00</updated>
     <author>
-      <name>/u/No_Engine_4080</name>
+      <name>/u/PictureTemporary9609</name>
     </author>
-    <content type="html">We got tired of keeping a WhatsApp Web tab hogging ~1GB of our precious RAM just to reply to messages, only for it to still lag painfully. So, we started building Whats4Linux. The name is just a slightly dumb pun on asking Meta &amp;quot;What&amp;#x27;s for Linux?&amp;quot;.&lt;br&gt;&lt;br&gt;Whats4linux is built with Go + GTK4 using whatsmeow under the hood, so there&amp;#x27;s no Electron. It currently averages around 200MB of RAM usage during normal use. It covers most of our daily use: media sharing, voice notes, polls, communities, channels, group admin tools, message search, notifications, tray integration, themes, and voice/video calls.&lt;br&gt;&lt;br&gt;Also supports Windows, because Meta decided to ditch its native Windows app in favour of a not so Progressive Web App. MacOS release is coming soon.&lt;br&gt;&lt;br&gt;it&amp;#x27;s unofficial and still rough around the edges, especially around edge cases in WhatsApp&amp;#x27;s protocol and UI/UX.&lt;br&gt;&lt;br&gt;We&amp;#x27;ve just released our first beta and would love for you to give it a try. Bug reports, feedback, and contributions are very welcome! &lt;a href="https://github.com/lugvitc/whats4linux/"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyp3ii/whats4linux_a_native_whatsapp_desktop_client/"/>
-    <published>2027-01-01T07:49:50.065000+00:00</published>
+    <content type="html">I made a small launcher for Steam games because Steam takes forever to open on my laptop. Been posting shorts about it on YouTube since yesterday.&lt;br&gt;&lt;br&gt;One got 1k views, one got 500, one got 300. Out of all that I have 3 downloads, and at least one is probably me. My Discord has 6 people.&lt;br&gt;&lt;br&gt;The one with 1k was a little game where you pause the video to see what you have to play tonight. The ones that actually show the app did worse. So people like the videos, they just don&amp;#x27;t care about the app, or they don&amp;#x27;t know where to get it.&lt;br&gt;&lt;br&gt;I can&amp;#x27;t put clickable links in shorts, so right now it&amp;#x27;s a Discord code in the description.&lt;br&gt;&lt;br&gt;If this was yours, what would you change first? The videos, the way people get to the download, or is the app just not something people want?&lt;br&gt;&lt;br&gt;heres the project if anybody needs it https://github.com/SonditoOfficial/sondito&lt;br&gt;&lt;br&gt;tell me if the page is confusing, that&amp;#x27;s probably part of the problem &lt;a href="https://github.com/SonditoOfficial/sondito"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyr326/1800_views_on_my_shorts_and_3_downloads_what_am_i/"/>
+    <published>2027-01-01T10:02:17.495000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyohr6/repotopromo_turn_any_github_repo_into_a_19s_promo/</id>
-    <title>repo-to-promo: Turn any GitHub repo into a 19s promo MP4 &amp; README GIF in 1 command</title>
-    <updated>2027-01-01T07:08:37.694000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyqr12/honeywallpapers_a_cozy_simpler_way_to_find/</id>
+    <title>Honey-Wallpapers: a cozy, simpler way to find Wallpaper on Engine wallpapers</title>
+    <updated>2027-01-01T09:39:50.905000+00:00</updated>
     <author>
-      <name>/u/RecipeStreet3608</name>
+      <name>/u/Any_Mortgage_3982</name>
     </author>
-    <content type="html">Got tired of spending 2 hours screen-recording and editing launch demos for every side project, so I built repo-to-promo (Python 3.10+, MIT, runs locally with zero API keys).&lt;br&gt;&lt;br&gt;GitHub: https://github.com/Srg719/repo-to-promo &lt;a href="https://github.com/Srg719/repo-to-promo"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyohr6/repotopromo_turn_any_github_repo_into_a_19s_promo/"/>
-    <published>2027-01-01T07:08:37.694000+00:00</published>
+    <content type="html">I kept having trouble finding wallpapers I liked in Wallpaper Engine, so I made this&lt;br&gt;&lt;br&gt;Pick a mood or type something like &amp;quot;rainy forest&amp;quot;, then press Get wallpaper and it subscribes through Steam. You can also like and dislike wallpapers to get picks closer to your taste. and there a thing for no ai wallpapers to be seen as well :)) &lt;a href="https://github.com/d4cayyy-dotcom/Honey-Wallpapers"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyqr12/honeywallpapers_a_cozy_simpler_way_to_find/"/>
+    <published>2027-01-01T09:39:50.905000+00:00</published>
   </entry>
 </feed>

@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2027-01-01T05:03:25.987000+00:00</updated>
+  <updated>2027-01-01T08:59:07.565000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yyq57q/turn_off_invite_to_whatsapp_in_contacts/</id>
+    <title>Turn Off “Invite to WhatsApp” in contacts</title>
+    <updated>2027-01-01T08:59:07.565000+00:00</updated>
+    <author>
+      <name>/u/deepckid</name>
+    </author>
+    <content type="html">This is an irritating feature. Anyone know how to fix it? It’s ALMOST as annoying as having NO ACCESS to your contacts unless you click to open a message.</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yyq57q/turn_off_invite_to_whatsapp_in_contacts/"/>
+    <published>2027-01-01T08:59:07.565000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yypmf0/did_whatsapp_stopped_working_for_anyone_with_a/</id>
+    <title>did whatsapp stopped working for anyone with a vulnerable version of iOS?</title>
+    <updated>2027-01-01T08:23:40.879000+00:00</updated>
+    <author>
+      <name>/u/record_only_water</name>
+    </author>
+    <content type="html">currently i&amp;#x27;m not opening the app, and just checking my messages through the web interface.</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yypmf0/did_whatsapp_stopped_working_for_anyone_with_a/"/>
+    <published>2027-01-01T08:23:40.879000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yymipk/read_receipts_are_blue_ticks_still_sent_to_the/</id>
     <title>[Read Receipts] Are blue ticks still sent to the sender if you open an unread message after 1 year?</title>
@@ -269,27 +291,5 @@
     <content type="html">So I had my old phone it has chat from 2019 so before switching to a new phone I deleted WhatsApp images, videos, and documents from the files app in android. &lt;br&gt;&lt;br&gt;I went to android/media/com.whatsapp/WhatsApp/ media and deleted everything older than 6 months. &lt;br&gt;&lt;br&gt;Then I back up my WhatsApp from the app and uninstall it. &lt;br&gt;&lt;br&gt;In my new phone when I installed whatsapp and recovered my backup all media that I deleted again came back 😮‍💨 &lt;br&gt;&lt;br&gt;What&amp;#x27;s the solution to this ?</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yxrezv/whatsapp_deleted_media_is_coming_back/"/>
     <published>2026-12-31T01:33:00.133000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yxqqhl/whatsapp_rolled_out_usernames_improved_security/</id>
-    <title>WhatsApp rolled out usernames, improved security, and new design in 2026!</title>
-    <updated>2026-12-31T01:00:03.606000+00:00</updated>
-    <author>
-      <name>/u/WABetaInfo</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1yxqqhl/whatsapp_rolled_out_usernames_improved_security/"&gt;WhatsApp rolled out usernames, improved security, and new design in 2026!&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yxqqhl/whatsapp_rolled_out_usernames_improved_security/"/>
-    <published>2026-12-31T01:00:03.606000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yxni82/the_door_is_locked_but_whatsapp_is_standing_next/</id>
-    <title>the door is locked but whatsapp is standing next to it with a clipboard</title>
-    <updated>2026-12-30T22:37:04.732000+00:00</updated>
-    <author>
-      <name>/u/Mammoth_Profession66</name>
-    </author>
-    <content type="html">Symbolic Software reverse engineered WhatsApp for Mac (27.1.19) and found a daily “Chat Lock” analytics record for how many chats you locked, how often you opened the folder, whether you hid it and whether you set a secret code. The record does not contain the code, contact names or messages. This shows what the app can record, not what Meta has actually stored about you; the researchers found no break in end-to-end encryption. The tally marks are illustrative. &lt;br&gt;&lt;br&gt;Source: https://symbolic.software/blog/2026-12-30-whatsapp/#wa-locked</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yxni82/the_door_is_locked_but_whatsapp_is_standing_next/"/>
-    <published>2026-12-30T22:37:04.732000+00:00</published>
   </entry>
 </feed>

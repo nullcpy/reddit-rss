@@ -2,10 +2,79 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/MorpheApp/.rss</id>
   <title>r/MorpheApp</title>
-  <updated>2027-01-01T08:15:09.284000+00:00</updated>
+  <updated>2027-01-01T10:19:44.746000+00:00</updated>
   <link href="https://www.reddit.com/r/MorpheApp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/MorpheApp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yyrcd4/morphing_instagram/</id>
+    <title>Morphing instagram</title>
+    <updated>2027-01-01T10:19:44.746000+00:00</updated>
+    <author>
+      <name>/u/Ready-Hunt-2419</name>
+    </author>
+    <content type="html">I wanna morphe Instagram but I also dont wanna get banned. Anyone know any patches or ways to morphe it without getting banned or near 0 risk</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyrcd4/morphing_instagram/"/>
+    <published>2027-01-01T10:19:44.746000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yyrb1m/how_to_fix_this_issue/</id>
+    <title>How to fix this issue</title>
+    <updated>2027-01-01T10:17:10.256000+00:00</updated>
+    <author>
+      <name>/u/dinoco1245</name>
+    </author>
+    <content type="html">So in my country there is something known as social media internet package but whenever i use yt morphe it does not work until i use the normal internet package (it is used for everything except social media apps ) i figured that changing the package name to com.google.android.youtube fixes the issue but now the morphe yt started crashing is there any way to fix it (i use a huawei phone from 2019)</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyrb1m/how_to_fix_this_issue/"/>
+    <published>2027-01-01T10:17:10.256000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yyqtyp/is_there_a_way_to_fix_newx_twitter_not_opening_up/</id>
+    <title>IS there a way to fix NewX Twitter not opening up posts when I click on a link?</title>
+    <updated>2027-01-01T09:45:28.844000+00:00</updated>
+    <author>
+      <name>/u/Azzyure</name>
+    </author>
+    <content type="html">For whatever reason, the NewX Twitter doesn&amp;#x27;t open up the exact post whenever I click on a link that would redirect me to the app. Is there a way to fix this, or is it a known bug I have to wait for them to fix?</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyqtyp/is_there_a_way_to_fix_newx_twitter_not_opening_up/"/>
+    <published>2027-01-01T09:45:28.844000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yyqias/can_i_change_the_frosted_glass_look_to_be_the/</id>
+    <title>Can I change the frosted glass look to be the same colour as my navigation bar?</title>
+    <updated>2027-01-01T09:23:08.620000+00:00</updated>
+    <author>
+      <name>/u/gamerman2077</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/y4a3djd7a2bi1.png" alt="Can I change the frosted glass look to be the same colour as my navigation bar?" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yyqias"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyqias/can_i_change_the_frosted_glass_look_to_be_the/"/>
+    <link href="https://i.redd.it/y4a3djd7a2bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/sw3byzk7a2bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/5scc3es7a2bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-01T09:23:08.620000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yyqe9l/help_me_find_a_gboard_app_patch_that_allows/</id>
+    <title>Help me find a GBoard app patch that allows autocorrect on the “Alphabet layout” (yes, it exists)</title>
+    <updated>2027-01-01T09:15:25.430000+00:00</updated>
+    <author>
+      <name>/u/Gravity4789</name>
+    </author>
+    <content type="html">So basically, the “Alphabet” layout is identical to the normal English QWERTY layout, except that it has more diacritic options. The catch is autocorrect doesn&amp;#x27;t apply, while swipe to type and suggestions do. &lt;br&gt;&lt;br&gt;p.s. I also want holding/swiping the w key to type a forward slash instead of the stupid backslash…</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyqe9l/help_me_find_a_gboard_app_patch_that_allows/"/>
+    <published>2027-01-01T09:15:25.430000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yyq5gh/background_play_problems/</id>
+    <title>Background play problems</title>
+    <updated>2027-01-01T08:59:35.604000+00:00</updated>
+    <author>
+      <name>/u/DKLucifer42169</name>
+    </author>
+    <content type="html">Suddenly I&amp;#x27;m having problems with background play. first I thought the latest version has problems so i downgraded from v .51 to v .50. also went back from microg spoof to vision is. still not solved.</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyq5gh/background_play_problems/"/>
+    <published>2027-01-01T08:59:35.604000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/MorpheApp/comments/1yypho6/hushgram_patch_solution/</id>
     <title>Hushgram patch solution</title>
@@ -222,74 +291,5 @@
     <content type="html">I have a ai box in my car, it&amp;#x27;s just basically a android tablet plugged in to my car&amp;#x27;s infotainment system. I have patched YT, YT music on it and it works great. My problem is that its built in Google map isn&amp;#x27;t good at all. Without using it to navigate, it won&amp;#x27;t going against where I am driving. &lt;br&gt;&lt;br&gt;I can also of course, use my phone&amp;#x27;s android auto to my car, i can have all patched apps showing up on android auto but thats the whole point I got this ai box for my car. &lt;br&gt;&lt;br&gt;I remember back then, android auto was a standalone app that we can turn it on and off on our phones until Google decided to kill it with connected with car&amp;#x27;s only. &lt;br&gt;&lt;br&gt;So my question is, is there any patched up android auto that&amp;#x27;s standalone or any alternative for it at all? &lt;br&gt;&lt;br&gt;Thank you so much</content>
     <link href="https://www.reddit.com/r/MorpheApp/comments/1yydbvm/standalone_android_auto_app/"/>
     <published>2026-12-31T20:27:25.806000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yyc0e7/will_my_ig_acc_gets_banned_if_i_used_morphe/</id>
-    <title>Will my IG acc gets banned if I used morphe modded instagram?</title>
-    <updated>2026-12-31T19:25:44.734000+00:00</updated>
-    <author>
-      <name>/u/KochiMachan69</name>
-    </author>
-    <content type="html">What the title mentions</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyc0e7/will_my_ig_acc_gets_banned_if_i_used_morphe/"/>
-    <published>2026-12-31T19:25:44.734000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yybxar/small_tip_in_case_your_youtube_captionssubtitles/</id>
-    <title>Small tip in case your Youtube captions/subtitles stop working on Youtube Morphe.</title>
-    <updated>2026-12-31T19:21:44.880000+00:00</updated>
-    <author>
-      <name>/u/Zonimity</name>
-    </author>
-    <content type="html">Sometimes your ISP will block you from seeing captions on YouTube if it deems your connection to be suspicious. In order to fix this, simply reboot your router by unplugging it from the faucet, waiting 30 seconds, and plugging it back in. Huge thanks to this guy for helping me figure this out!</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yybxar/small_tip_in_case_your_youtube_captionssubtitles/"/>
-    <published>2026-12-31T19:21:44.880000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yybpby/how_to_delete_whole_search_history_in_one_click/</id>
-    <title>How to delete whole search history in one click ? 😭</title>
-    <updated>2026-12-31T19:11:32.799000+00:00</updated>
-    <author>
-      <name>/u/Disastrous-Fuel8925</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/c36ufa2a2yai1.jpeg" alt="How to delete whole search history in one click ? 😭" loading="lazy"&gt; &lt;a href="https://i.redd.it/c36ufa2a2yai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yybpby/how_to_delete_whole_search_history_in_one_click/"/>
-    <link href="https://i.redd.it/c36ufa2a2yai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-31T19:11:32.799000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yyb6wg/802_issues_with_micro_g/</id>
-    <title>8.0.2 issues with micro G</title>
-    <updated>2026-12-31T18:48:37.957000+00:00</updated>
-    <author>
-      <name>/u/Environmental-Let937</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/scxmpwu6yxai1.jpeg" alt="8.0.2 issues with micro G" loading="lazy"&gt; &lt;a href="https://i.redd.it/scxmpwu6yxai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyb6wg/802_issues_with_micro_g/"/>
-    <link href="https://i.redd.it/scxmpwu6yxai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-31T18:48:37.957000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yyaw36/trying_the_instagram_morphe/</id>
-    <title>Trying the Instagram morphe</title>
-    <updated>2026-12-31T18:35:31.716000+00:00</updated>
-    <author>
-      <name>/u/whoopest_negro69</name>
-    </author>
-    <content type="html">Back on IG for the first time in 6 months, this time using Morphe. &lt;br&gt;&lt;br&gt;I’ve been perma-banned multiple times on vanilla IG over some &amp;#x27;integrity&amp;#x27; rule, to the point where new accounts get flagged the second I make them. Morphe actually worked and let me in. &lt;br&gt;&lt;br&gt;Still seeing people on this sub get banned with it though, so I&amp;#x27;m not gonna get my hopes up. I&amp;#x27;m giving Meta&amp;#x27;s AI about a week before it flags me again.</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyaw36/trying_the_instagram_morphe/"/>
-    <published>2026-12-31T18:35:31.716000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yy9zbj/issues_with_the_latest_patches/</id>
-    <title>Issues with the latest patches</title>
-    <updated>2026-12-31T17:55:06.057000+00:00</updated>
-    <author>
-      <name>/u/CuppaSippingPenguin</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/5cojjg79oxai1.png" alt="Issues with the latest patches" loading="lazy"&gt; &lt;a href="https://i.redd.it/5cojjg79oxai1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy9zbj/issues_with_the_latest_patches/"/>
-    <link href="https://i.redd.it/5cojjg79oxai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-31T17:55:06.057000+00:00</published>
   </entry>
 </feed>

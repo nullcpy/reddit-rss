@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/linuxquestions/.rss</id>
   <title>r/linuxquestions</title>
-  <updated>2027-01-01T06:44:26.259000+00:00</updated>
+  <updated>2027-01-01T09:23:59.541000+00:00</updated>
   <link href="https://www.reddit.com/r/linuxquestions/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/linuxquestions</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yyqiq2/i_have_a_usb_that_i_cant_wipe_after_i_used_it_to/</id>
+    <title>I have a USB that I can't wipe after I used it to install my OS, I'd like to use it for other things.</title>
+    <updated>2027-01-01T09:23:59.541000+00:00</updated>
+    <author>
+      <name>/u/CalenCC</name>
+    </author>
+    <content type="html">When I right click the USB that shows up in my file manager, under the removable devices section, it doesn&amp;#x27;t list the full 16gb (the size of the usb), and instead lists the size of the distro. The option to wipe (forgot the term) doesn&amp;#x27;t show up. But the full storage shows up in a software like Balena Etcher.</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyqiq2/i_have_a_usb_that_i_cant_wipe_after_i_used_it_to/"/>
+    <published>2027-01-01T09:23:59.541000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yyqgg0/do_you_think_appimages_will_rise_or_fall/</id>
+    <title>do you think appimages will rise or fall?</title>
+    <updated>2027-01-01T09:19:35.484000+00:00</updated>
+    <author>
+      <name>/u/Sudden_Ticket_</name>
+    </author>
+    <content type="html">like will more devs use it or less?</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyqgg0/do_you_think_appimages_will_rise_or_fall/"/>
+    <published>2027-01-01T09:19:35.484000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yyo46c/is_it_normal_for_displaylink_drivers_to_just/</id>
     <title>Is it normal for DisplayLink drivers to just completely fuck over device firmware?</title>
@@ -258,27 +280,5 @@
     <content type="html">Hi, I have an older notebook which i don&amp;#x27;t really use (specs listed below), I&amp;#x27;ve tried running it on mint before but wasn&amp;#x27;t really satisfied with the performance or looks, so I&amp;#x27;m looking for customizable light weight distro with which I could learn some practical things along the way. I&amp;#x27;m running dual boot kubuntu / win setup on my man pc (I noticed the typo, but i&amp;#x27;ll keep it because I find it rather amusing!!), so I&amp;#x27;m mainly briefly familiar with this distro finding myself at the very beginning of learning curve. &lt;br&gt;&lt;br&gt;Notebook specs: &lt;br&gt;&lt;br&gt;Machine: &lt;br&gt;&lt;br&gt;Type: Laptop System: HP product: HP EliteBook 745 G3 v: N/A &lt;br&gt;&lt;br&gt;date: 04/04/2017 &lt;br&gt;&lt;br&gt;CPU: &lt;br&gt;&lt;br&gt;Info: quad core model: AMD PRO A8-8600B R6 10 Compute Cores 4C+6G bits: 64 &lt;br&gt;&lt;br&gt;Speed (MHz): avg: 1199 high: 1200 min/max: 1200/1600 boost: enabled cores: &lt;br&gt;&lt;br&gt;Graphics: &lt;br&gt;&lt;br&gt;Device-1: AMD Wani [Radeon R5/R6/R7 Graphics] vendor: Hinge-Problems &lt;br&gt;&lt;br&gt;speed: 480 Mb/s lanes: 1 bus-ID: 1-1.1:3 chip-ID: 04ca:7054 class-ID: 0e02 &lt;br&gt;&lt;br&gt;Monitor-1 (worst monitor ever btw): eDP-1 mapped: eDP model: AU Optronics 0x2e3c res: 1366x768 &lt;br&gt;&lt;br&gt;Drives: 256GB M.2 SATA III SSD &lt;br&gt;&lt;br&gt;Memory: &lt;br&gt;&lt;br&gt;System RAM: total: 8 GiB available: 2x DDR3 4 GiB speed: 1600 MT/s volts &lt;br&gt;&lt;br&gt;Thank you for your ideas ^ ^</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yy0jfe/people_of_internet_which_fun_distro_to_choose_for/"/>
     <published>2026-12-31T10:01:33.181000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yy0ca0/how_can_i_fix_no_partitions_showing_up_in/</id>
-    <title>How can I fix no partitions showing up in actually installing Linux Mint?</title>
-    <updated>2026-12-31T09:48:48.519000+00:00</updated>
-    <author>
-      <name>/u/Noooooowhyy</name>
-    </author>
-    <content type="html">Hi, I&amp;#x27;m very new to Linux, and choose Linux mint but when I go through the installation window and reach the partitions part, Automated Installation is not possible (as in the next button is greyed out) and only thing I can do is Manual Partitioning, but the issue is, there are no devices to actually mount. &lt;br&gt;&lt;br&gt;I&amp;#x27;ve spent an entire night trying to fix this issue but nothing worked.</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yy0ca0/how_can_i_fix_no_partitions_showing_up_in/"/>
-    <published>2026-12-31T09:48:48.519000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yxzppd/bootable_usbs_freeze_after_grub_never_starts_live/</id>
-    <title>Bootable usbs freeze after grub, never starts live environment</title>
-    <updated>2026-12-31T09:07:54.318000+00:00</updated>
-    <author>
-      <name>/u/Haunted-Xylophone</name>
-    </author>
-    <content type="html">I&amp;#x27;m not the most savvy with Linux and I&amp;#x27;m not sure if this is the place to ask, but I have a Origin pc EON-17x, x170KM-G laptop (uses a 11600k cpu and a laptop Nvidia 3070 gpu) with Windows 10 installed that I&amp;#x27;ve been trying to reflash to Linux (tried both CachyOS and Bazzite) for a family member for two days now and every time I choose an option in the menu (grub I Think?) it completely freezes with nothing but a static white cursor in the top left. I&amp;#x27;ve waited for over an hour just to see if it will boot but it never does. &lt;br&gt;&lt;br&gt;It uses a 2020 InsydeH2O bios which means there seems to be things I can&amp;#x27;t access or change, but I have turned off everything relevant in bios plus extra and then used strange combinations out of pure desperation, there is also no hibernation or fast boot or anything turned on in windows. &lt;br&gt;&lt;br&gt;I have also tried multiple reflashes of the usb and verified nothing is wrong, I have tried two different usbs and all of the usb slots on the computer, I have tried updating bios, tried turning off the windows boot in bios to force it to boot from usb, tried unplugging the power cables and seeing if battery would fix it, tried removing quiet in the Grub menu for Bazzite, tried more things I&amp;#x27;m blanking on at the moment also. &lt;br&gt;&lt;br&gt;I&amp;#x27;m mystified, it&amp;#x27;s all the same freeze that needs the power button held down to get out of it regardless of what I try or what option I pick and I&amp;#x27;m starting to wonder if I&amp;#x27;m stupid or if these OSes are incompatible with the hardware and I haven&amp;#x27;t realised or what. I would like some suggestions or help on what to do here because I&amp;#x27;m out of ideas.</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxzppd/bootable_usbs_freeze_after_grub_never_starts_live/"/>
-    <published>2026-12-31T09:07:54.318000+00:00</published>
   </entry>
 </feed>

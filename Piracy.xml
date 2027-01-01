@@ -2,10 +2,78 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2027-01-01T07:31:48.474000+00:00</updated>
+  <updated>2027-01-01T10:00:57.781000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yyr27n/ps4_roms_knack_1_and_2/</id>
+    <title>PS4 ROMs, Knack 1 and 2</title>
+    <updated>2027-01-01T10:00:57.781000+00:00</updated>
+    <author>
+      <name>/u/Lucas_Seilagarai</name>
+    </author>
+    <content type="html">I apologize if this has already been said before, but I can&amp;#x27;t find any ROM site that has these two games. If anyone could recommend one that does, I would appreciate it.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yyr27n/ps4_roms_knack_1_and_2/"/>
+    <published>2027-01-01T10:00:57.781000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yyqx96/csrinru_wont_load_for_the_past_20_hours/</id>
+    <title>csrinru won't load for the past 20 hours</title>
+    <updated>2027-01-01T09:51:48.702000+00:00</updated>
+    <author>
+      <name>/u/Erectile0Dysfunction</name>
+    </author>
+    <content type="html">I&amp;#x27;m having trouble with opening csrinru. browser window shows it loading, but after a few seconds i get a firefox error. worked just fine less than a day ago. &lt;br&gt;&lt;br&gt;i&amp;#x27;ve tried setting up 1.1.1.1 dns, switching to chrome and edge and clearing cookies, didn&amp;#x27;t work</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yyqx96/csrinru_wont_load_for_the_past_20_hours/"/>
+    <published>2027-01-01T09:51:48.702000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yyq4ga/made_for_10yr_olds_btw/</id>
+    <title>Made for 10yr olds btw</title>
+    <updated>2027-01-01T08:57:43.244000+00:00</updated>
+    <author>
+      <name>/u/ar_torres</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/gminvrjm52bi1.png" alt="Made for 10yr olds btw" loading="lazy"&gt; &lt;a href="https://i.redd.it/gminvrjm52bi1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yyq4ga/made_for_10yr_olds_btw/"/>
+    <link href="https://i.redd.it/gminvrjm52bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-01T08:57:43.244000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yypynj/i_just_tried_to_dl_mirc_since_1998/</id>
+    <title>I just tried to DL mIRC since 1998..</title>
+    <updated>2027-01-01T08:46:39.238000+00:00</updated>
+    <author>
+      <name>/u/kyree2</name>
+    </author>
+    <content type="html">why is it making me pay? is it legit?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yypynj/i_just_tried_to_dl_mirc_since_1998/"/>
+    <published>2027-01-01T08:46:39.238000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yypryr/is_it_possible_to_find_imax_1431_movies_digitally/</id>
+    <title>Is it possible to find IMAX 1.43:1 movies digitally?</title>
+    <updated>2027-01-01T08:33:53.634000+00:00</updated>
+    <author>
+      <name>/u/PuzzledChoice444</name>
+    </author>
+    <content type="html">Basically just the title, I want to know whether it exists</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yypryr/is_it_possible_to_find_imax_1431_movies_digitally/"/>
+    <published>2027-01-01T08:33:53.634000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yypox3/happy_new_years_doomsday_dcp_just_leaked/</id>
+    <title>Happy new years, Doomsday DCP just leaked</title>
+    <updated>2027-01-01T08:28:21.012000+00:00</updated>
+    <author>
+      <name>/u/Baumbauer1</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/np8ps3xf02bi1.jpeg" alt="Happy new years, Doomsday DCP just leaked" loading="lazy"&gt; &lt;a href="https://i.redd.it/np8ps3xf02bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yypox3/happy_new_years_doomsday_dcp_just_leaked/"/>
+    <link href="https://i.redd.it/np8ps3xf02bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T08:28:21.012000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yyou9z/irc_is_it_alive/</id>
     <title>IRC! Is it alive?</title>
@@ -216,72 +284,5 @@
     <content type="html">I wanted to download a video from archivebate. For some reason i kept procastinating to download the video till over a year later. Now that i looked at archivebate the whole site is gone. there was so much stuff on there! &lt;br&gt;&lt;br&gt;Now it says &amp;quot;404 not found&amp;quot; &lt;br&gt;&lt;br&gt;Could it be that the site got deleted and found a new address, like what happened to the infamous motherless site a few times? The only site that has the video i want is on recur.me but i need to pay a subscription to download it. Its so ironic they dont want you to pirate a stream that pirated. &lt;br&gt;&lt;br&gt;I tried a google chrome addon called FetchV - M3U8/HLS-videodownloader, but it couldnt download it when i clicked play. It said something like error or something. A vpn didn&amp;#x27;t work to try it again, but maybe there is some workaround to maybe get through or block the paywall? Or to download it anyway?</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yy56rb/has_archivebate_moved_to_a_new_address/"/>
     <published>2026-12-31T14:23:35.824000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yy477e/randomly_connecting_to_fmovies_even_when_im_not/</id>
-    <title>Randomly connecting to fmovies even when I'm not trying to?</title>
-    <updated>2026-12-31T13:36:19.331000+00:00</updated>
-    <author>
-      <name>/u/Puzzled_Employer605</name>
-    </author>
-    <content type="html">I been using fmovies recently, but I got this popup on bitdefender when I was not even on the fmovies website or had a fmovies tab open, should I be concerned?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yy477e/randomly_connecting_to_fmovies_even_when_im_not/"/>
-    <published>2026-12-31T13:36:19.331000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yy3k4m/where_can_i_read_comics_online/</id>
-    <title>Where can I read comics online?</title>
-    <updated>2026-12-31T13:03:10.422000+00:00</updated>
-    <author>
-      <name>/u/warlockzekrom</name>
-    </author>
-    <content type="html">I used to read many comics in readcomicsonline but now I can&amp;#x27;t find any other site, is there any site where they have the library of works that readcomicsonline kept cuz in terms of movie sites one dies, another new site shows up but for comics I can&amp;#x27;t find any</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yy3k4m/where_can_i_read_comics_online/"/>
-    <published>2026-12-31T13:03:10.422000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yy338x/sony_being_scummy_no_it_cant_be/</id>
-    <title>Sony? Being scummy? No it can't be!</title>
-    <updated>2026-12-31T12:37:25.772000+00:00</updated>
-    <author>
-      <name>/u/Artistic_Context_906</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/au003osy3wai1.jpeg" alt="Sony? Being scummy? No it can&amp;#x27;t be!" loading="lazy"&gt; &lt;a href="https://i.redd.it/au003osy3wai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yy338x/sony_being_scummy_no_it_cant_be/"/>
-    <link href="https://i.redd.it/au003osy3wai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-31T12:37:25.772000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yy1u05/title_kobo_epub_drm_vs_social_drm_how/</id>
-    <title>Title: Kobo EPUB ( DRM vs Social DRM) – How identifiable is a purchased ebook?</title>
-    <updated>2026-12-31T11:22:58.641000+00:00</updated>
-    <author>
-      <name>/u/FigureImmediate2892</name>
-    </author>
-    <content type="html">I&amp;#x27;m based in the Netherlands and recently noticed that Rakuten Kobo allows me to export purchased ebooks in two formats:&lt;br&gt;&lt;br&gt;DRM EPUB&lt;br&gt;&lt;br&gt;Social DRM (SDRM) EPUB&lt;br&gt;&lt;br&gt;I&amp;#x27;m trying to understand the privacy implications of both formats and how they work with Calibre. &lt;br&gt;&lt;br&gt;A few questions:&lt;br&gt;&lt;br&gt;Does Kobo&amp;#x27;s Social DRM embed the buyer&amp;#x27;s name, email address, order number or other identifying information directly into the EPUB?&lt;br&gt;&lt;br&gt;Does DRM contain identifying information in the downloaded files, or is identification primarily linked to the account?&lt;br&gt;&lt;br&gt;What personal information is normally included in standard EPUB metadata?&lt;br&gt;&lt;br&gt;Can Calibre inspect and edit ordinary EPUB metadata without affecting DRM?&lt;br&gt;&lt;br&gt;Is there a reliable way to determine what personal information a Kobo EPUB contains without bypassing its DRM?&lt;br&gt;&lt;br&gt;Are there differences between Kobo Netherlands and other regional Kobo stores regarding Social DRM?&lt;br&gt;&lt;br&gt;I&amp;#x27;m particularly interested in understanding what information is associated with a purchased EPUB and what privacy implications each export option has before sharing it with relatives. &lt;br&gt;&lt;br&gt;Is de-DRMing with calibre sufficient? &lt;br&gt;&lt;br&gt;Thanks!</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yy1u05/title_kobo_epub_drm_vs_social_drm_how/"/>
-    <published>2026-12-31T11:22:58.641000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yy1fq9/nickelodeon_cartoon_network_struggle_as_hbo/</id>
-    <title>Nickelodeon &amp; Cartoon Network Struggle as HBO Max/Paramount+ Purge Animation Ahead of 2027</title>
-    <updated>2026-12-31T10:59:18.110000+00:00</updated>
-    <author>
-      <name>/u/Justinrich2001</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/Piracy/comments/1yy1fq9/nickelodeon_cartoon_network_struggle_as_hbo/"&gt;Nickelodeon &amp;amp; Cartoon Network Struggle as HBO Max/Paramount+ Purge Animation Ahead of 2027&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yy1fq9/nickelodeon_cartoon_network_struggle_as_hbo/"/>
-    <published>2026-12-31T10:59:18.110000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yy10ay/hbo_max_pulls_animated_shows_again_this_time_in/</id>
-    <title>HBO Max Pulls Animated Shows Again, This Time in Latin America | Animation World Network</title>
-    <updated>2026-12-31T10:31:39.170000+00:00</updated>
-    <author>
-      <name>/u/Justinrich2001</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/Piracy/comments/1yy10ay/hbo_max_pulls_animated_shows_again_this_time_in/"&gt;HBO Max Pulls Animated Shows Again, This Time in Latin America | Animation World Network&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yy10ay/hbo_max_pulls_animated_shows_again_this_time_in/"/>
-    <published>2026-12-31T10:31:39.170000+00:00</published>
   </entry>
 </feed>
