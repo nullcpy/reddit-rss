@@ -2,20 +2,75 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/linuxquestions/.rss</id>
   <title>r/linuxquestions</title>
-  <updated>2027-01-01T10:51:55.489000+00:00</updated>
+  <updated>2027-01-01T13:13:47.691000+00:00</updated>
   <link href="https://www.reddit.com/r/linuxquestions/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/linuxquestions</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yyrtqy/what_are_non_mainstream_compared_to_linux_itself/</id>
-    <title>what are non mainstream (compared to linux itself) do you do on linux?</title>
-    <updated>2027-01-01T10:51:55.489000+00:00</updated>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yyu59e/need_expert_advice_and_opinion/</id>
+    <title>Need Expert Advice and Opinion</title>
+    <updated>2027-01-01T13:13:47.691000+00:00</updated>
     <author>
-      <name>/u/Sudden_Ticket_</name>
+      <name>/u/AccurateEngine93715</name>
     </author>
-    <content type="html">i have a script to automate making appimages with glibc in them and using uruntime to avoid libfuse. i didn&amp;#x27;t use it a lot but did use it and liked it . i wanted to make it to make offline datahoarding of compiled software on linux. &lt;br&gt;&lt;br&gt;im curious to hear what others do.</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyrtqy/what_are_non_mainstream_compared_to_linux_itself/"/>
-    <published>2027-01-01T10:51:55.489000+00:00</published>
+    <content type="html">I recently booted XUbuntu on a secondary laptop, an Acer Chromebook 315 but was having difficulties attempting to get in and out of safemode from the developers home screen. &lt;br&gt;&lt;br&gt;When I started having trouble and ran into issues with the Chromebook × XUbuntu, I realized Chrombook may not be the best for running a Linux distro, I booted chrome and exchanged the Chromebook and some cash for an older but seemingly more compatible 2021 Dell Latitude. &lt;br&gt;&lt;br&gt;I really like the idea of having Linux on my extra laptop, but I wasn&amp;#x27;t the biggest fan of Xubuntu. &lt;br&gt;&lt;br&gt;Because of this experience, I now have questions that im hoping some of the passionate veteran IT proffesionals/hobbyists who follow this page are able to help answer. Diving right in.&lt;br&gt;&lt;br&gt;Im wondering if you suggest another Distro that might be more secure and more robust to run and conduct codeing and cyber security operations and why?&lt;br&gt;&lt;br&gt;Which device is your overall favorite pick for compatibility and performance for said distro and why? &lt;br&gt;&lt;br&gt;2) Is a 2021 Dell Latitude 5520 FHD I-7 Windows 11pro a good/great Laptop to run said Linux Distro and why? &lt;br&gt;&lt;br&gt;What rating from 1-10 would you give this device on capability running Linux distros? &lt;br&gt;&lt;br&gt;Do you recommend a better IOT and why? &lt;br&gt;&lt;br&gt;3) Do you recommend Partitioning? VM? External hard drive? USB? Or some alternative way to run Linux distro on said device and why? &lt;br&gt;&lt;br&gt;4) There&amp;#x27;s a lot of mixed results when navigating the web about Linux Security Tools on said Linux ecosystem and sometimes firsthand experience and knowledge out weights public opinion. &lt;br&gt;&lt;br&gt;What suite, repository, or individual app(s) do you recommend for best paid/unpaid security tools and for which Linux Distro and why? &lt;br&gt;&lt;br&gt;I understand these may be some difficult questions with varying answers and opinions, but I&amp;#x27;d appreciate, when able, if you could explain when answering as I will be researching and verifying the answers and then updating thread as I go. &lt;br&gt;&lt;br&gt;Also im not an expert so please forgive me if my technical language is incorrect, Like many interested in the field im a beginner but certainly appreciate the help. &lt;br&gt;&lt;br&gt;Thank You &lt;br&gt;&lt;br&gt;Happy New Year</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyu59e/need_expert_advice_and_opinion/"/>
+    <published>2027-01-01T13:13:47.691000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yytvwl/tidyverse_for_zorin182/</id>
+    <title>tidyverse for Zorin18.2</title>
+    <updated>2027-01-01T12:59:59.094000+00:00</updated>
+    <author>
+      <name>/u/LittleMoelleuse</name>
+    </author>
+    <content type="html">Hello! I&amp;#x27;m new to linux and just installed zorin 18.2 &lt;br&gt;&lt;br&gt;I have installed R 4.6.2 and Rstudio. Now I really need to install tidyverse but I have not managed to so far, I keep getting the error: &amp;quot;configuration failed for package &amp;#x27;fs&amp;#x27; &amp;quot; because it cannot find libuv. &lt;br&gt;&lt;br&gt;I tried a few things like changing the primary CRAN repository and installing the listed libraries from the terminal instead of from R but nothing seems to work. &lt;br&gt;&lt;br&gt;Online help mostly refers to previous zorin/R versions. &lt;br&gt;&lt;br&gt;Would anyone have a solution? &lt;br&gt;&lt;br&gt;Thank you in advance and happy new year!</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yytvwl/tidyverse_for_zorin182/"/>
+    <published>2027-01-01T12:59:59.094000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yyt90p/why_does_arch_use_pacman_as_its_package_manager/</id>
+    <title>Why does arch use pacman as it's package manager?</title>
+    <updated>2027-01-01T12:22:06.793000+00:00</updated>
+    <author>
+      <name>/u/Money-Panda-1044</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/linuxquestions/comments/1yyt90p/why_does_arch_use_pacman_as_its_package_manager/"&gt;Why does arch use pacman as it&amp;#x27;s package manager?&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyt90p/why_does_arch_use_pacman_as_its_package_manager/"/>
+    <published>2027-01-01T12:22:06.793000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yyt8yk/how_often_do_you_change_distro/</id>
+    <title>How often do you change distro ?</title>
+    <updated>2027-01-01T12:22:00.128000+00:00</updated>
+    <author>
+      <name>/u/Juukamen</name>
+    </author>
+    <content type="html">Hi.&lt;br&gt;I have been running Mint since april 2024 and I have not once considered to change anything. &lt;br&gt;&lt;br&gt;Seen on diffrent reddits and it seems like changing distro is almost like a must once or twice a year.&lt;br&gt;How often do you folks change distro ?</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyt8yk/how_often_do_you_change_distro/"/>
+    <published>2027-01-01T12:22:00.128000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yyt0m4/linux_as_your_first_operating_system/</id>
+    <title>Linux as your first operating system?</title>
+    <updated>2027-01-01T12:07:40.466000+00:00</updated>
+    <author>
+      <name>/u/Seba813474</name>
+    </author>
+    <content type="html">Hi everyone! &lt;br&gt;&lt;br&gt;I&amp;#x27;ve been reading various opinions about Linux, and I&amp;#x27;m curious if there are people in this community who started their computing journey with Linux. I mean people who didn&amp;#x27;t start with Windows like I did. &lt;br&gt;&lt;br&gt;I&amp;#x27;m also interested in how old you were when you first started using Linux. &lt;br&gt;&lt;br&gt;Best regards!</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyt0m4/linux_as_your_first_operating_system/"/>
+    <published>2027-01-01T12:07:40.466000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yyshi9/linux_or_windows/</id>
+    <title>Linux or windows</title>
+    <updated>2027-01-01T11:34:31.138000+00:00</updated>
+    <author>
+      <name>/u/ElpinoForest1</name>
+    </author>
+    <content type="html">II have a laptop that I use for studying and gaming. I’m considering switching to Linux because I know it’s more lightweight and customizable, but I’m not sure if it’s compatible with Windows programs. Is it worth it? Also, would I be able to go back to Windows 10 if I wanted to?</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyshi9/linux_or_windows/"/>
+    <published>2027-01-01T11:34:31.138000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yyqiq2/i_have_a_usb_that_i_cant_wipe_after_i_used_it_to/</id>
@@ -79,7 +134,7 @@
     <author>
       <name>/u/VoidTheGamer25</name>
     </author>
-    <content type="html">I want to be able to use my Thinkpad T480&amp;#x27;s IR camera for biometric verification (to unlock the PC). I came across a guide that uses something called &amp;quot;howdy&amp;quot;. The thing is, when i try to install it (yay -S howdy) i get this same error. Always at 92%. Running arch (btw) with KDE. &lt;br&gt;&lt;br&gt;[ 88%] Building CXX object CMakeFiles/_dlib_pybind11.dir/src/rectangles.cpp.o&lt;br&gt;[ 89%] Building CXX object CMakeFiles/_dlib_pybind11.dir/src/object_detection.cpp.o&lt;br&gt;[ 90%] Building CXX object CMakeFiles/_dlib_pybind11.dir/src/shape_predictor.cpp.o&lt;br&gt;[ 91%] Building CXX object CMakeFiles/_dlib_pybind11.dir/src/correlation_tracker.cpp.o&lt;br&gt;[ 92%] Building CXX object CMakeFiles/_dlib_pybind11.dir/src/face_recognition.cpp.o&lt;br&gt;Assembler messages:&lt;br&gt;{standard input}:1012946: Warning: end of file not at end of a line; newline inserted&lt;br&gt;{standard input}:1013586: Error: no such instruction: `s&amp;#x27;&lt;br&gt;{standard input}: Error: open CFI at the end of file; missing .cfi_endproc directive&lt;br&gt;c++: fatal error: Killed signal terminated program cc1plus&lt;br&gt;compilation terminated.&lt;br&gt;make[2]: *** [CMakeFiles/_dlib_pybind11.dir/build.make:247: CMakeFiles/_dlib_pybind11.dir/src/image2.cpp.o] Error 1&lt;br&gt;make[2]: *** Waiting for unfinished jobs....&lt;br&gt;^Cmake[2]: *** Deleting file &amp;#x27;CMakeFiles/_dlib_pybind11.dir/src/face_recognition.cpp.o&amp;#x27;&lt;br&gt;make[2]: *** [CMakeFiles/_dlib_pybind11.dir/build.make:345: CMakeFiles/_dlib_pybind11.dir/src/face_recognition.cpp.o] Interrupt&lt;br&gt;make[1]: *** [CMakeFiles/Makefile2:132: CMakeFiles/_dlib_pybind11.dir/all] Interrupt&lt;br&gt;make: *** [Makefile:91: all] Interrupt&lt;br&gt;-&amp;gt; Failed to install layer, rolling up to next layer.error:error making: python-dlib - signal: killed&lt;br&gt;-&amp;gt; error making: python-dlib-context canceled&lt;br&gt;-&amp;gt; error making: howdy-context canceled&lt;br&gt;-&amp;gt; Failed to install the following packages. Manual intervention is required:&lt;br&gt;python-dlib - context canceled&lt;br&gt;howdy - context canceled&lt;br&gt;interrupted&lt;br&gt;[Void@arch-t480 ~]$&lt;br&gt;&lt;br&gt;Thanks in advance, and happy new year!</content>
+    <content type="html">I want to be able to use my Thinkpad T480&amp;#x27;s IR camera for biometric verification (to unlock the PC). I came across a guide that uses something called &amp;quot;howdy&amp;quot;. The thing is, when i try to install it (yay -S howdy) i get this same error. Always at 92%. Running arch (btw) with KDE. &lt;br&gt;&lt;br&gt;[ 88%] Building CXX object CMakeFiles/_dlib_pybind11.dir/src/rectangles.cpp.o&lt;br&gt;[ 89%] Building CXX object CMakeFiles/_dlib_pybind11.dir/src/object_detection.cpp.o&lt;br&gt;[ 90%] Building CXX object CMakeFiles/_dlib_pybind11.dir/src/shape_predictor.cpp.o&lt;br&gt;[ 91%] Building CXX object CMakeFiles/_dlib_pybind11.dir/src/correlation_tracker.cpp.o&lt;br&gt;[ 92%] Building CXX object CMakeFiles/_dlib_pybind11.dir/src/face_recognition.cpp.o&lt;br&gt;Assembler messages:&lt;br&gt;{standard input}:1012946: Warning: end of file not at end of a line; newline inserted&lt;br&gt;{standard input}:1013586: Error: no such instruction: `s&amp;#x27;&lt;br&gt;{standard input}: Error: open CFI at the end of file; missing .cfi_endproc directive&lt;br&gt;c++: fatal error: Killed signal terminated program cc1plus&lt;br&gt;compilation terminated.&lt;br&gt;make[2]: *** [CMakeFiles/_dlib_pybind11.dir/build.make:247: CMakeFiles/_dlib_pybind11.dir/src/image2.cpp.o] Error 1&lt;br&gt;make[2]: *** Waiting for unfinished jobs....&lt;br&gt;^Cmake[2]: *** Deleting file &amp;#x27;CMakeFiles/_dlib_pybind11.dir/src/face_recognition.cpp.o&amp;#x27;&lt;br&gt;make[2]: *** [CMakeFiles/_dlib_pybind11.dir/build.make:345: CMakeFiles/_dlib_pybind11.dir/src/face_recognition.cpp.o] Interrupt&lt;br&gt;make[1]: *** [CMakeFiles/Makefile2:132: CMakeFiles/_dlib_pybind11.dir/all] Interrupt&lt;br&gt;make: *** [Makefile:91: all] Interrupt&lt;br&gt;-&amp;gt; Failed to install layer, rolling up to next layer.error:error making: python-dlib - signal: killed&lt;br&gt;-&amp;gt; error making: python-dlib-context canceled&lt;br&gt;-&amp;gt; error making: howdy-context canceled&lt;br&gt;-&amp;gt; Failed to install the following packages. Manual intervention is required:&lt;br&gt;python-dlib - context canceled&lt;br&gt;howdy - context canceled&lt;br&gt;interrupted&lt;br&gt;[Void@arch-t480 ~]$&lt;br&gt;&lt;br&gt;Thanks in advance, and happy new year! &lt;br&gt;&lt;br&gt;EDIT: Solved by adding swap and using the command &lt;br&gt;&lt;br&gt;MAKEFLAGS=&amp;quot;-j1&amp;quot; yay -S howdy &lt;br&gt;&lt;br&gt;Thanks u/Free_Spring652 !!</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yyio1r/how_do_i_fix_this_issue_installing_howdy/"/>
     <published>2027-01-01T01:07:41.669000+00:00</published>
   </entry>
@@ -225,60 +280,5 @@
     <content type="html">I have tiny11 on my computer and I want to dualboot with Linux but what Linux should i use</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yy2zsd/what_linux_distro_should_i_use_for_dualbooting/"/>
     <published>2026-12-31T12:31:51.867000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yy1rul/which_linux_command_did_you_use_for_years_before/</id>
-    <title>Which Linux command did you use for years before you really understood what it does?</title>
-    <updated>2026-12-31T11:19:22.218000+00:00</updated>
-    <author>
-      <name>/u/BitReiter</name>
-    </author>
-    <content type="html">Coming from the Windows side, I notice how easy it is to copy a line from some forum, see that it works and never think about it again. chmod 777 is probably the classic, it fixes the problem and creates three new ones. I&amp;#x27;m trying to look up every flag before I hit enter, but honestly that gets old fast when you just want the thing to run. tar feels like something people memorize without ever knowing why. What was yours, and what did it turn out to actually do?</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yy1rul/which_linux_command_did_you_use_for_years_before/"/>
-    <published>2026-12-31T11:19:22.218000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yy1ega/weird_problem/</id>
-    <title>Weird problem</title>
-    <updated>2026-12-31T10:57:03.294000+00:00</updated>
-    <author>
-      <name>/u/frankdrebin7777</name>
-    </author>
-    <content type="html">I am a new linux user. Since i installed fedora, I noticed, that when i don&amp;#x27;t use my PC for certain amount of time, the screen goes blank and rgb on my keyboard and mouse stops working. When that happens, I can&amp;#x27;t do anything with my PC. I can&amp;#x27;t even force restart, because power button does not react. The only way to get my PC to work is unplugging and plugging PSU. Did someone else have that problem too? What could be the issue?</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yy1ega/weird_problem/"/>
-    <published>2026-12-31T10:57:03.294000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yy0yj5/what_photo_sorting_apps_are_out_there_for_linux/</id>
-    <title>What photo sorting apps are out there for Linux that can help me sift through duplicate photos quickly?</title>
-    <updated>2026-12-31T10:28:31.687000+00:00</updated>
-    <author>
-      <name>/u/Arrin_Snyders</name>
-    </author>
-    <content type="html">So, I&amp;#x27;m finally trying to start cleaning up my data back-ups, and by far the hardest part is sorting through the mass of photos I&amp;#x27;ve gathered over the years. My back-ups are spread across 1 computer and 2 external HDDs, drawn from 5 different PCs and laptops I&amp;#x27;ve owned over the years with lots of overlap between them as I often sloppily backed them up (usually when switching computers or reinstalling the OS) in bulk rather than trying to really organize my files beforehand. So I have a lot of redundant data takeing up space, plus it&amp;#x27;s very very hard to navigate it all. &lt;br&gt;&lt;br&gt;I need something that can detect duplicates reasonably well, and not just based on file names. So that probably means something that uses AI, ideally local even though my hardware isn&amp;#x27;t great for most models (RX 6700 XT, intel i5 11400, 32 GB DDR4 RAM). I also need something that won&amp;#x27;t simply delete duplicates on its own, I want to be able to check first. And I would like it to be free to use since I will only really use it just this one time. I just want to help me consolidate my photos into one organized library that I can then back-up and (hopefully) maintain manually going forward. &lt;br&gt;&lt;br&gt;Most of the apps I&amp;#x27;ve found seem more well suited for a home server, while I just need something that can run on my desktop with no Docker containers or anything too complicated involved. I&amp;#x27;m on Kubuntu 26.04, so it would have to be either a Flatpak/Snap, or something that can be installed on a Debian-based OS. Any suggestions?</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yy0yj5/what_photo_sorting_apps_are_out_there_for_linux/"/>
-    <published>2026-12-31T10:28:31.687000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yy0o04/how_should_a_linux_distro_handle_nts_by_default/</id>
-    <title>How should a Linux distro handle NTS by default when some networks block it?</title>
-    <updated>2026-12-31T10:09:43.885000+00:00</updated>
-    <author>
-      <name>/u/DenysESP</name>
-    </author>
-    <content type="html">I&amp;#x27;m working on a Linux distribution that hasn&amp;#x27;t had its first public release yet, and I&amp;#x27;m trying to decide on sensible defaults for time synchronization. It uses chrony, and I&amp;#x27;ve set NTS servers as the default so the time comes from authenticated sources. &lt;br&gt;&lt;br&gt;Some networks block NTS, which uses TCP port 4460 for key exchange. For those, I added plain NTP servers as a fallback. Chrony&amp;#x27;s default authselectmode mix requires an authenticated source, and in testing the clock didn&amp;#x27;t get set at all when NTS was blocked. I switched to authselectmode ignore and added trust prefer to the NTS servers. In a VM, chrony picked an NTS server normally and switched to a plain NTP server when port 4460 was blocked. &lt;br&gt;&lt;br&gt;I&amp;#x27;d like to use my own NTP Pool vendor zone for the fallback, since a distribution shouldn&amp;#x27;t use another distribution&amp;#x27;s vendor zone. I also asked the operators of the public time servers in the config whether they&amp;#x27;re OK with a distribution hardcoding their servers, even though their websites don&amp;#x27;t say you need permission. Two of them have agreed so far. &lt;br&gt;&lt;br&gt;Is plain NTP an acceptable fallback for a desktop distro, or would you rather the clock not sync at all when NTS is unavailable? And would you contact public time server operators before adding them as defaults? &lt;br&gt;&lt;br&gt;(edited with AI help)</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yy0o04/how_should_a_linux_distro_handle_nts_by_default/"/>
-    <published>2026-12-31T10:09:43.885000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yy0jfe/people_of_internet_which_fun_distro_to_choose_for/</id>
-    <title>People of internet, which fun distro to choose for older notebook?</title>
-    <updated>2026-12-31T10:01:33.181000+00:00</updated>
-    <author>
-      <name>/u/KyselaOgurka</name>
-    </author>
-    <content type="html">Hi, I have an older notebook which i don&amp;#x27;t really use (specs listed below), I&amp;#x27;ve tried running it on mint before but wasn&amp;#x27;t really satisfied with the performance or looks, so I&amp;#x27;m looking for customizable light weight distro with which I could learn some practical things along the way. I&amp;#x27;m running dual boot kubuntu / win setup on my man pc (I noticed the typo, but i&amp;#x27;ll keep it because I find it rather amusing!!), so I&amp;#x27;m mainly briefly familiar with this distro finding myself at the very beginning of learning curve. &lt;br&gt;&lt;br&gt;Notebook specs: &lt;br&gt;&lt;br&gt;Machine: &lt;br&gt;&lt;br&gt;Type: Laptop System: HP product: HP EliteBook 745 G3 v: N/A &lt;br&gt;&lt;br&gt;date: 04/04/2017 &lt;br&gt;&lt;br&gt;CPU: &lt;br&gt;&lt;br&gt;Info: quad core model: AMD PRO A8-8600B R6 10 Compute Cores 4C+6G bits: 64 &lt;br&gt;&lt;br&gt;Speed (MHz): avg: 1199 high: 1200 min/max: 1200/1600 boost: enabled cores: &lt;br&gt;&lt;br&gt;Graphics: &lt;br&gt;&lt;br&gt;Device-1: AMD Wani [Radeon R5/R6/R7 Graphics] vendor: Hinge-Problems &lt;br&gt;&lt;br&gt;speed: 480 Mb/s lanes: 1 bus-ID: 1-1.1:3 chip-ID: 04ca:7054 class-ID: 0e02 &lt;br&gt;&lt;br&gt;Monitor-1 (worst monitor ever btw): eDP-1 mapped: eDP model: AU Optronics 0x2e3c res: 1366x768 &lt;br&gt;&lt;br&gt;Drives: 256GB M.2 SATA III SSD &lt;br&gt;&lt;br&gt;Memory: &lt;br&gt;&lt;br&gt;System RAM: total: 8 GiB available: 2x DDR3 4 GiB speed: 1600 MT/s volts &lt;br&gt;&lt;br&gt;Thank you for your ideas ^ ^</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yy0jfe/people_of_internet_which_fun_distro_to_choose_for/"/>
-    <published>2026-12-31T10:01:33.181000+00:00</published>
   </entry>
 </feed>

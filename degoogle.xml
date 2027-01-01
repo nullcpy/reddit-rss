@@ -2,10 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/degoogle/.rss</id>
   <title>r/degoogle</title>
-  <updated>2027-01-01T10:44:47.088000+00:00</updated>
+  <updated>2027-01-01T12:12:46.667000+00:00</updated>
   <link href="https://www.reddit.com/r/degoogle/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/degoogle</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yyt3m7/im_very_glad_i_found_this_sub_i_need_some/</id>
+    <title>I'm very glad I found this sub. I need some recommendations, regarding excel like websites/apps (also, a rant)</title>
+    <updated>2027-01-01T12:12:46.667000+00:00</updated>
+    <author>
+      <name>/u/Spiritual_Cake_9127</name>
+    </author>
+    <content type="html">You gotta explain to me how did we arrive at this point. &lt;br&gt;&lt;br&gt;Last year I decided to give up my google subscription because I hate everything AI-related and I hate what the company has become. Everything has become dumber and more difficult to use and I hate the control they have on my &amp;quot;smart&amp;quot;phone. &lt;br&gt;&lt;br&gt;The issue that started this rant: I only have basic google so the cloud space is very limited, which is fine, because what gets uploaded on google foto, I actually download it then again on a usb month per month and try to keep it clean like this, so I can also only select what&amp;#x27;s important to keep. &lt;br&gt;&lt;br&gt;I just realised how much more connected and dependent my own gallery has become to google foto and it disgusted and enraged me so much, I&amp;#x27;m sure I never agreed for it to be like this. &lt;br&gt;&lt;br&gt;As I was trying to make space, as I can&amp;#x27;t edit my expenses file that I keep on google SHITs (humbly looking and asking suggestions for a replacement) &lt;br&gt;&lt;br&gt;I was on google photos, deleting videos of last night&amp;#x27;s celebrations, thinking &amp;quot;it&amp;#x27;s just on google photo, my own stuff is safe on the memory of my phone, as always&amp;quot; - WRONG it deleted the thing on my phone first, and the videos were still on google foto. WHY and WHAT THE FUCK? I never gave that much access to my stuff, I&amp;#x27;m sure I NEVER AGREED to this level of invasion. It never happened before! &lt;br&gt;&lt;br&gt;I tried looking for them and they were just gone from my phone, checked the bin and everything. I had to manually download MY STUFF from google foto since it was still there?! Completely backwards usage for what I was trying to do?! &lt;br&gt;&lt;br&gt;This is so stupid and it never happened before. I disabled every permit of access to my gallery (from the settings of the phone, it&amp;#x27;s impossible from Google&amp;#x27;s settings apparently!) and deleted google photo for good, fuck that shit. I really don&amp;#x27;t care about clouds anymore. &lt;br&gt;&lt;br&gt;I will just go back to download stuff from my phone directly on the pc, old style. &lt;br&gt;&lt;br&gt;I will only have to keep using password manager and gmail basically. &lt;br&gt;&lt;br&gt;Has anyone ever had this type of experience? Did I do something wrong or was google being invasive as shit changing settings with no warnings whatsoever as already happened in the past? &lt;br&gt;&lt;br&gt;More importantly, is there an excel-like app or website that you can recommend??</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yyt3m7/im_very_glad_i_found_this_sub_i_need_some/"/>
+    <published>2027-01-01T12:12:46.667000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yysznr/why_are_people_so_scared_about_google_locking/</id>
+    <title>why are people so scared about google locking down sideloading</title>
+    <updated>2027-01-01T12:06:03.420000+00:00</updated>
+    <author>
+      <name>/u/rulugg</name>
+    </author>
+    <content type="html">I had an apk on my phone already that I tried to install yet my phone still let me (android 13 though but still I had the whole thing to enable android sideloading too) install it without shizuku &lt;br&gt;&lt;br&gt;like as if nothing happened and nope I didn&amp;#x27;t complete the process for enabling sideloading either &lt;br&gt;&lt;br&gt;wasn&amp;#x27;t 2027 for having it so this sideloading decision goes live for everyone else in the world or am I wrong</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yysznr/why_are_people_so_scared_about_google_locking/"/>
+    <published>2027-01-01T12:06:03.420000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yysr72/will_my_data_get_erased_as_the_android_lockdown/</id>
+    <title>Will my data get erased as the android lockdown started?</title>
+    <updated>2027-01-01T11:51:51.960000+00:00</updated>
+    <author>
+      <name>/u/Kind_Smoke_6401</name>
+    </author>
+    <content type="html">I have a lot of games like ports and emulators. If that really happened, I’d go completely crazy for losing worth hours of gameplay...</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yysr72/will_my_data_get_erased_as_the_android_lockdown/"/>
+    <published>2027-01-01T11:51:51.960000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/degoogle/comments/1yyrpvx/chromium_vs_titanium_fdroid/</id>
     <title>Chromium vs Titanium (F-Droid)</title>
@@ -74,18 +107,6 @@
     <link href="https://www.reddit.com/r/degoogle/comments/1yynivb/hny_2027_is_the_year_to_break_up_with_big_tech/"/>
     <link href="https://i.redd.it/jhy0rd1ea1bi1.png" rel="enclosure" type="image/png"/>
     <published>2027-01-01T06:06:30.873000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yymyug/happy_2027_from_googles_middle_finger_to_yours/</id>
-    <title>Happy 2027, from Google's Middle Finger to Yours!</title>
-    <updated>2027-01-01T05:30:39.154000+00:00</updated>
-    <author>
-      <name>/u/Any_Asparagus1538</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/b9d1irkq41bi1.jpeg" alt="Happy 2027, from Google&amp;#x27;s Middle Finger to Yours!" loading="lazy"&gt; &lt;a href="https://i.redd.it/b9d1irkq41bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yymyug/happy_2027_from_googles_middle_finger_to_yours/"/>
-    <link href="https://i.redd.it/b9d1irkq41bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2027-01-01T05:30:39.154000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/degoogle/comments/1yyltxo/just_sharing_my_fdroid_apps/</id>
@@ -281,27 +302,5 @@
     <content type="html">&amp;quot;We drive traffic away from publisher&amp;#x27;s links.&amp;quot; - $$$ And we love it! $$$ &lt;a href="https://www.reddit.com/r/DeMeta/comments/1yy6uwd/meta_insiders_admitted_that_ai_is_a_huge_theft/"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/degoogle/comments/1yy6x5b/meta_insiders_admitted_that_ai_is_a_huge_theft/"/>
     <published>2026-12-31T15:42:11.254000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yy6m1l/help/</id>
-    <title>help</title>
-    <updated>2026-12-31T15:28:29.874000+00:00</updated>
-    <author>
-      <name>/u/SumerDrink</name>
-    </author>
-    <content type="html">is there any replacement for google assistant i used Google assistant&amp;#x27;s on screen translation and reverse search alot but after they forced AI in it and replaced the whole thing with gemini i uninstall it and i couldn&amp;#x27;t find any good replacements. &lt;br&gt;&lt;br&gt;i have Google lens but having to take a screenshot every time i want to translate something is unbearable</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yy6m1l/help/"/>
-    <published>2026-12-31T15:28:29.874000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yy6h49/i_want_to_delete_all_my_google_information_if_i/</id>
-    <title>I want to delete all my google information, if I delete my 15 year google account will they still keep my information? And if they do anyway, is it still worth to delete it?</title>
-    <updated>2026-12-31T15:22:22.408000+00:00</updated>
-    <author>
-      <name>/u/Fun-Implement-4198</name>
-    </author>
-    <content type="html">I don’t want a corporate to have all my data and all my history and activities on their hands. &lt;br&gt;&lt;br&gt;Any way to delete all that from their hands or all my info from the last 15/20 years or will I forever exist in their operational systems? &lt;br&gt;&lt;br&gt;I have at least three or four gmail accounts and I know for sure they are all triangulated as in, if they wanted to access my information, they could easily access them all at the same time.</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yy6h49/i_want_to_delete_all_my_google_information_if_i/"/>
-    <published>2026-12-31T15:22:22.408000+00:00</published>
   </entry>
 </feed>

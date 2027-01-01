@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/archlinux/.rss</id>
   <title>r/archlinux</title>
-  <updated>2027-01-01T09:09:49.694000+00:00</updated>
+  <updated>2027-01-01T12:21:47.393000+00:00</updated>
   <link href="https://www.reddit.com/r/archlinux/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/archlinux</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1yyt8un/why_does_arch_use_pacman_as_its_package_manager/</id>
+    <title>Why does arch use pacman as it's package manager?</title>
+    <updated>2027-01-01T12:21:47.393000+00:00</updated>
+    <author>
+      <name>/u/Money-Panda-1044</name>
+    </author>
+    <content type="html">Pretty new to arch linux and was wondering why the arch distro uses pacman specifically compared to apt or pkg. If there a reason why and how do you change package managers?</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yyt8un/why_does_arch_use_pacman_as_its_package_manager/"/>
+    <published>2027-01-01T12:21:47.393000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/archlinux/comments/1yyqb6x/krema_for_plasma_lovers/</id>
     <title>Krema for Plasma Lovers</title>
@@ -269,16 +280,5 @@
     <content type="html">I have arch, dual booted, alongside windows, and one other distro called parrot. Anyway, when I was logging onto windows for something it decided to update itself, and then my computer restarted and dumped me in the grub rescue command area thing. Can I please have some help? I have no goddamn what I’m doing or what happened…</content>
     <link href="https://www.reddit.com/r/archlinux/comments/1yvugw0/windows_broke_it_and_i_dont_know_what_to_do/"/>
     <published>2026-12-28T19:27:25.973000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/archlinux/comments/1yv6pd2/the_atheros_firmware_update_broke_my_wifi/</id>
-    <title>The atheros firmware update broke my wifi</title>
-    <updated>2026-12-27T23:56:02.883000+00:00</updated>
-    <author>
-      <name>/u/IGOLTA</name>
-    </author>
-    <content type="html">Be careful I am using the Thinkpad T14 gen 3 and the update of the wifi card firmware broke it. I downgraded and put it in IgnorePkg as a temporary solution. Disclaimer: I am not an advenced user and just want to warn others. &lt;br&gt;&lt;br&gt;I am talking about this package: &lt;br&gt;&lt;br&gt;https://archlinux.org/packages/core/any/linux-firmware-atheros/</content>
-    <link href="https://www.reddit.com/r/archlinux/comments/1yv6pd2/the_atheros_firmware_update_broke_my_wifi/"/>
-    <published>2026-12-27T23:56:02.883000+00:00</published>
   </entry>
 </feed>

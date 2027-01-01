@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2027-01-01T08:59:07.565000+00:00</updated>
+  <updated>2027-01-01T12:52:46.998000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yytrdu/my_whatsapp_banned_defnitevely/</id>
+    <title>my whatsapp banned defnitevely</title>
+    <updated>2027-01-01T12:52:46.998000+00:00</updated>
+    <author>
+      <name>/u/OverallCategory6192</name>
+    </author>
+    <content type="html">heloo i already respect th ruesl of whssap but thes days whatsapp banned my whatssup without any explaination</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yytrdu/my_whatsapp_banned_defnitevely/"/>
+    <published>2027-01-01T12:52:46.998000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yyt3sw/what_is_this_i_found_it_behind_my_daughters_bed/</id>
+    <title>What is this? I found it behind my daughter's bed open and show video of what was behind my daughter's bed</title>
+    <updated>2027-01-01T12:13:06.082000+00:00</updated>
+    <author>
+      <name>/u/mechasteve265</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/0r8tqm8tfv9i1.jpeg" alt="What is this? I found it behind my daughter&amp;#x27;s bed open and show video of what was behind my daughter&amp;#x27;s bed" loading="lazy"&gt; &lt;a href="https://www.reddit.com/r/whatisit/comments/1ytwidf/what_is_this_i_found_it_behind_my_daughters_bed/"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yyt3sw/what_is_this_i_found_it_behind_my_daughters_bed/"/>
+    <link href="https://i.redd.it/0r8tqm8tfv9i1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/pifx9n8tfv9i1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T12:13:06.082000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yyq57q/turn_off_invite_to_whatsapp_in_contacts/</id>
     <title>Turn Off “Invite to WhatsApp” in contacts</title>
@@ -268,28 +292,5 @@
     <content type="html">i got a new phone and the notifications have been showing up as usual but opening the app (and not reading the messages) used to remove the notifications but now the notification are stuck there and won’t be removed unless i open the messages, any way to change it back to how it used to be &lt;br&gt;&lt;br&gt;edit: i figured it out whatsapp -&amp;gt; you tab -&amp;gt; scroll down to notifications-&amp;gt; scroll and find the option “app icon badge”-&amp;gt; change the option to clears when you open whatsapp</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yxyy3l/new_phone_notifications_not_leaving/"/>
     <published>2026-12-31T08:17:08.980000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yxx6az/my_account_got_unbanned_but_i_cant_log_in_due_to/</id>
-    <title>My account got unbanned, but I can't log in due to this. I don't have a back up. What do I do😭</title>
-    <updated>2026-12-31T06:30:51.198000+00:00</updated>
-    <author>
-      <name>/u/Flat_Sun7393</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/xeq32vdkauai1.png" alt="My account got unbanned, but I can&amp;#x27;t log in due to this. I don&amp;#x27;t have a back up. What do I do😭" loading="lazy"&gt; &lt;a href="https://i.redd.it/xeq32vdkauai1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yxx6az/my_account_got_unbanned_but_i_cant_log_in_due_to/"/>
-    <link href="https://i.redd.it/xeq32vdkauai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-31T06:30:51.198000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yxrezv/whatsapp_deleted_media_is_coming_back/</id>
-    <title>WhatsApp deleted media is coming back</title>
-    <updated>2026-12-31T01:33:00.133000+00:00</updated>
-    <author>
-      <name>/u/Prayag-13</name>
-    </author>
-    <content type="html">So I had my old phone it has chat from 2019 so before switching to a new phone I deleted WhatsApp images, videos, and documents from the files app in android. &lt;br&gt;&lt;br&gt;I went to android/media/com.whatsapp/WhatsApp/ media and deleted everything older than 6 months. &lt;br&gt;&lt;br&gt;Then I back up my WhatsApp from the app and uninstall it. &lt;br&gt;&lt;br&gt;In my new phone when I installed whatsapp and recovered my backup all media that I deleted again came back 😮‍💨 &lt;br&gt;&lt;br&gt;What&amp;#x27;s the solution to this ?</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yxrezv/whatsapp_deleted_media_is_coming_back/"/>
-    <published>2026-12-31T01:33:00.133000+00:00</published>
   </entry>
 </feed>

@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/ActuallyOpenSource/.rss</id>
   <title>r/ActuallyOpenSource</title>
-  <updated>2027-01-01T09:09:57.654000+00:00</updated>
+  <updated>2027-01-01T12:35:40.949000+00:00</updated>
   <link href="https://www.reddit.com/r/ActuallyOpenSource/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/ActuallyOpenSource</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yyth2b/i_made_a_free_opensource_app_to_run_multiple/</id>
+    <title>I made a free, open-source app to run multiple accounts of Claude, ChatGPT and other desktop apps side by side (Mac and Windows)</title>
+    <updated>2027-01-01T12:35:40.949000+00:00</updated>
+    <author>
+      <name>/u/Illustrious_Hope_672</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/69r41foh83bi1.jpeg" alt="I made a free, open-source app to run multiple accounts of Claude, ChatGPT and other desktop apps side by side (Mac and Windows)" loading="lazy"&gt; &lt;a href="https://i.redd.it/69r41foh83bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yyth2b/i_made_a_free_opensource_app_to_run_multiple/"/>
+    <link href="https://i.redd.it/69r41foh83bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T12:35:40.949000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yyqb9y/i_built_simplemutemac_opensource_macos_global_mic/</id>
     <title>I built SimpleMuteMac – open-source macOS global mic mute with two-way meeting sync</title>
@@ -13,9 +25,9 @@
     <author>
       <name>/u/Advanced_Ferret_</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/y6pf5got72bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801393192%2CMDhkY2MzMjRjZmQyMWViYWRmYTRjYzExMzE5OGZjNzA0YzhhOTI0MWRkNmUwNzg0ZTEyOTBiMWFjY2MxNWFmOQ%3D%3D" alt="I built SimpleMuteMac – open-source macOS global mic mute with two-way meeting sync" loading="lazy"&gt; &lt;a href="https://v.redd.it/y6pf5got72bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/y6pf5got72bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801400965%2CNmRjNTI1MjQxMzUwNDNjM2QwYTcyNDc4YjlmOWNiMTc4ZWMzMzNkODRlYWVkNGY1NzU3NjIzOTZkNjNiMWM3Zg%3D%3D" alt="I built SimpleMuteMac – open-source macOS global mic mute with two-way meeting sync" loading="lazy"&gt; &lt;a href="https://v.redd.it/y6pf5got72bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yyqb9y/i_built_simplemutemac_opensource_macos_global_mic/"/>
-    <link href="https://v.redd.it/y6pf5got72bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801393192%2CMDhkY2MzMjRjZmQyMWViYWRmYTRjYzExMzE5OGZjNzA0YzhhOTI0MWRkNmUwNzg0ZTEyOTBiMWFjY2MxNWFmOQ%3D%3D"/>
+    <link href="https://v.redd.it/y6pf5got72bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801400965%2CNmRjNTI1MjQxMzUwNDNjM2QwYTcyNDc4YjlmOWNiMTc4ZWMzMzNkODRlYWVkNGY1NzU3NjIzOTZkNjNiMWM3Zg%3D%3D"/>
     <published>2027-01-01T09:09:57.654000+00:00</published>
   </entry>
   <entry>
@@ -104,9 +116,9 @@
     <author>
       <name>/u/1iFabi</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/sgxemxvzxuai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801393193%2CYTljOTFlODY3MmRmMzIyNmYzMGUyMGZmNGFkZDdjYzdmMDFkMzIxMmQ0YWE4ZWVhN2FhNjc3NTc0NmE4NjU0NA%3D%3D" alt="Vitral: pick your wallpaper from a fan across the whole screen, and the desktop takes its colours (Windows 11, Rust, GPL-3.0)" loading="lazy"&gt; &lt;a href="https://v.redd.it/sgxemxvzxuai1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/sgxemxvzxuai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801400966%2CM2M1MzAyYzM5Y2RkM2RhNjM1YTA3NDVlNTNkZjMzNmI0YjBmZWQwNzFiYTNlMjlkNTExZjE4MDRlYzI3MmE3Yw%3D%3D" alt="Vitral: pick your wallpaper from a fan across the whole screen, and the desktop takes its colours (Windows 11, Rust, GPL-3.0)" loading="lazy"&gt; &lt;a href="https://v.redd.it/sgxemxvzxuai1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yxzw26/vitral_pick_your_wallpaper_from_a_fan_across_the/"/>
-    <link href="https://v.redd.it/sgxemxvzxuai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801393193%2CYTljOTFlODY3MmRmMzIyNmYzMGUyMGZmNGFkZDdjYzdmMDFkMzIxMmQ0YWE4ZWVhN2FhNjc3NTc0NmE4NjU0NA%3D%3D"/>
+    <link href="https://v.redd.it/sgxemxvzxuai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801400966%2CM2M1MzAyYzM5Y2RkM2RhNjM1YTA3NDVlNTNkZjMzNmI0YjBmZWQwNzFiYTNlMjlkNTExZjE4MDRlYzI3MmE3Yw%3D%3D"/>
     <published>2026-12-31T09:19:07.556000+00:00</published>
   </entry>
   <entry>
@@ -231,9 +243,9 @@
     <author>
       <name>/u/LucasDelcloo</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/kg0ctzclqlai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801393193%2CMDMxZDIyZmQ0NjUxMWU3ZThkMWE2NDEyMzk4NmY3MzdkODk0MmVlMmE2NGQwOWJmY2M3MTg1MjEzNDc3NmYwMg%3D%3D" alt="Ik heb een notch voor Windows gemaakt, met een klein robotje/mascotte erin (gratis en opensource)" loading="lazy"&gt; &lt;a href="https://v.redd.it/kg0ctzclqlai1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/kg0ctzclqlai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801400966%2CMDY4ZjFhNDBjYjBlNTA4NTM1OGU3ZTM3YTViYmRmOTZmNjNmM2M2YmQxYmMyY2MyOGQzYjQxN2FkMTIxZjhmMA%3D%3D" alt="Ik heb een notch voor Windows gemaakt, met een klein robotje/mascotte erin (gratis en opensource)" loading="lazy"&gt; &lt;a href="https://v.redd.it/kg0ctzclqlai1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1ywxlpf/ik_heb_een_notch_voor_windows_gemaakt_met_een/"/>
-    <link href="https://v.redd.it/kg0ctzclqlai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801393193%2CMDMxZDIyZmQ0NjUxMWU3ZThkMWE2NDEyMzk4NmY3MzdkODk0MmVlMmE2NGQwOWJmY2M3MTg1MjEzNDc3NmYwMg%3D%3D"/>
+    <link href="https://v.redd.it/kg0ctzclqlai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801400966%2CMDY4ZjFhNDBjYjBlNTA4NTM1OGU3ZTM3YTViYmRmOTZmNjNmM2M2YmQxYmMyY2MyOGQzYjQxN2FkMTIxZjhmMA%3D%3D"/>
     <published>2026-12-30T01:44:44.158000+00:00</published>
   </entry>
   <entry>
@@ -292,17 +304,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/ActuallyOpenSource/comments/1ywkq14/athanscribe_v011_an_opensource_localfirst_burmese/"&gt;AthanScribe v0.1.1 — an open-source, local-first Burmese speech-to-text app in Rust (Tauri v2, ort, Qwen3-ASR)&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1ywkq14/athanscribe_v011_an_opensource_localfirst_burmese/"/>
     <published>2026-12-29T16:46:15.019000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yw7red/pley_a_fast_modern_media_server_december_update/</id>
-    <title>Pley, a fast modern media server - December update</title>
-    <updated>2026-12-29T05:30:30.262000+00:00</updated>
-    <author>
-      <name>/u/Zenpher</name>
-    </author>
-    <content type="html">&lt;img src="https://v.redd.it/0pzkfbgopfai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801393193%2CNTcxMDBjYWExNGVlNzVmZDQwOTkyYTM2OTZjZjI2ZmZmZDdmNWQwZGUwMTdmNWM3MTI4Nzk2YTUxODQ3Mjc1Mg%3D%3D" alt="Pley, a fast modern media server - December update" loading="lazy"&gt; &lt;a href="https://v.redd.it/0pzkfbgopfai1"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yw7red/pley_a_fast_modern_media_server_december_update/"/>
-    <link href="https://v.redd.it/0pzkfbgopfai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801393193%2CNTcxMDBjYWExNGVlNzVmZDQwOTkyYTM2OTZjZjI2ZmZmZDdmNWQwZGUwMTdmNWM3MTI4Nzk2YTUxODQ3Mjc1Mg%3D%3D"/>
-    <published>2026-12-29T05:30:30.262000+00:00</published>
   </entry>
 </feed>
