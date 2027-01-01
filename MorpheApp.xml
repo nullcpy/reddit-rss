@@ -2,10 +2,76 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/MorpheApp/.rss</id>
   <title>r/MorpheApp</title>
-  <updated>2027-01-01T14:40:10.771000+00:00</updated>
+  <updated>2027-01-01T16:10:35.950000+00:00</updated>
   <link href="https://www.reddit.com/r/MorpheApp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/MorpheApp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yyxtcl/update_gboard_rambler_enhancements_v430_private/</id>
+    <title>[Update] Gboard Rambler Enhancements v4.3.0: private dictation(Telegram's TinyASR) &amp; see what the AI changed</title>
+    <updated>2027-01-01T16:10:35.950000+00:00</updated>
+    <author>
+      <name>/u/nothinkonlyact</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/qzbp3kgwa4bi1.png" alt="[Update] Gboard Rambler Enhancements v4.3.0: private dictation(Telegram&amp;#x27;s TinyASR) &amp;amp; see what the AI changed" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yyxtcl"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyxtcl/update_gboard_rambler_enhancements_v430_private/"/>
+    <link href="https://i.redd.it/qzbp3kgwa4bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/6lmg6qmwa4bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/ntulrpowa4bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/okgbokqwa4bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/ug79oeswa4bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/i8exyeuwa4bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-01T16:10:35.950000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yyxg1s/reddit_app_can_prevent_feed_from_auto_refreshing/</id>
+    <title>reddit app can prevent feed from auto refreshing like twitter</title>
+    <updated>2027-01-01T15:55:16.070000+00:00</updated>
+    <author>
+      <name>/u/Raffamoez</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/w2m27f6684bi1.jpeg" alt="reddit app can prevent feed from auto refreshing like twitter" loading="lazy"&gt; &lt;a href="https://i.redd.it/w2m27f6684bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyxg1s/reddit_app_can_prevent_feed_from_auto_refreshing/"/>
+    <link href="https://i.redd.it/w2m27f6684bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T15:55:16.070000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yywypb/gave_vlc_a_new_look/</id>
+    <title>Gave VLC a New Look</title>
+    <updated>2027-01-01T15:33:28.405000+00:00</updated>
+    <author>
+      <name>/u/Faizaan8899</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/smxjl91a44bi1.jpeg" alt="Gave VLC a New Look" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yywypb"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yywypb/gave_vlc_a_new_look/"/>
+    <link href="https://i.redd.it/smxjl91a44bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/d8f1wd8a44bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T15:33:28.405000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yywrql/how_to_fix_this/</id>
+    <title>how to fix this?</title>
+    <updated>2027-01-01T15:24:29.766000+00:00</updated>
+    <author>
+      <name>/u/Own-Sandwich-185</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/47cd3jlo24bi1.jpeg" alt="how to fix this?" loading="lazy"&gt; &lt;a href="https://i.redd.it/47cd3jlo24bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yywrql/how_to_fix_this/"/>
+    <link href="https://i.redd.it/47cd3jlo24bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T15:24:29.766000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yywhjq/always_error_while_patching_the_mx_player_pro/</id>
+    <title>Always error while patching the MX player pro</title>
+    <updated>2027-01-01T15:11:20.222000+00:00</updated>
+    <author>
+      <name>/u/mikelit_toris</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/spu9r12c04bi1.jpeg" alt="Always error while patching the MX player pro" loading="lazy"&gt; &lt;a href="https://i.redd.it/spu9r12c04bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yywhjq/always_error_while_patching_the_mx_player_pro/"/>
+    <link href="https://i.redd.it/spu9r12c04bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T15:11:20.222000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/MorpheApp/comments/1yyvtj6/tariqs_morphe_patches_release_v100/</id>
     <title>Tariq's Morphe Patches | Release v1.0.0</title>
@@ -235,61 +301,5 @@
     <content type="html">YT Morphe insisted I install a newer Micro G and I did, and I&amp;#x27;ve also installed 8.0.1 and 8.0.2 but none of them have allowed me to sign into my account. &lt;br&gt;&lt;br&gt;I tried in the Micro G app and in YT Morphe. Huawei also didn&amp;#x27;t work. I&amp;#x27;ve uninstalled, reinstalled, restarted my phone. &lt;br&gt;&lt;br&gt;Anyone have any ideas?</content>
     <link href="https://www.reddit.com/r/MorpheApp/comments/1yykzpw/micro_g_wont_let_me_sign_in/"/>
     <published>2027-01-01T03:27:59.212000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yykxg2/is_my_pinterest_account_about_to_get_suspended/</id>
-    <title>is my Pinterest account about to get suspended</title>
-    <updated>2027-01-01T03:24:02.805000+00:00</updated>
-    <author>
-      <name>/u/itz_abhi_2005</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/wj0y7h02i0bi1.jpeg" alt="is my Pinterest account about to get suspended" loading="lazy"&gt; &lt;a href="https://i.redd.it/wj0y7h02i0bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yykxg2/is_my_pinterest_account_about_to_get_suspended/"/>
-    <link href="https://i.redd.it/wj0y7h02i0bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2027-01-01T03:24:02.805000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yyjy4r/google_lockout_info/</id>
-    <title>Google Lockout Info</title>
-    <updated>2027-01-01T02:24:52.738000+00:00</updated>
-    <author>
-      <name>/u/brittishice</name>
-    </author>
-    <content type="html">Hello, &lt;br&gt;&lt;br&gt;With Google doing what they are doing tomorrow, will Morphe still work? &lt;br&gt;&lt;br&gt;If not, what steps do I need to go through to get it to work? Or a helpful direction on where to find such info would be nice. &lt;br&gt;&lt;br&gt;I&amp;#x27;m sure this has been asked, but I&amp;#x27;m not a Reddit pro. Thank you.</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyjy4r/google_lockout_info/"/>
-    <published>2027-01-01T02:24:52.738000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yyjmey/restaurar_o_toque_na_barra_de_progresso/</id>
-    <title>Restaurar o toque na barra de progresso</title>
-    <updated>2027-01-01T02:05:10.107000+00:00</updated>
-    <author>
-      <name>/u/rsr123321</name>
-    </author>
-    <content type="html">Fui atualizar o Morphe Youtube e percebi q nas configurações removeram a opcao de toque na barra de progresso. Como restaurar esse recurso, eu acho mto fundamental. Que o admin veja esse erro</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyjmey/restaurar_o_toque_na_barra_de_progresso/"/>
-    <published>2027-01-01T02:05:10.107000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yyimhi/captions_on_by_default_for_every_video_after/</id>
-    <title>Captions on by default for every video after update</title>
-    <updated>2027-01-01T01:05:07.173000+00:00</updated>
-    <author>
-      <name>/u/WildBTK</name>
-    </author>
-    <content type="html">The base YouTube settings show they are off, but captions are on by default for every video after Morphe patch update to YT version 21.35.448. Morphe patch version is 2.8.0. How can I stop them by default?</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyimhi/captions_on_by_default_for_every_video_after/"/>
-    <published>2027-01-01T01:05:07.173000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yyhmcw/shorts_running_at_30_fps/</id>
-    <title>Shorts running at 30 fps?</title>
-    <updated>2027-01-01T00:08:09.325000+00:00</updated>
-    <author>
-      <name>/u/Pedroarak</name>
-    </author>
-    <content type="html">Hi, quick question: I just realized my shorts are running at 30 fps. I opened a short on the default app and it was super smooth, running at 60fps. The same short on morphe is clearly running at 30 fps. I tried changing the spoof stream but it didn&amp;#x27;t fix it. Any suggestions?</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyhmcw/shorts_running_at_30_fps/"/>
-    <published>2027-01-01T00:08:09.325000+00:00</published>
   </entry>
 </feed>

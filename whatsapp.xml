@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2027-01-01T14:45:49.107000+00:00</updated>
+  <updated>2027-01-01T15:47:43.866000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yyx9wm/apple_watch_notifications/</id>
+    <title>Apple Watch notifications</title>
+    <updated>2027-01-01T15:47:43.866000+00:00</updated>
+    <author>
+      <name>/u/ShashankBeligere</name>
+    </author>
+    <content type="html">So, I&amp;#x27;ve been having this issue for a while now. When I&amp;#x27;m using WhatsApp and my phone is locked, I don&amp;#x27;t receive incoming call notifications on my watch. The call only shows up on my phone, and my watch doesn&amp;#x27;t ring. Is this a bug or some kind of restriction? &lt;br&gt;&lt;br&gt;I&amp;#x27;ve also noticed that when I receive multiple messages, only one notification shows up on my watch instead of all of them, which means I could be missing messages unless I open the app. &lt;br&gt;&lt;br&gt;Cross posting to r/AppleWatch too.</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yyx9wm/apple_watch_notifications/"/>
+    <published>2027-01-01T15:47:43.866000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yyvxpg/help/</id>
     <title>Help!!!!!</title>
@@ -17,18 +28,6 @@
     <link href="https://www.reddit.com/r/whatsapp/comments/1yyvxpg/help/"/>
     <link href="https://i.redd.it/fvylfc9sv3bi1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2027-01-01T14:45:49.107000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yyuj9h/ich_wünsche_euch_allen_freaks_ein_frohes_neues/</id>
-    <title>Ich wünsche euch allen Freaks 😈 ein frohes neues Jahr 🏴‍☠️🏁🧞</title>
-    <updated>2027-01-01T13:35:33.447000+00:00</updated>
-    <author>
-      <name>/u/969ASIA969</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/cemv51vcp2bi1.jpeg" alt="Ich wünsche euch allen Freaks 😈 ein frohes neues Jahr 🏴‍☠️🏁🧞" loading="lazy"&gt; &lt;a href="https://www.reddit.com/r/BestPlayOfficial/comments/1yyrrms/wish_you_all_freaks_a_happy_new_year/"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yyuj9h/ich_wünsche_euch_allen_freaks_ein_frohes_neues/"/>
-    <link href="https://i.redd.it/cemv51vcp2bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2027-01-01T13:35:33.447000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yyu9tr/depresia/</id>
@@ -64,6 +63,17 @@
     <link href="https://i.redd.it/0r8tqm8tfv9i1.jpeg" rel="enclosure" type="image/jpeg"/>
     <link href="https://i.redd.it/pifx9n8tfv9i1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2027-01-01T12:13:06.082000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yyrxkq/whatsapp_backup/</id>
+    <title>WhatsApp backup</title>
+    <updated>2027-01-01T10:58:52.491000+00:00</updated>
+    <author>
+      <name>/u/[deleted]</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1yyrxkq/whatsapp_backup/"&gt;WhatsApp backup&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yyrxkq/whatsapp_backup/"/>
+    <published>2027-01-01T10:58:52.491000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yyq57q/turn_off_invite_to_whatsapp_in_contacts/</id>
@@ -282,17 +292,5 @@
     <link href="https://i.redd.it/7c5awa0ryvai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <link href="https://i.redd.it/xeyoua9ryvai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-31T12:08:14.229000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yy2ijv/my_whatsapp_account_got_banned/</id>
-    <title>my whatsapp account got banned</title>
-    <updated>2026-12-31T12:04:02.247000+00:00</updated>
-    <author>
-      <name>/u/Icy_Security3007</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/a0z59e60yvai1.png" alt="my whatsapp account got banned" loading="lazy"&gt; &lt;a href="https://i.redd.it/a0z59e60yvai1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yy2ijv/my_whatsapp_account_got_banned/"/>
-    <link href="https://i.redd.it/a0z59e60yvai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-31T12:04:02.247000+00:00</published>
   </entry>
 </feed>

@@ -2,10 +2,65 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/linuxquestions/.rss</id>
   <title>r/linuxquestions</title>
-  <updated>2027-01-01T13:39:54.795000+00:00</updated>
+  <updated>2027-01-01T16:13:23.349000+00:00</updated>
   <link href="https://www.reddit.com/r/linuxquestions/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/linuxquestions</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yyxvl0/what_is_the_best_opensource_game_youve_played_on/</id>
+    <title>what is the best opensource game you've played on linux(debian)</title>
+    <updated>2027-01-01T16:13:23.349000+00:00</updated>
+    <author>
+      <name>/u/mohamedibrahim456</name>
+    </author>
+    <content type="html">what is the best opensource game you&amp;#x27;ve played on linux(debian)&lt;br&gt;that actually can compared with closed source game</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyxvl0/what_is_the_best_opensource_game_youve_played_on/"/>
+    <published>2027-01-01T16:13:23.349000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yyxmsq/which_exact_files_and_folders_do_i_need_to_copy/</id>
+    <title>Which exact files and folders do I need to copy from an old machine to a new one?</title>
+    <updated>2027-01-01T16:03:00.441000+00:00</updated>
+    <author>
+      <name>/u/largelcd</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/linuxquestions/comments/1yyxmsq/which_exact_files_and_folders_do_i_need_to_copy/"&gt;Which exact files and folders do I need to copy from an old machine to a new one?&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyxmsq/which_exact_files_and_folders_do_i_need_to_copy/"/>
+    <published>2027-01-01T16:03:00.441000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yyx1pj/can_you_focus_two_windows_at_the_same_time/</id>
+    <title>Can you focus two windows at the same time?</title>
+    <updated>2027-01-01T15:37:21.159000+00:00</updated>
+    <author>
+      <name>/u/Proof-Replacement113</name>
+    </author>
+    <content type="html">I use Fedora w/ GNOME (Wayland if that helps) I was watching a yt video (on Waterfox) and taking notes in Obsidian.. now I&amp;#x27;m watching it and at times I want to hold spacebar (that temporarily 2x&amp;#x27;s the speed) or smtimes use arrow keys to seek For this I gotta keep switching the windows (even if they&amp;#x27;re side by side, I gotta switch focus) And to make it worse for sm reason when I switch back to yt I have t pause and then play by tapping the video frame with mouse for the spacebar thing to become functional again... like what So yeah.. maybe I could be typing.. but when I press arrow keys or hold spacebar it goes to yt. &lt;br&gt;&lt;br&gt;Now on second thought I realize just how bad of an idea this is, but ig I&amp;#x27;ll still post so that if someone knows a diff way to solve this, or just to discuss focusing multiple windows... &lt;br&gt;&lt;br&gt;So yeahh.. All that.</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyx1pj/can_you_focus_two_windows_at_the_same_time/"/>
+    <published>2027-01-01T15:37:21.159000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yywo5p/planning_a_norouter_linux_to_android_transfer/</id>
+    <title>Planning a no-router Linux to Android transfer tool (BLE + Wi-Fi Direct + QUIC), looking for feedback before I start</title>
+    <updated>2027-01-01T15:19:46.770000+00:00</updated>
+    <author>
+      <name>/u/harsha2910</name>
+    </author>
+    <content type="html">I&amp;#x27;m thinking about building an open-source file transfer tool between Linux and Android that doesn&amp;#x27;t rely on a shared Wi-Fi router, and I want to catch any obvious flaws before I put real time into v1. &lt;br&gt;&lt;br&gt;The main annoyance is campus or conference Wi-Fi with client isolation turned on, or just not having Wi-Fi around. LocalSend and default KDE Connect break in those spots. I know open-quickshare already does no-network transfers, which is great, though third-party Quick Share clients are tied to Google&amp;#x27;s protocol and usually stuck on &amp;quot;Everyone&amp;quot; visibility. I&amp;#x27;d rather build a small clean-room setup meant just for paired devices. &lt;br&gt;&lt;br&gt;Need feedback on this</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yywo5p/planning_a_norouter_linux_to_android_transfer/"/>
+    <published>2027-01-01T15:19:46.770000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yywhef/some_steam_games_visually_freezing_but_are_being/</id>
+    <title>Some steam games visually freezing but are being recorded fine as if they arent. [Arch KDE Wayland]</title>
+    <updated>2027-01-01T15:11:08.903000+00:00</updated>
+    <author>
+      <name>/u/Maybe_A_Zombie</name>
+    </author>
+    <content type="html">I have had this issue before with phasmophobia but now its happening really bad on &amp;quot;What Remains of Edith Finch&amp;quot;. The intro doesnt get past the part where the screen fades to the game and just freezes with the text &amp;quot;What Remains of Edith Finch&amp;quot; on the screen... BUT if I record it using steams recording feature, it shows the game playing perfectly fine. Anyone know why this happens? Any Fixes? &lt;br&gt;&lt;br&gt;Ive tried all different types of proton (GE, experimental, stable, older versions). Ive also tried updating my system and rebooting my PC and the game. Finally, I turned off steams recording, any sort of screen recording program, and turned off the steam overlay. The game DID run fine once, but soon froze again when I tried pausing during a cutscene. &lt;br&gt;&lt;br&gt;I did mention this happened with phasmophobia before so I should also probably explain what happened with that. Sometimes when I would open the steam overlay, the screen would begin flickering black and lag... slowly it would speed up the flickering until it just went black. I eventually realized the game recorded fine still as well which is so weird.</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yywhef/some_steam_games_visually_freezing_but_are_being/"/>
+    <published>2027-01-01T15:11:08.903000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yyum3m/windows_alternatives/</id>
     <title>Windows Alternatives</title>
@@ -225,60 +280,5 @@
     <content type="html">Hello all, &lt;br&gt;&lt;br&gt;I am trying to run Debian on my Asus Zenbook S16 UM5606GA, but my system keeps crashing, only making me able to move the mouse regularly. &lt;br&gt;&lt;br&gt;I am aware of the Arch page for this laptop, but it doesn’t work. I edited the grub to include amdgpu.dcdebugmask=0x610, previously using nomodeset, 0x600, 0x200, and 0x400, but all it did was give me false hope. I don’t really have an option to go back to windows because there is no device in my house running windows (except for my work laptop, but that is completely locked down). I don’t have friends so I can’t ask one of them to let me use their device to create a bootable usb. &lt;br&gt;&lt;br&gt;Does anyone else have the same cpu and igpu? How do I overcome this? I really don’t want to run windows but this $2,000 dollar laptop is basically a really pretty brick.</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yyb1fs/amd_debian_13_troubles/"/>
     <published>2026-12-31T18:42:00.169000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yya2w1/im_a_blind_developer_who_built_a_linux/</id>
-    <title>I’m a blind developer who built a Linux distribution with native screen reader support from boot to shutdown. Where can I find funding to continue  development?</title>
-    <updated>2026-12-31T17:59:36.105000+00:00</updated>
-    <author>
-      <name>/u/ctr-nouca</name>
-    </author>
-    <content type="html">I&amp;#x27;m Noushad, a blind software developer from Kerala, India. I&amp;#x27;ve worked in accessibility testing for over ten years. Using my own income and equipment, I&amp;#x27;ve built a working prototype of Accelin, an independent Linux distribution for blind and low-vision users. &lt;br&gt;&lt;br&gt;I built screen reader support directly into Accelin throughout the operating system, from boot to shutdown. That includes the boot menu, installer, sign-in screen, desktop, recovery console and shutdown controls. &lt;br&gt;&lt;br&gt;On a dual-boot computer, I can hear the names of the installed operating systems as I move through the boot menu and choose which one to start. Speech is available from the first installer screen, so I can review proposed disk changes before confirming them. Once I&amp;#x27;m signed in, I can use speech to navigate the desktop, work in applications and shut down the computer. &lt;br&gt;&lt;br&gt;Recovery matters just as much to me. If my desktop screen reader stops speaking, how do I find the controls to restart it? Accelin&amp;#x27;s Recovery and Task Manager has its own screen reader. I can use it to restart speech or close an unresponsive application while keeping my other work open. &lt;br&gt;&lt;br&gt;I also built a new screen reader, Accelin Reader, and a new accessibility framework, Accelin Core, to tackle the delay between pressing a key and hearing the result. &lt;br&gt;&lt;br&gt;Take a spreadsheet. When I move from the amount allocated to the amount spent, hearing the previous cell&amp;#x27;s value could lead me to associate a number with the wrong column. I adapted LibreOffice Calc to send the current value and its row and column headings directly to Accelin Core. Core gives priority to typing and navigation. Reader can start speaking a long cell while the rest of its text is still arriving. &lt;br&gt;&lt;br&gt;In my own testing, the sluggishness I used to experience moving between cells is gone. I&amp;#x27;d like to measure the time from a keypress to the first audible response across more applications and hardware, and have other blind users evaluate it independently. &lt;br&gt;&lt;br&gt;I completed the first demonstration on 1 December 2026. Since then I&amp;#x27;ve added a native compatibility runtime that lets me install and use selected Android apps alongside Linux applications. Wider compatibility and independent testing are still ahead. &lt;br&gt;&lt;br&gt;I&amp;#x27;m working independently and haven&amp;#x27;t received any external funding. I can no longer sustain regular development, buy the assistive devices needed for testing and prepare a public release on my own. I&amp;#x27;ve submitted an LFX Crowdfunding application with a first-year goal of USD 90,000. I&amp;#x27;m still waiting for a decision. &lt;br&gt;&lt;br&gt;The distinction that matters for grant eligibility is that the documentation and demo videos are public, while the implementation is still private. I&amp;#x27;ve committed to publishing the full source code as soon as I secure enough funding for one year of operations. &lt;br&gt;&lt;br&gt;Does anyone here have firsthand experience with grants or sponsorships that accept applications from individual developers in India at this stage? &lt;br&gt;&lt;br&gt;- Which programmes will consider a working prototype before the source is public? &lt;br&gt;&lt;br&gt;- Do any cover developer time, assistive hardware and testing with blind and low-vision users? &lt;br&gt;&lt;br&gt;- Would you recommend applying for a smaller, separately funded component first, such as the spoken boot menu? &lt;br&gt;&lt;br&gt;I&amp;#x27;m looking for programme names, eligibility details and advice from people who have applied. If you&amp;#x27;ve worked with a university or disability organisation that supports this kind of engineering, I&amp;#x27;d also appreciate an introduction. &lt;br&gt;&lt;br&gt;For context, here are the demonstrations and text descriptions: &lt;br&gt;&lt;br&gt;https://github.com/ctr-nouca/accelin-os/tree/main/docs/demos</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yya2w1/im_a_blind_developer_who_built_a_linux/"/>
-    <published>2026-12-31T17:59:36.105000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yy9mzt/my_kubuntu_vm_doesnt_have_1440p_resolution/</id>
-    <title>My kubuntu vm doesn't have 1440p resolution</title>
-    <updated>2026-12-31T17:39:38.501000+00:00</updated>
-    <author>
-      <name>/u/mr_jogurt</name>
-    </author>
-    <content type="html">I&amp;#x27;m trying to setup a vm through vm manager to create a &amp;quot;third party&amp;quot; to record some stuff including discord and a website. I don&amp;#x27;t need the full 4k resolution for the vm but 1080p feels a bit too low for what I am trying to achieve. &lt;br&gt;&lt;br&gt;My Host has a 4k screen and a vertical 1440p screen both 16:9. As I use CachyOS on my system I followed this tutorial to set everything up as it wasn&amp;#x27;t a simple download vmm and start it as I was used from windows. &lt;br&gt;&lt;br&gt;Now when trying to set the resolution in the kubuntu vm I get some normal options and some really weird ones that does not fit the main system at all: 5120x2160, 4096x2160, 3840x2160 (which is my main screens resolution), 2560x1080, 2048x1152, 1920x1440, 1920x1080 and so on down to 640x480. I tried switching the video model but the default (virtio) does give the best options. In all of them 2560x1440 is not available which is weird as both vertical and horizontal sizes are available in other aspect ratios. Is there any way I can persuade the guest to go to 1440p 16:9 or do I have to choose to go 4k overkill or 1080p instead?</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yy9mzt/my_kubuntu_vm_doesnt_have_1440p_resolution/"/>
-    <published>2026-12-31T17:39:38.501000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yy8r8t/are_people_ok_with_vibecoded_stuff/</id>
-    <title>are people ok with vibecoded stuff?</title>
-    <updated>2026-12-31T17:01:25.110000+00:00</updated>
-    <author>
-      <name>/u/nd2k7</name>
-    </author>
-    <content type="html">i want to make many projects like a linux distro vut i don&amp;#x27;t know how to code and i&amp;#x27;ve been using ai for code but i&amp;#x27;m worried it&amp;#x27;ll get hate and things for being vibe coded. i do would like to learn how to code and code it myself but unfortunately my school doesn&amp;#x27;t teach that and i can&amp;#x27;t get any classes because of my age.</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yy8r8t/are_people_ok_with_vibecoded_stuff/"/>
-    <published>2026-12-31T17:01:25.110000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yy6ij8/debian_on_macbook_pro_2017/</id>
-    <title>Debian on MacBook Pro 2017</title>
-    <updated>2026-12-31T15:24:12.352000+00:00</updated>
-    <author>
-      <name>/u/reallysickofit</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/linuxquestions/comments/1yy6ij8/debian_on_macbook_pro_2017/"&gt;Debian on MacBook Pro 2017&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yy6ij8/debian_on_macbook_pro_2017/"/>
-    <published>2026-12-31T15:24:12.352000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yy596l/new_to_linux_intel_cpu_power_limits/</id>
-    <title>NEW TO LINUX, Intel CPU power limits</title>
-    <updated>2026-12-31T14:26:42.126000+00:00</updated>
-    <author>
-      <name>/u/EvidenceOtherwise877</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/linuxquestions/comments/1yy596l/new_to_linux_intel_cpu_power_limits/"&gt;NEW TO LINUX, Intel CPU power limits&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yy596l/new_to_linux_intel_cpu_power_limits/"/>
-    <published>2026-12-31T14:26:42.126000+00:00</published>
   </entry>
 </feed>

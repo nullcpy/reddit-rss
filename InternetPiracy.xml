@@ -2,10 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/InternetPiracy/.rss</id>
   <title>r/InternetPiracy</title>
-  <updated>2027-01-01T12:41:01.718000+00:00</updated>
+  <updated>2027-01-01T15:53:59.801000+00:00</updated>
   <link href="https://www.reddit.com/r/InternetPiracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/InternetPiracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/InternetPiracy/comments/1yyxezz/primewire/</id>
+    <title>Primewire</title>
+    <updated>2027-01-01T15:53:59.801000+00:00</updated>
+    <author>
+      <name>/u/CoyoteIll1427</name>
+    </author>
+    <content type="html">Does anyone use primewire? If so is there anyway to batch-download episodes? I can’t figure it out and I’m downloading shows from the 90s to my retro app and having to download one episode at a time.</content>
+    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yyxezz/primewire/"/>
+    <published>2027-01-01T15:53:59.801000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/InternetPiracy/comments/1yyxcd2/i_ported_cloudstream_to_native_macos_and_windows/</id>
+    <title>I ported CloudStream to native macOS and Windows: a free, open-source desktop media app with a built-in player</title>
+    <updated>2027-01-01T15:50:44.759000+00:00</updated>
+    <author>
+      <name>/u/da-sonicc</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/hh9ciax274bi1.png" alt="I ported CloudStream to native macOS and Windows: a free, open-source desktop media app with a built-in player" loading="lazy"&gt; &lt;a href="https://i.redd.it/hh9ciax274bi1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yyxcd2/i_ported_cloudstream_to_native_macos_and_windows/"/>
+    <link href="https://i.redd.it/hh9ciax274bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-01T15:50:44.759000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/InternetPiracy/comments/1yyx46e/im_trying_to_read_a_paywalled_article_usual/</id>
+    <title>I'm trying to read a paywalled article (usual methods do not work)</title>
+    <updated>2027-01-01T15:40:34.131000+00:00</updated>
+    <author>
+      <name>/u/Illustrious-Club-621</name>
+    </author>
+    <content type="html">This is the article I&amp;#x27;m trying to read for a paper I&amp;#x27;m writing: https://www.pressreader.com/foryou?aid=282041920264062 &lt;br&gt;&lt;br&gt;I tried using archive.ph, which was posted on HowToHack 4 years ago and usually works, but it does not work on this website, sadly. Since it&amp;#x27;s not an academic article, Sci-Hub isn&amp;#x27;t an option either. Does anyone know of any other ways to read it?&lt;br&gt;I tried posting to HowToHack, but it was automatically refused there. If there is a subredit more suited for this, please let me know!</content>
+    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yyx46e/im_trying_to_read_a_paywalled_article_usual/"/>
+    <published>2027-01-01T15:40:34.131000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/InternetPiracy/comments/1yywqa7/which_streaming_service_do_you_think_has_become/</id>
+    <title>which streaming service do you think has become the least worth its price?</title>
+    <updated>2027-01-01T15:22:35.701000+00:00</updated>
+    <author>
+      <name>/u/seowithumang</name>
+    </author>
+    <content type="html">Netflix, Disney+, Hulu, Max... prices just keep going up. Some subscriptions have nearly doubled or even tripled over the years... &lt;br&gt;&lt;br&gt;Honestly, I&amp;#x27;m getting close to canceling all my streaming subscriptions. I&amp;#x27;m thinking of using keeprix to save some classic movies I&amp;#x27;ve been wanting to keep, some of them are surprisingly hard to find on torrent sites, then just watching my own collection instead of paying for multiple services every month.</content>
+    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yywqa7/which_streaming_service_do_you_think_has_become/"/>
+    <published>2027-01-01T15:22:35.701000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/InternetPiracy/comments/1yytk7n/website_recommendation/</id>
     <title>Website recommendation</title>
@@ -117,9 +162,9 @@
     <author>
       <name>/u/Potential_Crow3127</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/4i8s3pk5kzai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801407725%2CZWU5ZjUzNGE0OWZmYmU5NmNhNGY4YjYxZmJlNDQwYmZiNTQ0MzExM2ZiNjIxMDg1M2VlOGMyODA4YjdkOGU2Yw%3D%3D" alt="Sideloading on iOS - install Apps outside the AppStore" loading="lazy"&gt; &lt;a href="https://v.redd.it/4i8s3pk5kzai1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/4i8s3pk5kzai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801411853%2CNWNlZTAzODc5ODZkNzJmMmI5YzNlNDU4Y2UwYTc4N2VkYTBlMjZjYjBmZjJjYzU3MmMzOTAyOGI3YTZjZTFiYw%3D%3D" alt="Sideloading on iOS - install Apps outside the AppStore" loading="lazy"&gt; &lt;a href="https://v.redd.it/4i8s3pk5kzai1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/InternetPiracy/comments/1yyhq3k/sideloading_on_ios_install_apps_outside_the/"/>
-    <link href="https://v.redd.it/4i8s3pk5kzai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801407725%2CZWU5ZjUzNGE0OWZmYmU5NmNhNGY4YjYxZmJlNDQwYmZiNTQ0MzExM2ZiNjIxMDg1M2VlOGMyODA4YjdkOGU2Yw%3D%3D"/>
+    <link href="https://v.redd.it/4i8s3pk5kzai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801411853%2CNWNlZTAzODc5ODZkNzJmMmI5YzNlNDU4Y2UwYTc4N2VkYTBlMjZjYjBmZjJjYzU3MmMzOTAyOGI3YTZjZTFiYw%3D%3D"/>
     <published>2027-01-01T00:13:52.100000+00:00</published>
   </entry>
   <entry>
@@ -165,9 +210,9 @@
     <author>
       <name>/u/KingOfTheSeasLuffy</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/8td32g08zxai1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801407725%2CMzVjNDFhNzM0OWQ5MDZjY2VmMDRiZWIzNGU5ZGZkMGU4OWIzN2Y2YjNiNWQ2NGRhNTZmYmZjMDI0NGM5Nzc3OQ%3D%3D" alt="An inconspicuous trailer" loading="lazy"&gt; &lt;a href="https://v.redd.it/8td32g08zxai1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/8td32g08zxai1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801411853%2CNWFlYWEzYzk5MWQxYjQwNjQ3MmQyM2JiZjU4OTcyYTQ5Mzc5M2IzNTM1N2JlZDVlMThjNzdhZjRjZTBkYWY4MA%3D%3D" alt="An inconspicuous trailer" loading="lazy"&gt; &lt;a href="https://v.redd.it/8td32g08zxai1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/InternetPiracy/comments/1yybgfi/an_inconspicuous_trailer/"/>
-    <link href="https://v.redd.it/8td32g08zxai1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801407725%2CMzVjNDFhNzM0OWQ5MDZjY2VmMDRiZWIzNGU5ZGZkMGU4OWIzN2Y2YjNiNWQ2NGRhNTZmYmZjMDI0NGM5Nzc3OQ%3D%3D"/>
+    <link href="https://v.redd.it/8td32g08zxai1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801411853%2CNWFlYWEzYzk5MWQxYjQwNjQ3MmQyM2JiZjU4OTcyYTQ5Mzc5M2IzNTM1N2JlZDVlMThjNzdhZjRjZTBkYWY4MA%3D%3D"/>
     <published>2026-12-31T19:00:25.141000+00:00</published>
   </entry>
   <entry>
@@ -247,49 +292,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/InternetPiracy/comments/1yy56uh/anyone_know_any_good_audio_books_sites/"&gt;Anyone know any good audio books sites?&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/InternetPiracy/comments/1yy56uh/anyone_know_any_good_audio_books_sites/"/>
     <published>2026-12-31T14:23:42.449000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/InternetPiracy/comments/1yy1xqx/what_precautions_should_i_take_while_pirating_on/</id>
-    <title>What precautions should i take while pirating on my desktop?</title>
-    <updated>2026-12-31T11:29:25.740000+00:00</updated>
-    <author>
-      <name>/u/PassIndividual5987</name>
-    </author>
-    <content type="html">I&amp;#x27;m new to pirating on my desktop, though i have been doing it on my phone. I usually just use a vpn and then go to the website on my phone. I have heard of people using &amp;quot;torrent&amp;quot; to pirate on a desktop, what exactly is it and what precautions should i take while pirating on my laptop? It is a family desktop which is why I&amp;#x27;m afraid of any virus corrupting it 🥀</content>
-    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yy1xqx/what_precautions_should_i_take_while_pirating_on/"/>
-    <published>2026-12-31T11:29:25.740000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/InternetPiracy/comments/1yy0z3b/where_to_watch_one_piece_hd_remastered/</id>
-    <title>Where to Watch One Piece HD Remastered?</title>
-    <updated>2026-12-31T10:29:31.726000+00:00</updated>
-    <author>
-      <name>/u/SmallReply7232</name>
-    </author>
-    <content type="html">Hello as the title explains it i would like to know where i can watch One Piece But specifically The Remastered Hd version by toei i cant seem to find it in other sites also it is 16:3 ratio</content>
-    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yy0z3b/where_to_watch_one_piece_hd_remastered/"/>
-    <published>2026-12-31T10:29:31.726000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/InternetPiracy/comments/1yy0a65/is_there_a_sever_like_watchedcx/</id>
-    <title>Is there a sever like watched;cx?</title>
-    <updated>2026-12-31T09:44:53.757000+00:00</updated>
-    <author>
-      <name>/u/Vast-Psychology-1675</name>
-    </author>
-    <content type="html">i am looking for a sever so I can freely download Brand New Day extended. version</content>
-    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yy0a65/is_there_a_sever_like_watchedcx/"/>
-    <published>2026-12-31T09:44:53.757000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/InternetPiracy/comments/1yxz5lq/i_made_melo_a_free_opensource_youtube_music/</id>
-    <title>I made Melo, a free open-source YouTube Music player for Android and iphone</title>
-    <updated>2026-12-31T08:30:53.115000+00:00</updated>
-    <author>
-      <name>/u/7_7w</name>
-    </author>
-    <content type="html">Hi! I&amp;#x27;m a high school student from France, and I made Melo, a free music player that plays from YouTube and YouTube Music.&lt;br&gt;What it does:&lt;br&gt;- Import your playlists from Spotify, Deezer, Apple Music, SoundCloud or YouTube&lt;br&gt;- Download playlists and listen offline&lt;br&gt;- Background playback, synced lyrics and sleep timer&lt;br&gt;- Equalizer, crossfade and volume normalization&lt;br&gt;- Live radio from around the world&lt;br&gt;- Play your own audio files, or your Navidrome / Jellyfin server (iPhone only for now)&lt;br&gt;- Widgets, listening recap and a blind test with your own playlists&lt;br&gt;It also has 18 themes if you like changing how your player looks.&lt;br&gt;iPhone (iOS 17+): install with SideStore or AltStore&lt;br&gt;Android (8.0+): APK on GitHub&lt;br&gt;Website (in French): https://toussaintrgn.github.io/Melo-&lt;br&gt;website/&lt;br&gt;Code and downloads (MIT): https://github.com/ toussaintrgn/Melo&lt;br&gt;It&amp;#x27;s a personal project, built with a lot of help from Al. It isn&amp;#x27;t affiliated with YouTube or Google, and it uses unofficial endpoints, so it can break at any time.&lt;br&gt;Feedback and bug reports are welcome. What&amp;#x27;s missing for you to use it every day?</content>
-    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yxz5lq/i_made_melo_a_free_opensource_youtube_music/"/>
-    <published>2026-12-31T08:30:53.115000+00:00</published>
   </entry>
 </feed>

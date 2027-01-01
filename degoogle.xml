@@ -2,304 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/degoogle/.rss</id>
   <title>r/degoogle</title>
-  <updated>2027-01-01T14:48:47.712000+00:00</updated>
+  <updated>2027-01-01T15:51:57.233000+00:00</updated>
   <link href="https://www.reddit.com/r/degoogle/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/degoogle</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yyvzxo/alternatives_to_youtube/</id>
-    <title>Alternatives to youtube?</title>
-    <updated>2027-01-01T14:48:47.712000+00:00</updated>
+    <id>https://www.reddit.com/r/degoogle/comments/1yyxdfe/google_treated_consent_as_a_speed_bump_in_the_ai/</id>
+    <title>Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation</title>
+    <updated>2027-01-01T15:51:57.233000+00:00</updated>
     <author>
-      <name>/u/nig8mare</name>
+      <name>/u/WTF_is_happening_now</name>
     </author>
-    <content type="html">I know of vanillo,odysee and havensocial (not out yet)</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yyvzxo/alternatives_to_youtube/"/>
-    <published>2027-01-01T14:48:47.712000+00:00</published>
+    <content type="html">(...)&lt;br&gt;&lt;br&gt;To juice Gemini’s growth, Google decided it was time to “go big” on AI for kids “to get to the top of mind early” for this population of future users, according to internal company communications. Executives would allegedly go on to fast-track the launch of a version of Gemini for kids under 13, in some cases explicitly denying employees’ attempts to add safety features. Central to the launch strategy was reducing the barriers between kids and Gemini, which included taking away parents and teachers’ ability to initially consent to their children and students using the new technology.&lt;br&gt;&lt;br&gt;(...)&lt;br&gt;&lt;br&gt;Of course, 1 billion is peanuts for them. Unfortunately. &lt;a href="https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yyxdfe/google_treated_consent_as_a_speed_bump_in_the_ai/"/>
+    <published>2027-01-01T15:51:57.233000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yyv9sh/recommend_me_a_good_map_program/</id>
-    <title>Recommend me a good map program?</title>
-    <updated>2027-01-01T14:13:18.085000+00:00</updated>
+    <id>https://www.reddit.com/r/degoogle/comments/1yywl4s/morphe_app/</id>
+    <title>Morphe app.</title>
+    <updated>2027-01-01T15:15:55.321000+00:00</updated>
     <author>
-      <name>/u/BusinessYou1657</name>
+      <name>/u/Soft-Current-3816</name>
     </author>
-    <content type="html">I&amp;#x27;m doing the best to degoogle my phone as I can seen as I need an Android app for work. This phone is cheap and I hate phones so I wouldn&amp;#x27;t even have one if it weren&amp;#x27;t for work. &lt;br&gt;&lt;br&gt;I&amp;#x27;ve degoogled as much as possible, deleting what apps I can, and disabling others. I&amp;#x27;m really just down to the maps, which I rarely use, but it&amp;#x27;s handy on the odd chance I go somewhere new. &lt;br&gt;&lt;br&gt;So yeah, just looking for something that does the job. Thanks in advance!</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yyv9sh/recommend_me_a_good_map_program/"/>
-    <published>2027-01-01T14:13:18.085000+00:00</published>
+    <content type="html">What is you guys opinion of morphe modded apps as a viable alternative to try and degoogle?</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yywl4s/morphe_app/"/>
+    <published>2027-01-01T15:15:55.321000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yyt3m7/im_very_glad_i_found_this_sub_i_need_some/</id>
-    <title>I'm very glad I found this sub. I need some recommendations, regarding excel like websites/apps (also, a rant)</title>
-    <updated>2027-01-01T12:12:46.667000+00:00</updated>
+    <id>https://www.reddit.com/r/degoogle/comments/1yywgm3/looking_for_a_foss_calendar_app_which_stores_data/</id>
+    <title>looking for a FOSS calendar app which stores data locally &amp; can be exported to be synced to my other devices via P2P</title>
+    <updated>2027-01-01T15:10:09.949000+00:00</updated>
     <author>
-      <name>/u/Spiritual_Cake_9127</name>
+      <name>/u/jjaemu</name>
     </author>
-    <content type="html">You gotta explain to me how did we arrive at this point. &lt;br&gt;&lt;br&gt;Last year I decided to give up my google subscription because I hate everything AI-related and I hate what the company has become. Everything has become dumber and more difficult to use and I hate the control they have on my &amp;quot;smart&amp;quot;phone. &lt;br&gt;&lt;br&gt;The issue that started this rant: I only have basic google so the cloud space is very limited, which is fine, because what gets uploaded on google foto, I actually download it then again on a usb month per month and try to keep it clean like this, so I can also only select what&amp;#x27;s important to keep. &lt;br&gt;&lt;br&gt;I just realised how much more connected and dependent my own gallery has become to google foto and it disgusted and enraged me so much, I&amp;#x27;m sure I never agreed for it to be like this. &lt;br&gt;&lt;br&gt;As I was trying to make space, as I can&amp;#x27;t edit my expenses file that I keep on google SHITs (humbly looking and asking suggestions for a replacement) &lt;br&gt;&lt;br&gt;I was on google photos, deleting videos of last night&amp;#x27;s celebrations, thinking &amp;quot;it&amp;#x27;s just on google photo, my own stuff is safe on the memory of my phone, as always&amp;quot; - WRONG it deleted the thing on my phone first, and the videos were still on google foto. WHY and WHAT THE FUCK? I never gave that much access to my stuff, I&amp;#x27;m sure I NEVER AGREED to this level of invasion. It never happened before! &lt;br&gt;&lt;br&gt;I tried looking for them and they were just gone from my phone, checked the bin and everything. I had to manually download MY STUFF from google foto since it was still there?! Completely backwards usage for what I was trying to do?! &lt;br&gt;&lt;br&gt;This is so stupid and it never happened before. I disabled every permit of access to my gallery (from the settings of the phone, it&amp;#x27;s impossible from Google&amp;#x27;s settings apparently!) and deleted google photo for good, fuck that shit. I really don&amp;#x27;t care about clouds anymore. &lt;br&gt;&lt;br&gt;I will just go back to download stuff from my phone directly on the pc, old style. &lt;br&gt;&lt;br&gt;I will only have to keep using password manager and gmail basically. &lt;br&gt;&lt;br&gt;Has anyone ever had this type of experience? Did I do something wrong or was google being invasive as shit changing settings with no warnings whatsoever as already happened in the past? &lt;br&gt;&lt;br&gt;More importantly, is there an excel-like app or website that you can recommend??</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yyt3m7/im_very_glad_i_found_this_sub_i_need_some/"/>
-    <published>2027-01-01T12:12:46.667000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yysznr/why_are_people_so_scared_about_google_locking/</id>
-    <title>why are people so scared about google locking down sideloading</title>
-    <updated>2027-01-01T12:06:03.420000+00:00</updated>
-    <author>
-      <name>/u/rulugg</name>
-    </author>
-    <content type="html">I had an apk on my phone already that I tried to install yet my phone still let me (android 13 though but still I had the whole thing to enable android sideloading too) install it without shizuku &lt;br&gt;&lt;br&gt;like as if nothing happened and nope I didn&amp;#x27;t complete the process for enabling sideloading either &lt;br&gt;&lt;br&gt;wasn&amp;#x27;t 2027 for having it so this sideloading decision goes live for everyone else in the world or am I wrong</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yysznr/why_are_people_so_scared_about_google_locking/"/>
-    <published>2027-01-01T12:06:03.420000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yysr72/will_my_data_get_erased_as_the_android_lockdown/</id>
-    <title>Will my data get erased as the android lockdown started?</title>
-    <updated>2027-01-01T11:51:51.960000+00:00</updated>
-    <author>
-      <name>/u/Kind_Smoke_6401</name>
-    </author>
-    <content type="html">I have a lot of games like ports and emulators. If that really happened, I’d go completely crazy for losing worth hours of gameplay...</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yysr72/will_my_data_get_erased_as_the_android_lockdown/"/>
-    <published>2027-01-01T11:51:51.960000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yyrpvx/chromium_vs_titanium_fdroid/</id>
-    <title>Chromium vs Titanium (F-Droid)</title>
-    <updated>2027-01-01T10:44:47.088000+00:00</updated>
-    <author>
-      <name>/u/Orange_Kittens7172</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/t0w7beyro2bi1.png" alt="Chromium vs Titanium (F-Droid)" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yyrpvx"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yyrpvx/chromium_vs_titanium_fdroid/"/>
-    <link href="https://i.redd.it/t0w7beyro2bi1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/e0llr96so2bi1.png" rel="enclosure" type="image/png"/>
-    <published>2027-01-01T10:44:47.088000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yyr7f7/fairphone_and_eos_rookie/</id>
-    <title>Fairphone and /e/OS rookie</title>
-    <updated>2027-01-01T10:10:22.964000+00:00</updated>
-    <author>
-      <name>/u/fingerimposexico</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/degoogle/comments/1yyr7f7/fairphone_and_eos_rookie/"&gt;Fairphone and /e/OS rookie&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yyr7f7/fairphone_and_eos_rookie/"/>
-    <published>2027-01-01T10:10:22.964000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yyquza/judge_rejects_google_meta_tiktok_bid_to_block/</id>
-    <title>Judge rejects Google, Meta, TikTok bid to block California youth social media law</title>
-    <updated>2027-01-01T09:47:23.690000+00:00</updated>
-    <author>
-      <name>/u/MadeInDexOfficial</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/degoogle/comments/1yyquza/judge_rejects_google_meta_tiktok_bid_to_block/"&gt;Judge rejects Google, Meta, TikTok bid to block California youth social media law&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yyquza/judge_rejects_google_meta_tiktok_bid_to_block/"/>
-    <published>2027-01-01T09:47:23.690000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yyqr3y/can_someone_articulate_the_actual_issue/</id>
-    <title>Can someone articulate the actual issue.</title>
-    <updated>2027-01-01T09:39:59.521000+00:00</updated>
-    <author>
-      <name>/u/eatprilosec67</name>
-    </author>
-    <content type="html">I keep asking and the best answer I got was &amp;quot;its enshitification&amp;quot; &lt;br&gt;&lt;br&gt;What is the actual issue with having to flip a switch or use shizuku or adb to install an unverified app &lt;br&gt;&lt;br&gt;When someone is upset about this, it RADIATES &amp;quot;I&amp;#x27;m a scammer and now it&amp;#x27;s hard to do my scams&amp;quot; or &amp;quot;now I can&amp;#x27;t spy on my significant other without a 24 hour wait or a computer&amp;quot; &lt;br&gt;&lt;br&gt;I do not trust Google, I do not trust big companies, but I&amp;#x27;m also not one to panic like a fucking child and get upset with the tide. &lt;br&gt;&lt;br&gt;Other than a 24 hour wait, articulate one, single, lone tangible DOWNFALL of the unverified apps restriction.&lt;br&gt;&lt;br&gt;&amp;quot;They are installing an app without my permission&amp;quot;&lt;br&gt;&lt;br&gt;Wait till you hear about the vendor partition, and cell radio and Bluetooth apps that carry over to custom roms. Are you mad at Verizon too? If you&amp;#x27;re in the US You most likely have a Verizon app on your phone, regardless of whether or not your carrier is Verizon&lt;br&gt;&lt;br&gt;&amp;quot;It&amp;#x27;s 1984 orwellian&amp;quot;&lt;br&gt;&lt;br&gt;Show me in 1984 where big brother said &lt;br&gt;&lt;br&gt;&amp;quot;go ahead and hook up your own device, you can make whatever changes you want from there&amp;quot; &lt;br&gt;&lt;br&gt;Or &lt;br&gt;&lt;br&gt;&amp;quot;If you go into settings you can disable the security big brother installed, it just takes 24 hrs&amp;quot;&lt;br&gt;&lt;br&gt;which chapter was that again??? 🤔&lt;br&gt;&lt;br&gt;I want a real, actual, articulated, tangible issue that this causes for the average person, or even the experienced dev, that isn&amp;#x27;t a 24 hour wait or an inconvenience because you have to run a command or two in adb to reverse this ORWELLIAN NIGHTMARE OF A RESTRICTION we can totally turn off. &lt;br&gt;&lt;br&gt;While you kids run off to chatgpt to try and find an explanation, I&amp;#x27;m going to say a very tangible benefit:&lt;br&gt;&lt;br&gt;Your grandma won&amp;#x27;t get scammed as easily.&lt;br&gt;what, you people don&amp;#x27;t have grandparents? Aunts/uncles?&lt;br&gt;&lt;br&gt;I have had to deal with malware apps, and remote control scams my family has got into, haven&amp;#x27;t you? Why would you not want to protect them from it???????? &lt;br&gt;&lt;br&gt;ITS NOT LIKE ITS GOING TO STAY IN YOUR CUSTOM ROM, ITS LITERALLY DISABLED WITH TWO ADB LINES ON A STOCK ROM &lt;br&gt;&lt;br&gt;SOMEONE EXPLAIN PLEASE WHY WE ARE MOUNTAINING THIS MOLEHILL &lt;br&gt;&lt;br&gt;happy new year</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yyqr3y/can_someone_articulate_the_actual_issue/"/>
-    <published>2027-01-01T09:39:59.521000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yyo4d3/degoog_and_low_results/</id>
-    <title>Degoog and low results</title>
-    <updated>2027-01-01T06:44:46.812000+00:00</updated>
-    <author>
-      <name>/u/Firelfyyy</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/degoogle/comments/1yyo4d3/degoog_and_low_results/"&gt;Degoog and low results&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yyo4d3/degoog_and_low_results/"/>
-    <published>2027-01-01T06:44:46.812000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yynivb/hny_2027_is_the_year_to_break_up_with_big_tech/</id>
-    <title>HNY! 2027 Is The Year To Break Up With Big Tech!</title>
-    <updated>2027-01-01T06:06:30.873000+00:00</updated>
-    <author>
-      <name>/u/ScouringtheUniverse</name>
-    </author>
-    <content type="html">.&lt;br&gt;HNY! 2027 is the year to break up with Big Tech. No more compromises; pull all the way out! Go FOSS &amp;amp; Linux &amp;amp; Shop Local &amp;amp; join us as we reduce the billionaire hold on all of us! &lt;img src="https://i.redd.it/jhy0rd1ea1bi1.png" alt="HNY! 2027 Is The Year To Break Up With Big Tech!" loading="lazy"&gt; &lt;a href="https://www.reddit.com/r/fairphone/comments/1yynidz/hny_2027_is_the_year_to_break_up_with_big_tech/"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yynivb/hny_2027_is_the_year_to_break_up_with_big_tech/"/>
-    <link href="https://i.redd.it/jhy0rd1ea1bi1.png" rel="enclosure" type="image/png"/>
-    <published>2027-01-01T06:06:30.873000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yyltxo/just_sharing_my_fdroid_apps/</id>
-    <title>Just sharing my fdroid apps</title>
-    <updated>2027-01-01T04:20:04.265000+00:00</updated>
-    <author>
-      <name>/u/Orange_Kittens7172</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/e4osg0u4s0bi1.png" alt="Just sharing my fdroid apps" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yyltxo"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yyltxo/just_sharing_my_fdroid_apps/"/>
-    <link href="https://i.redd.it/e4osg0u4s0bi1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/q8yq1a15s0bi1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/q6mrsx45s0bi1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/shv1y685s0bi1.png" rel="enclosure" type="image/png"/>
-    <published>2027-01-01T04:20:04.265000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yyl3rx/dumbify_os_the_degoogled_experience_based_on/</id>
-    <title>Dumbify OS, the degoogled experience based on Lineage OS</title>
-    <updated>2027-01-01T03:34:53.615000+00:00</updated>
-    <author>
-      <name>/u/Pleasant-Intern-3195</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/y7nv13zqj0bi1.jpeg" alt="Dumbify OS, the degoogled experience based on Lineage OS" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yyl3rx"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yyl3rx/dumbify_os_the_degoogled_experience_based_on/"/>
-    <link href="https://i.redd.it/y7nv13zqj0bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/ywbk83zqj0bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/vx63n3zqj0bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/wm22u3zqj0bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/r4q8e3zqj0bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/tliub3zqj0bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/0mkc53zqj0bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2027-01-01T03:34:53.615000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yykfes/actualización_fluxa_v220_nuevo_diseño_barra/</id>
-    <title>[ACTUALIZACIÓN] Fluxa v2.2.0 — Nuevo diseño, barra flotante, miniplayer renovado y más.</title>
-    <updated>2027-01-01T02:54:10.797000+00:00</updated>
-    <author>
-      <name>/u/Prudent-Building7719</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/bm73jqxl90bi1.jpeg" alt="[ACTUALIZACIÓN] Fluxa v2.2.0 — Nuevo diseño, barra flotante, miniplayer renovado y más." loading="lazy"&gt; &lt;a href="https://www.reddit.com/r/fluxadev/comments/1yyk554/actualización_fluxa_v220_nuevo_diseño_barra/"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yykfes/actualización_fluxa_v220_nuevo_diseño_barra/"/>
-    <link href="https://i.redd.it/bm73jqxl90bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2027-01-01T02:54:10.797000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yyjhc9/what_are_your_favorite_apps/</id>
-    <title>What are your favorite apps</title>
-    <updated>2027-01-01T01:56:50.265000+00:00</updated>
-    <author>
-      <name>/u/fsnufan</name>
-    </author>
-    <content type="html">Apps that don&amp;#x27;t -use google or google play services -not run or owned or benefit big tech -not self hosted (e.g location sharing) -are most similar to typical main stream options in terms of functionality an easeof use -no trackers &lt;br&gt;&lt;br&gt;I like or am using Graphene (OS) Brave (browser) Tidal (music, tried Boomplay, Audiosmack, and Bandcamp as well) Here we go (maps) A Better Route Planner (maps for EV) Proton (email) Aurora (Play Store) Futo (Speech to Text) Graphene (Text to Speech) Beatfile/Audile (music recognition) Open Camera Morphe (exploring this app for Reddit) Smartube (for YouTube client, tried libretube and freetube as well but they don&amp;#x27;t seem to work great) Loops (Tic Toc/Instagram) Other for social media - PeerTube, Pixelfed, Tusky, Mastadon</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yyjhc9/what_are_your_favorite_apps/"/>
-    <published>2027-01-01T01:56:50.265000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yyir8p/any_benefit_to_using_alternate_front_end_apps_for/</id>
-    <title>Any benefit to using alternate front end apps for Google services?</title>
-    <updated>2027-01-01T01:12:50.717000+00:00</updated>
-    <author>
-      <name>/u/ava_the_cam_op</name>
-    </author>
-    <content type="html">I&amp;#x27;m pretty new at this and I&amp;#x27;m not too tied to being 100% Google free in every aspect of my life, but I do want to untangle some of my data from Google services and get a little better at privacy. &lt;br&gt;&lt;br&gt;I&amp;#x27;m switching to Proton for my mail/drive/calendar/etc, Fossify for my default samsung apps (clock, notes, gallery, etc), Firefox for my browser app, and looking for alternatives for other apps. &lt;br&gt;&lt;br&gt;However there are some services like Google maps and YouTube that I can&amp;#x27;t find a viable replacement for that actually meets the needs I have for the apps. &lt;br&gt;&lt;br&gt;Is there any benefit to using alternative front end apps for things like Maps and YouTube? Or is it exactly the same privacy wise? &lt;br&gt;&lt;br&gt;Trying to figure out if it&amp;#x27;s marginally better, or just a new coat of paint with no actual benefits whatsoever. &lt;br&gt;&lt;br&gt;(I&amp;#x27;m aware of the irony of asking this on the degoogle sub, but I figured y&amp;#x27;all would know best what the benefits and drawbacks are to these apps.)</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yyir8p/any_benefit_to_using_alternate_front_end_apps_for/"/>
-    <published>2027-01-01T01:12:50.717000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yyhopg/protonvpn_has_no_app_tittle_and_icon_in_android/</id>
-    <title>ProtonVPN Has No App Tittle and Icon in Android Recent Apps Preview</title>
-    <updated>2027-01-01T00:11:38.084000+00:00</updated>
-    <author>
-      <name>/u/rabbitissmall</name>
-    </author>
-    <content type="html">What&amp;#x27;s causing it? Is anybody else experiencing this issue? &lt;br&gt;&lt;br&gt;The App Tittle and Icon are just missing, or is it actually an intended feature?</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yyhopg/protonvpn_has_no_app_tittle_and_icon_in_android/"/>
-    <published>2027-01-01T00:11:38.084000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yygsb3/how_to_stop_my_photos_and_videos_appearing_in/</id>
-    <title>How to stop my photos and videos appearing in Google pictures?</title>
-    <updated>2026-12-31T23:25:13.104000+00:00</updated>
-    <author>
-      <name>/u/A_circle_of_crows</name>
-    </author>
-    <content type="html">I am trying to de-google, and I&amp;#x27;m starting by getting all my pictures and videos off of Google pictures. Just yesterday I emptied my entire account, nothing left. Then I went in both the Google picture app and my normal photo app and disabled my camera getting saved to google pics. But behold, all pictures I took this evening are in my google pics app. How? Why? If I de-install it, will that stop it? &lt;br&gt;&lt;br&gt;I didn&amp;#x27;t de-install it because I was a bit scared that my pics would still end up there, only I wouldn&amp;#x27;t be able to check. &lt;br&gt;&lt;br&gt;Edit: when I go into my settings I don&amp;#x27;t even see Google pics as an App. How will I get it off of my phone if it&amp;#x27;s not officially installed? I hate this. No matter if I disable backup, disable sync, tell both google pics and my Gallery app to not interact, all my pics are in google pics.</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yygsb3/how_to_stop_my_photos_and_videos_appearing_in/"/>
-    <published>2026-12-31T23:25:13.104000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yyfto1/redmi_note_4_snapdragon_android_17_vanilla_build/</id>
-    <title>Redmi Note 4 Snapdragon, Android 17 vanilla build</title>
-    <updated>2026-12-31T22:32:08.428000+00:00</updated>
-    <author>
-      <name>/u/Orange_Kittens7172</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/mojyezt12zai1.png" alt="Redmi Note 4 Snapdragon, Android 17 vanilla build" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yyfto1"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yyfto1/redmi_note_4_snapdragon_android_17_vanilla_build/"/>
-    <link href="https://i.redd.it/mojyezt12zai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/p0sbdu122zai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/amwcpy822zai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/zvdgh6g22zai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-31T22:32:08.428000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yyfkza/man_fuck_google/</id>
-    <title>man FUCK Google</title>
-    <updated>2026-12-31T22:19:11.924000+00:00</updated>
-    <author>
-      <name>/u/One_Rush_2845</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/ahtic9arzyai1.png" alt="man FUCK Google" loading="lazy"&gt; &lt;a href="https://i.redd.it/ahtic9arzyai1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yyfkza/man_fuck_google/"/>
-    <link href="https://i.redd.it/ahtic9arzyai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-31T22:19:11.924000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yye329/i_dont_know_how_but_somehow_i_have_2_google/</id>
-    <title>I don't know how, but somehow I have 2 Google accounts. One I pay extra for storage for photos and such. The other says i need to say for storage. What should I do?</title>
-    <updated>2026-12-31T21:04:28.242000+00:00</updated>
-    <author>
-      <name>/u/Affectionate-Gear447</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/degoogle/comments/1yye329/i_dont_know_how_but_somehow_i_have_2_google/"&gt;I don&amp;#x27;t know how, but somehow I have 2 Google accounts. One I pay extra for storage for photos and such. The other says i need to say for storage. What should I do?&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yye329/i_dont_know_how_but_somehow_i_have_2_google/"/>
-    <published>2026-12-31T21:04:28.242000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yyd4yx/ive_spent_the_last_6_months_using_free_and/</id>
-    <title>I've spent the last 6 months using free and open-source software, and I'm still de-Googling. Here are the apps I've used and liked, in case they help someone.</title>
-    <updated>2026-12-31T20:18:02.679000+00:00</updated>
-    <author>
-      <name>/u/Geschilbeslechter</name>
-    </author>
-    <content type="html">I&amp;#x27;ve spent the last 6 months using free and open-source software, and I&amp;#x27;m still de-Googling. Here are the apps I&amp;#x27;ve used and liked, in case they help someone. &lt;br&gt;&lt;br&gt;📦 App stores &amp;amp; updates &lt;br&gt;&lt;br&gt;Start here: getting apps without Google Play. &lt;br&gt;&lt;br&gt;• Obtainium &lt;br&gt;&lt;br&gt;https://github.com/ImranR98/Obtainium &lt;br&gt;&lt;br&gt;Installs and updates apps straight from their source, such as GitHub &lt;br&gt;&lt;br&gt;• F-Droid &lt;br&gt;&lt;br&gt;https://github.com/f-droid/fdroidclient &lt;br&gt;&lt;br&gt;A store for free and open-source apps &lt;br&gt;&lt;br&gt;• Aurora Store &lt;br&gt;&lt;br&gt;https://gitlab.com/AuroraOSS/AuroraStore &lt;br&gt;&lt;br&gt;Downloads Google Play apps without the Play Store &lt;br&gt;&lt;br&gt;🔐 Passwords &amp;amp; 2FA &lt;br&gt;&lt;br&gt;One stores passwords; the other two generate 2FA codes (pick one). &lt;br&gt;&lt;br&gt;• Bitwarden &lt;br&gt;&lt;br&gt;https://github.com/bitwarden/android &lt;br&gt;&lt;br&gt;Password manager that syncs across devices &lt;br&gt;&lt;br&gt;• Bitwarden Authenticator &lt;br&gt;&lt;br&gt;https://github.com/bitwarden/android &lt;br&gt;&lt;br&gt;Bitwarden&amp;#x27;s 2FA code app &lt;br&gt;&lt;br&gt;• Aegis &lt;br&gt;&lt;br&gt;https://github.com/beemdevelopment/Aegis &lt;br&gt;&lt;br&gt;2FA codes kept in an encrypted vault on your phone &lt;br&gt;&lt;br&gt;🛡️ VPN &amp;amp; privacy &lt;br&gt;&lt;br&gt;The first three are VPNs; Orbot routes traffic through Tor. &lt;br&gt;&lt;br&gt;• Proton VPN &lt;br&gt;&lt;br&gt;https://github.com/ProtonVPN/android-app &lt;br&gt;&lt;br&gt;VPN from Proton, with a free plan &lt;br&gt;&lt;br&gt;• Windscribe &lt;br&gt;&lt;br&gt;https://github.com/Windscribe/Android-App &lt;br&gt;&lt;br&gt;VPN with a data-capped free plan &lt;br&gt;&lt;br&gt;• Riseup VPN &lt;br&gt;&lt;br&gt;https://f-droid.org/packages/se.leap.riseupvpn &lt;br&gt;&lt;br&gt;Donation-funded free VPN, no account needed &lt;br&gt;&lt;br&gt;• Orbot &lt;br&gt;&lt;br&gt;https://github.com/guardianproject/orbot-android &lt;br&gt;&lt;br&gt;Sends your apps&amp;#x27; traffic through Tor &lt;br&gt;&lt;br&gt;🌐 Browser &lt;br&gt;&lt;br&gt;• IronFox &lt;br&gt;&lt;br&gt;https://ironfoxoss.org/download/#direct &lt;br&gt;&lt;br&gt;Firefox-based browser hardened for privacy and security &lt;br&gt;&lt;br&gt;📧 Email &amp;amp; calendar &lt;br&gt;&lt;br&gt;Proton and Tuta are both Gmail alternatives. &lt;br&gt;&lt;br&gt;• Proton Mail &lt;br&gt;&lt;br&gt;https://github.com/ProtonMail/android-mail &lt;br&gt;&lt;br&gt;Encrypted email &lt;br&gt;&lt;br&gt;• Tuta &lt;br&gt;&lt;br&gt;https://github.com/tutao/tutanota &lt;br&gt;&lt;br&gt;Encrypted email &lt;br&gt;&lt;br&gt;• Tuta Calendar &lt;br&gt;&lt;br&gt;https://github.com/tutao/tutanota &lt;br&gt;&lt;br&gt;Encrypted calendar &lt;br&gt;&lt;br&gt;💬 Messaging &lt;br&gt;&lt;br&gt;All encrypted chat; they differ mainly in sign-up and servers. &lt;br&gt;&lt;br&gt;• Signal &lt;br&gt;&lt;br&gt;https://github.com/signalapp/Signal-Android &lt;br&gt;&lt;br&gt;Easiest for everyday people; needs a phone number &lt;br&gt;&lt;br&gt;• Session &lt;br&gt;&lt;br&gt;https://github.com/session-foundation/session-android &lt;br&gt;&lt;br&gt;No phone number or email needed &lt;br&gt;&lt;br&gt;• SimpleX &lt;br&gt;&lt;br&gt;https://github.com/simplex-chat/simplex-chat &lt;br&gt;&lt;br&gt;No user identifiers at all &lt;br&gt;&lt;br&gt;• Delta Chat &lt;br&gt;&lt;br&gt;https://github.com/deltachat/deltachat-android &lt;br&gt;&lt;br&gt;Chat that runs over email &lt;br&gt;&lt;br&gt;• Wire &lt;br&gt;&lt;br&gt;https://github.com/wireapp/wire-android &lt;br&gt;&lt;br&gt;Chat and calls, good for teams &lt;br&gt;&lt;br&gt;📱 Phone basics &lt;br&gt;&lt;br&gt;Replacements for the built-in basics. &lt;br&gt;&lt;br&gt;• Goodwy Phone &lt;br&gt;&lt;br&gt;https://github.com/Goodwy/Dialer &lt;br&gt;&lt;br&gt;Dialer &lt;br&gt;&lt;br&gt;• Goodwy Messages &lt;br&gt;&lt;br&gt;https://github.com/Goodwy/Messages &lt;br&gt;&lt;br&gt;SMS app &lt;br&gt;&lt;br&gt;• Goodwy Contacts &lt;br&gt;&lt;br&gt;https://github.com/Goodwy/Contacts &lt;br&gt;&lt;br&gt;Contacts &lt;br&gt;&lt;br&gt;• HeliBoard &lt;br&gt;&lt;br&gt;https://github.com/HeliBorg/HeliBoard &lt;br&gt;&lt;br&gt;Keyboard with no internet permission &lt;br&gt;&lt;br&gt;🌍 Social &lt;br&gt;&lt;br&gt;• Mastodon &lt;br&gt;&lt;br&gt;https://github.com/mastodon/mastodon-android &lt;br&gt;&lt;br&gt;Decentralised alternative to X &lt;br&gt;&lt;br&gt;• Bluesky &lt;br&gt;&lt;br&gt;https://github.com/bluesky-social/social-app &lt;br&gt;&lt;br&gt;Another alternative to X &lt;br&gt;&lt;br&gt;• Jerboa &lt;br&gt;&lt;br&gt;https://github.com/LemmyNet/jerboa &lt;br&gt;&lt;br&gt;Lemmy client, a Reddit alternative &lt;br&gt;&lt;br&gt;▶️ Video &lt;br&gt;&lt;br&gt;WizeStream and Flow replace the YouTube app. &lt;br&gt;&lt;br&gt;• WizeStream &lt;br&gt;&lt;br&gt;https://github.com/wizdom13/WizeStream &lt;br&gt;&lt;br&gt;YouTube client based on NewPipe &lt;br&gt;&lt;br&gt;• Flow &lt;br&gt;&lt;br&gt;https://github.com/Flow-Tube/Flow &lt;br&gt;&lt;br&gt;YouTube and YT Music with on-device recommendations &lt;br&gt;&lt;br&gt;• YTDLnis &lt;br&gt;&lt;br&gt;https://github.com/deniscerri/ytdlnis &lt;br&gt;&lt;br&gt;Video and audio downloader &lt;br&gt;&lt;br&gt;• PeerTube &lt;br&gt;&lt;br&gt;https://f-droid.org/packages/org.framasoft.peertube &lt;br&gt;&lt;br&gt;Decentralised video platform &lt;br&gt;&lt;br&gt;🎧 Music &amp;amp; podcasts &lt;br&gt;&lt;br&gt;• ArchiveTune &lt;br&gt;&lt;br&gt;https://github.com/rukamori/ArchiveTune &lt;br&gt;&lt;br&gt;YouTube Music client &lt;br&gt;&lt;br&gt;• Looper Player &lt;br&gt;&lt;br&gt;https://github.com/SthrNilshaaa/looper &lt;br&gt;&lt;br&gt;Player for your local music files &lt;br&gt;&lt;br&gt;• AntennaPod &lt;br&gt;&lt;br&gt;https://f-droid.org/packages/de.danoeh.antennapod &lt;br&gt;&lt;br&gt;Podcast player &lt;br&gt;&lt;br&gt;🖼️ Photos &amp;amp; editing &lt;br&gt;&lt;br&gt;• Ente Photos &lt;br&gt;&lt;br&gt;https://github.com/ente/ente &lt;br&gt;&lt;br&gt;Encrypted photo backup, a Google Photos alternative &lt;br&gt;&lt;br&gt;• Photon Gallery &lt;br&gt;&lt;br&gt;https://github.com/Bn5prS/Photon_Gallery &lt;br&gt;&lt;br&gt;Gallery app, I really like it &lt;br&gt;&lt;br&gt;• Image Toolbox &lt;br&gt;&lt;br&gt;https://github.com/T8RIN/ImageToolbox &lt;br&gt;&lt;br&gt;Edit, convert and compress images &lt;br&gt;&lt;br&gt;• Concat &lt;br&gt;&lt;br&gt;https://github.com/jub0t/concat &lt;br&gt;&lt;br&gt;Video editor, a CapCut alternative (still beta) &lt;br&gt;&lt;br&gt;☁️ Files &amp;amp; storage &lt;br&gt;&lt;br&gt;The first two are cloud storage. &lt;br&gt;&lt;br&gt;• Filen &lt;br&gt;&lt;br&gt;https://github.com/FilenCloudDienste/filen-ts &lt;br&gt;&lt;br&gt;Encrypted cloud storage &lt;br&gt;&lt;br&gt;• Tuta Drive &lt;br&gt;&lt;br&gt;https://github.com/tutao/tutanota &lt;br&gt;&lt;br&gt;Encrypted cloud storage from Tuta &lt;br&gt;&lt;br&gt;• Twig &lt;br&gt;&lt;br&gt;https://github.com/dev2ex/twig &lt;br&gt;&lt;br&gt;Dual-pane file manager &lt;br&gt;&lt;br&gt;• LibreTorrent &lt;br&gt;&lt;br&gt;https://github.com/proninyaroslav/libretorrent &lt;br&gt;&lt;br&gt;Torrent client &lt;br&gt;&lt;br&gt;📝 Study &amp;amp; productivity &lt;br&gt;&lt;br&gt;The first two are note apps. &lt;br&gt;&lt;br&gt;• Standard Notes &lt;br&gt;&lt;br&gt;https://github.com/standardnotes/app &lt;br&gt;&lt;br&gt;Simple encrypted notes &lt;br&gt;&lt;br&gt;• Joplin &lt;br&gt;&lt;br&gt;https://github.com/laurent22/joplin-android &lt;br&gt;&lt;br&gt;Markdown notes with sync &lt;br&gt;&lt;br&gt;• Super Productivity &lt;br&gt;&lt;br&gt;https://github.com/super-productivity/super-productivity &lt;br&gt;&lt;br&gt;Tasks and time tracking &lt;br&gt;&lt;br&gt;• AnkiDroid &lt;br&gt;&lt;br&gt;https://github.com/ankidroid/Anki-Android &lt;br&gt;&lt;br&gt;Flashcards, great for languages &lt;br&gt;&lt;br&gt;🗺️ Daily life &lt;br&gt;&lt;br&gt;• Organic Maps &lt;br&gt;&lt;br&gt;https://github.com/organicmaps/organicmaps &lt;br&gt;&lt;br&gt;Offline maps &lt;br&gt;&lt;br&gt;• Breezy Weather &lt;br&gt;&lt;br&gt;https://github.com/breezy-weather/breezy-weather &lt;br&gt;&lt;br&gt;Weather &lt;br&gt;&lt;br&gt;• Broccoli &lt;br&gt;&lt;br&gt;https://f-droid.org/packages/com.flauschcode.broccoli &lt;br&gt;&lt;br&gt;Recipe manager &lt;br&gt;&lt;br&gt;🏋️ Gym &lt;br&gt;&lt;br&gt;Both are workout trackers. &lt;br&gt;&lt;br&gt;• openGym &lt;br&gt;&lt;br&gt;https://github.com/DuarteSantos8/openGym &lt;br&gt;&lt;br&gt;Log and follow your workouts &lt;br&gt;&lt;br&gt;• GymMane &lt;br&gt;&lt;br&gt;https://github.com/InlitX/GymMane &lt;br&gt;&lt;br&gt;Offline gym log &lt;br&gt;&lt;br&gt;Know something better than any of these? Tell me 👇 &lt;br&gt;&lt;br&gt;#FOSS #DeGoogle #OpenSource #Privacy</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yyd4yx/ive_spent_the_last_6_months_using_free_and/"/>
-    <published>2026-12-31T20:18:02.679000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yyctmq/degoogling_rookie/</id>
-    <title>Degoogling rookie</title>
-    <updated>2026-12-31T20:03:22.640000+00:00</updated>
-    <author>
-      <name>/u/fingerimposexico</name>
-    </author>
-    <content type="html">Good evening and a happy new year (soon-ish) &lt;br&gt;&lt;br&gt;I am in the learning process of degoogling my phone and currently thinking about my options. I was wondering if a kind soul could help me out regarding certain app questions: &lt;br&gt;&lt;br&gt;Keyboard&lt;br&gt;&lt;br&gt;Futo: Are they still involved with some morally questionable people?&lt;br&gt;&lt;br&gt;Fossify Keyboard: Does someone have experience regarding this app? Is it stable?&lt;br&gt;&lt;br&gt;Authenticator&lt;br&gt;&lt;br&gt;Proton Authenticator: Has anyone tried this one out? So far I am using Aegis, which I am completely fine with. However the automatic backup / sync of Proton also seems very convenient. Maybe I am overlooking something, though.&lt;br&gt;&lt;br&gt;Wallet&lt;br&gt;&lt;br&gt;Catima: I am looking for an app that replaces the Google Wallet functions of saving loyalty cards and digital tickets. Is Catima a good way to go for this use case?&lt;br&gt;&lt;br&gt;Many thanks in advance for any help and all the best in 2027! :)</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yyctmq/degoogling_rookie/"/>
-    <published>2026-12-31T20:03:22.640000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yyaye1/how_to_remove_this_pesky_link/</id>
-    <title>How to remove this pesky link ?</title>
-    <updated>2026-12-31T18:38:24.122000+00:00</updated>
-    <author>
-      <name>/u/SkySurferSouth</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/sasc6fo5wxai1.jpeg" alt="How to remove this pesky link ?" loading="lazy"&gt; &lt;a href="https://i.redd.it/sasc6fo5wxai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yyaye1/how_to_remove_this_pesky_link/"/>
-    <link href="https://i.redd.it/sasc6fo5wxai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-31T18:38:24.122000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yy7ipi/hi_everyone_im_kinda_new_to_this_ive_been/</id>
-    <title>Hi everyone, I'm kinda new to this, I've been disabling all of Google garbage since I can remember, nothing too heavy, uninstalling Google apps with Canta but now seeing all of your posts it made want to give up everything related to Google. What apps do you recommend for starting in this?</title>
-    <updated>2026-12-31T16:07:35.184000+00:00</updated>
-    <author>
-      <name>/u/OdysseusOrpheus</name>
-    </author>
-    <content type="html">Can I swap the sign in with Google on other apps?</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yy7ipi/hi_everyone_im_kinda_new_to_this_ive_been/"/>
-    <published>2026-12-31T16:07:35.184000+00:00</published>
+    <content type="html">at the moment im using Proton Calendar, which is fine but it stores data on Proton&amp;#x27;s server and very restrictive unless I pay for premium. almost all of my other apps are FOSS &amp;amp; saved data can be synced via Syncthing (Obsidian for Notes, DecSync CC for Contacts, Aegis for MFA, etc)</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yywgm3/looking_for_a_foss_calendar_app_which_stores_data/"/>
+    <published>2027-01-01T15:10:09.949000+00:00</published>
   </entry>
 </feed>

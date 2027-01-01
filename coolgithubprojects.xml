@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2027-01-01T14:53:26.117000+00:00</updated>
+  <updated>2027-01-01T15:55:36.902000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyw3ed/github_suleymanibiskapsuldesk_kapsül_a_smart/</id>
-    <title>GitHub - suleymanibis/kapsul-desk: Kapsül — A smart application catalog for Windows, a visual desktop zone organizer, a folder categorizer, and a junk file cleaner</title>
-    <updated>2027-01-01T14:53:26.117000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyxgc1/what_if_you_could_play_against_your_own_chess_bot/</id>
+    <title>What if you could play against your own chess bot?</title>
+    <updated>2027-01-01T15:55:36.902000+00:00</updated>
     <author>
-      <name>/u/suleymanibis</name>
+      <name>/u/ElH_H</name>
     </author>
-    <content type="html">I&amp;#x27;ve been building Kapsül, a free open-source (MIT) Windows 10/11 desktop organizer, cleaner, and app manager, recently rewritten from Electron to native Rust + Tauri v2 + Win32.&lt;br&gt;&lt;br&gt;Transparency note: I built this with AI assistance, and because a cleaner/file mover touches real user files, I manually reviewed all destructive Rust modules and backed them with 118 automated tests (including NTFS junction guards, 8.3 short-path protection, locked-file rollback, and proptest fuzzing).&lt;br&gt;&lt;br&gt;What it does:&lt;br&gt;&lt;br&gt;Floating translucent Desktop Capsule Groups (drag &amp;amp; drop from Desktop/Explorer, dark/light/tinted glass themes, scrypt password-locked vaults, To-Do &amp;amp; Weather widgets)&lt;br&gt;&lt;br&gt;14-category safe Cleaner (Recycle Bin by default, 1-hour temp safety buffer, duplicate &amp;amp; large file analyzer)&lt;br&gt;&lt;br&gt;Auto-watching Folder Organizer + App Catalog with WinGet updates + Startup/Health monitor&lt;br&gt;&lt;br&gt;6 languages, zero telemetry, Ed25519 signed updates&lt;br&gt;&lt;br&gt;Honest RAM footprint (Win11 x64, including all WebView2 subprocesses):&lt;br&gt;&lt;br&gt;3.24 MB idle in tray (overlay off, 0 WebView2)&lt;br&gt;&lt;br&gt;~82 MB with active desktop capsule groups&lt;br&gt;&lt;br&gt;Main window WebView2 is reclaimed 30s after closing to tray (~9.7 MB portable EXE)&lt;br&gt;&lt;br&gt;Happy to answer questions or take honest criticism/feature requests! &lt;a href="https://github.com/suleymanibis/kapsul-desk"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyw3ed/github_suleymanibiskapsuldesk_kapsül_a_smart/"/>
-    <published>2027-01-01T14:53:26.117000+00:00</published>
+    <content type="html">OpenKnight learns the moves a player tends to make from their public games, trains a small style model, and lets you play against it in your browser. It runs locally with C++ and Stockfish — no cloud, no account, no data upload.&lt;br&gt;&lt;br&gt;Open source. Try it locally. &lt;a href="https://github.com/Hajjani/OpenKnight"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyxgc1/what_if_you_could_play_against_your_own_chess_bot/"/>
+    <published>2027-01-01T15:55:36.902000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyw2bn/my_first_opensource_flutter_project_crossed_650/</id>
-    <title>My first open-source Flutter project crossed 650+ downloads – an offline-first planner for desktop and Android</title>
-    <updated>2027-01-01T14:51:56.078000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyx9rj/i_wanted_skydive_on_android_so_i_built_my_own/</id>
+    <title>I Wanted Skydive on Android, So I Built My Own 🔥</title>
+    <updated>2027-01-01T15:47:33.289000+00:00</updated>
     <author>
-      <name>/u/Randomdude_030406</name>
+      <name>/u/Namai1</name>
     </author>
-    <content type="html">I&amp;#x27;ve been working on Personal Planner for the past few months, and it recently reached 650+ downloads across four platforms.&lt;br&gt;&lt;br&gt;It&amp;#x27;s my first independently released open-source application.&lt;br&gt;&lt;br&gt;The idea was to build a daily planner that keeps scheduled time separate from the actual time spent working on tasks. This allows users to look back at their original estimates and compare them with reality.&lt;br&gt;&lt;br&gt;The app combines visual time-blocking, task timers, daily and weekly reviews, routine experiments, and consistency tracking.&lt;br&gt;&lt;br&gt;From a technical perspective:&lt;br&gt;&lt;br&gt;Flutter for Android, Linux, Windows and macOS.&lt;br&gt;&lt;br&gt;Riverpod for state management.&lt;br&gt;&lt;br&gt;Drift/SQLite for local persistence.&lt;br&gt;&lt;br&gt;Optional Supabase synchronization.&lt;br&gt;&lt;br&gt;The local database remains the primary data source during everyday use. Synchronization is an optional layer rather than something the application depends on.&lt;br&gt;&lt;br&gt;Users can configure their own Supabase project if they want cross-device synchronization.&lt;br&gt;&lt;br&gt;License: MIT&lt;br&gt;&lt;br&gt;GitHub: https://github.com/Karthikshabari/PersonalPlanner&lt;br&gt;&lt;br&gt;I&amp;#x27;m particularly interested in improving the application&amp;#x27;s architecture and cross-platform experience. Constructive feedback on the implementation is welcome. &lt;a href="https://github.com/Karthikshabari/PersonalPlanner"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyw2bn/my_first_opensource_flutter_project_crossed_650/"/>
-    <published>2027-01-01T14:51:56.078000+00:00</published>
+    <content type="html">I’m Namai, the developer of Space Dive, an open-source Android voice agent. I used AI to draft this post.&lt;br&gt;&lt;br&gt;Space Dive uses the microphone and Android Accessibility. Speech recognition runs on the phone by default. Optional OpenAI voice correction sends the clip using a separately billed API key. In-app planning sends the request and relevant screen text to your chosen provider through your ChatGPT plan or a metered Claude API key.&lt;br&gt;&lt;br&gt;App demo https://youtube.com/shorts/kNsm3LqhmUc&lt;br&gt;&lt;br&gt;Source https://github.com/NamaiBest/space-dive &lt;a href="https://github.com/NamaiBest/space-dive"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyx9rj/i_wanted_skydive_on_android_so_i_built_my_own/"/>
+    <published>2027-01-01T15:47:33.289000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyvzsi/breakdate_finds_the_lines_in_your_code_that_stop/</id>
-    <title>Breakdate - finds the lines in your code that stop working when an AI model shuts down (next one: gpt-4o on 14 January)</title>
-    <updated>2027-01-01T14:48:36.621000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyx7sa/i_built_frigginclean_mobile_an_opensource_android/</id>
+    <title>I built FrigginClean Mobile, an open-source Android storage explorer with a recoverable trash folder</title>
+    <updated>2027-01-01T15:45:04.920000+00:00</updated>
     <author>
-      <name>/u/Few-Problem3258</name>
+      <name>/u/Salt_Extreme8057</name>
     </author>
-    <content type="html">Run npx breakdate check in any project. It lists the lines that name a model with a shutdown date, with the date and its source, and can make the change where it is safe. Your code stays on your machine.&lt;br&gt;&lt;br&gt;The dates are in the repo as open data: more than 500, most from the vendor&amp;#x27;s own page.&lt;br&gt;&lt;br&gt;Disclosure: we make Breakdate. The tool and the dates are MIT licensed, and there is a paid hosted version. &lt;a href="https://github.com/lumooo-labs/breakdate"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyvzsi/breakdate_finds_the_lines_in_your_code_that_stop/"/>
-    <published>2027-01-01T14:48:36.621000+00:00</published>
+    <content type="html">I’ve just released v1.0.0 of FrigginClean Mobile, the Android companion to my Windows project.&lt;br&gt;&lt;br&gt;I wanted a quick way to answer two questions on my phone. What’s taking up the most space, and when did I last use it?&lt;br&gt;&lt;br&gt;Sort apps, folders and files by size or last recorded use.&lt;br&gt;&lt;br&gt;Filter downloads and temporary files by age, then exclude extensions like png jpg jpeg.&lt;br&gt;&lt;br&gt;Select all matching files across pages or bundle selected files into a ZIP.&lt;br&gt;&lt;br&gt;Use Safe delete to move eligible files to a recoverable trash folder. It skips recognized images and requires both the last recorded access and modification to be at least a year old.&lt;br&gt;&lt;br&gt;Android can miss file reads, so you still get a confirmation prompt. Moving files to trash keeps them on your device until you delete them permanently.&lt;br&gt;&lt;br&gt;App is very small with apk being about 1.5 MB, and uses native Android APIs with no bundled third-party runtime libraries. So its a quick and easy install for anyone intrested ;)&lt;br&gt;&lt;br&gt;I tested the app on an Honor Magic V2. I’d love to hear how it behaves on other Android devices, especially whether the last-access dates look accurate.&lt;br&gt;&lt;br&gt;Any feedback is welcome. &lt;a href="https://github.com/s3bastianSt/frigginclean_mobile"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyx7sa/i_built_frigginclean_mobile_an_opensource_android/"/>
+    <published>2027-01-01T15:45:04.920000+00:00</published>
   </entry>
 </feed>
