@@ -2,10 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2027-01-01T12:49:12.680000+00:00</updated>
+  <updated>2027-01-01T13:49:50.012000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yyusq3/ghost_of_yotei_v_02002000/</id>
+    <title>Ghost of Yotei v 02.002.000</title>
+    <updated>2027-01-01T13:49:50.012000+00:00</updated>
+    <author>
+      <name>/u/psnbuser</name>
+    </author>
+    <content type="html">Been trying to find a download of this version (would be around 123.8gb) but I can only find previous versions. Anyone have a lead that can help me?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yyusq3/ghost_of_yotei_v_02002000/"/>
+    <published>2027-01-01T13:49:50.012000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yyuacq/whats_the_best_gta_6_launcher_right_now/</id>
+    <title>What's the best GTA 6 launcher right now?</title>
+    <updated>2027-01-01T13:21:34.567000+00:00</updated>
+    <author>
+      <name>/u/HisGoonerNess</name>
+    </author>
+    <content type="html">I have an RTX 5090 and a 9800X3D. Which launcher would run best on my PC?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yyuacq/whats_the_best_gta_6_launcher_right_now/"/>
+    <published>2027-01-01T13:21:34.567000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yyu4xf/now_in_4k_too/</id>
+    <title>Now in 4K too</title>
+    <updated>2027-01-01T13:13:18.201000+00:00</updated>
+    <author>
+      <name>/u/Gloryflux</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/6qm6s2y9f3bi1.jpeg" alt="Now in 4K too" loading="lazy"&gt; &lt;a href="https://i.redd.it/6qm6s2y9f3bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yyu4xf/now_in_4k_too/"/>
+    <link href="https://i.redd.it/6qm6s2y9f3bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T13:13:18.201000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yyu3s8/can_anyone_help_me_download_all_the_netvideogirls/</id>
+    <title>Can anyone help me download all the netvideogirls videos posted in the attached link</title>
+    <updated>2027-01-01T13:11:23.729000+00:00</updated>
+    <author>
+      <name>/u/Badabhakkchod</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/Piracy/comments/1yyu3s8/can_anyone_help_me_download_all_the_netvideogirls/"&gt;Can anyone help me download all the netvideogirls videos posted in the attached link&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yyu3s8/can_anyone_help_me_download_all_the_netvideogirls/"/>
+    <published>2027-01-01T13:11:23.729000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yytp5l/so_the_4k_dcp_version_of_avengers_doomsday_is_out/</id>
     <title>So the 4K DCP version of Avengers Doomsday is out now</title>
@@ -245,50 +290,5 @@
     <content type="html">I need to dig for old stuff that has been deleted by the artist themselves for various reasons (uncesored stuff deleted from fanbox, password protected stuff no longer distributed, etc) so I can complete a few of my archives. &lt;br&gt;&lt;br&gt;Are there alternatives to these?</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yyngi1/other_sites_like_f95zonepawchive_for/"/>
     <published>2027-01-01T06:02:19.242000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yylqrf/itchiogumroad_scraper/</id>
-    <title>Itch.io/gumroad scraper?</title>
-    <updated>2027-01-01T04:14:24.057000+00:00</updated>
-    <author>
-      <name>/u/Icy-Log-567</name>
-    </author>
-    <content type="html">I’ve been looking for a scraper/downloader for either/and itch.io and gumroad. Does anyone know any? (I’ve tried pawchive and kem ono (yes Ik it’s broken), but I can’t find them there). Any help would be appreciated, thanks!</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yylqrf/itchiogumroad_scraper/"/>
-    <published>2027-01-01T04:14:24.057000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yyj7zi/presumtive_tax_on_storage/</id>
-    <title>Presumtive tax on storage.</title>
-    <updated>2027-01-01T01:40:56.247000+00:00</updated>
-    <author>
-      <name>/u/Fanastik</name>
-    </author>
-    <content type="html">We have whats called a &amp;quot;Tape&amp;quot; tax sins the old days of recording from the radio or copy tapes.. &lt;br&gt;&lt;br&gt;Now it includes all media with a memory. That will distribute the money to media creators world wide. &lt;br&gt;&lt;br&gt;Is there then any way to get prosecuted for being in possession when i paid the so called &amp;quot;stim tax&amp;quot;(local name)?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yyj7zi/presumtive_tax_on_storage/"/>
-    <published>2027-01-01T01:40:56.247000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yyix9i/piracy_is_a_crime/</id>
-    <title>Piracy Is A Crime</title>
-    <updated>2027-01-01T01:22:47.661000+00:00</updated>
-    <author>
-      <name>/u/SpinachOver640</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/cl4ia5kiwzai1.jpeg" alt="Piracy Is A Crime" loading="lazy"&gt; &lt;a href="https://i.redd.it/cl4ia5kiwzai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yyix9i/piracy_is_a_crime/"/>
-    <link href="https://i.redd.it/cl4ia5kiwzai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2027-01-01T01:22:47.661000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yyig6q/is_it_me_or_have_english_cams_diminished_lately/</id>
-    <title>Is it me or have english cams diminished lately</title>
-    <updated>2027-01-01T00:55:22.412000+00:00</updated>
-    <author>
-      <name>/u/RedOnTheHead-86</name>
-    </author>
-    <content type="html">I remember there basically always being at least a tolerable english language cam within a couple days of a release and now it&amp;#x27;s like weeks of only a russian or other language cam. Some big crackdown happen at US theaters or something?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yyig6q/is_it_me_or_have_english_cams_diminished_lately/"/>
-    <published>2027-01-01T00:55:22.412000+00:00</published>
   </entry>
 </feed>

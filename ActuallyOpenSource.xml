@@ -2,10 +2,45 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/ActuallyOpenSource/.rss</id>
   <title>r/ActuallyOpenSource</title>
-  <updated>2027-01-01T12:35:40.949000+00:00</updated>
+  <updated>2027-01-01T13:47:46.801000+00:00</updated>
   <link href="https://www.reddit.com/r/ActuallyOpenSource/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/ActuallyOpenSource</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yyurcx/in_an_attempt_to_declaude_i_built_a_voice/</id>
+    <title>In an attempt to declaude, I built a voice assistant for the browser</title>
+    <updated>2027-01-01T13:47:46.801000+00:00</updated>
+    <author>
+      <name>/u/ckerim</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/ioplgir7l3bi1.png" alt="In an attempt to declaude, I built a voice assistant for the browser" loading="lazy"&gt; &lt;a href="https://www.reddit.com/r/declaude/comments/1yyuqq2/in_an_attempt_to_declaude_i_built_a_voice/"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yyurcx/in_an_attempt_to_declaude_i_built_a_voice/"/>
+    <link href="https://i.redd.it/ioplgir7l3bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-01T13:47:46.801000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yyuh3v/clipping_tools_that_run_locally/</id>
+    <title>Clipping tools that run locally</title>
+    <updated>2027-01-01T13:32:11.848000+00:00</updated>
+    <author>
+      <name>/u/Liteclash</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yyuh3v/clipping_tools_that_run_locally/"&gt;Clipping tools that run locally&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yyuh3v/clipping_tools_that_run_locally/"/>
+    <published>2027-01-01T13:32:11.848000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yyucg8/infinity_bar_i_built_a_lightweight_opensource/</id>
+    <title>Infinity Bar — I built a lightweight, open-source macOS-inspired menu bar for Windows in Rust, with a built-in online music player.</title>
+    <updated>2027-01-01T13:24:56.667000+00:00</updated>
+    <author>
+      <name>/u/Normal_Passion_845</name>
+    </author>
+    <content type="html">&lt;img src="https://v.redd.it/gmwzu1r9h3bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801404456%2CNjc0OTEwNTc2MzJkZmFlNTU4NjUzODYwM2UzYTYzNTQ3NmUxMTZhMTU2YTcwZmUyNGJkNGQ0NGE3ZmRkM2FkNw%3D%3D" alt="Infinity Bar — I built a lightweight, open-source macOS-inspired menu bar for Windows in Rust, with a built-in online music player." loading="lazy"&gt; &lt;a href="https://v.redd.it/gmwzu1r9h3bi1"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yyucg8/infinity_bar_i_built_a_lightweight_opensource/"/>
+    <link href="https://v.redd.it/gmwzu1r9h3bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801404456%2CNjc0OTEwNTc2MzJkZmFlNTU4NjUzODYwM2UzYTYzNTQ3NmUxMTZhMTU2YTcwZmUyNGJkNGQ0NGE3ZmRkM2FkNw%3D%3D"/>
+    <published>2027-01-01T13:24:56.667000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yyth2b/i_made_a_free_opensource_app_to_run_multiple/</id>
     <title>I made a free, open-source app to run multiple accounts of Claude, ChatGPT and other desktop apps side by side (Mac and Windows)</title>
@@ -25,9 +60,9 @@
     <author>
       <name>/u/Advanced_Ferret_</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/y6pf5got72bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801400965%2CNmRjNTI1MjQxMzUwNDNjM2QwYTcyNDc4YjlmOWNiMTc4ZWMzMzNkODRlYWVkNGY1NzU3NjIzOTZkNjNiMWM3Zg%3D%3D" alt="I built SimpleMuteMac – open-source macOS global mic mute with two-way meeting sync" loading="lazy"&gt; &lt;a href="https://v.redd.it/y6pf5got72bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/y6pf5got72bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801404457%2CMzFhZjk1Y2ZiYTVlMzA5YjVlMDIzYjA2ZThhMDhlZDZmZDg0MTdlY2UwNzEyNDg5NGM3MzlmZjhiNWYxMTcxMg%3D%3D" alt="I built SimpleMuteMac – open-source macOS global mic mute with two-way meeting sync" loading="lazy"&gt; &lt;a href="https://v.redd.it/y6pf5got72bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yyqb9y/i_built_simplemutemac_opensource_macos_global_mic/"/>
-    <link href="https://v.redd.it/y6pf5got72bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801400965%2CNmRjNTI1MjQxMzUwNDNjM2QwYTcyNDc4YjlmOWNiMTc4ZWMzMzNkODRlYWVkNGY1NzU3NjIzOTZkNjNiMWM3Zg%3D%3D"/>
+    <link href="https://v.redd.it/y6pf5got72bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801404457%2CMzFhZjk1Y2ZiYTVlMzA5YjVlMDIzYjA2ZThhMDhlZDZmZDg0MTdlY2UwNzEyNDg5NGM3MzlmZjhiNWYxMTcxMg%3D%3D"/>
     <published>2027-01-01T09:09:57.654000+00:00</published>
   </entry>
   <entry>
@@ -116,9 +151,9 @@
     <author>
       <name>/u/1iFabi</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/sgxemxvzxuai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801400966%2CM2M1MzAyYzM5Y2RkM2RhNjM1YTA3NDVlNTNkZjMzNmI0YjBmZWQwNzFiYTNlMjlkNTExZjE4MDRlYzI3MmE3Yw%3D%3D" alt="Vitral: pick your wallpaper from a fan across the whole screen, and the desktop takes its colours (Windows 11, Rust, GPL-3.0)" loading="lazy"&gt; &lt;a href="https://v.redd.it/sgxemxvzxuai1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/sgxemxvzxuai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801404457%2COTM3YWNiODg2MmU0OTJkNDY1OTViNmY5MmFjNmVlNWM5ZThjYzMwMzY5MTQwNzZhY2M2YjBjZmZmZTk0M2IxZQ%3D%3D" alt="Vitral: pick your wallpaper from a fan across the whole screen, and the desktop takes its colours (Windows 11, Rust, GPL-3.0)" loading="lazy"&gt; &lt;a href="https://v.redd.it/sgxemxvzxuai1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yxzw26/vitral_pick_your_wallpaper_from_a_fan_across_the/"/>
-    <link href="https://v.redd.it/sgxemxvzxuai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801400966%2CM2M1MzAyYzM5Y2RkM2RhNjM1YTA3NDVlNTNkZjMzNmI0YjBmZWQwNzFiYTNlMjlkNTExZjE4MDRlYzI3MmE3Yw%3D%3D"/>
+    <link href="https://v.redd.it/sgxemxvzxuai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801404457%2COTM3YWNiODg2MmU0OTJkNDY1OTViNmY5MmFjNmVlNWM5ZThjYzMwMzY5MTQwNzZhY2M2YjBjZmZmZTk0M2IxZQ%3D%3D"/>
     <published>2026-12-31T09:19:07.556000+00:00</published>
   </entry>
   <entry>
@@ -243,9 +278,9 @@
     <author>
       <name>/u/LucasDelcloo</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/kg0ctzclqlai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801400966%2CMDY4ZjFhNDBjYjBlNTA4NTM1OGU3ZTM3YTViYmRmOTZmNjNmM2M2YmQxYmMyY2MyOGQzYjQxN2FkMTIxZjhmMA%3D%3D" alt="Ik heb een notch voor Windows gemaakt, met een klein robotje/mascotte erin (gratis en opensource)" loading="lazy"&gt; &lt;a href="https://v.redd.it/kg0ctzclqlai1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/kg0ctzclqlai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801404457%2CZTgwZWIyYzVlZTY4MmQyMDkyYjAyODY4MTE2NTVkMjRkOTkzZTFjZmViN2E4MzQyNTBlNGEwNzg4MDViZjkwYw%3D%3D" alt="Ik heb een notch voor Windows gemaakt, met een klein robotje/mascotte erin (gratis en opensource)" loading="lazy"&gt; &lt;a href="https://v.redd.it/kg0ctzclqlai1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1ywxlpf/ik_heb_een_notch_voor_windows_gemaakt_met_een/"/>
-    <link href="https://v.redd.it/kg0ctzclqlai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801400966%2CMDY4ZjFhNDBjYjBlNTA4NTM1OGU3ZTM3YTViYmRmOTZmNjNmM2M2YmQxYmMyY2MyOGQzYjQxN2FkMTIxZjhmMA%3D%3D"/>
+    <link href="https://v.redd.it/kg0ctzclqlai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801404457%2CZTgwZWIyYzVlZTY4MmQyMDkyYjAyODY4MTE2NTVkMjRkOTkzZTFjZmViN2E4MzQyNTBlNGEwNzg4MDViZjkwYw%3D%3D"/>
     <published>2026-12-30T01:44:44.158000+00:00</published>
   </entry>
   <entry>
@@ -269,40 +304,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/ActuallyOpenSource/comments/1ywrkmb/i_made_a_free_agent_skill_that_ports_a_codebase/"&gt;I made a free agent skill that ports a codebase to Rust&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1ywrkmb/i_made_a_free_agent_skill_that_ports_a_codebase/"/>
     <published>2026-12-29T21:16:40.184000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1ywrgks/native_apple_music_written_in_rust/</id>
-    <title>Native Apple Music Written in Rust!</title>
-    <updated>2026-12-29T21:12:03.620000+00:00</updated>
-    <author>
-      <name>/u/Motor-Kiwi-279</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/28wryccydkai1.jpeg" alt="Native Apple Music Written in Rust!" loading="lazy"&gt; &lt;a href="https://i.redd.it/28wryccydkai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1ywrgks/native_apple_music_written_in_rust/"/>
-    <link href="https://i.redd.it/28wryccydkai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-29T21:12:03.620000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1ywqre2/gannet_a_crossplatform_alternative_for_teracopy/</id>
-    <title>gannet: A cross-platform alternative for Teracopy and localsend in one app</title>
-    <updated>2026-12-29T20:43:36.207000+00:00</updated>
-    <author>
-      <name>/u/h_toothroot</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/jz9208qr8kai1.png" alt="gannet: A cross-platform alternative for Teracopy and localsend in one app" loading="lazy"&gt; &lt;a href="https://i.redd.it/jz9208qr8kai1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1ywqre2/gannet_a_crossplatform_alternative_for_teracopy/"/>
-    <link href="https://i.redd.it/jz9208qr8kai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-29T20:43:36.207000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1ywkq14/athanscribe_v011_an_opensource_localfirst_burmese/</id>
-    <title>AthanScribe v0.1.1 — an open-source, local-first Burmese speech-to-text app in Rust (Tauri v2, ort, Qwen3-ASR)</title>
-    <updated>2026-12-29T16:46:15.019000+00:00</updated>
-    <author>
-      <name>/u/ko-nay</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/ActuallyOpenSource/comments/1ywkq14/athanscribe_v011_an_opensource_localfirst_burmese/"&gt;AthanScribe v0.1.1 — an open-source, local-first Burmese speech-to-text app in Rust (Tauri v2, ort, Qwen3-ASR)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1ywkq14/athanscribe_v011_an_opensource_localfirst_burmese/"/>
-    <published>2026-12-29T16:46:15.019000+00:00</published>
   </entry>
 </feed>

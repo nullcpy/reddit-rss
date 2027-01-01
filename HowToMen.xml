@@ -2,10 +2,36 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/HowToMen/.rss</id>
   <title>r/HowToMen</title>
-  <updated>2027-01-01T12:21:53.801000+00:00</updated>
+  <updated>2027-01-01T13:49:13.700000+00:00</updated>
   <link href="https://www.reddit.com/r/HowToMen/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/HowToMen</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/HowToMen/comments/1yyusbr/promotion_atrium_launcher_new_themes/</id>
+    <title>[Promotion] Atrium Launcher - New Themes</title>
+    <updated>2027-01-01T13:49:13.700000+00:00</updated>
+    <author>
+      <name>/u/Extreme-Snow435</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/7582bl2ol3bi1.png" alt="[Promotion] Atrium Launcher - New Themes" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yyusbr"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/HowToMen/comments/1yyusbr/promotion_atrium_launcher_new_themes/"/>
+    <link href="https://i.redd.it/7582bl2ol3bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/r02sqjeol3bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/7aza3knol3bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-01T13:49:13.700000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/HowToMen/comments/1yyuafs/app_promo_pluto_crossed_1200_downloads_on_github/</id>
+    <title>[App] [Promo] Pluto crossed 1,200 downloads on GitHub in our first 10 days. Thank you ❤️</title>
+    <updated>2027-01-01T13:21:43.525000+00:00</updated>
+    <author>
+      <name>/u/_v1sh3sh_</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/gm2zxhjfg3bi1.png" alt="[App] [Promo] Pluto crossed 1,200 downloads on GitHub in our first 10 days. Thank you ❤️" loading="lazy"&gt; &lt;a href="https://i.redd.it/gm2zxhjfg3bi1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/HowToMen/comments/1yyuafs/app_promo_pluto_crossed_1200_downloads_on_github/"/>
+    <link href="https://i.redd.it/gm2zxhjfg3bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-01T13:21:43.525000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/HowToMen/comments/1yyt8wh/promo_audiomix_new_material_you_yt_music_client/</id>
     <title>[promo]  AUDIOMIX— New Material You YT music client</title>
@@ -31,9 +57,9 @@
     <author>
       <name>/u/HamaWorks</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/ukhrukr213bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801401437%2CZjViODRhM2E3ZDc3YTY5N2Q5ZWIzODE4Y2RlODM2NDU5YjZmZTY1NzA1NmU0OTYyZGU3MzEyNThlN2IwODA4NQ%3D%3D" alt="[App] [Promotion] PlugStay – StandBy Clock, 30 Lifetime Pro codes" loading="lazy"&gt; &lt;a href="https://v.redd.it/ukhrukr213bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/ukhrukr213bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801404930%2COWRmYTQ0MzRmNmZkMmUyMzI5YTc5NmM5MmU4NDgzNzhhZTQyYTNkNTkwMTdiNmE1N2RlZjIyZDZmYWJlZTEyNw%3D%3D" alt="[App] [Promotion] PlugStay – StandBy Clock, 30 Lifetime Pro codes" loading="lazy"&gt; &lt;a href="https://v.redd.it/ukhrukr213bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/HowToMen/comments/1yyssc8/app_promotion_plugstay_standby_clock_30_lifetime/"/>
-    <link href="https://v.redd.it/ukhrukr213bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801401437%2CZjViODRhM2E3ZDc3YTY5N2Q5ZWIzODE4Y2RlODM2NDU5YjZmZTY1NzA1NmU0OTYyZGU3MzEyNThlN2IwODA4NQ%3D%3D"/>
+    <link href="https://v.redd.it/ukhrukr213bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801404930%2COWRmYTQ0MzRmNmZkMmUyMzI5YTc5NmM5MmU4NDgzNzhhZTQyYTNkNTkwMTdiNmE1N2RlZjIyZDZmYWJlZTEyNw%3D%3D"/>
     <published>2027-01-01T11:53:58.383000+00:00</published>
   </entry>
   <entry>
@@ -79,9 +105,9 @@
     <author>
       <name>/u/Glad_Show_5862</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/qn04wfabp1bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801401439%2CMTUyN2Q2ZTc1NjFkOTcxNzZiN2NkNzNhZmJhNTY5ZDAzM2MyOWE3ODRiNjIzYjI0ODI2NWU1ZjBkYmI3YjA2MQ%3D%3D" alt="[App] [Promo] [Giveaway] Omit launcher v1.4 A launcher that have it all (100 promos)" loading="lazy"&gt; &lt;a href="https://v.redd.it/qn04wfabp1bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/qn04wfabp1bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801404930%2CNjAwNzUyM2E0NTFlMjhkYmYxNGVmN2EzNzU0ODM0NDcwZDc3YmQ5YjIzOTRkMzM2YzQwZDcxNDk1YzU0MGJjNg%3D%3D" alt="[App] [Promo] [Giveaway] Omit launcher v1.4 A launcher that have it all (100 promos)" loading="lazy"&gt; &lt;a href="https://v.redd.it/qn04wfabp1bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/HowToMen/comments/1yyorx0/app_promo_giveaway_omit_launcher_v14_a_launcher/"/>
-    <link href="https://v.redd.it/qn04wfabp1bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801401439%2CMTUyN2Q2ZTc1NjFkOTcxNzZiN2NkNzNhZmJhNTY5ZDAzM2MyOWE3ODRiNjIzYjI0ODI2NWU1ZjBkYmI3YjA2MQ%3D%3D"/>
+    <link href="https://v.redd.it/qn04wfabp1bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801404930%2CNjAwNzUyM2E0NTFlMjhkYmYxNGVmN2EzNzU0ODM0NDcwZDc3YmQ5YjIzOTRkMzM2YzQwZDcxNDk1YzU0MGJjNg%3D%3D"/>
     <published>2027-01-01T07:27:15.900000+00:00</published>
   </entry>
   <entry>
@@ -152,9 +178,9 @@
     <author>
       <name>/u/Extreme-Snow435</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/zb6q29gb10bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801401439%2CZDVjYjU5NmQxNzk3OTAwMzU0MWJjZTFlNGZiYjhjNWYzMjZiMzAzNzA0ZGZhNDA5ZWVlZjk0NzMyNzUwODIzNg%3D%3D" alt="[Promotion] Atrium Launcher - Search Feature" loading="lazy"&gt; &lt;a href="https://v.redd.it/zb6q29gb10bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/zb6q29gb10bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801404930%2CZGM5MTllOGNjNTM2MmJhNWRhYzBiY2VlMGY1ZmI4OTQ0MGMwYzQ1MTM2ZTFmZTU3N2I3YTRlZjhjZjA5MTU3Mw%3D%3D" alt="[Promotion] Atrium Launcher - Search Feature" loading="lazy"&gt; &lt;a href="https://v.redd.it/zb6q29gb10bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/HowToMen/comments/1yyjdiu/promotion_atrium_launcher_search_feature/"/>
-    <link href="https://v.redd.it/zb6q29gb10bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801401439%2CZDVjYjU5NmQxNzk3OTAwMzU0MWJjZTFlNGZiYjhjNWYzMjZiMzAzNzA0ZGZhNDA5ZWVlZjk0NzMyNzUwODIzNg%3D%3D"/>
+    <link href="https://v.redd.it/zb6q29gb10bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801404930%2CZGM5MTllOGNjNTM2MmJhNWRhYzBiY2VlMGY1ZmI4OTQ0MGMwYzQ1MTM2ZTFmZTU3N2I3YTRlZjhjZjA5MTU3Mw%3D%3D"/>
     <published>2027-01-01T01:50:22.721000+00:00</published>
   </entry>
   <entry>
@@ -205,9 +231,9 @@
     <author>
       <name>/u/Crisvoficial</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/u1ikc9qbpxai1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801401439%2CMzFmMGM2OWMzZWJhNGRiODA1MGQyYmQwYmEwNDBmM2Q0ZmMwYWNmMTdjMWZlZGVhZmMyMzkzZTZlMGFjNzNkZA%3D%3D" alt="[App] [Promo] Creé un cliente nativo para GitHub para poder administrar de mejor manera tus repositorios y también explorar otros!" loading="lazy"&gt; &lt;a href="https://v.redd.it/u1ikc9qbpxai1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/u1ikc9qbpxai1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801404930%2CNWEyOWE3OWI1MDczMzE1ZTk1MjdhMTczMzc2ZmY1ZjdiOTA0NzU2MTVmNTg2ZDgwNTI1NWZmNzk2OWFmNzVkNg%3D%3D" alt="[App] [Promo] Creé un cliente nativo para GitHub para poder administrar de mejor manera tus repositorios y también explorar otros!" loading="lazy"&gt; &lt;a href="https://v.redd.it/u1ikc9qbpxai1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/HowToMen/comments/1yya4pj/app_promo_creé_un_cliente_nativo_para_github_para/"/>
-    <link href="https://v.redd.it/u1ikc9qbpxai1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801401439%2CMzFmMGM2OWMzZWJhNGRiODA1MGQyYmQwYmEwNDBmM2Q0ZmMwYWNmMTdjMWZlZGVhZmMyMzkzZTZlMGFjNzNkZA%3D%3D"/>
+    <link href="https://v.redd.it/u1ikc9qbpxai1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801404930%2CNWEyOWE3OWI1MDczMzE1ZTk1MjdhMTczMzc2ZmY1ZjdiOTA0NzU2MTVmNTg2ZDgwNTI1NWZmNzk2OWFmNzVkNg%3D%3D"/>
     <published>2026-12-31T18:01:31.943000+00:00</published>
   </entry>
   <entry>
@@ -311,28 +337,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/HowToMen/comments/1yy3bwg/unisolve_an_opensource_selfhosted_dashboard_to/"&gt;UniSolve – An open-source, self-hosted dashboard to track LeetCode, Codeforces, CodeChef and more in one place&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/HowToMen/comments/1yy3bwg/unisolve_an_opensource_selfhosted_dashboard_to/"/>
     <published>2026-12-31T12:51:34.482000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/HowToMen/comments/1yy2z0u/calldo_reminder_app_that_calls_you_just_crossed/</id>
-    <title>CallDo Reminder App that calls you just crossed 500+ reviews! Giving away 50 one-year Pro memberships 🎉</title>
-    <updated>2026-12-31T12:30:39.104000+00:00</updated>
-    <author>
-      <name>/u/Affectionate-Tax4513</name>
-    </author>
-    <content type="html">&lt;img src="https://v.redd.it/otw61h4r2wai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801401439%2CNTdiMTBlNzUzNzU0MjBkYjZhMzhlODkwMGYxZDY2N2VhOTJlZWMwOWEzYjAwOTZiNGI2OTc1NjQ1ZjlkZGQ5MQ%3D%3D" alt="CallDo Reminder App that calls you just crossed 500+ reviews! Giving away 50 one-year Pro memberships 🎉" loading="lazy"&gt; &lt;a href="https://v.redd.it/otw61h4r2wai1"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/HowToMen/comments/1yy2z0u/calldo_reminder_app_that_calls_you_just_crossed/"/>
-    <link href="https://v.redd.it/otw61h4r2wai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801401439%2CNTdiMTBlNzUzNzU0MjBkYjZhMzhlODkwMGYxZDY2N2VhOTJlZWMwOWEzYjAwOTZiNGI2OTc1NjQ1ZjlkZGQ5MQ%3D%3D"/>
-    <published>2026-12-31T12:30:39.104000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/HowToMen/comments/1yy2j3x/setup_liquid_glass_home_screen/</id>
-    <title>[Setup] Liquid Glass Home Screen</title>
-    <updated>2026-12-31T12:04:58.379000+00:00</updated>
-    <author>
-      <name>/u/Character_World2242</name>
-    </author>
-    <content type="html">Trying out a clean Liquid Glass look with red and dark accents. &lt;br&gt;&lt;br&gt;Widgets: Liquid Glass Widgets👇 &lt;br&gt;&lt;br&gt;https://play.google.com/store/apps/details?id=com.jndapp.liquid.glass.widgets &lt;br&gt;&lt;br&gt;Thoughts?</content>
-    <link href="https://www.reddit.com/r/HowToMen/comments/1yy2j3x/setup_liquid_glass_home_screen/"/>
-    <published>2026-12-31T12:04:58.379000+00:00</published>
   </entry>
 </feed>

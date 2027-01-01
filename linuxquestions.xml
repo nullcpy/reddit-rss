@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/linuxquestions/.rss</id>
   <title>r/linuxquestions</title>
-  <updated>2027-01-01T13:13:47.691000+00:00</updated>
+  <updated>2027-01-01T13:39:54.795000+00:00</updated>
   <link href="https://www.reddit.com/r/linuxquestions/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/linuxquestions</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yyum3m/windows_alternatives/</id>
+    <title>Windows Alternatives</title>
+    <updated>2027-01-01T13:39:54.795000+00:00</updated>
+    <author>
+      <name>/u/Not_Mister_Disney</name>
+    </author>
+    <content type="html">Recently took the hell jump fully into Linux at the end of last year. I went with Arch with Hyprland because I’m masochistic[?]. Started with updating Windows 11 after some time due to laptop injury damage. I installed on my Envy x360 got the rotation and a on-screen keyboard with the major assistance of Claude. &lt;br&gt;&lt;br&gt;I did copy some things from Omarachy like it’s “control menu” and “theme switcher” using rofi &lt;br&gt;&lt;br&gt;I’m still trying to figure what to use and for what. There are some many different utilities that do the same thing. &lt;br&gt;&lt;br&gt;Then, there’s security; as far as I know there’s no Defender. I did discover ufw and did a default deny incoming and allow outgoing [I think] with only allows for local send and ssh. What the best security practices? &lt;br&gt;&lt;br&gt;Like which ones for Bluetooth, WiFi, Camera images, photos, etc… &lt;br&gt;&lt;br&gt;Also, how do you handle Microsoft applications like Office and Teams. &lt;br&gt;&lt;br&gt;And what freaking terminal/shell to pick? &lt;br&gt;&lt;br&gt;Other concerns are about industry software like blender, Adobe, Solidworks, Matlab, …… &lt;br&gt;&lt;br&gt;UPDATE ?: How do you do virtual machines and docker when there is no applications [As far as I know]</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyum3m/windows_alternatives/"/>
+    <published>2027-01-01T13:39:54.795000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yyu9ox/have_there_been_a_lot_more_new_linux_custom/</id>
+    <title>Have there been a lot more new Linux custom shells, UI designs, apps, and plugins popping up lately?</title>
+    <updated>2027-01-01T13:20:31.314000+00:00</updated>
+    <author>
+      <name>/u/EktaRandomUsername</name>
+    </author>
+    <content type="html">I feel like I&amp;#x27;ve been seeing them everywhere recently. Every sub reddit is filled with something like &amp;quot;I made...&amp;quot;</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyu9ox/have_there_been_a_lot_more_new_linux_custom/"/>
+    <published>2027-01-01T13:20:31.314000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yyu59e/need_expert_advice_and_opinion/</id>
     <title>Need Expert Advice and Opinion</title>
@@ -258,27 +280,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/linuxquestions/comments/1yy596l/new_to_linux_intel_cpu_power_limits/"&gt;NEW TO LINUX, Intel CPU power limits&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yy596l/new_to_linux_intel_cpu_power_limits/"/>
     <published>2026-12-31T14:26:42.126000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yy46ah/why_are_linux_fonts_so_skinny_and_hard_to_read_on/</id>
-    <title>Why are Linux fonts so skinny and hard to read on dark mode?</title>
-    <updated>2026-12-31T13:35:01.796000+00:00</updated>
-    <author>
-      <name>/u/Tee-hee64</name>
-    </author>
-    <content type="html">I go back and forth between Linux and Windows every now with the intention to eventually migrate to Linux for good, but there&amp;#x27;s one thing that frustrates me to no end and my eyes can never adjust to it and that&amp;#x27;s how fonts render on Linux, especially on dark mode. &lt;br&gt;&lt;br&gt;I&amp;#x27;m on a 1440p panel and mainly use KDE based distros usually Bazzite for the better Nvidia support out the box. Here are my issues:&lt;br&gt;&lt;br&gt;Fonts looking too skinny and fuzzy? I should of saved a screenshot, but compared to windows the fonts kinda look like a bad print from a book for example. Barely readable. Windows fonts are nice and thick and sharp. I prefer this.&lt;br&gt;&lt;br&gt;Text colours on dark mode aren&amp;#x27;t true white and more of an off-white darker colour making it contrast less with the background. This is a huge problem for dark mode as the text nearly blends in and causes more eye strain compared to Windows pure white and bright fonts.&lt;br&gt;&lt;br&gt;Those are two areas that hold it back and I did try the env FREETYPE_PROPERTIES=&amp;quot;cff:no-stem-darkening=0 autofitter:no-stem-darkening=0&amp;quot;. But it didn&amp;#x27;t boost it enough and I don&amp;#x27;t think worked on my chromium browser.</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yy46ah/why_are_linux_fonts_so_skinny_and_hard_to_read_on/"/>
-    <published>2026-12-31T13:35:01.796000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yy2zsd/what_linux_distro_should_i_use_for_dualbooting/</id>
-    <title>What Linux distro should I use for dualbooting with windows</title>
-    <updated>2026-12-31T12:31:51.867000+00:00</updated>
-    <author>
-      <name>/u/bonby-guy</name>
-    </author>
-    <content type="html">I have tiny11 on my computer and I want to dualboot with Linux but what Linux should i use</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yy2zsd/what_linux_distro_should_i_use_for_dualbooting/"/>
-    <published>2026-12-31T12:31:51.867000+00:00</published>
   </entry>
 </feed>

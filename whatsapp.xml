@@ -2,10 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2027-01-01T12:52:46.998000+00:00</updated>
+  <updated>2027-01-01T13:35:33.447000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yyuj9h/ich_wünsche_euch_allen_freaks_ein_frohes_neues/</id>
+    <title>Ich wünsche euch allen Freaks 😈 ein frohes neues Jahr 🏴‍☠️🏁🧞</title>
+    <updated>2027-01-01T13:35:33.447000+00:00</updated>
+    <author>
+      <name>/u/969ASIA969</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/cemv51vcp2bi1.jpeg" alt="Ich wünsche euch allen Freaks 😈 ein frohes neues Jahr 🏴‍☠️🏁🧞" loading="lazy"&gt; &lt;a href="https://www.reddit.com/r/BestPlayOfficial/comments/1yyrrms/wish_you_all_freaks_a_happy_new_year/"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yyuj9h/ich_wünsche_euch_allen_freaks_ein_frohes_neues/"/>
+    <link href="https://i.redd.it/cemv51vcp2bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T13:35:33.447000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yyu9tr/depresia/</id>
+    <title>Depresia</title>
+    <updated>2027-01-01T13:20:43.999000+00:00</updated>
+    <author>
+      <name>/u/Opening-Cockroach744</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1yyu9tr/depresia/"&gt;Depresia&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yyu9tr/depresia/"/>
+    <published>2027-01-01T13:20:43.999000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yytrdu/my_whatsapp_banned_defnitevely/</id>
     <title>my whatsapp banned defnitevely</title>
@@ -270,27 +293,5 @@
     <content type="html">Does a single living soul on this planet actually have the ability to search for people by username on WhatsApp yet? Speak up if you do.</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yy2hnx/usernames/"/>
     <published>2026-12-31T12:02:35.388000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yy1v99/transfer_chat_history_error/</id>
-    <title>Transfer chat history error</title>
-    <updated>2026-12-31T11:25:09.029000+00:00</updated>
-    <author>
-      <name>/u/Stonersamba</name>
-    </author>
-    <content type="html">Hi all, &lt;br&gt;&lt;br&gt;I have one plus 9R which I’ve been using since 5years. &lt;br&gt;&lt;br&gt;Got an iPhone recently and I’m trying to transfer WhatsApp chats. &lt;br&gt;&lt;br&gt;The chats are backed up since 2017 and I’ve been trying to transfer the chats since 2 days. &lt;br&gt;&lt;br&gt;Every time at around 70%, the transfer fails. &lt;br&gt;&lt;br&gt;What do I need to do to transfer chats seamlessly. &lt;br&gt;&lt;br&gt;All WhatsApp experts, need some time.</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yy1v99/transfer_chat_history_error/"/>
-    <published>2026-12-31T11:25:09.029000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yxyy3l/new_phone_notifications_not_leaving/</id>
-    <title>new phone notifications not leaving</title>
-    <updated>2026-12-31T08:17:08.980000+00:00</updated>
-    <author>
-      <name>/u/magicglitches</name>
-    </author>
-    <content type="html">i got a new phone and the notifications have been showing up as usual but opening the app (and not reading the messages) used to remove the notifications but now the notification are stuck there and won’t be removed unless i open the messages, any way to change it back to how it used to be &lt;br&gt;&lt;br&gt;edit: i figured it out whatsapp -&amp;gt; you tab -&amp;gt; scroll down to notifications-&amp;gt; scroll and find the option “app icon badge”-&amp;gt; change the option to clears when you open whatsapp</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yxyy3l/new_phone_notifications_not_leaving/"/>
-    <published>2026-12-31T08:17:08.980000+00:00</published>
   </entry>
 </feed>

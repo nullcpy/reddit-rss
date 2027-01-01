@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2027-01-01T12:42:31.553000+00:00</updated>
+  <updated>2027-01-01T13:59:20.529000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yytl2m/i_built_a_free_windows_app_that_wakes_my_webcam/</id>
-    <title>I built a free Windows app that wakes my webcam when I clap, then runs commands from hand signs</title>
-    <updated>2027-01-01T12:42:31.553000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyuz62/lokimotion_i_built_a_rust_app_for_animated/</id>
+    <title>LokiMotion – I built a Rust app for animated wallpapers across multiple monitors, with parallax effects</title>
+    <updated>2027-01-01T13:59:20.529000+00:00</updated>
     <author>
-      <name>/u/Massive-Disaster1266</name>
+      <name>/u/Salt_Extreme8057</name>
     </author>
-    <content type="html">I wanted to control my laptop with my hands, but I didn&amp;#x27;t want the camera watching me all day. So in Clapcast the camera stays off until I clap.&lt;br&gt;&lt;br&gt;**How it works**&lt;br&gt;&lt;br&gt;Clap. The webcam wakes up.&lt;br&gt;&lt;br&gt;Show a hand sign.&lt;br&gt;&lt;br&gt;Windows runs the command you picked: minimize everything, take a screenshot, pause music, lock the PC, open a site.&lt;br&gt;&lt;br&gt;No more signs? The camera turns itself off.&lt;br&gt;&lt;br&gt;You can add your own signs from the camera or from a single photo. Video is processed on your computer and is never saved or sent.&lt;br&gt;&lt;br&gt;It&amp;#x27;s free and open source (MIT).&lt;br&gt;&lt;br&gt;Try the demo in your browser: https://bdaaac.github.io/clapcast/&lt;br&gt;&lt;br&gt;Code: https://github.com/BDaaac/clapcast&lt;br&gt;&lt;br&gt;If you like it, a star on GitHub would help a lot.&lt;br&gt;&lt;br&gt;I&amp;#x27;d love feedback on two things: does the clap work in your room, and what command would you put on a hand sign? &lt;a href="https://github.com/BDaaac/clapcast"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yytl2m/i_built_a_free_windows_app_that_wakes_my_webcam/"/>
-    <published>2027-01-01T12:42:31.553000+00:00</published>
+    <content type="html">I wanted a lightweight wallpaper application that actually works well with multiple monitors of different sizes and positions. In the past i was using something called Lively Wallpaper i think, which i guess was what inspired this.&lt;br&gt;&lt;br&gt;With a funky setup for my monitors (one being diagonally placed above a wide screen for example) and wanting this to be a performant app, I built LokiMotion in Rust (of course also using AI and putting AI into it since, well who isn`t ?).&lt;br&gt;&lt;br&gt;What it does:&lt;br&gt;&lt;br&gt;Turn any image into a mouse-reactive parallax wallpaper&lt;br&gt;&lt;br&gt;Local AI depth estimation&lt;br&gt;&lt;br&gt;Multi-monitor calibration&lt;br&gt;&lt;br&gt;AI-powered image expansion&lt;br&gt;&lt;br&gt;Customizable performance overlays&lt;br&gt;&lt;br&gt;Automatic fullscreen pause&lt;br&gt;&lt;br&gt;No subscriptions, accounts or telemetry&lt;br&gt;&lt;br&gt;Everything runs locally. It&amp;#x27;s completely free and MIT licensed.&lt;br&gt;&lt;br&gt;I just released version 1.0.1 and would love some feedback, especially from people with unusual multi-monitor setups. So for everybody that is interested, feel free, give it a go ... its free sooooo ... &lt;a href="https://github.com/s3bastianSt/lokimotion"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyuz62/lokimotion_i_built_a_rust_app_for_animated/"/>
+    <published>2027-01-01T13:59:20.529000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyt1lz/ai_tools_directory_a_free_directory_of_25/</id>
-    <title>[AI Tools Directory] - A free directory of 25 open-source AI tools (models, coding, agents, local run)</title>
-    <updated>2027-01-01T12:09:27.524000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyutvm/block_world_tv_mitlicensed_browsertv_game_shell/</id>
+    <title>Block World TV: MIT-licensed browser/TV game shell with phone tilt and webcam head-look controls</title>
+    <updated>2027-01-01T13:51:31.380000+00:00</updated>
     <author>
-      <name>/u/Chemical-Courage4847</name>
+      <name>/u/eranand</name>
     </author>
-    <content type="html">I built this because AI tools are scattered everywhere and hard to compare. This is a single page listing 25 free/open-source AI tools, categorized by: AI Models, Coding AI, AI Agents, Image &amp;amp; Video, Audio AI, Automation.&lt;br&gt;&lt;br&gt;Each entry shows whether it&amp;#x27;s free / open source / runs locally, a short &amp;quot;best for&amp;quot; note, and a direct link to the official project.&lt;br&gt;&lt;br&gt;No signup, no paywall. Just a directory.&lt;br&gt;&lt;br&gt;Feedback welcome — especially if I&amp;#x27;m missing tools you&amp;#x27;d recommend. &lt;a href="https://github.com/aneelv75/github-trending"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyt1lz/ai_tools_directory_a_free_directory_of_25/"/>
-    <published>2027-01-01T12:09:27.524000+00:00</published>
+    <content type="html">Disclosure: I am the author, I used AI assistance while building this, and it is a personal project with no employer affiliation. It is free and MIT-licensed.&lt;br&gt;&lt;br&gt;Block World TV is a local browser/TV game shell: a Python LAN server pairs a phone as a tilt controller, offers optional webcam head-look, and supports world import/export. Camera and motion data stay on the device/LAN.&lt;br&gt;&lt;br&gt;Important limitation: the repository does not include game.html. You supply a compatible single-file game, place it beside server.py, and run the server locally. I would welcome feedback on the pairing flow, control scheme, and documentation.&lt;br&gt;&lt;br&gt;Repository: https://github.com/eranandagarwal006-afk/block-world-tv &lt;a href="https://github.com/eranandagarwal006-afk/block-world-tv"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyutvm/block_world_tv_mitlicensed_browsertv_game_shell/"/>
+    <published>2027-01-01T13:51:31.380000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyswdu/your_project_isnt_boring_your_readme_is_i_built_a/</id>
-    <title>Your project isn't boring, your README is. I built a Claude Code plugin that fixes it and keeps it true.</title>
-    <updated>2027-01-01T12:00:48.341000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyunoz/darkclean_a_free_opensource_windows_1011_cleaner/</id>
+    <title>DarkClean - a free, open-source Windows 10/11 cleaner, RAM optimizer and process monitor (MIT, built with AI help)</title>
+    <updated>2027-01-01T13:42:21.631000+00:00</updated>
     <author>
-      <name>/u/Wanna_Be_Wolf</name>
+      <name>/u/ahmedramadan_a7</name>
     </author>
-    <content type="html">Most READMEs are boring, out of date, or both. Mine were both, so I built Evergreen.&lt;br&gt;&lt;br&gt;What it does:&lt;br&gt;&lt;br&gt;Flourish rewrites a README so people want to read it, then checks every claim against the code. You approve the diff.&lt;br&gt;&lt;br&gt;Winnow rechecks your docs after you change the code and cites the line that proves each one wrong.&lt;br&gt;&lt;br&gt;Cultivate looks for stray files: private ones, orphans, leftover AI notes. It only suggests, it never deletes.&lt;br&gt;&lt;br&gt;Seed lists what has no docs, and you choose which ones it writes.&lt;br&gt;&lt;br&gt;How I used Claude Code: I built the plugin in it, and Claude does the writing. Then a model from a different company checks the work. It caught five loose claims in one README, and all five got fixed.&lt;br&gt;&lt;br&gt;What I learned: don&amp;#x27;t let the writer grade its own homework. Also, Evergreen&amp;#x27;s own README once hit 4,571 words, with the install command about 2,000 words in. I make a docs plugin. I know.&lt;br&gt;&lt;br&gt;It&amp;#x27;s free and MIT licensed:&lt;br&gt;&lt;br&gt;/plugin marketplace add ChrisPachulski/evergreen&lt;br&gt;/plugin install evergreen@evergreen&lt;br&gt;&lt;br&gt;https://github.com/ChrisPachulski/evergreen&lt;br&gt;&lt;br&gt;If you run it on your README, tell me what it got wrong. &lt;a href="https://github.com/ChrisPachulski/evergreen"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyswdu/your_project_isnt_boring_your_readme_is_i_built_a/"/>
-    <published>2027-01-01T12:00:48.341000+00:00</published>
+    <content type="html">I built a Windows utility called DarkClean and it&amp;#x27;s finally at a point where I&amp;#x27;m comfortable putting it out. Free, MIT licensed, C#/.NET 8 with WPF. I&amp;#x27;m the author, so consider this the affiliation disclosure.&lt;br&gt;What it actually does:&lt;br&gt;Cleaner: temp files, browser cache, delivery optimisation files, prefetch, system logs, error reports. It shows the sizes before deleting anything, leaves Windows folders, installed programs and locked files alone, and says why a file failed.&lt;br&gt;RAM: you pick which background apps hand memory back. It trims the working set, drops the standby list, and shows before/after. Nothing gets closed without asking.&lt;br&gt;Monitoring: CPU, RAM and GPU in the tray, plus Ctrl+Alt+M to free RAM from anywhere. Process list with CPU, RAM, publisher and disk read/write. A log of which apps used the camera, the microphone and location.&lt;br&gt;Game Mode: raises the game&amp;#x27;s priority, switches to High Performance, lowers the priority of apps you pick, and puts everything back when the game exits.&lt;br&gt;Startup apps, background apps and services, each with a plain explanation instead of a registry name.&lt;br&gt;Arabic and English interface, light and dark, follows the Windows theme.&lt;br&gt;On the AI part, said up front because I&amp;#x27;d rather not have it come out in the comments: I built this with the help of AI tools. The Windows-specific behaviour, the decisions about what is safe to delete, and the testing on a real machine are mine; a large part of the code came out of AI assistance. If that&amp;#x27;s not your thing, fair enough, the source is right there to read and the licence lets you do what you want with it.&lt;br&gt;Download (installer and a portable zip are on the latest release, v1.0.2):&lt;br&gt;https://github.com/ahmedramadan0a7/DarkClean/releases/latest&lt;br&gt;Source: https://github.com/ahmedramadan0a7/DarkClean&lt;br&gt;Practical bits: self-contained build, so no .NET runtime to install. Installs per user with no admin rights. A few features (per-app network rates, the SRUM history, switching services) ask for elevation once. It is not code-signed, so SmartScreen shows &amp;quot;Windows protected your PC&amp;quot; the first time - More info, then Run anyway. Signing costs money I don&amp;#x27;t have for something I&amp;#x27;m giving away.&lt;br&gt;If something is wrong, please tell me. A crash, a number that looks wrong, a file it deleted that it shouldn&amp;#x27;t have, a button that does nothing, or Arabic that reads badly - drop it in the comments or open an issue on GitHub. I&amp;#x27;ll fix what I can and ship it in the next release. I&amp;#x27;m also happy to hear what&amp;#x27;s missing.&lt;br&gt;It&amp;#x27;s 1.0.2, so expect rough edges. &lt;a href="https://github.com/ahmedramadan0a7/DarkClean"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyunoz/darkclean_a_free_opensource_windows_1011_cleaner/"/>
+    <published>2027-01-01T13:42:21.631000+00:00</published>
   </entry>
 </feed>
