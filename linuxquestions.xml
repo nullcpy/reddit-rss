@@ -2,20 +2,31 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/linuxquestions/.rss</id>
   <title>r/linuxquestions</title>
-  <updated>2027-01-01T21:38:48.495000+00:00</updated>
+  <updated>2027-01-01T21:47:29.484000+00:00</updated>
   <link href="https://www.reddit.com/r/linuxquestions/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/linuxquestions</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yz5l11/linux_kernel_stuck_at_loading_screen/</id>
-    <title>Linux kernel stuck at loading screen</title>
-    <updated>2027-01-01T21:38:48.495000+00:00</updated>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yz5s2p/what_insanely_light_distro_should_i_get_for_my_15/</id>
+    <title>What insanely light distro should i get for my 15 years old laptop just for storing pictures and videos in its hdd</title>
+    <updated>2027-01-01T21:47:29.484000+00:00</updated>
+    <author>
+      <name>/u/Cool-Ad-2033</name>
+    </author>
+    <content type="html">I&amp;#x27;m open to any advice in distros or if somebody can explain pls if taking the hard drive out and using it as external storage is a better approach.</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yz5s2p/what_insanely_light_distro_should_i_get_for_my_15/"/>
+    <published>2027-01-01T21:47:29.484000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yz5mil/linux_kernel_stuck_at_loading/</id>
+    <title>Linux kernel stuck at loading</title>
+    <updated>2027-01-01T21:40:34.068000+00:00</updated>
     <author>
       <name>/u/Efficient-Feed8257</name>
     </author>
     <content type="html">Some context I recently made my own Linux kernel not from scratch I just downloaded the default kernel from kernel.org and configure it to my liking one small issue when I tried to boot into it it&amp;#x27;s stuck on loading initial ramdisk</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yz5l11/linux_kernel_stuck_at_loading_screen/"/>
-    <published>2027-01-01T21:38:48.495000+00:00</published>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yz5mil/linux_kernel_stuck_at_loading/"/>
+    <published>2027-01-01T21:40:34.068000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yz5fjn/laptop_for_grandma/</id>
@@ -35,7 +46,7 @@
     <author>
       <name>/u/Electrical_Hunt_6083</name>
     </author>
-    <content type="html">My Ubuntu after about year of usage has 30 gigs of snap images.&lt;br&gt;That the fuck?&lt;br&gt;What happend to linux is leaner, faster, better than Windows? &lt;br&gt;&lt;br&gt;Is Ubuntu not as good as it seems?&lt;br&gt;I chose it initially becouse it was one of the most used distros, and all worked out the box. &lt;br&gt;&lt;br&gt;But now after using it for a while i see some drawbacks: &lt;br&gt;&lt;br&gt;- Qbittorent doesn&amp;#x27;t open folders of stuff downloaded &lt;br&gt;&lt;br&gt;- Shitload of snap images which take 30 gigs of my 240 gigs dissapear for no reason. &lt;br&gt;&lt;br&gt;- Chromium based browsers seem to crash when they run out of my 8 gigs of ram. &lt;br&gt;&lt;br&gt;Edit:&lt;br&gt;I have Ubuntu 24 LTE</content>
+    <content type="html">My Ubuntu after about year of usage has 30 gigs of snap images.&lt;br&gt;That the fuck?&lt;br&gt;What happend to linux is leaner, faster, better than Windows? &lt;br&gt;&lt;br&gt;Is Ubuntu not as good as it seems?&lt;br&gt;I chose it initially becouse it was one of the most used distros, and all worked out the box. &lt;br&gt;&lt;br&gt;But now after using it for a while i see some drawbacks: &lt;br&gt;&lt;br&gt;- Qbittorent doesn&amp;#x27;t open folders of stuff downloaded &lt;br&gt;&lt;br&gt;- Shitload of snap images which take 30 gigs of my 240 gigs dissapear for no reason. &lt;br&gt;&lt;br&gt;- Chromium based browsers seem to crash when they run out of my 8 gigs of ram. &lt;br&gt;&lt;br&gt;Edit:&lt;br&gt;I have Ubuntu 24 LTE&lt;br&gt;Machine: ASUS Vivobook S14 (not much upgradable) ram 8gb, ssd 240 gb.</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yz524o/it_seems_that_ubuntu_is_full_of_bloat_with_those/"/>
     <published>2027-01-01T21:15:43.421000+00:00</published>
   </entry>
@@ -269,16 +280,5 @@
     <content type="html">Hi everyone! &lt;br&gt;&lt;br&gt;I&amp;#x27;ve been reading various opinions about Linux, and I&amp;#x27;m curious if there are people in this community who started their computing journey with Linux. I mean people who didn&amp;#x27;t start with Windows like I did. &lt;br&gt;&lt;br&gt;I&amp;#x27;m also interested in how old you were when you first started using Linux. &lt;br&gt;&lt;br&gt;Best regards!</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yyt0m4/linux_as_your_first_operating_system/"/>
     <published>2027-01-01T12:07:40.466000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yyshi9/linux_or_windows/</id>
-    <title>Linux or windows</title>
-    <updated>2027-01-01T11:34:31.138000+00:00</updated>
-    <author>
-      <name>/u/ElpinoForest1</name>
-    </author>
-    <content type="html">II have a laptop that I use for studying and gaming. I’m considering switching to Linux because I know it’s more lightweight and customizable, but I’m not sure if it’s compatible with Windows programs. Is it worth it? Also, would I be able to go back to Windows 10 if I wanted to?</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyshi9/linux_or_windows/"/>
-    <published>2027-01-01T11:34:31.138000+00:00</published>
   </entry>
 </feed>

@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2027-01-01T21:11:27.916000+00:00</updated>
+  <updated>2027-01-01T21:40:32.850000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yz5mi1/notification_issues/</id>
+    <title>Notification issues</title>
+    <updated>2027-01-01T21:40:32.850000+00:00</updated>
+    <author>
+      <name>/u/corvidace</name>
+    </author>
+    <content type="html">Since about 20th December, I’ve been having issues with receiving certain notifications. There doesn’t seem to be any rule or pattern to it, but I keep not having any sort of notif, alert, sound ect. Both on my lockscreen, or appearing as notification banner. It’s happening both with messages from group chats and individuals. &lt;br&gt;&lt;br&gt;I have an iPhone 18 pro for reference. I’ve so far tried checking and resetting my in app WhatsApp notification settings, done the same with it in my phone settings. Made sure that focus isn’t on, nor is scheduled summary. Everything in my settings would suggest I should be getting notifs as per usual but I still keep missing messages and only seeing them when I open the app. &lt;br&gt;&lt;br&gt;I’ve tried contacting both WhatsApp support and Apple support. Both times I’ve been put through to ai chat bots. The WhatsApp one said it’d submit a bug report. But I’m unsure of what to do if there’s still no change in this? Wondered if anyone was experiencing similar and/or had any fixes. Thanks</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yz5mi1/notification_issues/"/>
+    <published>2027-01-01T21:40:32.850000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yz5iql/copyright_issues_on_whatsapp_channels_seeking/</id>
+    <title>Copyright issues on WhatsApp Channels: seeking advice and experiences</title>
+    <updated>2027-01-01T21:36:00.066000+00:00</updated>
+    <author>
+      <name>/u/Gloomy-Ad9684</name>
+    </author>
+    <content type="html">Hello everyone! I recently created a WhatsApp channel focused on football nostalgia, where I share historical photos and videos, as well as content about legendary players, memorable matches, teams, and football-related anniversaries. &lt;br&gt;&lt;br&gt;Not long ago, I posted a short video of Olivier Giroud scoring his famous &amp;quot;scorpion kick&amp;quot; goal. Shortly after, I received a notification from WhatsApp that my channel had been suspended due to a copyright claim filed by the Premier League. I deleted the video, and the channel was restored. &lt;br&gt;&lt;br&gt;This has left me concerned about how copyright rules are applied on WhatsApp Channels—especially since I’d like to continue sharing historical football content. Do you think it’s feasible to keep posting this kind of material, or will it be too difficult to manage these issues?</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yz5iql/copyright_issues_on_whatsapp_channels_seeking/"/>
+    <published>2027-01-01T21:36:00.066000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yz4yo6/se_pueden_restaurar_fotos_mandadas_en_whatsapp/</id>
     <title>¿Se pueden restaurar fotos mandadas en WhatsApp (comprimidas) tratando de recuperar los datos originales?</title>
@@ -268,27 +290,5 @@
     <content type="html">my frnd saw my text today at 4.40 pm on whatsapp which i sent earlier. but her last seen still showing &amp;quot;last seen Mon 11.28 am&amp;quot; &lt;br&gt;&lt;br&gt;This has happened 1–2 times... but whenever she messages me, the last seen updates correctly. However, once earlier and today this happened. What could be the reason? &lt;br&gt;&lt;br&gt;edit: She didn&amp;#x27;t reply to me... the message was just seen</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yy6cde/whatsapp_last_seen_issue/"/>
     <published>2026-12-31T15:16:37.626000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yy5vgl/deceased_group_member/</id>
-    <title>Deceased group member</title>
-    <updated>2026-12-31T14:55:55.961000+00:00</updated>
-    <author>
-      <name>/u/boysweek</name>
-    </author>
-    <content type="html">We are a group of close friends using WhatsApp to keep in touch. One has sadly just passed away and his phone is being monitored by his family. If we remove him from our group to avoid the family getting our messages at a difficult time for them, will we lose all his chat history? We definitely don’t want to do that!</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yy5vgl/deceased_group_member/"/>
-    <published>2026-12-31T14:55:55.961000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yy5mi1/whatsapp_automatically_opens_a_channel_when/</id>
-    <title>WhatsApp automatically opens a Channel when viewing any image containing its QR code — zero confirmation or preview (terrible UX for flyers)</title>
-    <updated>2026-12-31T14:44:09.295000+00:00</updated>
-    <author>
-      <name>/u/lost_alien_112</name>
-    </author>
-    <content type="html">If you send a flyer or poster(image) in a WhatsApp chat that has a WhatsApp Channel QR code tucked in the corner, tapping to view the image immediately launches the Channel feed—no preview, no confirmation, and no chance to actually read the image first. &lt;br&gt;&lt;br&gt;Even worse: &lt;br&gt;&lt;br&gt;It triggers even when the QR code is small in the corner. &lt;br&gt;&lt;br&gt;It happens every single time the person reopens the photo. &lt;br&gt;&lt;br&gt;There’s no setting to turn off auto-scan on regular photos (unless you send it as a Document). &lt;br&gt;&lt;br&gt;I get that Meta wants frictionless channel joins, but hijacking the screen every time someone opens a photo is terrible UX. Has anyone found a workaround for sharing posters with Channel QR codes?</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yy5mi1/whatsapp_automatically_opens_a_channel_when/"/>
-    <published>2026-12-31T14:44:09.295000+00:00</published>
   </entry>
 </feed>

@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2027-01-01T21:28:32.740000+00:00</updated>
+  <updated>2027-01-01T21:44:31.397000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz5pog/openplayx_a_free_opensource_media_player_for/</id>
+    <title>OpenPlayX: a free, open-source media player for Android TV, Apple TV, phones, tablets and desktop</title>
+    <updated>2027-01-01T21:44:31.397000+00:00</updated>
+    <author>
+      <name>/u/No-Character-2667</name>
+    </author>
+    <content type="html">I solve playback problems for a living, but at home I just wanted one clean player for my own library — so I hand-built the one I&amp;#x27;d always imagined, as a side project. That&amp;#x27;s OpenPlayX. I&amp;#x27;m its developer.&lt;br&gt;&lt;br&gt;It puts Jellyfin, Emby, Plex and plain NAS folders (SMB/WebDAV) into one poster wall, with Continue Watching and resume points synced across devices. Playback is libmpv-based, so MKV/HEVC/AV1, external subtitles and DVD menus just work. Local playback needs no account, and it bundles no content — it&amp;#x27;s only a player for media you already have.&lt;br&gt;&lt;br&gt;There&amp;#x27;s also an optional AI assistant (bring your own model) if you want to find and play things by asking, but the player is complete without it.&lt;br&gt;&lt;br&gt;AI disclosure: I used AI tools while building parts of this project and drafting this post.&lt;br&gt;&lt;br&gt;I&amp;#x27;d love feedback, especially: what server/NAS setup do you run, and what breaks first? Bug reports turn into fixes — that&amp;#x27;s the loop I&amp;#x27;m running. &lt;a href="https://github.com/openplayx/openplayx"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz5pog/openplayx_a_free_opensource_media_player_for/"/>
+    <published>2027-01-01T21:44:31.397000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz5cmi/transfuse_a_236_mb_postman_alternative_written_in/</id>
     <title>Transfuse: a 2.36 MB Postman alternative written in Blood</title>
@@ -27,16 +38,5 @@
     <content type="html">Runs your project, and when it crashes, tells you why in plain English. It works with Node, Python, and C++. &lt;a href="https://github.com/NimbusCR/codenowork"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz5al9/code_no_work_find_ur_bug/"/>
     <published>2027-01-01T21:26:03.979000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz5702/true_vercel_alternative_on_your_vps_comparison/</id>
-    <title>True Vercel alternative on your VPS (comparison with Coolify/Dokploy)</title>
-    <updated>2027-01-01T21:21:25.251000+00:00</updated>
-    <author>
-      <name>/u/Reqkey</name>
-    </author>
-    <content type="html">I have been using Vercel for years from $20 a month to $1000/month. Love the experience, and I believe its the standard for a hosting provider.&lt;br&gt;&lt;br&gt;Only issue with Vercel is the cost, and I get it. It&amp;#x27;s hard to be cheaper when you sit on top of another costly option, AWS. But AWS is still 50% cheaper than Vercel itself at my scale.&lt;br&gt;&lt;br&gt;Built my own PaaS, and moved everything to AWS:&lt;br&gt;- It has git deploys, previews, rollbacks, logs, analytics.&lt;br&gt;- Domain, firewall, routing.&lt;br&gt;- and everything else needed from Vercel.&lt;br&gt;&lt;br&gt;To reduce the cost even more, I have thought of moving to VPS. But then again I will miss the nice UI, logs, easy rollbacks, ease of deploy and mainly scaling.&lt;br&gt;&lt;br&gt;On version 2, I ported the full platform to a VPS:&lt;br&gt;- I got the cheap compute.&lt;br&gt;- Firewalls, domains, logs, ease of shipping, all those stuff.&lt;br&gt;- Very very low bandwidth cost.&lt;br&gt;- It takes 70mb to run on the server. So a 1vcpu-1GB memory server works.&lt;br&gt;&lt;br&gt;For scaling on VPS, I did something different:&lt;br&gt;Same app is hosted on AWS on serverless, where idle cost is zero. The VPS now smartly sends the extra requests to that serverless app, which it can&amp;#x27;t handle at the moment. So the server going down for sudden high usage is solved.&lt;br&gt;&lt;br&gt;So to compare with Coolify/Dokploy:&lt;br&gt;1. It&amp;#x27;s very very lightweight (70mb)&lt;br&gt;2. Doesn&amp;#x27;t use docker, so the apps uses less resources as well.&lt;br&gt;3. High quality logs, analytics.&lt;br&gt;4. One command install (takes 30 seconds).&lt;br&gt;5. Smartly overflows requests to serverless for scaling.&lt;br&gt;&lt;br&gt;Name of the project is Forkrail. Fully open sourced and free to use on Github.&lt;br&gt;Let me know if you have any questions, or suggestions. &lt;a href="https://github.com/forkrail/forkrail"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz5702/true_vercel_alternative_on_your_vps_comparison/"/>
-    <published>2027-01-01T21:21:25.251000+00:00</published>
   </entry>
 </feed>
