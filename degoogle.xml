@@ -2,10 +2,60 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/degoogle/.rss</id>
   <title>r/degoogle</title>
-  <updated>2027-01-01T03:34:53.615000+00:00</updated>
+  <updated>2027-01-01T06:44:46.812000+00:00</updated>
   <link href="https://www.reddit.com/r/degoogle/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/degoogle</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yyo4d3/degoog_and_low_results/</id>
+    <title>Degoog and low results</title>
+    <updated>2027-01-01T06:44:46.812000+00:00</updated>
+    <author>
+      <name>/u/Firelfyyy</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/degoogle/comments/1yyo4d3/degoog_and_low_results/"&gt;Degoog and low results&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yyo4d3/degoog_and_low_results/"/>
+    <published>2027-01-01T06:44:46.812000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yynivb/hny_2027_is_the_year_to_break_up_with_big_tech/</id>
+    <title>HNY! 2027 Is The Year To Break Up With Big Tech!</title>
+    <updated>2027-01-01T06:06:30.873000+00:00</updated>
+    <author>
+      <name>/u/ScouringtheUniverse</name>
+    </author>
+    <content type="html">.&lt;br&gt;HNY! 2027 is the year to break up with Big Tech. No more compromises; pull all the way out! Go FOSS &amp;amp; Linux &amp;amp; Shop Local &amp;amp; join us as we reduce the billionaire hold on all of us! &lt;img src="https://i.redd.it/jhy0rd1ea1bi1.png" alt="HNY! 2027 Is The Year To Break Up With Big Tech!" loading="lazy"&gt; &lt;a href="https://www.reddit.com/r/fairphone/comments/1yynidz/hny_2027_is_the_year_to_break_up_with_big_tech/"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yynivb/hny_2027_is_the_year_to_break_up_with_big_tech/"/>
+    <link href="https://i.redd.it/jhy0rd1ea1bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-01T06:06:30.873000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yymyug/happy_2027_from_googles_middle_finger_to_yours/</id>
+    <title>Happy 2027, from Google's Middle Finger to Yours!</title>
+    <updated>2027-01-01T05:30:39.154000+00:00</updated>
+    <author>
+      <name>/u/Any_Asparagus1538</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/b9d1irkq41bi1.jpeg" alt="Happy 2027, from Google&amp;#x27;s Middle Finger to Yours!" loading="lazy"&gt; &lt;a href="https://i.redd.it/b9d1irkq41bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yymyug/happy_2027_from_googles_middle_finger_to_yours/"/>
+    <link href="https://i.redd.it/b9d1irkq41bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T05:30:39.154000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yyltxo/just_sharing_my_fdroid_apps/</id>
+    <title>Just sharing my fdroid apps</title>
+    <updated>2027-01-01T04:20:04.265000+00:00</updated>
+    <author>
+      <name>/u/Orange_Kittens7172</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/e4osg0u4s0bi1.png" alt="Just sharing my fdroid apps" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yyltxo"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yyltxo/just_sharing_my_fdroid_apps/"/>
+    <link href="https://i.redd.it/e4osg0u4s0bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/q8yq1a15s0bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/q6mrsx45s0bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/shv1y685s0bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-01T04:20:04.265000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/degoogle/comments/1yyl3rx/dumbify_os_the_degoogled_experience_based_on/</id>
     <title>Dumbify OS, the degoogled experience based on Lineage OS</title>
@@ -251,50 +301,5 @@
     <content type="html">Greetings guys.Afrer tried some ways but I can&amp;#x27;t uninstall android developer verifier on my Samsung tablet so to install the dumb one,I thought if this is possible: To download stock firmware,uncompress it,remove this specific file,recompress firmware, flash to tablet from PC,install the dumb file.</content>
     <link href="https://www.reddit.com/r/degoogle/comments/1yy4jyt/can_this_be_done/"/>
     <published>2026-12-31T13:53:55.847000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yy4jd4/live_audit_confirms_claude_desktop_web/</id>
-    <title>Live Audit Confirms Claude Desktop &amp; Web CNAME-Cloaked Third-Party Sift Science Tracking Across Personal &amp; Enterprise Accounts, Sending Chat Titles to an Independent EEA/UK Data Controller</title>
-    <updated>2026-12-31T13:53:10.129000+00:00</updated>
-    <author>
-      <name>/u/CeFurkan</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/degoogle/comments/1yy4jd4/live_audit_confirms_claude_desktop_web/"&gt;Live Audit Confirms Claude Desktop &amp;amp; Web CNAME-Cloaked Third-Party Sift Science Tracking Across Personal &amp;amp; Enterprise Accounts, Sending Chat Titles to an Independent EEA/UK Data Controller&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yy4jd4/live_audit_confirms_claude_desktop_web/"/>
-    <published>2026-12-31T13:53:10.129000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yy222r/alternatives/</id>
-    <title>Alternatives</title>
-    <updated>2026-12-31T11:37:02.027000+00:00</updated>
-    <author>
-      <name>/u/G0g0lush</name>
-    </author>
-    <content type="html">Hello everyone, &lt;br&gt;&lt;br&gt;8 months ago I did this post, thinking I had failed to de-google. &lt;br&gt;&lt;br&gt;Fast-forward to the present day I know I failed to de-google, but I think that&amp;#x27;s ok. I still kept doing small steps and I am careful about my online identity, but I am going to be honest with you that caring too much about your online privacy can be exhausting. Don&amp;#x27;t use that tool because the CEO is a jerk, don&amp;#x27;t use that tool because it was vibe-coded, don&amp;#x27;t use that tool because it is outside the EU, doesn&amp;#x27;t use green energy and so on. New vulnerabilities found, new data leaks, the AI &amp;quot;being out of control&amp;quot;, that&amp;#x27;s a lot of negative news and a person can endure only so much. I think I&amp;#x27;m in a state of privacy burnout, to call it that way. I never got passwords or any data leaked (at least for what I know), even though I used Google and other big corpo apps, so after starting this de-google journey I can feel a little bit of fatigue. But I am in a decent spot right now and I want to ask for some feedback regarding some tools and ways to improve my setup. &lt;br&gt;&lt;br&gt;Going back to my first post, 8 months ago I did the following: &lt;br&gt;&lt;br&gt;Google Authenticator → Ente &lt;br&gt;&lt;br&gt;Google → DuckDuckGo &lt;br&gt;&lt;br&gt;No VPN → Proton VPN (part of the bundle) &lt;br&gt;&lt;br&gt;Firefox browser with extensions and some settings adjusted for more privacy &lt;br&gt;&lt;br&gt;LibreOffice &lt;br&gt;&lt;br&gt;Drive → Proton Drive and Filen &lt;br&gt;&lt;br&gt;No password manager → Proton Pass &lt;br&gt;&lt;br&gt;Got a domain &lt;br&gt;&lt;br&gt;The above stayed, and I can additionally add: &lt;br&gt;&lt;br&gt;Google Maps/Waze → Vela Maps, Organic Maps &lt;br&gt;&lt;br&gt;YouTube → Morphe YouTube and YT Music + SimpMusic &lt;br&gt;&lt;br&gt;Using F-Droid, Aurora Store and Obtainium &lt;br&gt;&lt;br&gt;Using mostly free open-source apps installed using the tools above &lt;br&gt;&lt;br&gt;Turned off/deactivated/deleted everything related to Google and Samsung from my phone without breaking it too much &lt;br&gt;&lt;br&gt;Trying to make Gearslip work. after turning off Google Services, Android Auto fails to work anymore (no surprise) so I&amp;#x27;m just using basic navigation + phone right now. &lt;br&gt;&lt;br&gt;Using aliases with my domain &lt;br&gt;&lt;br&gt;KeePassXC + KeePassDX as a backup for my Proton Pass &lt;br&gt;&lt;br&gt;Windows → CachyOS (never looking back on this). I can say I am 100% Microsoft-free (no xbox, auth, Microsoft account or anything else anymore) &lt;br&gt;&lt;br&gt;Now there are some things I&amp;#x27;d appreciate your help with.&lt;br&gt;&lt;br&gt;1. Proton Ecosystem&lt;br&gt;&lt;br&gt;As you can see, I am still bound to the Proton ecosystem, using Mail, VPN and Proton Pass primarily. Proton Drive I don&amp;#x27;t really care about because I have other alternatives. I want to apply the &amp;quot;don&amp;#x27;t keep all your eggs in the same basket&amp;quot; principle without raising the price too much. Right now I have the Unlimited subscription on a monthly plan, so I pay 13 euros. I really enjoy those 3 tools, so that&amp;#x27;s why it took me so long to look for alternatives. &lt;br&gt;&lt;br&gt;I thought about the following alternatives:&lt;br&gt;&lt;br&gt;Downgrade to Mail Plus, which is 5 euros/month, + switch to Mullvad VPN at 5 euros/month + Bitwarden at 1.65$ (paid annually, that&amp;#x27;s the only way) or Proton Pass on another account at 5 euros/month.&lt;br&gt;&lt;br&gt;Keep the Unlimited plan and just switch to Bitwarden or Proton Pass on another account.&lt;br&gt;&lt;br&gt;I kinda need your help and if you have other alternatives feel free to say. As I said, I&amp;#x27;ve really become accustomed to Proton tools and I really like them. But how many eggs are too many eggs in the same basket? &lt;br&gt;&lt;br&gt;If you wonder why I consider Proton Pass on another account it is because of aliases. If I am going to drop Proton Pass, I have to either buy a SimpleLogin subscription which is pretty expensive or migrate to addy io or another tool for aliases. &lt;br&gt;&lt;br&gt;I tried Tuta but I didn&amp;#x27;t really like it. Posteo doesn&amp;#x27;t support custom domains. I wanted to try AsterMail because I like the features and the UI/UX, but most people say it is vibe-coded and can have security issues, even though the code is open source. I don&amp;#x27;t really know if it&amp;#x27;s worth changing ProtonMail as well becauuse it does it&amp;#x27;s job.&lt;br&gt;&lt;br&gt;2. Aliases&lt;br&gt;&lt;br&gt;I am currently using SimpleLogin because it is integrated really nicely with Proton. I am using my domain for that, and I created stuff like social@mydomain.com, name@mydomain.com, etc. to use it for banking, trading apps, national apps, etc. And I use somethingelse@mail.domain.com for everything else. My question is: what do I gain in regards to privacy by segregating my emails like that? If a bad actor checks my subdomain email, it can easily identify my domain and start spamming phishing attempts or anything else. Is it worth the trouble? &lt;br&gt;&lt;br&gt;I also thought about buying a second domain, to be honest. Use a domain for personal stuff like institutions, banks and so on, and a secondary domain for anything else. &lt;br&gt;&lt;br&gt;Thanks a lot!!!</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yy222r/alternatives/"/>
-    <published>2026-12-31T11:37:02.027000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yy1yza/shoutout_to_withings/</id>
-    <title>Shoutout to withings</title>
-    <updated>2026-12-31T11:31:24.233000+00:00</updated>
-    <author>
-      <name>/u/grylnor</name>
-    </author>
-    <content type="html">Hi, &lt;br&gt;&lt;br&gt;I just want to make a shoutout to withings for getting their shit together. The app for my withings watch stopped working mid december, because they started to use google integrity bullshit and I use /e/ os. &lt;br&gt;&lt;br&gt;I opened a ticket and asked wtf is going on. They told me to buy a google phone, if I want my watch to work again, because thats a decision for my security (lol). I told them how I could possibly get a 15 year outdated phone ready for google integrity, but my up to date lineage or eos phone won&amp;#x27;t pass through their &amp;quot;safety test&amp;quot;. &lt;br&gt;&lt;br&gt;Shortly after I received a mail, that they reverse the decision and will kick google integrity in January again and were sorry for the inconvenience.. &lt;br&gt;&lt;br&gt;Hope it&amp;#x27;s OK to share this story here. Just felt like a small win for us. &lt;br&gt;&lt;br&gt;Edit: And shoutout to bangle.JS gadgetbridge. That open source app kept my watch working without the original app. Misses a few features, but I am so thankful for them and showed them via donation.</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yy1yza/shoutout_to_withings/"/>
-    <published>2026-12-31T11:31:24.233000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yy1om0/about_the_developer_verification_isnt/</id>
-    <title>About the developer verification, isn't uninstalling the app enough to stop it?</title>
-    <updated>2026-12-31T11:13:42.816000+00:00</updated>
-    <author>
-      <name>/u/No-Asparagus3998</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/pn2sy8fuovai1.jpeg" alt="About the developer verification, isn&amp;#x27;t uninstalling the app enough to stop it?" loading="lazy"&gt; &lt;a href="https://i.redd.it/pn2sy8fuovai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yy1om0/about_the_developer_verification_isnt/"/>
-    <link href="https://i.redd.it/pn2sy8fuovai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-31T11:13:42.816000+00:00</published>
   </entry>
 </feed>

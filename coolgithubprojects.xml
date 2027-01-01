@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2027-01-01T03:49:36.585000+00:00</updated>
+  <updated>2027-01-01T07:08:37.694000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yylcbr/pythonelectron_corpus_opensource_tem_nanoparticle/</id>
-    <title>[Python/Electron] Corpus – open-source TEM nanoparticle measurement</title>
-    <updated>2027-01-01T03:49:36.585000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyohr6/repotopromo_turn_any_github_repo_into_a_19s_promo/</id>
+    <title>repo-to-promo: Turn any GitHub repo into a 19s promo MP4 &amp; README GIF in 1 command</title>
+    <updated>2027-01-01T07:08:37.694000+00:00</updated>
     <author>
-      <name>/u/Comprehensive-Ad3922</name>
+      <name>/u/RecipeStreet3608</name>
     </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yylcbr/pythonelectron_corpus_opensource_tem_nanoparticle/"&gt;[Python/Electron] Corpus – open-source TEM nanoparticle measurement&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yylcbr/pythonelectron_corpus_opensource_tem_nanoparticle/"/>
-    <published>2027-01-01T03:49:36.585000+00:00</published>
+    <content type="html">Got tired of spending 2 hours screen-recording and editing launch demos for every side project, so I built repo-to-promo (Python 3.10+, MIT, runs locally with zero API keys).&lt;br&gt;&lt;br&gt;GitHub: https://github.com/Srg719/repo-to-promo &lt;a href="https://github.com/Srg719/repo-to-promo"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyohr6/repotopromo_turn_any_github_repo_into_a_19s_promo/"/>
+    <published>2027-01-01T07:08:37.694000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyks4k/i_built_browserautomata_with_claude_code_the_best/</id>
-    <title>I built browser-automata with Claude Code — the best browser automation tool, proved on real websites, testable in the repo</title>
-    <updated>2027-01-01T03:14:56.672000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyoc3m/sb_audio_buff_i_built_a_free_windows_utility_that/</id>
+    <title>SB Audio Buff – I built a free Windows utility that turns your phone into a wireless PC speaker, no phone app required</title>
+    <updated>2027-01-01T06:58:57.520000+00:00</updated>
     <author>
-      <name>/u/Electrical-Fly4210</name>
+      <name>/u/ShrimpBrime</name>
     </author>
-    <content type="html">The best browser automation tool available, with proved results on real websites, a full test directory in the repo, and compared head-to-head with other mainstream tools.&lt;br&gt;&lt;br&gt;browser-automata is a Firefox automation tool for Claude Code. It clones your real Firefox profile — cookies, logins, history, extensions — and lets Claude Code drive that copy. Your AI opens pages in a real window on a hidden monitor, clicks with curved mouse paths, types with per-key delays and occasional corrected typos. When a site shows a captcha, a window pops on your screen, you click once, and the AI continues. It also reads inside cross-origin iframes and HttpOnly cookies — things no other browser tool can see.&lt;br&gt;&lt;br&gt;The repo is MIT licensed, no API keys, no cloud, no paid tiers, no accounts. Just install the Claude Code plugin and run one command.&lt;br&gt;&lt;br&gt;https://github.com/giuliocsr/browser-automata &lt;a href="https://github.com/giuliocsr/browser-automata"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyks4k/i_built_browserautomata_with_claude_code_the_best/"/>
-    <published>2027-01-01T03:14:56.672000+00:00</published>
+    <content type="html">Hi I&amp;#x27;m Jon aka ShrimpBrime, Happy New Year!&lt;br&gt;&lt;br&gt;About the app, SB Audio Buff started with my desktop Bluetooth speaker dying, so I decided to create an app that connects the PC and uses your cell phone as a remote speaker. I designed it so there&amp;#x27;s no need to download an app to your mobile device. Connect up to 6 mobile devices.&lt;br&gt;&lt;br&gt;That idea eventually evolved into a lightweight Windows audio equalizer, mixer, diagnostics and wireless audio streaming utility. Signed and open source. Free no ads, not for profit, and used a coding assistant all in line coding.&lt;br&gt;&lt;br&gt;Tech stuff&lt;br&gt;&lt;br&gt;C# / .NET Framework / WinForms - Main Windows application and interface.&lt;br&gt;&lt;br&gt;C++ / MSVC - Native audio effects and limiter components.&lt;br&gt;&lt;br&gt;Windows Core Audio / WASAPI - Loopback audio capture, session management and diagnostics.&lt;br&gt;&lt;br&gt;HTML, CSS and JavaScript - Browser-based audio receiver and remote controls.&lt;br&gt;&lt;br&gt;Local HTTP server - Wireless audio distribution and QR code connectivity.&lt;br&gt;&lt;br&gt;16-bit PCM stereo - Audio streaming with adjustable buffering and multi-device synchronization.&lt;br&gt;&lt;br&gt;Equalizer APO - Optional desktop equalization.&lt;br&gt;&lt;br&gt;Other features&lt;br&gt;&lt;br&gt;Support for up to six simultaneous browser receivers.&lt;br&gt;&lt;br&gt;15-band equalizer and seven audio effects.&lt;br&gt;&lt;br&gt;Per-application volume mixer.&lt;br&gt;&lt;br&gt;Real-time spectrum analyzer.&lt;br&gt;&lt;br&gt;Audio limiter and stereo channel controls.&lt;br&gt;&lt;br&gt;Audio latency estimation and speaker diagnostics.&lt;br&gt;&lt;br&gt;Browser-based remote audio controls.&lt;br&gt;&lt;br&gt;The WinForms interface is C#, rather than using drag-and-drop designer-generated layouts. The phone receiver uses embedded HTML, CSS and JavaScript, keeping the Windows application self-contained without requiring a separate web framework or mobile application.&lt;br&gt;&lt;br&gt;During development testing on my PC, CPU utilization was typically around 0.2%, occasionally reaching approximately 0.5%. The CPU is a 9800X3D. The project was developed with a coding assistant, but with a lot of testing with a few different mobile devices and a few different PCs, I feal comfortable sharing it.&lt;br&gt;&lt;br&gt;The complete v1.0.0 source tree is on GitHub, including C# and C++ source files, build scripts, automated tests, architecture documentation and the GPL license.&lt;br&gt;&lt;br&gt;The application is free, portable and licensed under GPL-2.0-or-later. No advertisements, mandatory accounts, developer telemetry or cloud audio processing.&lt;br&gt;&lt;br&gt;GitHub: https://github.com/ShrimpBrime/SB_Audio_Buff&lt;br&gt;&lt;br&gt;Thanks for taking a peek!&lt;br&gt;&lt;br&gt;~Jon &lt;a href="https://github.com/ShrimpBrime/SB_Audio_Buff"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyoc3m/sb_audio_buff_i_built_a_free_windows_utility_that/"/>
+    <published>2027-01-01T06:58:57.520000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yykonw/i_built_multiharness_one_lightweight_rust_window/</id>
-    <title>I built MultiHarness: one lightweight Rust window for Claude Code, Codex and Antigravity Windows/macos/linux</title>
-    <updated>2027-01-01T03:09:16.832000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyo5pg/every_fps_booster_i_tried_felt_like_malware_or/</id>
+    <title>Every "FPS booster" I tried felt like malware or broke my registry, so I built a transparent, open-source one in Rust</title>
+    <updated>2027-01-01T06:47:13.116000+00:00</updated>
     <author>
-      <name>/u/Due-Vermicelli-9679</name>
+      <name>/u/BareFrameApp</name>
     </author>
-    <content type="html">I developed MultiHarness (without using Electron) to work with coding CLIs that you already have and are logged into. MultiHarness executes these CLIs – but does not manage your login information and is not an alternative to an agent. MultiHarness provides a window for the agent. You can toggle between Claude Code, Codex and Antigravity, pre-approve commands prior to execution and view (and undo via Git) modified files. Commands and sub-agents can be viewed whilst they execute. If you begin a chat without specifying a directory, MultiHarness will create one for you. Furthermore, MultiHarness will inform you of available updates. Swarm Mode 7 ‘workers’ analyse your work (without making any changes) and then your selected agent performs the work based on information provided by the workers. In Auto mode, your selected model determines which CLI is used for each sub-task. MultiHarness works on Windows, Apple Silicon (macOS) and Linux. It is developed in Rust and has a native user interface – no webview is used. MultiHarness is released under the MIT licence. Information MultiHarness is still under development. Both Swarm and Auto consume considerable ‘quota’ (approximately 9 runs per message) and have only been tested using a placeholder agent to date. Builds for MultiHarness are not signed and so Windows and macOS may display warnings. MultiHarness is not associated with Anthropic, OpenAI or Google. &lt;a href="https://github.com/kategar777/MultiHarness"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yykonw/i_built_multiharness_one_lightweight_rust_window/"/>
-    <published>2027-01-01T03:09:16.832000+00:00</published>
+    <content type="html">Every &amp;quot;game booster&amp;quot; I tried either wanted a monthly sub for basic registry edits, left a background process running, or broke stuff with no easy way to undo it.&lt;br&gt;&lt;br&gt;I wanted something I could actually trust on my main PC, so I built BareFrame in Rust and Tauri.&lt;br&gt;&lt;br&gt;Before it changes anything, it snapshots your current Windows and game config files so you can revert back to stock in one click. Everything is open source so you can read the exact code before running it.&lt;br&gt;&lt;br&gt;Right now it handles Windows timer resolution (0.5 ms), trims background bloat, and sets clean FPS caps using standard local configs (no kernel drivers, no memory injection, and nothing running in the background while you play).&lt;br&gt;&lt;br&gt;Still actively working on it, so if you check out the code or try it out, let me know what tweaks you&amp;#x27;d want added next.&lt;br&gt;&lt;br&gt;GitHub: https://github.com/BareFrame/BareFrame&lt;br&gt;Site: https://bareframe.app/ &lt;a href="https://github.com/BareFrame/BareFrame"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyo5pg/every_fps_booster_i_tried_felt_like_malware_or/"/>
+    <published>2027-01-01T06:47:13.116000+00:00</published>
   </entry>
 </feed>

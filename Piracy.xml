@@ -2,20 +2,64 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2027-01-01T02:22:22.932000+00:00</updated>
+  <updated>2027-01-01T07:31:48.474000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yyjwpi/help_me_find_a_live_feed_for_abc_trying_to_watch/</id>
-    <title>Help me find a live feed for ABC - Trying to watch Dick Clark New Years Eve! Cheers! I've checked the Megathread but with no luck..</title>
-    <updated>2027-01-01T02:22:22.932000+00:00</updated>
+    <id>https://www.reddit.com/r/Piracy/comments/1yyou9z/irc_is_it_alive/</id>
+    <title>IRC! Is it alive?</title>
+    <updated>2027-01-01T07:31:48.474000+00:00</updated>
     <author>
-      <name>/u/canadachris44</name>
+      <name>/u/kyree2</name>
     </author>
-    <content type="html">Forgive me if im an idiot and its on the Megathread but I cant see it.. &lt;br&gt;&lt;br&gt;please help me out! I use to use theTVapp. to but it isnt working anymore..</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yyjwpi/help_me_find_a_live_feed_for_abc_trying_to_watch/"/>
-    <published>2027-01-01T02:22:22.932000+00:00</published>
+    <content type="html">I was on IRC in the late 1990s, miss the chit chat aspect. Anywhere to experience that again?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yyou9z/irc_is_it_alive/"/>
+    <published>2027-01-01T07:31:48.474000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yynwok/sharing_fox_nation_subscription_for_raf/</id>
+    <title>Sharing Fox Nation subscription for RAF?</title>
+    <updated>2027-01-01T06:31:11.178000+00:00</updated>
+    <author>
+      <name>/u/Curb71</name>
+    </author>
+    <content type="html">I want to get Fox Nation for RAF just because I&amp;#x27;m tired of the streams that are always freezing up. I have a couple buddies willing to chip in on it but from what I can find online it only allows one stream at a time? any solutions for sharing a live stream?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yynwok/sharing_fox_nation_subscription_for_raf/"/>
+    <published>2027-01-01T06:31:11.178000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yynmd2/google_mullvad_vpn_ublock_lite/</id>
+    <title>Google + mullvad vpn + ublock lite</title>
+    <updated>2027-01-01T06:12:37.861000+00:00</updated>
+    <author>
+      <name>/u/Long_Personality_506</name>
+    </author>
+    <content type="html">I am a beginner but I am wondering if this is a good combination for pirating. So far, i’ve used sites such as himovies and steamrip.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yynmd2/google_mullvad_vpn_ublock_lite/"/>
+    <published>2027-01-01T06:12:37.861000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yyngi1/other_sites_like_f95zonepawchive_for/</id>
+    <title>Other sites like F95zone/Pawchive for fanbox/patreon content?</title>
+    <updated>2027-01-01T06:02:19.242000+00:00</updated>
+    <author>
+      <name>/u/Mission-Builder-1683</name>
+    </author>
+    <content type="html">I need to dig for old stuff that has been deleted by the artist themselves for various reasons (uncesored stuff deleted from fanbox, password protected stuff no longer distributed, etc) so I can complete a few of my archives. &lt;br&gt;&lt;br&gt;Are there alternatives to these?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yyngi1/other_sites_like_f95zonepawchive_for/"/>
+    <published>2027-01-01T06:02:19.242000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yylqrf/itchiogumroad_scraper/</id>
+    <title>Itch.io/gumroad scraper?</title>
+    <updated>2027-01-01T04:14:24.057000+00:00</updated>
+    <author>
+      <name>/u/Icy-Log-567</name>
+    </author>
+    <content type="html">I’ve been looking for a scraper/downloader for either/and itch.io and gumroad. Does anyone know any? (I’ve tried pawchive and kem ono (yes Ik it’s broken), but I can’t find them there). Any help would be appreciated, thanks!</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yylqrf/itchiogumroad_scraper/"/>
+    <published>2027-01-01T04:14:24.057000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yyj7zi/presumtive_tax_on_storage/</id>
@@ -239,51 +283,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/Piracy/comments/1yy10ay/hbo_max_pulls_animated_shows_again_this_time_in/"&gt;HBO Max Pulls Animated Shows Again, This Time in Latin America | Animation World Network&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yy10ay/hbo_max_pulls_animated_shows_again_this_time_in/"/>
     <published>2026-12-31T10:31:39.170000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yy1000/i_guess_i_downloaded_the_wrong_gta_vi/</id>
-    <title>I guess I downloaded the wrong GTA VI</title>
-    <updated>2026-12-31T10:31:05.583000+00:00</updated>
-    <author>
-      <name>/u/ExpensiveCoat8912</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/6p6hqnafhvai1.jpeg" alt="I guess I downloaded the wrong GTA VI" loading="lazy"&gt; &lt;a href="https://i.redd.it/6p6hqnafhvai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yy1000/i_guess_i_downloaded_the_wrong_gta_vi/"/>
-    <link href="https://i.redd.it/6p6hqnafhvai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-31T10:31:05.583000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yxym1z/2026_in_review_annas_archive_cox_hianime_ai/</id>
-    <title>2026 in Review: Anna's Archive, Cox, HiAnime, AI Torrents, and DNS Piracy Blocking * TorrentFreak</title>
-    <updated>2026-12-31T07:57:12.176000+00:00</updated>
-    <author>
-      <name>/u/LighteningOneIN</name>
-    </author>
-    <content type="html">What a year 2026 has been. Anna&amp;#x27;s Archive went dark, the Supreme Court sided with Internet provider Cox in its billion-dollar piracy battle, and HiAnime&amp;#x27;s operators were sentenced to prison.&lt;br&gt;&lt;br&gt;Elsewhere, several DNS resolvers decided to pull their services over blocking orders, while AI companies had to explain their torrenting habits in court.&lt;br&gt;&lt;br&gt;Anna’s Archive Goes Dark&lt;br&gt;Supreme Court Sides With Cox&lt;br&gt;&lt;br&gt;In March, the U.S. Supreme Court reversed the piracy verdict against Internet provider Cox, which originally came with $1 billion in damages. Knowing that some subscribers pirate isn’t enough to hold an ISP liable, the Court ruled. The provider has to intend for its service to be used for infringement.&lt;br&gt;&lt;br&gt;The effects were soon felt elsewhere. In April, the record labels dropped their lawsuits against Verizon and Altice, where billions of dollars in potential damages were at stake.&lt;br&gt;&lt;br&gt;They were also ready to walk away from their case against Grande, but the Texas ISP wouldn’t let them. This month, the Fifth Circuit ruled that the labels have to pay Grande’s appeal costs.&lt;br&gt;&lt;br&gt;How much that will be has yet to be decided.&lt;br&gt;&lt;br&gt;AI Giants and Their Torrents&lt;br&gt;DNS Resolvers Head for the Exit&lt;br&gt;HiAnime: From Goodbye to Prison&lt;br&gt;World Cup Crackdown&lt;br&gt;Pirate Giants Fall&lt;br&gt;Denuvo Hunts ‘voices38’ (but ofc fails miserably)&lt;br&gt;&lt;br&gt;And that&amp;#x27;s just the tip of the iceberg. &lt;a href="https://torrentfreak.com/2026-in-review-annas-archive-cox-hianime-ai-torrents-and-dns-piracy-blocking/"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yxym1z/2026_in_review_annas_archive_cox_hianime_ai/"/>
-    <published>2026-12-31T07:57:12.176000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yxyepp/welib_is_likely_involved_in_laundering_money_for/</id>
-    <title>WeLib is likely involved in laundering money for credit card fraud and call center scams</title>
-    <updated>2026-12-31T07:44:19.348000+00:00</updated>
-    <author>
-      <name>/u/Individual_List_2947</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/lxpn0xt8nuai1.png" alt="WeLib is likely involved in laundering money for credit card fraud and call center scams" loading="lazy"&gt; &lt;a href="https://i.redd.it/lxpn0xt8nuai1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yxyepp/welib_is_likely_involved_in_laundering_money_for/"/>
-    <link href="https://i.redd.it/lxpn0xt8nuai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-31T07:44:19.348000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yxxrof/are_there_any_good_alternatives_to_steamidra/</id>
-    <title>Are there any good alternatives to Steamidra?</title>
-    <updated>2026-12-31T07:05:37.754000+00:00</updated>
-    <author>
-      <name>/u/Shaktiman355</name>
-    </author>
-    <content type="html">Hey everyone, &lt;br&gt;&lt;br&gt;Since Steamidra is no longer actively maintained and seems to have been abandoned, I&amp;#x27;ve been looking for a reliable alternative. &lt;br&gt;&lt;br&gt;I really loved its manifest-based approach to downloading Steam games. The whole process was simple and convenient. &lt;br&gt;&lt;br&gt;Are there any similar tools that are still actively maintained? I&amp;#x27;d love to hear your experiences. &lt;br&gt;&lt;br&gt;Thanks in advance!</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yxxrof/are_there_any_good_alternatives_to_steamidra/"/>
-    <published>2026-12-31T07:05:37.754000+00:00</published>
   </entry>
 </feed>

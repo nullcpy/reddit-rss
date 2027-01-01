@@ -56,18 +56,6 @@
     <published>2026-12-31T17:47:22.161000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/signal/comments/1yy86ww/my_contacts_arent_showing_up_on_signal/</id>
-    <title>My contacts aren’t showing up on Signal</title>
-    <updated>2026-12-31T16:36:39.603000+00:00</updated>
-    <author>
-      <name>/u/Playful-Raccoon-8644</name>
-    </author>
-    <content type="html">I’ve been using Signal for the past couple of years and a few weeks ago moved abroad. I kept my US number (never had any problems with Signal) and got a second phone where I am with all my contacts transferred to my new phone via icloud. I downloaded Signal onto the new phone with my new number but only a small fraction of my contacts show up in the Signal app on my phone. &lt;br&gt;&lt;br&gt;I did everything suggested on the internet: made sure the app had access to all contacts, made sure my ios was up to date, made sure my contacts’ number format was stored correctly, etc. But I’ve had no success in getting this app to work. &lt;br&gt;&lt;br&gt;Would anyone have any suggestions? I’m at a loss here and am sad that I can’t contact my friends on New Year’s Eve. &lt;img src="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" alt="My contacts aren’t showing up on Signal" loading="lazy"&gt;</content>
-    <link href="https://www.reddit.com/r/signal/comments/1yy86ww/my_contacts_arent_showing_up_on_signal/"/>
-    <link href="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-31T16:36:39.603000+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.reddit.com/r/signal/comments/1yxunj6/we_need_a_hide_messages_from_user_feature/</id>
     <title>We Need a “Hide Messages From User” Feature</title>
     <updated>2026-12-31T04:14:47.603000+00:00</updated>
@@ -308,5 +296,17 @@
     <link href="https://www.reddit.com/r/signal/comments/1ys0aci/last_couple_of_updates_causing_weird_app/"/>
     <link href="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-23T18:21:51.030000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/signal/comments/1yrq9v6/muse/</id>
+    <title>Muse</title>
+    <updated>2026-12-23T10:33:12.157000+00:00</updated>
+    <author>
+      <name>/u/SvenGriem</name>
+    </author>
+    <content type="html">Am I the only one that switched from WhatsApp to Signal after Meta launched their new assistent called Muse? &lt;img src="https://emoji.redditmedia.com/hxrobn3pfax11_t5_2s9g5/speech" alt="Muse" loading="lazy"&gt;</content>
+    <link href="https://www.reddit.com/r/signal/comments/1yrq9v6/muse/"/>
+    <link href="https://emoji.redditmedia.com/hxrobn3pfax11_t5_2s9g5/speech" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-23T10:33:12.157000+00:00</published>
   </entry>
 </feed>

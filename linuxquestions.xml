@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/linuxquestions/.rss</id>
   <title>r/linuxquestions</title>
-  <updated>2027-01-01T03:01:58.235000+00:00</updated>
+  <updated>2027-01-01T06:44:26.259000+00:00</updated>
   <link href="https://www.reddit.com/r/linuxquestions/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/linuxquestions</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yyo46c/is_it_normal_for_displaylink_drivers_to_just/</id>
+    <title>Is it normal for DisplayLink drivers to just completely fuck over device firmware?</title>
+    <updated>2027-01-01T06:44:26.259000+00:00</updated>
+    <author>
+      <name>/u/romulus531</name>
+    </author>
+    <content type="html">I&amp;#x27;m a relative novice when it comes to GNU/linux to preface this. I installed the Synaptics DisplayLInk Drivers in hopes that it would fix my laptop dock only recognizing one display output, only for the dock to lose ALL display functionality after trying to use it with the DisplayLink drivers installed. Okay so it clearly doesn&amp;#x27;t work with it for some reason ,so let me just uninstall and delete the files it left behind and everything will go back to normal right? &lt;br&gt;&lt;br&gt;WRONG &lt;br&gt;&lt;br&gt;Now not only does the dock not recognize the second display like before, it now doesn&amp;#x27;t show any display outputs at all. So I think the drivers must have broken something and do several restarts and updates to see if works anymore. Nothing works so I go to the next step and test my Android phone with dex to sanity check. &lt;br&gt;&lt;br&gt;And now that doesn&amp;#x27;t work, so I plug in the crappy bootleg Switch 2 dock I got for $20 to sanity check, AND THAT WORKS. &lt;br&gt;&lt;br&gt;I&amp;#x27;m at my wit&amp;#x27;s end and I&amp;#x27;m almost completely convinced that DisplayLink did something to my dock. I actually tried to do the LLM deep dive but it was so genuinely unhelpful I&amp;#x27;m turned off that tech for the rest of my life, has anybody at all had this issue before?</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyo46c/is_it_normal_for_displaylink_drivers_to_just/"/>
+    <published>2027-01-01T06:44:26.259000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yykk7z/proton_pass_to_unix_pass_migration/</id>
     <title>Proton Pass to Unix Pass migration</title>
@@ -269,16 +280,5 @@
     <content type="html">I&amp;#x27;m not the most savvy with Linux and I&amp;#x27;m not sure if this is the place to ask, but I have a Origin pc EON-17x, x170KM-G laptop (uses a 11600k cpu and a laptop Nvidia 3070 gpu) with Windows 10 installed that I&amp;#x27;ve been trying to reflash to Linux (tried both CachyOS and Bazzite) for a family member for two days now and every time I choose an option in the menu (grub I Think?) it completely freezes with nothing but a static white cursor in the top left. I&amp;#x27;ve waited for over an hour just to see if it will boot but it never does. &lt;br&gt;&lt;br&gt;It uses a 2020 InsydeH2O bios which means there seems to be things I can&amp;#x27;t access or change, but I have turned off everything relevant in bios plus extra and then used strange combinations out of pure desperation, there is also no hibernation or fast boot or anything turned on in windows. &lt;br&gt;&lt;br&gt;I have also tried multiple reflashes of the usb and verified nothing is wrong, I have tried two different usbs and all of the usb slots on the computer, I have tried updating bios, tried turning off the windows boot in bios to force it to boot from usb, tried unplugging the power cables and seeing if battery would fix it, tried removing quiet in the Grub menu for Bazzite, tried more things I&amp;#x27;m blanking on at the moment also. &lt;br&gt;&lt;br&gt;I&amp;#x27;m mystified, it&amp;#x27;s all the same freeze that needs the power button held down to get out of it regardless of what I try or what option I pick and I&amp;#x27;m starting to wonder if I&amp;#x27;m stupid or if these OSes are incompatible with the hardware and I haven&amp;#x27;t realised or what. I would like some suggestions or help on what to do here because I&amp;#x27;m out of ideas.</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yxzppd/bootable_usbs_freeze_after_grub_never_starts_live/"/>
     <published>2026-12-31T09:07:54.318000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yxzekm/lightweight_terminal_emulator_with_font_ligature/</id>
-    <title>Lightweight terminal emulator with font ligature support?</title>
-    <updated>2026-12-31T08:47:29.622000+00:00</updated>
-    <author>
-      <name>/u/KINU_06</name>
-    </author>
-    <content type="html">I currently use foot, i love it but it doesnt support ligatures. Used kitty for a good while but found it too heavy compared to foot+tmux. Any recommendations?</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxzekm/lightweight_terminal_emulator_with_font_ligature/"/>
-    <published>2026-12-31T08:47:29.622000+00:00</published>
   </entry>
 </feed>

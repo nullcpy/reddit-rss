@@ -2,10 +2,71 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/HowToMen/.rss</id>
   <title>r/HowToMen</title>
-  <updated>2027-01-01T01:57:40.415000+00:00</updated>
+  <updated>2027-01-01T07:27:15.900000+00:00</updated>
   <link href="https://www.reddit.com/r/HowToMen/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/HowToMen</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/HowToMen/comments/1yyorx0/app_promo_giveaway_omit_launcher_v14_a_launcher/</id>
+    <title>[App] [Promo] [Giveaway] Omit launcher v1.4 A launcher that have it all (100 promos)</title>
+    <updated>2027-01-01T07:27:15.900000+00:00</updated>
+    <author>
+      <name>/u/Glad_Show_5862</name>
+    </author>
+    <content type="html">&lt;img src="https://v.redd.it/qn04wfabp1bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801382076%2CNDVlYzdlZWE1OTdiMmJlMDg1YzAwODY0NjFiNDA3NTAyZWI1Nzg5MjFlNTA5NzI1YjYxNzFlMjQwYzlmOGE0OA%3D%3D" alt="[App] [Promo] [Giveaway] Omit launcher v1.4 A launcher that have it all (100 promos)" loading="lazy"&gt; &lt;a href="https://v.redd.it/qn04wfabp1bi1"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/HowToMen/comments/1yyorx0/app_promo_giveaway_omit_launcher_v14_a_launcher/"/>
+    <link href="https://v.redd.it/qn04wfabp1bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801382076%2CNDVlYzdlZWE1OTdiMmJlMDg1YzAwODY0NjFiNDA3NTAyZWI1Nzg5MjFlNTA5NzI1YjYxNzFlMjQwYzlmOGE0OA%3D%3D"/>
+    <published>2027-01-01T07:27:15.900000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/HowToMen/comments/1yyomy0/app_fluffy_squircle_icons/</id>
+    <title>[app] Fluffy Squircle Icons</title>
+    <updated>2027-01-01T07:17:57.415000+00:00</updated>
+    <author>
+      <name>/u/LeafDesigns_</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/8dxfyluun1bi1.png" alt="[app] Fluffy Squircle Icons" loading="lazy"&gt; &lt;a href="https://i.redd.it/8dxfyluun1bi1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/HowToMen/comments/1yyomy0/app_fluffy_squircle_icons/"/>
+    <link href="https://i.redd.it/8dxfyluun1bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-01T07:17:57.415000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/HowToMen/comments/1yynuhs/app_lastxwave_v28_android_1518_music_rig_forged/</id>
+    <title>[App] LastXWave v2.8 — Android 15–18 music rig forged on 100% Canary/Nightly/Dev steel, 9-OS Harmonious Prism glass &amp; lock-free C++20 DSP (~21 MB, 0 snoops, GPL-3.0)</title>
+    <updated>2027-01-01T06:27:16.809000+00:00</updated>
+    <author>
+      <name>/u/ishan____404</name>
+    </author>
+    <content type="html">Mainstream spin apps keep stacking paywalls, snoop beacons, and low-bit streams on top of stock Android AudioEffect wrappers. After stepping away for a hiatus, I binned the legacy patches and did a bare-metal reset strictly for Android 15 through Android 18 &amp;amp; Android Canary (minSdk 35, pure arm64-v8a, 16 KB 0x4000 ELF). &lt;br&gt;&lt;br&gt;LastXWave v2.8 is GPL-3.0, gatekeep-free, ~21.3 MB single-DEX, runs touch-grass offline, strips out every tracker and cloud-AI SDK, and speaks 100% AlgoSpeak on every screen—zero plain-English toggle, zero corporate filler. &lt;br&gt;&lt;br&gt;1. Re-Engineered 9-OS Harmonious Prism (22/20/14/11/9/8/6/5/5 = 100%)&lt;br&gt;&lt;br&gt; Not a generic glass blur slapped over Material—every OS weight owns real Compose, Haze 2.3.0, and motion math on verified Dec 2026 Canary / Dev design languages:&lt;br&gt;&lt;br&gt;22% Android 18 Beta 2 / Canary 2612 (Material 3 Expressive): Spatial vs. Effects springs, 35-shape morphs, Nav 3 Shared-Axis, API 38 output routing.&lt;br&gt;&lt;br&gt;20% iOS 27.4 Dev Beta 1 v2 / macOS 27.4 (Liquid Glass): Concentric corner nesting, contrast refraction, 1px specular rims.&lt;br&gt;&lt;br&gt;14% OriginOS 7 (Dynamic Translucent Material &amp;amp; Fluid Motion): Calibrated frost tiers, droplet merges &amp;amp; GPU fling-freeze offload.&lt;br&gt;&lt;br&gt;11% One UI 9.5 Beta 3: Bottom-weighted thumb ergonomics, glass outlines &amp;amp; album-tinted WavySeekBar.&lt;br&gt;&lt;br&gt;9% ColorOS 17 (Living Flow Design): Interruptible velocity handoffs &amp;amp; elastic 0.965× press recoil.&lt;br&gt;&lt;br&gt;8% Nothing OS 5.0 (Lucent / Geist / Micrographics): 0.75dp hairlines, tabular monospace telemetry &amp;amp; #000000 Stealth OLED.&lt;br&gt;&lt;br&gt;6% HyperOS 4 (Soft Light Glass): Ambient color sensing &amp;amp; content-adaptive frost.&lt;br&gt;&lt;br&gt;5% MagicOS 11 (Magic Capsule): Floating adaptive codec/shield pill &amp;amp; detached sheets.&lt;br&gt;&lt;br&gt;5% HarmonyOS 7 (3D Spatial): Pointer-origin caustic light bloom on controls.&lt;br&gt;&lt;br&gt;Live Optics Tweaks, Sliders &amp;amp; Customization Options:&lt;br&gt;&lt;br&gt;Outward Venom Symbiote Flip: Liquid Light Crystal ↔ pure #000000 Stealth OLED transition bursting outward from your tap origin (credit: Vishal Kaithoju, MIT).&lt;br&gt;&lt;br&gt;Real-Time Glass Controls: Glass Clarity, Accent Chroma Intensity, Glass Tint Balance, 4 Calibrated Translucent Tiers (Crystal Realistic / Prism Natural / Velvet Soft / Lucent Hairline), Specular Reflections, and zero-alloc Tap Caustic Ripples (1-tap toggle, 0% idle GPU burn).&lt;br&gt;&lt;br&gt;Custom ic_prism_* Transport Icons on All 5 Surfaces: Full Player, Mini Player, Notification, Lockscreen &amp;amp; Lyrics Dock.&lt;br&gt;&lt;br&gt;Ergonomic &amp;amp; Identity Controls: 4-Icon Drip (Default, Venom, Cyber, Stealth launcher aliases), reworked 5-Stop UI Density Scale (0.86× → 1.16×), Font Family Switcher (Google Sans Flex / Inter Studio / Jakarta Geometric / System), HSL/Hex Accent Wheel, and Stealth #000000 OLED.&lt;br&gt;&lt;br&gt;2. Lock-Free C++20 Pro-Audio DSP &amp;amp; Playback Tweaks (Oboe 1.11.2 · libsoxr · libFLAC 1.5.0)&lt;br&gt;&lt;br&gt;16-Band Parametric EQ + AutoEQ .txt Importer (exact Hz / dB / Q biquads running lock-free in C++20, alongside a 31-Band GEQ mode + Auto-Preamp + A/B Bypass).&lt;br&gt;&lt;br&gt;Partitioned FFT Convolution Reverb with 5 procedural stereo rooms + custom WAV Impulse Response loader resampled on-device via libsoxr + Pre-Delay wheel dial.&lt;br&gt;&lt;br&gt;Analog &amp;amp; Late-Night Rig: 2 AM Night Rig soft-knee compressor, Tube Warmth + Sub-Bass Harmonics, Vinyl Varispeed Lock (coupled speed + pitch), Stereo Balance / True Mono Fold / L-R Channel Swap / Phase Invert, ReplayGain / LUFS, Bass Haptics, and HearPrint ear calibration.&lt;br&gt;&lt;br&gt;Playback Precision: Honest Bit-Perfect Signal-Path Inspector + live stereo LUFS meters, Crossfade Curves + Album Gapless Guard, Micro-Fade, Per-Track Start/End Trim, A–B Loop, Silence Skipper, USB DAC stepped volume, and a lossless libFLAC 1.5.0 / 320 kbps AAC Ringtone Studio.&lt;br&gt;&lt;br&gt;3. Lyrics, Drop Cards, Offline Crates &amp;amp; System Power Options&lt;br&gt;&lt;br&gt;All 6 Repaired Lyrics Motion Modes (Fluid Karaoke, Depth Blur, Kinetic Slide, Frosted Focus Card, Aether Constellations, Aether Ink Path), LRCLIB Top-5 Manual Match Swapper, Dual-Language .lrc, and per-track sync nudge.&lt;br&gt;&lt;br&gt;Exclusive Personalized Track Drop Card Studio + Lyric Card Studio (9:16 / 1:1 / 4:5 + 36-bar waveform) + #000000 OLED Stage Visualizer with 45s burn-in shift.&lt;br&gt;&lt;br&gt;Offline Power &amp;amp; Archiving: Smart Dynamic Rule Crates, local .cue FLAC album parser, TagLib 2.3.2 tag editor + keyless Hi-Res Cover Art picker, .m3u8/.xspf/.csv SAF export, Library Hygiene Cleaner, Download Queue Policy (1..4 concurrency, Wi-Fi vs. Cellular quality split, &amp;lt; 15% battery pause), Song DNA / Camelot / Rekordbox XML, keyless ListenBrainz, and an Offline Pulse Recap Heatmap.&lt;br&gt;&lt;br&gt;Android 15–18 System Hooks: 3 Quick Settings Tiles (Quick Spin, Ghost Mode, Sleep Cut), 4 Dynamic Launcher Shortcuts, 1-Tap System Media Output Switcher, BT/Wired Media-Button Remapper, Sleep Timer Shake / Face-Down Auto-Hush, Mix Timestamp Bookmarks, Reboot Queue Persistence, and a Foldable/Tablet Two-Pane Split Player (&amp;gt;= 720dp).&lt;br&gt;&lt;br&gt;4. Sovereign Privacy &amp;amp; Un-Alived Snoops&lt;br&gt;&lt;br&gt;AES-256-GCM .lxw Passphrase Backup Vault + native Android 15 BiometricPrompt lock.&lt;br&gt;&lt;br&gt;True Sovereign Offline Kill-Switch (synchronously cuts all outbound network calls at runtime).&lt;br&gt;&lt;br&gt;Pure-OkHttp RFC 8484 DoH + HTTP/SOCKS5 Proxy, 6-Category SponsorBlock + live fluff-saved counter, Ghosted Snoops ring log (auto-strips si, igsh, utm_*, fbclid, gclid), and a Slop Quarantine vault that filters synthetic AI-generated filler out of feeds with 1-tap un-ghost.&lt;br&gt;&lt;br&gt;5. 100% Canary / Nightly / Dev Stack Receipts (Zero Stale LTS)&lt;br&gt;&lt;br&gt;Build: Gradle 9.10 Release Nightly · AGP 9.7.0-alpha02 · Kotlin 2.5.20-Beta1 · KSP 2.3.16 · NDK 31 · CMake 4.1.2&lt;br&gt;&lt;br&gt;UI &amp;amp; Runtime: Compose BOM 2026.12.01 (1.14.0-alpha03) · M3 Expressive 1.6.0-alpha03 · Navigation 3 1.3.0-alpha07 · Haze 2.3.0 · Media3 1.12.0-rc02 · Room 3 3.1.0-rc01 · Coroutines 1.12.0-rc01 · OkHttp 5.5.1 · Okio 3.19.0 · Coil 3 3.7.0 · Tink 1.24.0&lt;br&gt;&lt;br&gt;Hard Verification: 376 / 376 executable unit &amp;amp; guardrail checks across 79 suites (0 skipped) · 0 C++ warnings · 0 R8 Full Mode warnings · zipalign -c -P 16 &amp;amp; 9/9 .so aligned 0x4000 (16 KB ELF).&lt;br&gt;&lt;br&gt;Links &amp;amp; Sideload Receipts&lt;br&gt;&lt;br&gt;GitHub Repo (GPL-3.0): https://github.com/Specttre404/LastXWave&lt;br&gt;&lt;br&gt;Signed v2.8 APK (LastWave-v2.8-universal.apk): https://github.com/Specttre404/LastXWave/releases/latest&lt;br&gt;&lt;br&gt;Live Interactive 9-OS Sandbox &amp;amp; Looping Venom Clip: https://specttre404.github.io/LastXWave/#live-captures&lt;br&gt;&lt;br&gt;(Requires Android 15+ arm64-v8a. Android 15+ sideload tip: if Notification Access for the Local Scrobbler is greyed out, hit Settings → Apps → LastXWave → ⋮ → Allow restricted settings first.) &lt;br&gt;&lt;br&gt;Roast the optics, throw DSP tweaks at it, or drop feature requests below.</content>
+    <link href="https://www.reddit.com/r/HowToMen/comments/1yynuhs/app_lastxwave_v28_android_1518_music_rig_forged/"/>
+    <published>2027-01-01T06:27:16.809000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/HowToMen/comments/1yynlgd/wall_hello_2027_clean_new_year_phone_wallpapers/</id>
+    <title>[Wall] Hello 2027 - Clean New Year Phone Wallpapers</title>
+    <updated>2027-01-01T06:11:01.110000+00:00</updated>
+    <author>
+      <name>/u/Character_World2242</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/2q75ehjpb1bi1.png" alt="[Wall] Hello 2027 - Clean New Year Phone Wallpapers" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yynlgd"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/HowToMen/comments/1yynlgd/wall_hello_2027_clean_new_year_phone_wallpapers/"/>
+    <link href="https://i.redd.it/2q75ehjpb1bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/6x809ijpb1bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-01T06:11:01.110000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/HowToMen/comments/1yymgkl/app_promo_i_got_tired_of_installing_a_separate/</id>
+    <title>[App] [Promo] I got tired of installing a separate app for every small task, so I built an Android toolbox</title>
+    <updated>2027-01-01T05:00:26.040000+00:00</updated>
+    <author>
+      <name>/u/jrdeveloper200</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/hrc6qca8w0bi1.png" alt="[App] [Promo] I got tired of installing a separate app for every small task, so I built an Android toolbox" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yymgkl"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/HowToMen/comments/1yymgkl/app_promo_i_got_tired_of_installing_a_separate/"/>
+    <link href="https://i.redd.it/hrc6qca8w0bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/ktkngca8w0bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-01T05:00:26.040000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/HowToMen/comments/1yyjhun/apppromo_widgethub_create_custom_android_widgets/</id>
     <title>[APP][PROMO] WidgetHub – Create custom android widgets (dm for Free Lifetime Codes!)</title>
@@ -25,9 +86,9 @@
     <author>
       <name>/u/Extreme-Snow435</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/zb6q29gb10bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801369401%2CYzNiYzZhNmM0MDMxNjE1ZDhhNmJhZGE3MTY3NTg0MDA2YzA5ZDcyNjgyM2VhNjVmZGM1Yzc2MmEwNDE3NmI1NA%3D%3D" alt="[Promotion] Atrium Launcher - Search Feature" loading="lazy"&gt; &lt;a href="https://v.redd.it/zb6q29gb10bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/zb6q29gb10bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801382077%2CNWFmZjA4OWRlYmI1ZTMwN2VjNjFhYTFiNmZiZjZiM2RmNWVjODkwZTMwMGViMWMzNTA3NjQwNTkwZmYxMDUxOA%3D%3D" alt="[Promotion] Atrium Launcher - Search Feature" loading="lazy"&gt; &lt;a href="https://v.redd.it/zb6q29gb10bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/HowToMen/comments/1yyjdiu/promotion_atrium_launcher_search_feature/"/>
-    <link href="https://v.redd.it/zb6q29gb10bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801369401%2CYzNiYzZhNmM0MDMxNjE1ZDhhNmJhZGE3MTY3NTg0MDA2YzA5ZDcyNjgyM2VhNjVmZGM1Yzc2MmEwNDE3NmI1NA%3D%3D"/>
+    <link href="https://v.redd.it/zb6q29gb10bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801382077%2CNWFmZjA4OWRlYmI1ZTMwN2VjNjFhYTFiNmZiZjZiM2RmNWVjODkwZTMwMGViMWMzNTA3NjQwNTkwZmYxMDUxOA%3D%3D"/>
     <published>2027-01-01T01:50:22.721000+00:00</published>
   </entry>
   <entry>
@@ -40,5 +101,219 @@
     <content type="html">I made an app that lets you see the cause of your stick drift on your ps5 controller!&lt;br&gt;&lt;br&gt;For a limited time you can pickup premium for just USD $0.03&lt;br&gt;&lt;br&gt;https://play.google.com/store/apps/details?id=com.fboistudios.driftcheck &lt;a href="https://youtu.be/ZHRaR3U3JAQ?feature=shared"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/HowToMen/comments/1yyj9sa/app_promotion/"/>
     <published>2027-01-01T01:44:03.660000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/HowToMen/comments/1yyi8ul/apppromotion_anew_i_made_a_habit_tracker_with_no/</id>
+    <title>[App][Promotion] Anew - I made a habit tracker with no streaks, small days also count</title>
+    <updated>2027-01-01T00:43:23.537000+00:00</updated>
+    <author>
+      <name>/u/SnooPineapples687</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/e5fblkx8pzai1.png" alt="[App][Promotion] Anew - I made a habit tracker with no streaks, small days also count" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yyi8ul"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/HowToMen/comments/1yyi8ul/apppromotion_anew_i_made_a_habit_tracker_with_no/"/>
+    <link href="https://i.redd.it/e5fblkx8pzai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/0bpyd36apzai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/xh8knw1cpzai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/eznfpqddpzai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/dfkk8e1epzai1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-01T00:43:23.537000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/HowToMen/comments/1yygxe0/apppromotion_magic_endoscope_for_android_use_a/</id>
+    <title>[App][Promotion] Magic Endoscope for Android: use a USB or Wi-Fi borescope and mark what you find on the spot</title>
+    <updated>2026-12-31T23:33:07.298000+00:00</updated>
+    <author>
+      <name>/u/centurion_tr</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/bk8kbx1fczai1.png" alt="[App][Promotion] Magic Endoscope for Android: use a USB or Wi-Fi borescope and mark what you find on the spot" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yygxe0"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/HowToMen/comments/1yygxe0/apppromotion_magic_endoscope_for_android_use_a/"/>
+    <link href="https://i.redd.it/bk8kbx1fczai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/if1wjuwfczai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/utg6cvggczai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-31T23:33:07.298000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/HowToMen/comments/1yya4pj/app_promo_creé_un_cliente_nativo_para_github_para/</id>
+    <title>[App] [Promo] Creé un cliente nativo para GitHub para poder administrar de mejor manera tus repositorios y también explorar otros!</title>
+    <updated>2026-12-31T18:01:31.943000+00:00</updated>
+    <author>
+      <name>/u/Crisvoficial</name>
+    </author>
+    <content type="html">&lt;img src="https://v.redd.it/u1ikc9qbpxai1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801382077%2CMTRmMGM5MTE0YjUyMzI0MGY1MmE3NzA1OTg1ZTNlY2FiNTNlYTQ2ZTdlMTRhMGNiZTNiOWEzMGFhNGIzMGZiMQ%3D%3D" alt="[App] [Promo] Creé un cliente nativo para GitHub para poder administrar de mejor manera tus repositorios y también explorar otros!" loading="lazy"&gt; &lt;a href="https://v.redd.it/u1ikc9qbpxai1"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/HowToMen/comments/1yya4pj/app_promo_creé_un_cliente_nativo_para_github_para/"/>
+    <link href="https://v.redd.it/u1ikc9qbpxai1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801382077%2CMTRmMGM5MTE0YjUyMzI0MGY1MmE3NzA1OTg1ZTNlY2FiNTNlYTQ2ZTdlMTRhMGNiZTNiOWEzMGFhNGIzMGZiMQ%3D%3D"/>
+    <published>2026-12-31T18:01:31.943000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/HowToMen/comments/1yy7xgh/apppromo_i_kept_bypassing_regular_app_blockers/</id>
+    <title>[APP][PROMO] I kept bypassing regular app blockers for my phone addiction, so I built a strict offline one (giving away 30 Lifetime Pro codes)</title>
+    <updated>2026-12-31T16:25:13.592000+00:00</updated>
+    <author>
+      <name>/u/_VISHNU_ARAVIND_S_</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/5wihgkj38xai1.jpeg" alt="[APP][PROMO] I kept bypassing regular app blockers for my phone addiction, so I built a strict offline one (giving away 30 Lifetime Pro codes)" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yy7xgh"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/HowToMen/comments/1yy7xgh/apppromo_i_kept_bypassing_regular_app_blockers/"/>
+    <link href="https://i.redd.it/5wihgkj38xai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/7n1p2kj38xai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/jz7itjj38xai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/cc126kj38xai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/hm0iqjj38xai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T16:25:13.592000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/HowToMen/comments/1yy724s/promo_dynamic_bar_five_dynamic_bars_in_one_app/</id>
+    <title>[Promo] Dynamic Bar, five dynamic bars in one app</title>
+    <updated>2026-12-31T15:48:18.394000+00:00</updated>
+    <author>
+      <name>/u/L3o_n0t</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/ssx3tpjy0xai1.jpeg" alt="[Promo] Dynamic Bar, five dynamic bars in one app" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yy724s"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/HowToMen/comments/1yy724s/promo_dynamic_bar_five_dynamic_bars_in_one_app/"/>
+    <link href="https://i.redd.it/ssx3tpjy0xai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/mweeupqy0xai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/z4lxerwy0xai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T15:48:18.394000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/HowToMen/comments/1yy6xts/my_printer_finally_works_without_my_laptop/</id>
+    <title>My printer finally works without my laptop</title>
+    <updated>2026-12-31T15:43:01.181000+00:00</updated>
+    <author>
+      <name>/u/craftixelapps</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/HowToMen/comments/1yy6xts/my_printer_finally_works_without_my_laptop/"&gt;My printer finally works without my laptop&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/HowToMen/comments/1yy6xts/my_printer_finally_works_without_my_laptop/"/>
+    <published>2026-12-31T15:43:01.181000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/HowToMen/comments/1yy6fgd/apppromo_i_made_an_app_where_you_save_one_good/</id>
+    <title>[App][Promo]  I made an app where you save one good thing a day and can't read any of it until next New Year's Eve. Giving away 20 lifetime Pro codes</title>
+    <updated>2026-12-31T15:20:22.255000+00:00</updated>
+    <author>
+      <name>/u/ProbablyReiner</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/q24jvaqvwwai1.jpeg" alt="[App][Promo]  I made an app where you save one good thing a day and can&amp;#x27;t read any of it until next New Year&amp;#x27;s Eve. Giving away 20 lifetime Pro codes" loading="lazy"&gt; &lt;a href="https://i.redd.it/q24jvaqvwwai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/HowToMen/comments/1yy6fgd/apppromo_i_made_an_app_where_you_save_one_good/"/>
+    <link href="https://i.redd.it/q24jvaqvwwai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T15:20:22.255000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/HowToMen/comments/1yy59sf/app_promo_brome_a_messaging_app/</id>
+    <title>[App] [Promo] Brome ,  A Messaging app</title>
+    <updated>2026-12-31T14:27:32.462000+00:00</updated>
+    <author>
+      <name>/u/ShaDowCruz_007</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/3a51s1bakwai1.png" alt="[App] [Promo] Brome ,  A Messaging app" loading="lazy"&gt; &lt;a href="https://i.redd.it/3a51s1bakwai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/HowToMen/comments/1yy59sf/app_promo_brome_a_messaging_app/"/>
+    <link href="https://i.redd.it/3a51s1bakwai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-31T14:27:32.462000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/HowToMen/comments/1yy3n27/app_signum_pdf_3_in_1_free_forever/</id>
+    <title>[App] SIGNUM PDF 3 in 1 - FREE FOREVER</title>
+    <updated>2026-12-31T13:07:30.351000+00:00</updated>
+    <author>
+      <name>/u/Alone-Ad-120</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/qymu4jqb9wai1.png" alt="[App] SIGNUM PDF 3 in 1 - FREE FOREVER" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yy3n27"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/HowToMen/comments/1yy3n27/app_signum_pdf_3_in_1_free_forever/"/>
+    <link href="https://i.redd.it/qymu4jqb9wai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/zfyv2svb9wai1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/0ofr5zzb9wai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-31T13:07:30.351000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/HowToMen/comments/1yy3ea9/wip_first_work_releasing_in_the_new_year/</id>
+    <title>[WIP] First work releasing in the NEW YEAR!</title>
+    <updated>2026-12-31T12:55:11.382000+00:00</updated>
+    <author>
+      <name>/u/starkdesigns18</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/xdtm47s47wai1.png" alt="[WIP] First work releasing in the NEW YEAR!" loading="lazy"&gt; &lt;a href="https://i.redd.it/xdtm47s47wai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/HowToMen/comments/1yy3ea9/wip_first_work_releasing_in_the_new_year/"/>
+    <link href="https://i.redd.it/xdtm47s47wai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-31T12:55:11.382000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/HowToMen/comments/1yy3bwg/unisolve_an_opensource_selfhosted_dashboard_to/</id>
+    <title>UniSolve – An open-source, self-hosted dashboard to track LeetCode, Codeforces, CodeChef and more in one place</title>
+    <updated>2026-12-31T12:51:34.482000+00:00</updated>
+    <author>
+      <name>/u/Tan_may_Man_dal</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/HowToMen/comments/1yy3bwg/unisolve_an_opensource_selfhosted_dashboard_to/"&gt;UniSolve – An open-source, self-hosted dashboard to track LeetCode, Codeforces, CodeChef and more in one place&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/HowToMen/comments/1yy3bwg/unisolve_an_opensource_selfhosted_dashboard_to/"/>
+    <published>2026-12-31T12:51:34.482000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/HowToMen/comments/1yy2z0u/calldo_reminder_app_that_calls_you_just_crossed/</id>
+    <title>CallDo Reminder App that calls you just crossed 500+ reviews! Giving away 50 one-year Pro memberships 🎉</title>
+    <updated>2026-12-31T12:30:39.104000+00:00</updated>
+    <author>
+      <name>/u/Affectionate-Tax4513</name>
+    </author>
+    <content type="html">&lt;img src="https://v.redd.it/otw61h4r2wai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801382077%2CODNlZWMwZjBjZTdjOGRhNzA4YTIxOTBkMzg0MjlmYzMxYTRlODlkNDk0NzE2YzRmMWMzZGU5NDljZmNkYTEyMg%3D%3D" alt="CallDo Reminder App that calls you just crossed 500+ reviews! Giving away 50 one-year Pro memberships 🎉" loading="lazy"&gt; &lt;a href="https://v.redd.it/otw61h4r2wai1"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/HowToMen/comments/1yy2z0u/calldo_reminder_app_that_calls_you_just_crossed/"/>
+    <link href="https://v.redd.it/otw61h4r2wai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801382077%2CODNlZWMwZjBjZTdjOGRhNzA4YTIxOTBkMzg0MjlmYzMxYTRlODlkNDk0NzE2YzRmMWMzZGU5NDljZmNkYTEyMg%3D%3D"/>
+    <published>2026-12-31T12:30:39.104000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/HowToMen/comments/1yy2j3x/setup_liquid_glass_home_screen/</id>
+    <title>[Setup] Liquid Glass Home Screen</title>
+    <updated>2026-12-31T12:04:58.379000+00:00</updated>
+    <author>
+      <name>/u/Character_World2242</name>
+    </author>
+    <content type="html">Trying out a clean Liquid Glass look with red and dark accents. &lt;br&gt;&lt;br&gt;Widgets: Liquid Glass Widgets👇 &lt;br&gt;&lt;br&gt;https://play.google.com/store/apps/details?id=com.jndapp.liquid.glass.widgets &lt;br&gt;&lt;br&gt;Thoughts?</content>
+    <link href="https://www.reddit.com/r/HowToMen/comments/1yy2j3x/setup_liquid_glass_home_screen/"/>
+    <published>2026-12-31T12:04:58.379000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/HowToMen/comments/1yy2fqj/rewind_launcher_in_beta_android_8_or_newerjoin/</id>
+    <title>Rewind Launcher In Beta (Android 8 or newer):Join the group: https://groups.google.com/g/rewind_testersUsing the same Google account, tap Become a tester: https://play.google.com/apps/testing/com.rewindplayer.launcherInstall it from google play [App]</title>
+    <updated>2026-12-31T12:00:17.018000+00:00</updated>
+    <author>
+      <name>/u/Roro1985</name>
+    </author>
+    <content type="html">&lt;img src="https://v.redd.it/2qge5re7xvai1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801382077%2CNzg1NTY3ZDY4OTBkODZjN2MyODE4YzczMTYzNGM3Yjc1YjgxOGQ4MjA1OGFlZWZmNmQxYjYxMjhmYzZlN2M2MA%3D%3D" alt="Rewind Launcher In Beta (Android 8 or newer):Join the group: https://groups.google.com/g/rewind_testersUsing the same Google account, tap Become a tester: https://play.google.com/apps/testing/com.rewindplayer.launcherInstall it from google play [App]" loading="lazy"&gt; &lt;a href="https://v.redd.it/2qge5re7xvai1"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/HowToMen/comments/1yy2fqj/rewind_launcher_in_beta_android_8_or_newerjoin/"/>
+    <link href="https://v.redd.it/2qge5re7xvai1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801382077%2CNzg1NTY3ZDY4OTBkODZjN2MyODE4YzczMTYzNGM3Yjc1YjgxOGQ4MjA1OGFlZWZmNmQxYjYxMjhmYzZlN2M2MA%3D%3D"/>
+    <published>2026-12-31T12:00:17.018000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/HowToMen/comments/1yy1vgh/zaina_tec_two_practical_arabic_smartphone_guides/</id>
+    <title>Zaina Tec: two practical Arabic smartphone guides for 2027</title>
+    <updated>2026-12-31T11:25:30.575000+00:00</updated>
+    <author>
+      <name>/u/zaina_tec</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/HowToMen/comments/1yy1vgh/zaina_tec_two_practical_arabic_smartphone_guides/"&gt;Zaina Tec: two practical Arabic smartphone guides for 2027&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/HowToMen/comments/1yy1vgh/zaina_tec_two_practical_arabic_smartphone_guides/"/>
+    <published>2026-12-31T11:25:30.575000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/HowToMen/comments/1yy1bia/app_update_pluto_152_is_here_ai_assistant/</id>
+    <title>[App] [Update] Pluto 1.5.2 is here: AI assistant, translation, Watch together and more</title>
+    <updated>2026-12-31T10:51:49.938000+00:00</updated>
+    <author>
+      <name>/u/_v1sh3sh_</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/850kh55pkvai1.png" alt="[App] [Update] Pluto 1.5.2 is here: AI assistant, translation, Watch together and more" loading="lazy"&gt; &lt;a href="https://i.redd.it/850kh55pkvai1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/HowToMen/comments/1yy1bia/app_update_pluto_152_is_here_ai_assistant/"/>
+    <link href="https://i.redd.it/850kh55pkvai1.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-31T10:51:49.938000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/HowToMen/comments/1yy16ev/promotion_3_new_android_apps_from_trilokia_inc/</id>
+    <title>[Promotion] 3 new Android apps from Trilokia Inc (downloader, file manager, PDF converter): free to try, with New Year promo codes for the paid versions</title>
+    <updated>2026-12-31T10:42:41.941000+00:00</updated>
+    <author>
+      <name>/u/Trilokia</name>
+    </author>
+    <content type="html">&lt;img src="https://v.redd.it/05wtmwwcivai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801382077%2COGM0NTBlN2I4Y2I2OWIwMTA0YWM3ZWY0NWQ3ZTQzMWRiN2FhZjdjY2EwMjllM2JkNTZhNjk3MTVkMjRhMzJkZQ%3D%3D" alt="[Promotion] 3 new Android apps from Trilokia Inc (downloader, file manager, PDF converter): free to try, with New Year promo codes for the paid versions" loading="lazy"&gt; &lt;a href="https://v.redd.it/05wtmwwcivai1"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/HowToMen/comments/1yy16ev/promotion_3_new_android_apps_from_trilokia_inc/"/>
+    <link href="https://v.redd.it/05wtmwwcivai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801382077%2COGM0NTBlN2I4Y2I2OWIwMTA0YWM3ZWY0NWQ3ZTQzMWRiN2FhZjdjY2EwMjllM2JkNTZhNjk3MTVkMjRhMzJkZQ%3D%3D"/>
+    <published>2026-12-31T10:42:41.941000+00:00</published>
   </entry>
 </feed>
