@@ -2,20 +2,31 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2027-01-01T13:49:50.012000+00:00</updated>
+  <updated>2027-01-01T14:40:51.875000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yyusq3/ghost_of_yotei_v_02002000/</id>
-    <title>Ghost of Yotei v 02.002.000</title>
-    <updated>2027-01-01T13:49:50.012000+00:00</updated>
+    <id>https://www.reddit.com/r/Piracy/comments/1yyvu19/any_good_usenet_indexers_for_russian_content/</id>
+    <title>Any good Usenet indexers for Russian content?</title>
+    <updated>2027-01-01T14:40:51.875000+00:00</updated>
     <author>
-      <name>/u/psnbuser</name>
+      <name>/u/chronixos</name>
     </author>
-    <content type="html">Been trying to find a download of this version (would be around 123.8gb) but I can only find previous versions. Anyone have a lead that can help me?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yyusq3/ghost_of_yotei_v_02002000/"/>
-    <published>2027-01-01T13:49:50.012000+00:00</published>
+    <content type="html">Hey everyone, &lt;br&gt;&lt;br&gt;I&amp;#x27;m looking for a Usenet indexer with good Russian coverage, including:&lt;br&gt;&lt;br&gt;Original Russian movies and TV shows&lt;br&gt;&lt;br&gt;Soviet classics&lt;br&gt;&lt;br&gt;Russian cartoons and kids&amp;#x27; movies&lt;br&gt;&lt;br&gt;International movies dubbed in Russian&lt;br&gt;&lt;br&gt;Dual audio and multilingual releases&lt;br&gt;&lt;br&gt;I&amp;#x27;m currently using NZB Finder and Treasure Maps, but Russian coverage seems pretty limited. &lt;br&gt;&lt;br&gt;I&amp;#x27;ve considered NZB.life (formerly NZB.su), but I&amp;#x27;m unsure about its Russian catalogue. &lt;br&gt;&lt;br&gt;Is there something like a Russian equivalent of the German Usenet indexers? Or is the Russian-speaking community almost entirely torrent-based? &lt;br&gt;&lt;br&gt;I&amp;#x27;d prefer to stick exclusively to Usenet. Paid memberships are absolutely fine. &lt;br&gt;&lt;br&gt;Any recommendations would be appreciated!&lt;br&gt;I&amp;#x27;m exclusively looking for Usenet/NZB indexers. I&amp;#x27;m aware of RuTracker and Kinozal, but torrents are not an option for me. &lt;br&gt;&lt;br&gt;Cheers!</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yyvu19/any_good_usenet_indexers_for_russian_content/"/>
+    <published>2027-01-01T14:40:51.875000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yyvod0/how_do_dcp_files_get_leaked/</id>
+    <title>How do DCP files get leaked?</title>
+    <updated>2027-01-01T14:32:56.861000+00:00</updated>
+    <author>
+      <name>/u/Ayman1808</name>
+    </author>
+    <content type="html">This is coming from a film student so I know my way around a bit. &lt;br&gt;&lt;br&gt;Dcp leaks are getting more common, with today having Avengers Doomsday leaked (still couldn&amp;#x27;t find the full dcp file tho). &lt;br&gt;&lt;br&gt;So my question is how can pirates bypass KDM, which is supposed to be different from projector to projector and theatre and rip a full theatre quality version from it? &lt;br&gt;&lt;br&gt;So far I&amp;#x27;ve only seen 2 full riped dcps: &lt;br&gt;&lt;br&gt;Zootopia 2 in 2K (196gb) &lt;br&gt;&lt;br&gt;Apocalypse Now in 2K (200gb) which I managed to play on my school&amp;#x27;s cinema projector and my God was it better than any Bluray Remux I&amp;#x27;ve ever played, especially the sound. &lt;br&gt;&lt;br&gt;Here are some fun facts that I thought I&amp;#x27;d add, you can stop here if you want! &lt;br&gt;&lt;br&gt;KDMs are unique to each projectors specific hardware or server certificate and only work during a certain period and might even be locked to a certain amount of playbacks, without a KDM that huge DCP file is useless, and even if you import the DCP and a valid KDM to a pc, you still wouldn&amp;#x27;t be able to play it cause the KDM was made for a specific projector. &lt;br&gt;&lt;br&gt;DCPs are always in SDR since cinema projectors don&amp;#x27;t supports HDR, always found this funny lol.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yyvod0/how_do_dcp_files_get_leaked/"/>
+    <published>2027-01-01T14:32:56.861000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yyuacq/whats_the_best_gta_6_launcher_right_now/</id>
@@ -144,20 +155,6 @@
     <published>2027-01-01T11:33:59.653000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yys98n/apparently_a_4k_webdl_of_avengers_doomsday_is/</id>
-    <title>Apparently, a 4K WEB-DL of Avengers: Doomsday is already circulating.</title>
-    <updated>2027-01-01T11:19:23.982000+00:00</updated>
-    <author>
-      <name>/u/HisGoonerNess</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/z67ud61xu2bi1.png" alt="Apparently, a 4K WEB-DL of Avengers: Doomsday is already circulating." loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yys98n"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yys98n/apparently_a_4k_webdl_of_avengers_doomsday_is/"/>
-    <link href="https://i.redd.it/z67ud61xu2bi1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/f0zft71xu2bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/rkee2dxxu2bi1.png" rel="enclosure" type="image/png"/>
-    <published>2027-01-01T11:19:23.982000+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yyrt4u/canadas_pirate_site_blocklist_quietly_expands/</id>
     <title>Canada's Pirate Site Blocklist Quietly Expands, Without a New Court Order * TorrentFreak</title>
     <updated>2027-01-01T10:50:46.636000+00:00</updated>
@@ -248,17 +245,6 @@
     <published>2027-01-01T08:28:21.012000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yyou9z/irc_is_it_alive/</id>
-    <title>IRC! Is it alive?</title>
-    <updated>2027-01-01T07:31:48.474000+00:00</updated>
-    <author>
-      <name>/u/kyree2</name>
-    </author>
-    <content type="html">I was on IRC in the late 1990s, miss the chit chat aspect. Anywhere to experience that again?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yyou9z/irc_is_it_alive/"/>
-    <published>2027-01-01T07:31:48.474000+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yynwok/sharing_fox_nation_subscription_for_raf/</id>
     <title>Sharing Fox Nation subscription for RAF?</title>
     <updated>2027-01-01T06:31:11.178000+00:00</updated>
@@ -290,5 +276,16 @@
     <content type="html">I need to dig for old stuff that has been deleted by the artist themselves for various reasons (uncesored stuff deleted from fanbox, password protected stuff no longer distributed, etc) so I can complete a few of my archives. &lt;br&gt;&lt;br&gt;Are there alternatives to these?</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yyngi1/other_sites_like_f95zonepawchive_for/"/>
     <published>2027-01-01T06:02:19.242000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yylqrf/itchiogumroad_scraper/</id>
+    <title>Itch.io/gumroad scraper?</title>
+    <updated>2027-01-01T04:14:24.057000+00:00</updated>
+    <author>
+      <name>/u/Icy-Log-567</name>
+    </author>
+    <content type="html">I’ve been looking for a scraper/downloader for either/and itch.io and gumroad. Does anyone know any? (I’ve tried pawchive and kem ono (yes Ik it’s broken), but I can’t find them there). Any help would be appreciated, thanks!</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yylqrf/itchiogumroad_scraper/"/>
+    <published>2027-01-01T04:14:24.057000+00:00</published>
   </entry>
 </feed>

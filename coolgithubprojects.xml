@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2027-01-01T13:59:20.529000+00:00</updated>
+  <updated>2027-01-01T14:53:26.117000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyuz62/lokimotion_i_built_a_rust_app_for_animated/</id>
-    <title>LokiMotion – I built a Rust app for animated wallpapers across multiple monitors, with parallax effects</title>
-    <updated>2027-01-01T13:59:20.529000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyw3ed/github_suleymanibiskapsuldesk_kapsül_a_smart/</id>
+    <title>GitHub - suleymanibis/kapsul-desk: Kapsül — A smart application catalog for Windows, a visual desktop zone organizer, a folder categorizer, and a junk file cleaner</title>
+    <updated>2027-01-01T14:53:26.117000+00:00</updated>
     <author>
-      <name>/u/Salt_Extreme8057</name>
+      <name>/u/suleymanibis</name>
     </author>
-    <content type="html">I wanted a lightweight wallpaper application that actually works well with multiple monitors of different sizes and positions. In the past i was using something called Lively Wallpaper i think, which i guess was what inspired this.&lt;br&gt;&lt;br&gt;With a funky setup for my monitors (one being diagonally placed above a wide screen for example) and wanting this to be a performant app, I built LokiMotion in Rust (of course also using AI and putting AI into it since, well who isn`t ?).&lt;br&gt;&lt;br&gt;What it does:&lt;br&gt;&lt;br&gt;Turn any image into a mouse-reactive parallax wallpaper&lt;br&gt;&lt;br&gt;Local AI depth estimation&lt;br&gt;&lt;br&gt;Multi-monitor calibration&lt;br&gt;&lt;br&gt;AI-powered image expansion&lt;br&gt;&lt;br&gt;Customizable performance overlays&lt;br&gt;&lt;br&gt;Automatic fullscreen pause&lt;br&gt;&lt;br&gt;No subscriptions, accounts or telemetry&lt;br&gt;&lt;br&gt;Everything runs locally. It&amp;#x27;s completely free and MIT licensed.&lt;br&gt;&lt;br&gt;I just released version 1.0.1 and would love some feedback, especially from people with unusual multi-monitor setups. So for everybody that is interested, feel free, give it a go ... its free sooooo ... &lt;a href="https://github.com/s3bastianSt/lokimotion"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyuz62/lokimotion_i_built_a_rust_app_for_animated/"/>
-    <published>2027-01-01T13:59:20.529000+00:00</published>
+    <content type="html">I&amp;#x27;ve been building Kapsül, a free open-source (MIT) Windows 10/11 desktop organizer, cleaner, and app manager, recently rewritten from Electron to native Rust + Tauri v2 + Win32.&lt;br&gt;&lt;br&gt;Transparency note: I built this with AI assistance, and because a cleaner/file mover touches real user files, I manually reviewed all destructive Rust modules and backed them with 118 automated tests (including NTFS junction guards, 8.3 short-path protection, locked-file rollback, and proptest fuzzing).&lt;br&gt;&lt;br&gt;What it does:&lt;br&gt;&lt;br&gt;Floating translucent Desktop Capsule Groups (drag &amp;amp; drop from Desktop/Explorer, dark/light/tinted glass themes, scrypt password-locked vaults, To-Do &amp;amp; Weather widgets)&lt;br&gt;&lt;br&gt;14-category safe Cleaner (Recycle Bin by default, 1-hour temp safety buffer, duplicate &amp;amp; large file analyzer)&lt;br&gt;&lt;br&gt;Auto-watching Folder Organizer + App Catalog with WinGet updates + Startup/Health monitor&lt;br&gt;&lt;br&gt;6 languages, zero telemetry, Ed25519 signed updates&lt;br&gt;&lt;br&gt;Honest RAM footprint (Win11 x64, including all WebView2 subprocesses):&lt;br&gt;&lt;br&gt;3.24 MB idle in tray (overlay off, 0 WebView2)&lt;br&gt;&lt;br&gt;~82 MB with active desktop capsule groups&lt;br&gt;&lt;br&gt;Main window WebView2 is reclaimed 30s after closing to tray (~9.7 MB portable EXE)&lt;br&gt;&lt;br&gt;Happy to answer questions or take honest criticism/feature requests! &lt;a href="https://github.com/suleymanibis/kapsul-desk"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyw3ed/github_suleymanibiskapsuldesk_kapsül_a_smart/"/>
+    <published>2027-01-01T14:53:26.117000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyutvm/block_world_tv_mitlicensed_browsertv_game_shell/</id>
-    <title>Block World TV: MIT-licensed browser/TV game shell with phone tilt and webcam head-look controls</title>
-    <updated>2027-01-01T13:51:31.380000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyw2bn/my_first_opensource_flutter_project_crossed_650/</id>
+    <title>My first open-source Flutter project crossed 650+ downloads – an offline-first planner for desktop and Android</title>
+    <updated>2027-01-01T14:51:56.078000+00:00</updated>
     <author>
-      <name>/u/eranand</name>
+      <name>/u/Randomdude_030406</name>
     </author>
-    <content type="html">Disclosure: I am the author, I used AI assistance while building this, and it is a personal project with no employer affiliation. It is free and MIT-licensed.&lt;br&gt;&lt;br&gt;Block World TV is a local browser/TV game shell: a Python LAN server pairs a phone as a tilt controller, offers optional webcam head-look, and supports world import/export. Camera and motion data stay on the device/LAN.&lt;br&gt;&lt;br&gt;Important limitation: the repository does not include game.html. You supply a compatible single-file game, place it beside server.py, and run the server locally. I would welcome feedback on the pairing flow, control scheme, and documentation.&lt;br&gt;&lt;br&gt;Repository: https://github.com/eranandagarwal006-afk/block-world-tv &lt;a href="https://github.com/eranandagarwal006-afk/block-world-tv"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyutvm/block_world_tv_mitlicensed_browsertv_game_shell/"/>
-    <published>2027-01-01T13:51:31.380000+00:00</published>
+    <content type="html">I&amp;#x27;ve been working on Personal Planner for the past few months, and it recently reached 650+ downloads across four platforms.&lt;br&gt;&lt;br&gt;It&amp;#x27;s my first independently released open-source application.&lt;br&gt;&lt;br&gt;The idea was to build a daily planner that keeps scheduled time separate from the actual time spent working on tasks. This allows users to look back at their original estimates and compare them with reality.&lt;br&gt;&lt;br&gt;The app combines visual time-blocking, task timers, daily and weekly reviews, routine experiments, and consistency tracking.&lt;br&gt;&lt;br&gt;From a technical perspective:&lt;br&gt;&lt;br&gt;Flutter for Android, Linux, Windows and macOS.&lt;br&gt;&lt;br&gt;Riverpod for state management.&lt;br&gt;&lt;br&gt;Drift/SQLite for local persistence.&lt;br&gt;&lt;br&gt;Optional Supabase synchronization.&lt;br&gt;&lt;br&gt;The local database remains the primary data source during everyday use. Synchronization is an optional layer rather than something the application depends on.&lt;br&gt;&lt;br&gt;Users can configure their own Supabase project if they want cross-device synchronization.&lt;br&gt;&lt;br&gt;License: MIT&lt;br&gt;&lt;br&gt;GitHub: https://github.com/Karthikshabari/PersonalPlanner&lt;br&gt;&lt;br&gt;I&amp;#x27;m particularly interested in improving the application&amp;#x27;s architecture and cross-platform experience. Constructive feedback on the implementation is welcome. &lt;a href="https://github.com/Karthikshabari/PersonalPlanner"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyw2bn/my_first_opensource_flutter_project_crossed_650/"/>
+    <published>2027-01-01T14:51:56.078000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyunoz/darkclean_a_free_opensource_windows_1011_cleaner/</id>
-    <title>DarkClean - a free, open-source Windows 10/11 cleaner, RAM optimizer and process monitor (MIT, built with AI help)</title>
-    <updated>2027-01-01T13:42:21.631000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyvzsi/breakdate_finds_the_lines_in_your_code_that_stop/</id>
+    <title>Breakdate - finds the lines in your code that stop working when an AI model shuts down (next one: gpt-4o on 14 January)</title>
+    <updated>2027-01-01T14:48:36.621000+00:00</updated>
     <author>
-      <name>/u/ahmedramadan_a7</name>
+      <name>/u/Few-Problem3258</name>
     </author>
-    <content type="html">I built a Windows utility called DarkClean and it&amp;#x27;s finally at a point where I&amp;#x27;m comfortable putting it out. Free, MIT licensed, C#/.NET 8 with WPF. I&amp;#x27;m the author, so consider this the affiliation disclosure.&lt;br&gt;What it actually does:&lt;br&gt;Cleaner: temp files, browser cache, delivery optimisation files, prefetch, system logs, error reports. It shows the sizes before deleting anything, leaves Windows folders, installed programs and locked files alone, and says why a file failed.&lt;br&gt;RAM: you pick which background apps hand memory back. It trims the working set, drops the standby list, and shows before/after. Nothing gets closed without asking.&lt;br&gt;Monitoring: CPU, RAM and GPU in the tray, plus Ctrl+Alt+M to free RAM from anywhere. Process list with CPU, RAM, publisher and disk read/write. A log of which apps used the camera, the microphone and location.&lt;br&gt;Game Mode: raises the game&amp;#x27;s priority, switches to High Performance, lowers the priority of apps you pick, and puts everything back when the game exits.&lt;br&gt;Startup apps, background apps and services, each with a plain explanation instead of a registry name.&lt;br&gt;Arabic and English interface, light and dark, follows the Windows theme.&lt;br&gt;On the AI part, said up front because I&amp;#x27;d rather not have it come out in the comments: I built this with the help of AI tools. The Windows-specific behaviour, the decisions about what is safe to delete, and the testing on a real machine are mine; a large part of the code came out of AI assistance. If that&amp;#x27;s not your thing, fair enough, the source is right there to read and the licence lets you do what you want with it.&lt;br&gt;Download (installer and a portable zip are on the latest release, v1.0.2):&lt;br&gt;https://github.com/ahmedramadan0a7/DarkClean/releases/latest&lt;br&gt;Source: https://github.com/ahmedramadan0a7/DarkClean&lt;br&gt;Practical bits: self-contained build, so no .NET runtime to install. Installs per user with no admin rights. A few features (per-app network rates, the SRUM history, switching services) ask for elevation once. It is not code-signed, so SmartScreen shows &amp;quot;Windows protected your PC&amp;quot; the first time - More info, then Run anyway. Signing costs money I don&amp;#x27;t have for something I&amp;#x27;m giving away.&lt;br&gt;If something is wrong, please tell me. A crash, a number that looks wrong, a file it deleted that it shouldn&amp;#x27;t have, a button that does nothing, or Arabic that reads badly - drop it in the comments or open an issue on GitHub. I&amp;#x27;ll fix what I can and ship it in the next release. I&amp;#x27;m also happy to hear what&amp;#x27;s missing.&lt;br&gt;It&amp;#x27;s 1.0.2, so expect rough edges. &lt;a href="https://github.com/ahmedramadan0a7/DarkClean"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyunoz/darkclean_a_free_opensource_windows_1011_cleaner/"/>
-    <published>2027-01-01T13:42:21.631000+00:00</published>
+    <content type="html">Run npx breakdate check in any project. It lists the lines that name a model with a shutdown date, with the date and its source, and can make the change where it is safe. Your code stays on your machine.&lt;br&gt;&lt;br&gt;The dates are in the repo as open data: more than 500, most from the vendor&amp;#x27;s own page.&lt;br&gt;&lt;br&gt;Disclosure: we make Breakdate. The tool and the dates are MIT licensed, and there is a paid hosted version. &lt;a href="https://github.com/lumooo-labs/breakdate"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyvzsi/breakdate_finds_the_lines_in_your_code_that_stop/"/>
+    <published>2027-01-01T14:48:36.621000+00:00</published>
   </entry>
 </feed>

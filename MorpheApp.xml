@@ -2,10 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/MorpheApp/.rss</id>
   <title>r/MorpheApp</title>
-  <updated>2027-01-01T12:07:54.547000+00:00</updated>
+  <updated>2027-01-01T14:40:10.771000+00:00</updated>
   <link href="https://www.reddit.com/r/MorpheApp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/MorpheApp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yyvtj6/tariqs_morphe_patches_release_v100/</id>
+    <title>Tariq's Morphe Patches | Release v1.0.0</title>
+    <updated>2027-01-01T14:40:10.771000+00:00</updated>
+    <author>
+      <name>/u/Ok_Incident8917</name>
+    </author>
+    <content type="html">Hey everyone, &lt;br&gt;&lt;br&gt;I’ve been putting together some Morphe patches for apps I use every day, and I finally packaged them into a first stable release. &lt;br&gt;&lt;br&gt;Currently supported apps and patches: &lt;br&gt;&lt;br&gt;- MT Capsule: Unlock Pro &lt;br&gt;&lt;br&gt;- P1T: Unlock Pro &lt;br&gt;&lt;br&gt;- Pitwall: Unlock Pro &lt;br&gt;&lt;br&gt;- Sensu: Unlock Pro, including themes and the live edge overlay &lt;br&gt;&lt;br&gt;- Volv News: Unlock Pro + Fix Notifications &lt;br&gt;&lt;br&gt;If you use Morphe Manager, you can add my repo as a patch source: &lt;br&gt;&lt;br&gt;https://github.com/mohammeddtariq/tariq-morphe-patches &lt;br&gt;&lt;br&gt;Stable release: &lt;br&gt;&lt;br&gt;https://github.com/mohammeddtariq/tariq-morphe-patches/releases/tag/v1.0.0 &lt;br&gt;&lt;br&gt;I’m planning to add more apps and patches over time, so if there’s an app you’d like to see supported, requests are welcome. &lt;br&gt;&lt;br&gt;If you run into any bug, please report it by opening an issue on GitHub. &lt;br&gt;&lt;br&gt;Also, if you find the patches useful, please consider starring the repo.</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyvtj6/tariqs_morphe_patches_release_v100/"/>
+    <published>2027-01-01T14:40:10.771000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yyve8v/help_with_youtube_music_morphe_ai_error/</id>
+    <title>Help with YouTube Music Morphe AI error</title>
+    <updated>2027-01-01T14:19:20.447000+00:00</updated>
+    <author>
+      <name>/u/Niel_777</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/5mu488ioq3bi1.jpeg" alt="Help with YouTube Music Morphe AI error" loading="lazy"&gt; &lt;a href="https://i.redd.it/5mu488ioq3bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyve8v/help_with_youtube_music_morphe_ai_error/"/>
+    <link href="https://i.redd.it/5mu488ioq3bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T14:19:20.447000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/MorpheApp/comments/1yyt0qs/gboardwu_offline_query/</id>
     <title>GboardWu Offline query</title>
@@ -268,28 +291,5 @@
     <content type="html">Hi, quick question: I just realized my shorts are running at 30 fps. I opened a short on the default app and it was super smooth, running at 60fps. The same short on morphe is clearly running at 30 fps. I tried changing the spoof stream but it didn&amp;#x27;t fix it. Any suggestions?</content>
     <link href="https://www.reddit.com/r/MorpheApp/comments/1yyhmcw/shorts_running_at_30_fps/"/>
     <published>2027-01-01T00:08:09.325000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yygjfz/move_search_bar_to_bottom_to_devs_working_on_maps/</id>
-    <title>move search bar to bottom (to devs working on maps patches)</title>
-    <updated>2026-12-31T23:11:35.778000+00:00</updated>
-    <author>
-      <name>/u/hooDio</name>
-    </author>
-    <content type="html">would it be possible to make a patch that just moves the search bar to the bottom?</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yygjfz/move_search_bar_to_bottom_to_devs_working_on_maps/"/>
-    <published>2026-12-31T23:11:35.778000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yyeq7t/anyone_having_trouble_with_netflix_aurora/</id>
-    <title>Anyone having trouble with Netflix Aurora?</title>
-    <updated>2026-12-31T21:35:55.586000+00:00</updated>
-    <author>
-      <name>/u/Vegemite420</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/buiye4j1syai1.jpeg" alt="Anyone having trouble with Netflix Aurora?" loading="lazy"&gt; &lt;a href="https://i.redd.it/buiye4j1syai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyeq7t/anyone_having_trouble_with_netflix_aurora/"/>
-    <link href="https://i.redd.it/buiye4j1syai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-31T21:35:55.586000+00:00</published>
   </entry>
 </feed>

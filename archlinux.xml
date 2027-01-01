@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/archlinux/.rss</id>
   <title>r/archlinux</title>
-  <updated>2027-01-01T12:21:47.393000+00:00</updated>
+  <updated>2027-01-01T14:18:12.951000+00:00</updated>
   <link href="https://www.reddit.com/r/archlinux/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/archlinux</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1yyvdft/after_much_deliberation_i_choose_arch_to_be_my/</id>
+    <title>After much deliberation i choose arch to be my next distro</title>
+    <updated>2027-01-01T14:18:12.951000+00:00</updated>
+    <author>
+      <name>/u/Aur4or4a</name>
+    </author>
+    <content type="html">Ok my concext is i am using arch linux from 1.5 years ago in X11+i3wm+kitty setup. And recently started to think arch is occuping too much space on my disk just for the OS(nearly 10GB including caches). So i decided to move to another OS and breifly considered alpine too, the other distros i considered are void, nix and opensues and stuff, but nothing fits my requirements. And eventually by careful examination I figured out arch linux should be the best fit for my needs. So, im welcoming myself to arch linux from arch linux. Hope u accept me 😄</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yyvdft/after_much_deliberation_i_choose_arch_to_be_my/"/>
+    <published>2027-01-01T14:18:12.951000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1yyvbkf/throttling_problem/</id>
+    <title>Throttling problem</title>
+    <updated>2027-01-01T14:15:46.307000+00:00</updated>
+    <author>
+      <name>/u/hexagon411</name>
+    </author>
+    <content type="html">My intel laptop started throttling after hitting 80 degrees and pushing down frequencies to the base level(2,4ghz), i tested archlinux iso and everything was fine there. I have checked almost everything, every systemd service, tried both linux and linux-zen kernels, used an agent to find any clues - no result so far. &lt;br&gt;&lt;br&gt;What happened to my system??????</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yyvbkf/throttling_problem/"/>
+    <published>2027-01-01T14:15:46.307000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/archlinux/comments/1yyt8un/why_does_arch_use_pacman_as_its_package_manager/</id>
     <title>Why does arch use pacman as it's package manager?</title>
@@ -258,27 +280,5 @@
     <content type="html">I live in Morocco and the used computers scene is not very cheap and i want to buy a laptop to install arch with KDE, what is the minimum requirements so that arch+kde works well?</content>
     <link href="https://www.reddit.com/r/archlinux/comments/1yvz9fi/i_want_to_buy_a_laptop_to_tinker_with_arch_as/"/>
     <published>2026-12-28T22:46:17.334000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/archlinux/comments/1yvxntm/about_arch_packages/</id>
-    <title>About arch packages</title>
-    <updated>2026-12-28T21:37:14.784000+00:00</updated>
-    <author>
-      <name>/u/Alvaroms25</name>
-    </author>
-    <content type="html">I recently learned that official arch packages can be built locally by trusted contributors and then those built packages are uploaded to the official repos, isn&amp;#x27;t that a security risk? What happens if the contributor machine is infected and malware somehow ends up in the final package? &lt;br&gt;&lt;br&gt;I&amp;#x27;m sorry if this is a dumb question, but i&amp;#x27;m genuinely curious.</content>
-    <link href="https://www.reddit.com/r/archlinux/comments/1yvxntm/about_arch_packages/"/>
-    <published>2026-12-28T21:37:14.784000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/archlinux/comments/1yvugw0/windows_broke_it_and_i_dont_know_what_to_do/</id>
-    <title>Windows broke it and I don’t know what to do</title>
-    <updated>2026-12-28T19:27:25.973000+00:00</updated>
-    <author>
-      <name>/u/Kaijuking99</name>
-    </author>
-    <content type="html">I have arch, dual booted, alongside windows, and one other distro called parrot. Anyway, when I was logging onto windows for something it decided to update itself, and then my computer restarted and dumped me in the grub rescue command area thing. Can I please have some help? I have no goddamn what I’m doing or what happened…</content>
-    <link href="https://www.reddit.com/r/archlinux/comments/1yvugw0/windows_broke_it_and_i_dont_know_what_to_do/"/>
-    <published>2026-12-28T19:27:25.973000+00:00</published>
   </entry>
 </feed>
