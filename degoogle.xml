@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/degoogle/.rss</id>
   <title>r/degoogle</title>
-  <updated>2026-12-31T22:32:08.428000+00:00</updated>
+  <updated>2026-12-31T23:25:13.104000+00:00</updated>
   <link href="https://www.reddit.com/r/degoogle/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/degoogle</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yygsb3/how_to_stop_my_photos_and_videos_appearing_in/</id>
+    <title>How to stop my photos and videos appearing in Google pictures?</title>
+    <updated>2026-12-31T23:25:13.104000+00:00</updated>
+    <author>
+      <name>/u/A_circle_of_crows</name>
+    </author>
+    <content type="html">I am trying to de-google, and I&amp;#x27;m starting by getting all my pictures and videos off of Google pictures. Just yesterday I emptied my entire account, nothing left. Then I went in both the Google picture app and my normal photo app and disabled my camera getting saved to google pics. But behold, all pictures I took this evening are in my google pics app. How? Why? If I de-install it, will that stop it? &lt;br&gt;&lt;br&gt;I didn&amp;#x27;t de-install it because I was a bit scared that my pics would still end up there, only I wouldn&amp;#x27;t be able to check. &lt;br&gt;&lt;br&gt;Edit: when I go into my settings I don&amp;#x27;t even see Google pics as an App. How will I get it off of my phone if it&amp;#x27;s not officially installed? I hate this. No matter if I disable backup, disable sync, tell both google pics and my Gallery app to not interact, all my pics are in google pics.</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yygsb3/how_to_stop_my_photos_and_videos_appearing_in/"/>
+    <published>2026-12-31T23:25:13.104000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/degoogle/comments/1yyfto1/redmi_note_4_snapdragon_android_17_vanilla_build/</id>
     <title>Redmi Note 4 Snapdragon, Android 17 vanilla build</title>
@@ -277,17 +288,5 @@
     <content type="html">urgently need android alternatives for Play Games and Gboard. I&amp;#x27;m also not sure how to transfer my data from Play Games withiut losing my progress in the game. Also, what are roots? please explain like i&amp;#x27;m five and don&amp;#x27;t understand anything... because i don&amp;#x27;t understand anything.</content>
     <link href="https://www.reddit.com/r/degoogle/comments/1yxygyo/need_alternatives_what_are_roots/"/>
     <published>2026-12-31T07:48:16.602000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yxwctc/izzyondroids_reproducible_build_has_not_been/</id>
-    <title>IzzyOnDroid's reproducible build has not been working for nearly a month.</title>
-    <updated>2026-12-31T05:45:09.441000+00:00</updated>
-    <author>
-      <name>/u/JOEROGAN11b</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/63sv3max1uai1.png" alt="IzzyOnDroid&amp;#x27;s reproducible build has not been working for nearly a month." loading="lazy"&gt; &lt;a href="https://i.redd.it/63sv3max1uai1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yxwctc/izzyondroids_reproducible_build_has_not_been/"/>
-    <link href="https://i.redd.it/63sv3max1uai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-31T05:45:09.441000+00:00</published>
   </entry>
 </feed>

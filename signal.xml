@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/signal/.rss</id>
   <title>r/signal</title>
-  <updated>2026-12-31T19:38:35.928000+00:00</updated>
+  <updated>2026-12-31T23:05:28.361000+00:00</updated>
   <link href="https://www.reddit.com/r/signal/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/signal</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/signal/comments/1yygfdy/i_cant_login_on_my_new_phone_old_phone_is_broken/</id>
+    <title>I can't login on my new phone. Old phone is broken.</title>
+    <updated>2026-12-31T23:05:28.361000+00:00</updated>
+    <author>
+      <name>/u/Moist_KoRn_Bizkit</name>
+    </author>
+    <content type="html">I want to sign in but it won&amp;#x27;t let me. How do I do it? I don&amp;#x27;t have a recovery key or anything backed up. I don&amp;#x27;t know how, but something randomly popped up on the app to put in my phone number then do a capcha test. I did, but then it went back to &amp;quot;need a recovery key&amp;quot; or &amp;quot;don&amp;#x27;t have one&amp;quot;. I had a Google Pixel that broke (motherboard issue) and can&amp;#x27;t use it to get a recovery key. I need to log in to the app on my new Pixel 11. &lt;img src="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" alt="I can&amp;#x27;t login on my new phone. Old phone is broken." loading="lazy"&gt;</content>
+    <link href="https://www.reddit.com/r/signal/comments/1yygfdy/i_cant_login_on_my_new_phone_old_phone_is_broken/"/>
+    <link href="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-31T23:05:28.361000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/signal/comments/1yyca4q/we_want_to_see_both_pictures_and_desktop/</id>
     <title>We want to see BOTH pictures! (and desktop backgrounds)</title>
@@ -296,17 +308,5 @@
     <link href="https://www.reddit.com/r/signal/comments/1ys0aci/last_couple_of_updates_causing_weird_app/"/>
     <link href="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-23T18:21:51.030000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/signal/comments/1yrq9v6/muse/</id>
-    <title>Muse</title>
-    <updated>2026-12-23T10:33:12.157000+00:00</updated>
-    <author>
-      <name>/u/SvenGriem</name>
-    </author>
-    <content type="html">Am I the only one that switched from WhatsApp to Signal after Meta launched their new assistent called Muse? &lt;img src="https://emoji.redditmedia.com/hxrobn3pfax11_t5_2s9g5/speech" alt="Muse" loading="lazy"&gt;</content>
-    <link href="https://www.reddit.com/r/signal/comments/1yrq9v6/muse/"/>
-    <link href="https://emoji.redditmedia.com/hxrobn3pfax11_t5_2s9g5/speech" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-23T10:33:12.157000+00:00</published>
   </entry>
 </feed>

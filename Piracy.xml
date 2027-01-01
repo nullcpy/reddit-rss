@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-31T21:10:37.488000+00:00</updated>
+  <updated>2026-12-31T23:34:06.124000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yygxz0/fitgirl_wishes_us_all_a_happy_new_year/</id>
+    <title>FitGirl wishes us all a Happy New Year</title>
+    <updated>2026-12-31T23:34:06.124000+00:00</updated>
+    <author>
+      <name>/u/BladePocok</name>
+    </author>
+    <content type="html">&lt;img src="https://i.ibb.co/nsGQDjcz/image.png" alt="FitGirl wishes us all a Happy New Year" loading="lazy"&gt; &lt;a href="https://i.ibb.co/nsGQDjcz/image.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yygxz0/fitgirl_wishes_us_all_a_happy_new_year/"/>
+    <link href="https://i.ibb.co/nsGQDjcz/image.png" rel="enclosure" type="image/png"/>
+    <published>2026-12-31T23:34:06.124000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yye7rs/alternative_comic_sources_to_batcave_for_reader/</id>
     <title>Alternative comic sources to Batcave for reader apps?</title>
@@ -94,17 +106,6 @@
     <content type="html">I wanted to download a video from archivebate. For some reason i kept procastinating to download the video till over a year later. Now that i looked at archivebate the whole site is gone. there was so much stuff on there! &lt;br&gt;&lt;br&gt;Now it says &amp;quot;404 not found&amp;quot; &lt;br&gt;&lt;br&gt;Could it be that the site got deleted and found a new address, like what happened to the infamous motherless site a few times? The only site that has the video i want is on recur.me but i need to pay a subscription to download it. Its so ironic they dont want you to pirate a stream that pirated. &lt;br&gt;&lt;br&gt;I tried a google chrome addon called FetchV - M3U8/HLS-videodownloader, but it couldnt download it when i clicked play. It said something like error or something. A vpn didn&amp;#x27;t work to try it again, but maybe there is some workaround to maybe get through or block the paywall? Or to download it anyway?</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yy56rb/has_archivebate_moved_to_a_new_address/"/>
     <published>2026-12-31T14:23:35.824000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yy4a85/getting_a_502_bad_gateway_error_from_lookmovie/</id>
-    <title>Getting a 502 Bad Gateway error from LookMovie</title>
-    <updated>2026-12-31T13:40:27.652000+00:00</updated>
-    <author>
-      <name>/u/wivn</name>
-    </author>
-    <content type="html">I know access has been unstable and people have been using workarounds, until this week it was still up for me, apparently they&amp;#x27;ve been under DDOS attacks, that&amp;#x27;s what they announced on the site a few days ago, but today is the first time I see a 502 error, which seems pretty concerning. Anyone else seeing this?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yy4a85/getting_a_502_bad_gateway_error_from_lookmovie/"/>
-    <published>2026-12-31T13:40:27.652000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yy477e/randomly_connecting_to_fmovies_even_when_im_not/</id>

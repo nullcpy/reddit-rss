@@ -2,10 +2,54 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/linuxquestions/.rss</id>
   <title>r/linuxquestions</title>
-  <updated>2026-12-31T22:45:06.676000+00:00</updated>
+  <updated>2026-12-31T23:48:40.175000+00:00</updated>
   <link href="https://www.reddit.com/r/linuxquestions/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/linuxquestions</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yyh7ec/thinkpad_x1_yoga_gen_1_validity_vfs7500_138a0090/</id>
+    <title>ThinkPad X1 Yoga Gen 1 – Validity VFS7500 (138a:0090) on Ubuntu 26.04: stuck on Failed: 0401</title>
+    <updated>2026-12-31T23:48:40.175000+00:00</updated>
+    <author>
+      <name>/u/Marouane_Mouhout</name>
+    </author>
+    <content type="html">Hi everyone, &lt;br&gt;&lt;br&gt;I tried setting up the Validity VFS7500 (138a:0090) fingerprint sensor on my ThinkPad X1 Yoga Gen 1 running Ubuntu 26.04 (resolute) using open-fprintd and python3-validity (by changing the PPA suite to noble). &lt;br&gt;&lt;br&gt;When running fprintd-enroll, it immediately fails with enroll-failed and the logs show: &lt;br&gt;&lt;br&gt;Exception: Failed: 0401&lt;br&gt;&lt;br&gt;I tried stopping python3-validity.service to run validity-sensors-firmware and reset the sensor, but kept hitting Job for python3-validity.service canceled, followed by AttributeError: &amp;#x27;NoneType&amp;#x27; object has no attribute &amp;#x27;EnrollStart&amp;#x27;, list_devices failed, and USBTimeoutError: [Errno 110] Operation timed out (a full shutdown/power drain fixed the timeout temporarily, but 0401 remained). &lt;br&gt;&lt;br&gt;I ended up reverting everything back to stock for now. Has anyone gotten the 138a:0090 sensor past Failed: 0401 on Ubuntu 26.04, or knows a clean way to wipe its internal memory?</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyh7ec/thinkpad_x1_yoga_gen_1_validity_vfs7500_138a0090/"/>
+    <published>2026-12-31T23:48:40.175000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yyh4r3/do_you_use_linux_for_pragmatic_reasons_or_for/</id>
+    <title>Do you use Linux for pragmatic reasons or for ideological reasons, primarily?</title>
+    <updated>2026-12-31T23:44:30.713000+00:00</updated>
+    <author>
+      <name>/u/epluchette_de_banane</name>
+    </author>
+    <content type="html">Perhaps this is just a twist on the old &amp;quot;free software vs open source&amp;quot; debate. &lt;br&gt;&lt;br&gt;But, browsing reddit, I keep seeing questions like &amp;quot;Why should I use Linux?&amp;quot; answered with purely pragmatic arguments, about it being faster/more secure/more customizable/less spyware/etc. &lt;br&gt;&lt;br&gt;However, to me it seems that this all comes second to the fact that linux/foss gives power to the users rather than the providers, people rather than companies. The rest is just the logical ramifications of that. Nobody wants to get spied on, so of course if users have the power they won&amp;#x27;t let it happen. Nobody wants their perfectly good computer get deprecated by forced updates, so of course that wouldnt happen to a free system. &lt;br&gt;&lt;br&gt;Am I alone in thinking we kind of tend to flip the cause and the effect on its head, as a community, and that the philosophical argument should be at least as advertised as the pragmatic stuff? And what do you feel is your main motivation? &lt;br&gt;&lt;br&gt;*Ie, if you had to choose between a slightly less powerful but free software OS, and a slightly more powerful but proprietary OS, what would you do?* &lt;br&gt;&lt;br&gt;Edit: typos</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyh4r3/do_you_use_linux_for_pragmatic_reasons_or_for/"/>
+    <published>2026-12-31T23:44:30.713000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yyh377/file_chooser_save_as_dialog_only_shows_one_type/</id>
+    <title>File chooser (save as... dialog) only shows one type of file by default; can I force it to show All files by default instead?</title>
+    <updated>2026-12-31T23:42:03.107000+00:00</updated>
+    <author>
+      <name>/u/rrdaud</name>
+    </author>
+    <content type="html">When I download a file in Firefox, say a .srt subtitle for a movie, it opens a dialog (the file-chooser from xdg-desktop-portal, I assume) that allows me to choose where and with whatever name I want to save that file. Alas, I want to save it with the exact same name as the movie, but the file chooser only shows me like .srt files, not .mkv etc ones, and I must go to a specific setting to make it show all files, and it has to be done every time, for each new file. &lt;br&gt;&lt;br&gt;Where are these defaults and settings stored, and how can I change them so when I download a file the file chooser shows all files by default, and not just the ones with the same extension as the one I&amp;#x27;m saving? &lt;br&gt;&lt;br&gt;BTW, this is using xdg-desktop-portal-gtk, but any solution would be welcome.</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyh377/file_chooser_save_as_dialog_only_shows_one_type/"/>
+    <published>2026-12-31T23:42:03.107000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yygyzv/file_chooser_save_as_dialog_shows_me_only_files/</id>
+    <title>File chooser (save as... dialog) shows me only files of a given extension; how can I force it to show all files in certain circumstances?</title>
+    <updated>2026-12-31T23:35:39.857000+00:00</updated>
+    <author>
+      <name>/u/rrdaud</name>
+    </author>
+    <content type="html">When I download a file in Firefox, for instance an .srt subtitle for a movie, xdg-desktop-portal (I suppose) gives me a file chooser dialog, &amp;quot;save as&amp;quot;. All is fine and dandy, since I can then choose where and with whatever name I want to save that file. Alas, I want to save it as exactly the name of the movie file, except for the extension. &lt;br&gt;&lt;br&gt;But the chooser only shows me like .srt files, not .mkv etc. So I have to manually click the filetype chooser to make it show &amp;quot;all files&amp;quot;. I can imagine other situations as well when I would want the file chooser to show a different type of file than the one I am saving, since linux is very wise in treating files in spite of their given extensions. &lt;br&gt;&lt;br&gt;The question, then, is this: where are those defaults stored, and am I able to change them? especifically to force the file chooser under Firefox to always show All Files by default, instead of just the ones alike the one I am trying to save?</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yygyzv/file_chooser_save_as_dialog_shows_me_only_files/"/>
+    <published>2026-12-31T23:35:39.857000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yyg20n/braseros_being_generally_annoying_main_issue_is/</id>
     <title>Brasero's being generally annoying. Main issue is that it cant burn anyththing at all, but ill list the other problems.</title>
@@ -236,49 +280,5 @@
     <content type="html">Hey everybody &lt;br&gt;&lt;br&gt;I need some advice on cloning a drive. I have been using an old mechanical drive temporarily until I can afford a ssd. I am getting a ssd soon and would like to know what is the best way to clone a mechanical drive to a ssd. &lt;br&gt;&lt;br&gt;can I just use DD? &lt;br&gt;&lt;br&gt;Thank you</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yxuzz7/drive_cloning/"/>
     <published>2026-12-31T04:32:59.601000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yxumia/kde_plasma_or_cinnamon/</id>
-    <title>KDE Plasma or Cinnamon?</title>
-    <updated>2026-12-31T04:13:15.579000+00:00</updated>
-    <author>
-      <name>/u/Technical_Rich_3080</name>
-    </author>
-    <content type="html">How does KDE Plasma and Cinnamon stack up to each other? &lt;br&gt;&lt;br&gt;Is it simply a matter of taste or are there other considerations? Are they both Windows-like in the same sense? &lt;br&gt;&lt;br&gt;Is there a significant difference in resource usage? Customization? Settings options?</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxumia/kde_plasma_or_cinnamon/"/>
-    <published>2026-12-31T04:13:15.579000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yxtwn9/linux_mint_how_do_i_preserve_a_customized_menu/</id>
-    <title>Linux Mint - how do I preserve a customized menu?</title>
-    <updated>2026-12-31T03:35:59.727000+00:00</updated>
-    <author>
-      <name>/u/Embarrassed-Gate3675</name>
-    </author>
-    <content type="html">I am a Linux Mint / Cinnamon fan -- fast, boring, and an easy jump from Windows 11 (to me those are all good things). &lt;br&gt;&lt;br&gt;One problem... &lt;br&gt;&lt;br&gt;I spent a lot of time customizing the Menu (the drop-down start menu). It&amp;#x27;s an old quirk which applies to my use of Windows. Mint does a good job self-organizing installed program, and I can easily pin frequently used ones to the menu bar... but I like the set up I&amp;#x27;m familiar with. For example, a folder I call &amp;quot;Word&amp;quot; that has links to OnlyOffice and Master PDF etc. &lt;br&gt;&lt;br&gt;NOW it changed itself. Possibly this is related to a mess that happened when New York City had a WiFi blackout for 4 hours in the middle of upgrading to &amp;quot;Adrian&amp;quot; (27). I had to use Timeshift via terminal to roll back to an older version. But possible the problem occurred before that (I wasn&amp;#x27;t paying attention). &lt;br&gt;&lt;br&gt;Q: is there a way to preserve a MENU setup? So if it spontaneously changes again I can just reload (or install or whatever) a configuration file (or something).</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxtwn9/linux_mint_how_do_i_preserve_a_customized_menu/"/>
-    <published>2026-12-31T03:35:59.727000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yxtv05/forgot_ata_password_on_kingston_240gb_25_sata_ssd/</id>
-    <title>Forgot ATA password on Kingston 240GB 2.5" SATA SSD (from ASUS X541U) – Just want to wipe/reset security lock to reuse it</title>
-    <updated>2026-12-31T03:33:37.395000+00:00</updated>
-    <author>
-      <name>/u/Miserable_Delay_6486</name>
-    </author>
-    <content type="html">Hi everyone, &lt;br&gt;&lt;br&gt;I have a Kingston 240GB 2.5&amp;quot; SATA SSD (likely an A400) that originally had an ATA HDD password (both User and Master) set via the BIOS of an ASUS X541U. &lt;br&gt;&lt;br&gt;Important constraints:&lt;br&gt;&lt;br&gt;The original ASUS X541U is dead (broken screen, no charger), so I cannot use it to unlock or clear the drive.&lt;br&gt;&lt;br&gt;I have completely forgotten both the User and Master passwords.&lt;br&gt;&lt;br&gt;I do not need any data (the SSD is already formatted). I just want to clear the ATA lock so I can install it as the boot drive in another laptop, as I can&amp;#x27;t afford a new drive right now.&lt;br&gt;&lt;br&gt;Current status:&lt;br&gt;&lt;br&gt;When connected directly via SATA to my desktop PC, I can access and format the SSD normally without any password prompt.&lt;br&gt;&lt;br&gt;When installed in the target laptop, the BIOS blocks boot and asks for the HDD password.&lt;br&gt;&lt;br&gt;Standard Linux hdparm commands (--security-disable / --security-erase) fail because I don&amp;#x27;t know either password.&lt;br&gt;&lt;br&gt;Is there any way to wipe the ATA security state without the original laptop or password—for example, using a Kingston/Phison/SMI MPTool (firmware reflash) on my desktop PC, or is this SSD permanently locked out from being used as a boot drive in laptops? &lt;br&gt;&lt;br&gt;Thanks for any help!</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxtv05/forgot_ata_password_on_kingston_240gb_25_sata_ssd/"/>
-    <published>2026-12-31T03:33:37.395000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yxtor2/absolute_noob_nothing_shows_up_in_kiwix/</id>
-    <title>Absolute Noob, nothing shows up in Kiwix</title>
-    <updated>2026-12-31T03:24:44.233000+00:00</updated>
-    <author>
-      <name>/u/babganoosh1</name>
-    </author>
-    <content type="html">Already tried to update and install using Bazaar, and re installed Debian (and updated) to have a fresh slate &lt;a href="https://www.reddit.com/r/Kiwix/comments/1ywy2in/absolute_noob_nothing_shows_up_in_kiwix/"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxtor2/absolute_noob_nothing_shows_up_in_kiwix/"/>
-    <published>2026-12-31T03:24:44.233000+00:00</published>
   </entry>
 </feed>
