@@ -2,10 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/linuxquestions/.rss</id>
   <title>r/linuxquestions</title>
-  <updated>2027-01-01T21:03:06.585000+00:00</updated>
+  <updated>2027-01-01T21:38:48.495000+00:00</updated>
   <link href="https://www.reddit.com/r/linuxquestions/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/linuxquestions</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yz5l11/linux_kernel_stuck_at_loading_screen/</id>
+    <title>Linux kernel stuck at loading screen</title>
+    <updated>2027-01-01T21:38:48.495000+00:00</updated>
+    <author>
+      <name>/u/Efficient-Feed8257</name>
+    </author>
+    <content type="html">Some context I recently made my own Linux kernel not from scratch I just downloaded the default kernel from kernel.org and configure it to my liking one small issue when I tried to boot into it it&amp;#x27;s stuck on loading initial ramdisk</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yz5l11/linux_kernel_stuck_at_loading_screen/"/>
+    <published>2027-01-01T21:38:48.495000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yz5fjn/laptop_for_grandma/</id>
+    <title>Laptop for Grandma</title>
+    <updated>2027-01-01T21:32:07.652000+00:00</updated>
+    <author>
+      <name>/u/L1CH3NTHR0P1C</name>
+    </author>
+    <content type="html">Hey folks! hoping for some advice.&lt;br&gt;I&amp;#x27;m setting up a laptop for my grandma, who hasnt had a pc since her dial up desktop mac in the early 2010s. She lives in a fairly rural area and has no internet aside from her phone data plan, and would likely need to be hot-spotting her wifi to whatever i give her.&lt;br&gt;I have a couple devices im choosing between, and also need to choose a distro that she can reasonably use without knowing shit about computers. i will likely be her only tech support and i live in a different country.&lt;br&gt;I have:&lt;br&gt;an old macbook air 7,2 currently running Mint 22.3 Xfce (missing a keycap but the key still works)&lt;br&gt;or&lt;br&gt;an old HP 15 Notebook running Mint 27 Xfce (faulty power supply i believe. needs to stay plugged in to be used. physical component upgrades likely needed) &lt;br&gt;&lt;br&gt;any advice?&lt;br&gt;tyia! &amp;lt;3</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yz5fjn/laptop_for_grandma/"/>
+    <published>2027-01-01T21:32:07.652000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yz524o/it_seems_that_ubuntu_is_full_of_bloat_with_those/</id>
+    <title>It seems that Ubuntu is full of bloat with those snap images. Any thoughts on it?</title>
+    <updated>2027-01-01T21:15:43.421000+00:00</updated>
+    <author>
+      <name>/u/Electrical_Hunt_6083</name>
+    </author>
+    <content type="html">My Ubuntu after about year of usage has 30 gigs of snap images.&lt;br&gt;That the fuck?&lt;br&gt;What happend to linux is leaner, faster, better than Windows? &lt;br&gt;&lt;br&gt;Is Ubuntu not as good as it seems?&lt;br&gt;I chose it initially becouse it was one of the most used distros, and all worked out the box. &lt;br&gt;&lt;br&gt;But now after using it for a while i see some drawbacks: &lt;br&gt;&lt;br&gt;- Qbittorent doesn&amp;#x27;t open folders of stuff downloaded &lt;br&gt;&lt;br&gt;- Shitload of snap images which take 30 gigs of my 240 gigs dissapear for no reason. &lt;br&gt;&lt;br&gt;- Chromium based browsers seem to crash when they run out of my 8 gigs of ram. &lt;br&gt;&lt;br&gt;Edit:&lt;br&gt;I have Ubuntu 24 LTE</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yz524o/it_seems_that_ubuntu_is_full_of_bloat_with_those/"/>
+    <published>2027-01-01T21:15:43.421000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yz4rob/teléfono_con_linux/</id>
     <title>¿Teléfono con Linux?</title>
@@ -247,38 +280,5 @@
     <content type="html">II have a laptop that I use for studying and gaming. I’m considering switching to Linux because I know it’s more lightweight and customizable, but I’m not sure if it’s compatible with Windows programs. Is it worth it? Also, would I be able to go back to Windows 10 if I wanted to?</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yyshi9/linux_or_windows/"/>
     <published>2027-01-01T11:34:31.138000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yyqiq2/i_have_a_usb_that_i_cant_wipe_after_i_used_it_to/</id>
-    <title>I have a USB that I can't wipe after I used it to install my OS, I'd like to use it for other things.</title>
-    <updated>2027-01-01T09:23:59.541000+00:00</updated>
-    <author>
-      <name>/u/CalenCC</name>
-    </author>
-    <content type="html">When I right click the USB that shows up in my file manager, under the removable devices section, it doesn&amp;#x27;t list the full 16gb (the size of the usb), and instead lists the size of the distro. The option to wipe (forgot the term) doesn&amp;#x27;t show up. But the full storage shows up in a software like Balena Etcher.</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyqiq2/i_have_a_usb_that_i_cant_wipe_after_i_used_it_to/"/>
-    <published>2027-01-01T09:23:59.541000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yyo46c/is_it_normal_for_displaylink_drivers_to_just/</id>
-    <title>Is it normal for DisplayLink drivers to just completely fuck over device firmware?</title>
-    <updated>2027-01-01T06:44:26.259000+00:00</updated>
-    <author>
-      <name>/u/romulus531</name>
-    </author>
-    <content type="html">I&amp;#x27;m a relative novice when it comes to GNU/linux to preface this. I installed the Synaptics DisplayLInk Drivers in hopes that it would fix my laptop dock only recognizing one display output, only for the dock to lose ALL display functionality after trying to use it with the DisplayLink drivers installed. Okay so it clearly doesn&amp;#x27;t work with it for some reason ,so let me just uninstall and delete the files it left behind and everything will go back to normal right? &lt;br&gt;&lt;br&gt;WRONG &lt;br&gt;&lt;br&gt;Now not only does the dock not recognize the second display like before, it now doesn&amp;#x27;t show any display outputs at all. So I think the drivers must have broken something and do several restarts and updates to see if works anymore. Nothing works so I go to the next step and test my Android phone with dex to sanity check. &lt;br&gt;&lt;br&gt;And now that doesn&amp;#x27;t work, so I plug in the crappy bootleg Switch 2 dock I got for $20 to sanity check, AND THAT WORKS. &lt;br&gt;&lt;br&gt;I&amp;#x27;m at my wit&amp;#x27;s end and I&amp;#x27;m almost completely convinced that DisplayLink did something to my dock. I actually tried to do the LLM deep dive but it was so genuinely unhelpful I&amp;#x27;m turned off that tech for the rest of my life, has anybody at all had this issue before?</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyo46c/is_it_normal_for_displaylink_drivers_to_just/"/>
-    <published>2027-01-01T06:44:26.259000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yykk7z/proton_pass_to_unix_pass_migration/</id>
-    <title>Proton Pass to Unix Pass migration</title>
-    <updated>2027-01-01T03:01:58.235000+00:00</updated>
-    <author>
-      <name>/u/Nicola_QV</name>
-    </author>
-    <content type="html">Hello, as per title I&amp;#x27;d like to migrate from Proton Pass to pass, the default unix password manager, following latest news regarding Proton, but I can&amp;#x27;t find a tool to do that (I have too many passwords to do it manually). &lt;br&gt;&lt;br&gt;The pass-import tool supports 60-ish password managers, except for Proton of course, (and I&amp;#x27;ve tried anyways, unsuccessfully, with all three export methods available on Proton Pass). Even some script of some sort would help, thanks!</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yykk7z/proton_pass_to_unix_pass_migration/"/>
-    <published>2027-01-01T03:01:58.235000+00:00</published>
   </entry>
 </feed>

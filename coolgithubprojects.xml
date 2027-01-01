@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2027-01-01T20:58:30.067000+00:00</updated>
+  <updated>2027-01-01T21:28:32.740000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz4nne/torinao_click_through_your_web_app_once_get_a/</id>
-    <title>Torinao - click through your web app once, get a live demo that runs with no server</title>
-    <updated>2027-01-01T20:58:30.067000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz5cmi/transfuse_a_236_mb_postman_alternative_written_in/</id>
+    <title>Transfuse: a 2.36 MB Postman alternative written in Blood</title>
+    <updated>2027-01-01T21:28:32.740000+00:00</updated>
     <author>
-      <name>/u/Own_Shake2930</name>
+      <name>/u/_skris</name>
     </author>
-    <content type="html">My demos kept breaking because the free backend went to sleep or people had to log in. So I built Torinao.&lt;br&gt;&lt;br&gt;Try a live demo, the server is off&lt;br&gt;&lt;br&gt;Run this, use your app once, and press stop:&lt;br&gt;&lt;br&gt;npx torinao record demo&lt;br&gt;&lt;br&gt;That one recording gives you:&lt;br&gt;&lt;br&gt;A live demo with no backend. People click and type in your real app. It runs free on GitHub Pages, with no signup and no AI bill per visitor.&lt;br&gt;&lt;br&gt;README videos that refilm themselves. Change your design, push, and the same clicks are filmed again, even if the button moved.&lt;br&gt;&lt;br&gt;Old and new side by side on pull requests. Click in one version and the other follows.&lt;br&gt;&lt;br&gt;Demos of apps behind a login. You sign in once while recording. Visitors never have to.&lt;br&gt;&lt;br&gt;Private data swapped out. Passwords, emails, phone and card numbers it recognises are replaced before anything is saved.&lt;br&gt;&lt;br&gt;It all runs on your own computer. No account, no tracking. Works on macOS, Linux and Windows.&lt;br&gt;&lt;br&gt;Good to know: live demos need an app that builds to static files, and they only answer what you recorded. Anything else says so instead of faking it.&lt;br&gt;&lt;br&gt;Free and MIT licensed: https://github.com/Ninjax26/torinao &lt;a href="https://github.com/Ninjax26/torinao"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz4nne/torinao_click_through_your_web_app_once_get_a/"/>
-    <published>2027-01-01T20:58:30.067000+00:00</published>
+    <content type="html">I kept seeing great things about Blood, a new programming language, and wanted to give it a shot. I was also tired of Postman, so I built an alternative to see how small and fast it could be.&lt;br&gt;&lt;br&gt;Postman is 502 MB on my Mac. Transfuse is 2.36 MB, and uses about 52 MB of memory when idle. You don&amp;#x27;t need an account, and each request is a plain .http file you can keep in git.&lt;br&gt;&lt;br&gt;I put it on GitHub this week, and it already has more than 800 stars. I didn&amp;#x27;t expect that.&lt;br&gt;&lt;br&gt;It works on Mac, Windows and Linux, and it&amp;#x27;s MIT licensed.&lt;br&gt;&lt;br&gt;https://github.com/s-kris/transfuse &lt;a href="https://github.com/s-kris/transfuse"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz5cmi/transfuse_a_236_mb_postman_alternative_written_in/"/>
+    <published>2027-01-01T21:28:32.740000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz4k6z/sentinel_an_mitlicensed_secrets_vault_in_rust/</id>
-    <title>Sentinel: an MIT-licensed secrets vault in Rust, built with AI help, looking for testers and reviewers</title>
-    <updated>2027-01-01T20:54:20.260000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz5al9/code_no_work_find_ur_bug/</id>
+    <title>code no work? find ur bug</title>
+    <updated>2027-01-01T21:26:03.979000+00:00</updated>
     <author>
-      <name>/u/muaaztasawar</name>
+      <name>/u/nimbuscr1</name>
     </author>
-    <content type="html">I&amp;#x27;ve been building a small secrets vault for the passwords and API keys that usually end up in .env files. It&amp;#x27;s free, MIT licensed and fully self-hosted, with no account or cloud service needed.&lt;br&gt;&lt;br&gt;It isn&amp;#x27;t production ready. It has had no outside security audit, so please test it with made-up secrets only.&lt;br&gt;&lt;br&gt;What it does:&lt;br&gt;&lt;br&gt;Runs on three machines and keeps working if one dies&lt;br&gt;&lt;br&gt;Needs two of three people (or passphrases) to unlock after a restart&lt;br&gt;&lt;br&gt;Locks every node when secrets are suddenly read much faster than usual&lt;br&gt;&lt;br&gt;Keeps an audit log that shows if someone edited it&lt;br&gt;&lt;br&gt;Has a small status dashboard, but secrets are managed from the command line or HTTP API&lt;br&gt;&lt;br&gt;You can try all three nodes on one x86-64 machine with Docker:&lt;br&gt;&lt;br&gt;git clone https://github.com/MuaazTasawar/sentinel&lt;br&gt;cd sentinel/deploy/try&lt;br&gt;docker compose up -d --build&lt;br&gt;docker compose exec client bash   # then type: vault&lt;br&gt;&lt;br&gt;The test setup opens no ports. docker compose down -v --rmi all removes its containers, data and images.&lt;br&gt;&lt;br&gt;Good to know: there&amp;#x27;s no ARM Linux build yet, so no Raspberry Pi. It also isn&amp;#x27;t a password manager like Vaultwarden. It&amp;#x27;s for secrets that apps and scripts use.&lt;br&gt;&lt;br&gt;I&amp;#x27;d especially like help with:&lt;br&gt;&lt;br&gt;Reviewing the security design and its known limitations (docs/security.md)&lt;br&gt;&lt;br&gt;Reviewing the Raft code (crates/consensus)&lt;br&gt;&lt;br&gt;Telling me what would stop you from contributing&lt;br&gt;&lt;br&gt;There&amp;#x27;s a 2-minute video in the README: https://github.com/MuaazTasawar/sentinel &lt;a href="https://github.com/MuaazTasawar/sentinel"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz4k6z/sentinel_an_mitlicensed_secrets_vault_in_rust/"/>
-    <published>2027-01-01T20:54:20.260000+00:00</published>
+    <content type="html">Runs your project, and when it crashes, tells you why in plain English. It works with Node, Python, and C++. &lt;a href="https://github.com/NimbusCR/codenowork"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz5al9/code_no_work_find_ur_bug/"/>
+    <published>2027-01-01T21:26:03.979000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz467f/desktop_goose_unleashed_she_steals_your_mouse_but/</id>
-    <title>Desktop Goose Unleashed: she steals your mouse, but she also does your chores (Rust, Windows, macOS, Linux)</title>
-    <updated>2027-01-01T20:37:27.984000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz5702/true_vercel_alternative_on_your_vps_comparison/</id>
+    <title>True Vercel alternative on your VPS (comparison with Coolify/Dokploy)</title>
+    <updated>2027-01-01T21:21:25.251000+00:00</updated>
     <author>
-      <name>/u/junkerderprovinz</name>
+      <name>/u/Reqkey</name>
     </author>
-    <content type="html">Remember Desktop Goose? This one still grabs your pointer and lays an egg right where you wanted to click. But you can also click her, type something like &amp;quot;why is my computer so slow&amp;quot; and she goes and has a look. She asks before she changes a file or runs anything.&lt;br&gt;&lt;br&gt;You have to bring the brain yourself. Claude Code, Codex, a key for some cloud model, or something local with Ollama. And if geese aren&amp;#x27;t your thing there&amp;#x27;s a ghost and a raccoon.&lt;br&gt;&lt;br&gt;It&amp;#x27;s only been out since December, so there&amp;#x27;s probably stuff I haven&amp;#x27;t found yet. Windows will warn you because it&amp;#x27;s not signed, and on Wayland she only notices apps that run through XWayland.&lt;br&gt;&lt;br&gt;I&amp;#x27;m the dev, it&amp;#x27;s free (AGPL), and AI helped me with the code. The idea is samperson&amp;#x27;s, but it&amp;#x27;s my own code and art and there&amp;#x27;s no connection to the original. &lt;a href="https://github.com/junkerderprovinz/desktop-goose-unleashed"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz467f/desktop_goose_unleashed_she_steals_your_mouse_but/"/>
-    <published>2027-01-01T20:37:27.984000+00:00</published>
+    <content type="html">I have been using Vercel for years from $20 a month to $1000/month. Love the experience, and I believe its the standard for a hosting provider.&lt;br&gt;&lt;br&gt;Only issue with Vercel is the cost, and I get it. It&amp;#x27;s hard to be cheaper when you sit on top of another costly option, AWS. But AWS is still 50% cheaper than Vercel itself at my scale.&lt;br&gt;&lt;br&gt;Built my own PaaS, and moved everything to AWS:&lt;br&gt;- It has git deploys, previews, rollbacks, logs, analytics.&lt;br&gt;- Domain, firewall, routing.&lt;br&gt;- and everything else needed from Vercel.&lt;br&gt;&lt;br&gt;To reduce the cost even more, I have thought of moving to VPS. But then again I will miss the nice UI, logs, easy rollbacks, ease of deploy and mainly scaling.&lt;br&gt;&lt;br&gt;On version 2, I ported the full platform to a VPS:&lt;br&gt;- I got the cheap compute.&lt;br&gt;- Firewalls, domains, logs, ease of shipping, all those stuff.&lt;br&gt;- Very very low bandwidth cost.&lt;br&gt;- It takes 70mb to run on the server. So a 1vcpu-1GB memory server works.&lt;br&gt;&lt;br&gt;For scaling on VPS, I did something different:&lt;br&gt;Same app is hosted on AWS on serverless, where idle cost is zero. The VPS now smartly sends the extra requests to that serverless app, which it can&amp;#x27;t handle at the moment. So the server going down for sudden high usage is solved.&lt;br&gt;&lt;br&gt;So to compare with Coolify/Dokploy:&lt;br&gt;1. It&amp;#x27;s very very lightweight (70mb)&lt;br&gt;2. Doesn&amp;#x27;t use docker, so the apps uses less resources as well.&lt;br&gt;3. High quality logs, analytics.&lt;br&gt;4. One command install (takes 30 seconds).&lt;br&gt;5. Smartly overflows requests to serverless for scaling.&lt;br&gt;&lt;br&gt;Name of the project is Forkrail. Fully open sourced and free to use on Github.&lt;br&gt;Let me know if you have any questions, or suggestions. &lt;a href="https://github.com/forkrail/forkrail"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz5702/true_vercel_alternative_on_your_vps_comparison/"/>
+    <published>2027-01-01T21:21:25.251000+00:00</published>
   </entry>
 </feed>

@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/MorpheApp/.rss</id>
   <title>r/MorpheApp</title>
-  <updated>2027-01-01T19:53:03.383000+00:00</updated>
+  <updated>2027-01-01T21:15:36.859000+00:00</updated>
   <link href="https://www.reddit.com/r/MorpheApp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/MorpheApp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yz521l/need_advice_and_guidance/</id>
+    <title>Need advice and guidance</title>
+    <updated>2027-01-01T21:15:36.859000+00:00</updated>
+    <author>
+      <name>/u/Able_Decision1434</name>
+    </author>
+    <content type="html">I need someone with years of experience of hacking and codes and everything basically everything with technology cause my mom said that proton VPNhas a spyware on it and I&amp;#x27;m trying to figure out why and on here on my other phone I&amp;#x27;m using now I&amp;#x27;m using the patched version and on the other phone were she said it has a spyware do too but idk i know phones these days can get hacked no matter what no phone is safe and 100% private but I&amp;#x27;m just trying to make it to ware it&amp;#x27;s hard for anyone to hack my phone at least can anyone help?</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yz521l/need_advice_and_guidance/"/>
+    <published>2027-01-01T21:15:36.859000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/MorpheApp/comments/1yz34qt/alpha_apple_music_m3e_patches_are_out/</id>
     <title>[Alpha] Apple Music M3E Patches are out</title>
@@ -27,16 +38,5 @@
     <content type="html">I’m using Morphe Desktop 2.9.0 on Linux, and my phone is running Android 9. I noticed that the Morphe Android app automatically recommends compatible app versions based on the device’s Android version. Is there a way to get the same behavior in Morphe Desktop? At the moment, it recommends newer APK versions that aren’t compatible with Android 9. I can still manually select the correct version with Expert Mode enabled, but I have to find the recommended version in the Morphe Android app first and then download it through the desktop app. It would be great if Desktop could detect the connected device’s Android version via ADB and automatically suggest compatible APK versions, just like the Android app. Is this feature already available, or could it be added in a future update? &lt;br&gt;&lt;br&gt;Thanks!</content>
     <link href="https://www.reddit.com/r/MorpheApp/comments/1yz32hw/is_there_a_way_to_make_morphe_desktop_recommend/"/>
     <published>2027-01-01T19:50:22.661000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yz2gj7/possible_feature_for_reddit_morphe/</id>
-    <title>Possible feature for Reddit Morphe</title>
-    <updated>2027-01-01T19:24:15.398000+00:00</updated>
-    <author>
-      <name>/u/syn46290</name>
-    </author>
-    <content type="html">I think it&amp;#x27;d be cool if we got an option to put the search bar or a search button in the navigation bar. What do you guys think?</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yz2gj7/possible_feature_for_reddit_morphe/"/>
-    <published>2027-01-01T19:24:15.398000+00:00</published>
   </entry>
 </feed>
