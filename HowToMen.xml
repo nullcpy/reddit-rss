@@ -2,10 +2,63 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/HowToMen/.rss</id>
   <title>r/HowToMen</title>
-  <updated>2027-01-01T18:48:21.421000+00:00</updated>
+  <updated>2027-01-01T20:55:39.228000+00:00</updated>
   <link href="https://www.reddit.com/r/HowToMen/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/HowToMen</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/HowToMen/comments/1yz4l9b/is_anybody_have_the_solution_for_this/</id>
+    <title>Is anybody have the solution for this</title>
+    <updated>2027-01-01T20:55:39.228000+00:00</updated>
+    <author>
+      <name>/u/shahae7</name>
+    </author>
+    <content type="html">Here&amp;#x27;s a simpler, plain-English version — same facts, easier to read: &lt;br&gt;&lt;br&gt;---&lt;br&gt;&lt;br&gt;Title&lt;br&gt;&lt;br&gt;Airtel Xstream IPTV2-SM (Sercomm/Realtek) box — found out why USB/Wireless debugging won&amp;#x27;t turn on. It&amp;#x27;s a real Android security feature, not a bug.&lt;br&gt;&lt;br&gt;Body&lt;br&gt;&lt;br&gt;I have an Airtel Xstream set-top box — the newer model called XstreamIPTV2-SM, made by a company called Sercomm, using a Realtek chip, running Android 14. &lt;br&gt;&lt;br&gt;I wanted to turn on USB debugging and Wireless debugging (these let you control the box from a computer — useful for installing other apps, testing things, etc.). This is my own box, I just wanted access to it, nothing to do with unlocking paid channels. &lt;br&gt;&lt;br&gt;There&amp;#x27;s a popular guide online for doing this on an older Airtel box (made by a different company, Technicolor). I tried that guide first. It didn&amp;#x27;t work, because my box is completely different hardware inside, even though it looks similar from outside. &lt;br&gt;&lt;br&gt;Here&amp;#x27;s what I actually found, step by step: &lt;br&gt;&lt;br&gt;1. Different company made this box. &lt;br&gt;&lt;br&gt;The old guide works on Technicolor boxes. Mine is made by Sercomm with a different processor chip. So none of the old guide&amp;#x27;s commands worked — the things it tells you to run don&amp;#x27;t even exist on my box. &lt;br&gt;&lt;br&gt;2. I could turn on &amp;quot;Developer options,&amp;quot; but the debugging switches were stuck. &lt;br&gt;&lt;br&gt;There&amp;#x27;s a trick to unlock a hidden menu called Developer Options (tap a certain setting 7 times). That part worked fine. But inside that menu, both USB debugging and Wireless debugging were greyed out — I could see them, but I couldn&amp;#x27;t tap or turn them on. &lt;br&gt;&lt;br&gt;3. I searched the box for a hidden &amp;quot;switch&amp;quot; to turn debugging on. &lt;br&gt;&lt;br&gt;Using an app called Termux (lets you type Linux-style commands on the box), I looked through all the apps installed on the box to find anything Airtel or Sercomm added that might control this setting. I checked several of their apps closely. None of them had any hidden switch for turning on debugging. All dead ends. &lt;br&gt;&lt;br&gt;4. I found the real reason. &lt;br&gt;&lt;br&gt;I found an app already on the box called `com.android.devicelockcontroller`. This turns out to be a real, official Google feature built into Android. It&amp;#x27;s normally meant for phones that people buy on a payment plan (like EMI) — it lets the phone company lock the phone&amp;#x27;s settings until it&amp;#x27;s fully paid off. &lt;br&gt;&lt;br&gt;When I opened that app&amp;#x27;s info screen, it showed a real system message saying: &lt;br&gt;&lt;br&gt;&amp;gt; &amp;quot;Until you&amp;#x27;ve paid for your device, you can&amp;#x27;t: ... use developer options&amp;quot; &lt;br&gt;&lt;br&gt;So it looks like Airtel is using this &amp;quot;phone payment plan lock&amp;quot; feature — meant for financed phones — to lock down debugging on this TV box instead. &lt;br&gt;&lt;br&gt;5. I tried to get around it — it&amp;#x27;s properly locked. &lt;br&gt;&lt;br&gt;This same Android feature has a built-in way to say &amp;quot;this device doesn&amp;#x27;t need to be locked&amp;quot; — I tried to trigger that directly. It refused, with a clear security error saying that only the system itself is allowed to do that, not a regular app like mine. &lt;br&gt;&lt;br&gt;So this isn&amp;#x27;t a mistake Airtel made that can be exploited — it&amp;#x27;s Android&amp;#x27;s actual security system working correctly to stop exactly what I was trying to do. &lt;br&gt;&lt;br&gt;Where things stand: &lt;br&gt;&lt;br&gt;I&amp;#x27;ve confirmed exactly what&amp;#x27;s blocking it, but there&amp;#x27;s no way around it without something called &amp;quot;root access&amp;quot; — a much deeper level of control over the device — and nobody has publicly found a way to get root access on this specific chip yet. &lt;br&gt;&lt;br&gt;I wrote up the full technical details and posted it on the GitHub page for that original community guide, so if anyone else has this exact box, they&amp;#x27;ll know what they&amp;#x27;re dealing with. &lt;br&gt;&lt;br&gt;If anyone has dealt with this &amp;quot;device payment lock&amp;quot; feature before, or knows anything about getting deeper access on this chip (Realtek RTD1325), I&amp;#x27;d love to hear about it. But right now, this looks like a dead end unless someone finds a new way in.</content>
+    <link href="https://www.reddit.com/r/HowToMen/comments/1yz4l9b/is_anybody_have_the_solution_for_this/"/>
+    <published>2027-01-01T20:55:39.228000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/HowToMen/comments/1yz3p2p/promotion_dark_milk_glass_theme_for_atrium/</id>
+    <title>[Promotion] Dark milk glass theme for Atrium Launcher</title>
+    <updated>2027-01-01T20:16:50.674000+00:00</updated>
+    <author>
+      <name>/u/Extreme-Snow435</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/xcot37vti5bi1.png" alt="[Promotion] Dark milk glass theme for Atrium Launcher" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yz3p2p"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/HowToMen/comments/1yz3p2p/promotion_dark_milk_glass_theme_for_atrium/"/>
+    <link href="https://i.redd.it/xcot37vti5bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/ysi42jzti5bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/a14qux7ui5bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-01T20:16:50.674000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/HowToMen/comments/1yz2dsc/app_promo_veto_free_opensource_virustotal_client/</id>
+    <title>[App] [Promo] Veto: Free, Open-Source VirusTotal Client with App Scanning and a lot more!</title>
+    <updated>2027-01-01T19:21:03.847000+00:00</updated>
+    <author>
+      <name>/u/ProfessorQuantum314</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/98ffz6vv85bi1.png" alt="[App] [Promo] Veto: Free, Open-Source VirusTotal Client with App Scanning and a lot more!" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yz2dsc"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/HowToMen/comments/1yz2dsc/app_promo_veto_free_opensource_virustotal_client/"/>
+    <link href="https://i.redd.it/98ffz6vv85bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/4skzm9zv85bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/jzsqt01w85bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/e66fl34w85bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/7p0hyz5w85bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-01T19:21:03.847000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/HowToMen/comments/1yz2dag/app_promotion_subqueue_one_feed_queue_pro_code/</id>
+    <title>[App] [Promotion] SubQueue: One Feed &amp; Queue (Pro Code Giveaway)</title>
+    <updated>2027-01-01T19:20:28.917000+00:00</updated>
+    <author>
+      <name>/u/BlueprintDynamics</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/vicxooes85bi1.jpeg" alt="[App] [Promotion] SubQueue: One Feed &amp;amp; Queue (Pro Code Giveaway)" loading="lazy"&gt; &lt;a href="https://i.redd.it/vicxooes85bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/HowToMen/comments/1yz2dag/app_promotion_subqueue_one_feed_queue_pro_code/"/>
+    <link href="https://i.redd.it/vicxooes85bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T19:20:28.917000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/HowToMen/comments/1yz1l0f/app_promo_i_built_macrosnap_ai_snap_say_or_scan/</id>
     <title>[App] [Promo] I built MacroSnap AI: Snap, Say or Scan Your Meal. No Ads, Ever!</title>
@@ -29,9 +82,9 @@
     <author>
       <name>/u/Independent-D1ck</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/9qf61wnax4bi1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801422316%2CMzlmMzAzMGRkNWNkOTcxYzMwYTczMzY2ZTAzMGNjNjc3ODgyYjlkODQ5ZDQyYjlkMzNjYjVlNjA2ZTNlZjRiMQ%3D%3D" alt="[App] [Promotion] I built an offline light-beam &amp;amp; hex puzzle game (Prism Trail) - giving away 30 lifetime promo codes" loading="lazy"&gt; &lt;a href="https://v.redd.it/9qf61wnax4bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/9qf61wnax4bi1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801428982%2CYWIzMDE3ODJhNzI2ZGNiZDAwNGZhZDY2NTg2MWQ5YWI0NTMyNGRjMzE0OTNkYmMwMWJkODJmZmE5ZWU1NzAzNQ%3D%3D" alt="[App] [Promotion] I built an offline light-beam &amp;amp; hex puzzle game (Prism Trail) - giving away 30 lifetime promo codes" loading="lazy"&gt; &lt;a href="https://v.redd.it/9qf61wnax4bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/HowToMen/comments/1yz0sz9/app_promotion_i_built_an_offline_lightbeam_hex/"/>
-    <link href="https://v.redd.it/9qf61wnax4bi1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801422316%2CMzlmMzAzMGRkNWNkOTcxYzMwYTczMzY2ZTAzMGNjNjc3ODgyYjlkODQ5ZDQyYjlkMzNjYjVlNjA2ZTNlZjRiMQ%3D%3D"/>
+    <link href="https://v.redd.it/9qf61wnax4bi1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801428982%2CYWIzMDE3ODJhNzI2ZGNiZDAwNGZhZDY2NTg2MWQ5YWI0NTMyNGRjMzE0OTNkYmMwMWJkODJmZmE5ZWU1NzAzNQ%3D%3D"/>
     <published>2027-01-01T18:16:10.986000+00:00</published>
   </entry>
   <entry>
@@ -41,9 +94,9 @@
     <author>
       <name>/u/Kenshi12099</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/diy8b56kw4bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801422316%2CYzJkZWQ0Mzc2Zjc2NDQxODIxNDcwYjhkZmRlZjlmN2MxZGJkOWVhMjRlNGM1NmI5YzFiODNkY2M4ZDA3MjlhZg%3D%3D" alt="[App]MetroWin Launcher and MetroGram 27.1S is out now!" loading="lazy"&gt; &lt;a href="https://v.redd.it/diy8b56kw4bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/diy8b56kw4bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801428982%2CYTk5MTlkNzg1MDE5YzE5MGFkOTQxNDdmN2FjZGRjYTQ2NWU0MWJlN2U2NmRhNTY4YTgwZWNkNTRkMjVkMmI1OQ%3D%3D" alt="[App]MetroWin Launcher and MetroGram 27.1S is out now!" loading="lazy"&gt; &lt;a href="https://v.redd.it/diy8b56kw4bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/HowToMen/comments/1yz0s0n/appmetrowin_launcher_and_metrogram_271s_is_out_now/"/>
-    <link href="https://v.redd.it/diy8b56kw4bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801422316%2CYzJkZWQ0Mzc2Zjc2NDQxODIxNDcwYjhkZmRlZjlmN2MxZGJkOWVhMjRlNGM1NmI5YzFiODNkY2M4ZDA3MjlhZg%3D%3D"/>
+    <link href="https://v.redd.it/diy8b56kw4bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801428982%2CYTk5MTlkNzg1MDE5YzE5MGFkOTQxNDdmN2FjZGRjYTQ2NWU0MWJlN2U2NmRhNTY4YTgwZWNkNTRkMjVkMmI1OQ%3D%3D"/>
     <published>2027-01-01T18:15:04.762000+00:00</published>
   </entry>
   <entry>
@@ -81,9 +134,9 @@
     <author>
       <name>/u/Unplannedkitty</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/fzyrzj9tg4bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801422318%2CYmRlZjQzMmMzZTg3NzIwYzE0NDBjZjliODBkMWZkZDdkMjY1MDU0NzZiZjJlZjdlYzljN2MyNGRhNTIzYzc1Ng%3D%3D" alt="[App] [Promotion] Grind Size - Dial in the perfect espresso. Giveaway lifetime access." loading="lazy"&gt; &lt;a href="https://v.redd.it/fzyrzj9tg4bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/fzyrzj9tg4bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801428982%2CMGM2MjAzMjhiNDNmMjUzYzYyMGFkMTNkY2M2NTVjOWY0NjRmMDZhYzYwZmY0ODM0YTFiZTExNDcxYzUxZGFiYQ%3D%3D" alt="[App] [Promotion] Grind Size - Dial in the perfect espresso. Giveaway lifetime access." loading="lazy"&gt; &lt;a href="https://v.redd.it/fzyrzj9tg4bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/HowToMen/comments/1yyylpe/app_promotion_grind_size_dial_in_the_perfect/"/>
-    <link href="https://v.redd.it/fzyrzj9tg4bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801422318%2CYmRlZjQzMmMzZTg3NzIwYzE0NDBjZjliODBkMWZkZDdkMjY1MDU0NzZiZjJlZjdlYzljN2MyNGRhNTIzYzc1Ng%3D%3D"/>
+    <link href="https://v.redd.it/fzyrzj9tg4bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801428982%2CMGM2MjAzMjhiNDNmMjUzYzYyMGFkMTNkY2M2NTVjOWY0NjRmMDZhYzYwZmY0ODM0YTFiZTExNDcxYzUxZGFiYQ%3D%3D"/>
     <published>2027-01-01T16:44:49.922000+00:00</published>
   </entry>
   <entry>
@@ -93,9 +146,9 @@
     <author>
       <name>/u/Top-Gur-647</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/0fhrlpc3e4bi1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801422318%2CMTg1ZDU1MTZiNmQyZGY2MmRiZWY5NjZhN2UwNzQxZTZhMDdiNTc0ZTVlNTExNzY3OTkwOTQxOThjMGJjZTcxOQ%3D%3D" alt="[App] FILMKIT — A virtual 35mm film camera for Android" loading="lazy"&gt; &lt;a href="https://v.redd.it/0fhrlpc3e4bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/0fhrlpc3e4bi1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801428982%2CZWM0NDQ0NjA2OTVmMjQyOTBmOWIyNmY1YTU4Njk1NzNkY2I1YmZiMGY3NWI0Mjk4NmQ1MzliNzQ1ZWFlOWJiOA%3D%3D" alt="[App] FILMKIT — A virtual 35mm film camera for Android" loading="lazy"&gt; &lt;a href="https://v.redd.it/0fhrlpc3e4bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/HowToMen/comments/1yyyde2/app_filmkit_a_virtual_35mm_film_camera_for_android/"/>
-    <link href="https://v.redd.it/0fhrlpc3e4bi1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801422318%2CMTg1ZDU1MTZiNmQyZGY2MmRiZWY5NjZhN2UwNzQxZTZhMDdiNTc0ZTVlNTExNzY3OTkwOTQxOThjMGJjZTcxOQ%3D%3D"/>
+    <link href="https://v.redd.it/0fhrlpc3e4bi1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801428982%2CZWM0NDQ0NjA2OTVmMjQyOTBmOWIyNmY1YTU4Njk1NzNkY2I1YmZiMGY3NWI0Mjk4NmQ1MzliNzQ1ZWFlOWJiOA%3D%3D"/>
     <published>2027-01-01T16:34:52.676000+00:00</published>
   </entry>
   <entry>
@@ -121,9 +174,9 @@
     <author>
       <name>/u/Inside-Ad6893</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/r45wya5s84bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801422318%2CNjQyZTVhMjNjNmZjZGIxOWUyMjY3ZmQyMzI1ZjE3OGQ0OWFhYTJiMDQyNzI0ZDFhZGRhYmVjODUyNTcwMDk4ZA%3D%3D" alt="[App] I made a beautiful moon phase and eclipse tracker with no ads for Android" loading="lazy"&gt; &lt;a href="https://v.redd.it/r45wya5s84bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/r45wya5s84bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801428982%2COWY0NGMzZTdjNzhmMWNhNDhkMjcyYmY2ZTVhOTc3YTQ0ZmE0NjJkODJkNDAwZDY3N2NkN2FjYjdhYzY1NzA2OQ%3D%3D" alt="[App] I made a beautiful moon phase and eclipse tracker with no ads for Android" loading="lazy"&gt; &lt;a href="https://v.redd.it/r45wya5s84bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/HowToMen/comments/1yyxj6w/app_i_made_a_beautiful_moon_phase_and_eclipse/"/>
-    <link href="https://v.redd.it/r45wya5s84bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801422318%2CNjQyZTVhMjNjNmZjZGIxOWUyMjY3ZmQyMzI1ZjE3OGQ0OWFhYTJiMDQyNzI0ZDFhZGRhYmVjODUyNTcwMDk4ZA%3D%3D"/>
+    <link href="https://v.redd.it/r45wya5s84bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801428982%2COWY0NGMzZTdjNzhmMWNhNDhkMjcyYmY2ZTVhOTc3YTQ0ZmE0NjJkODJkNDAwZDY3N2NkN2FjYjdhYzY1NzA2OQ%3D%3D"/>
     <published>2027-01-01T15:59:11.595000+00:00</published>
   </entry>
   <entry>
@@ -212,9 +265,9 @@
     <author>
       <name>/u/HamaWorks</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/ukhrukr213bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801422318%2CODVjZTYyYWY1YjkzOGZmNzA1MDJjZTFiNTAyNGQ3YWJlMmVhZDRjM2ViYzBjYzJiMzJhY2M5ZTk3MjhlYzk3Mw%3D%3D" alt="[App] [Promotion] PlugStay – StandBy Clock, 30 Lifetime Pro codes" loading="lazy"&gt; &lt;a href="https://v.redd.it/ukhrukr213bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/ukhrukr213bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801428982%2CMWE3NDhkOGU3YjE1YzllY2NmZGE5OWE2ODkwYjZkZmNkMWJlNTAwNjI3NjI2ZWZhYmVjNjQ4MzE1MWMxYTExZA%3D%3D" alt="[App] [Promotion] PlugStay – StandBy Clock, 30 Lifetime Pro codes" loading="lazy"&gt; &lt;a href="https://v.redd.it/ukhrukr213bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/HowToMen/comments/1yyssc8/app_promotion_plugstay_standby_clock_30_lifetime/"/>
-    <link href="https://v.redd.it/ukhrukr213bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801422318%2CODVjZTYyYWY1YjkzOGZmNzA1MDJjZTFiNTAyNGQ3YWJlMmVhZDRjM2ViYzBjYzJiMzJhY2M5ZTk3MjhlYzk3Mw%3D%3D"/>
+    <link href="https://v.redd.it/ukhrukr213bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801428982%2CMWE3NDhkOGU3YjE1YzllY2NmZGE5OWE2ODkwYjZkZmNkMWJlNTAwNjI3NjI2ZWZhYmVjNjQ4MzE1MWMxYTExZA%3D%3D"/>
     <published>2027-01-01T11:53:58.383000+00:00</published>
   </entry>
   <entry>
@@ -260,9 +313,9 @@
     <author>
       <name>/u/Glad_Show_5862</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/qn04wfabp1bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801422318%2CYzE0YzM2NWJhMTNmMjkyZGRkM2M2MDRkODU3MGUxNTU5MTU5ZGFkZWQzZDUyN2E2MjBlZmIzOTI3ZTc5MTczMg%3D%3D" alt="[App] [Promo] [Giveaway] Omit launcher v1.4 A launcher that have it all (100 promos)" loading="lazy"&gt; &lt;a href="https://v.redd.it/qn04wfabp1bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/qn04wfabp1bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801428982%2CYWYxODZlZjQzZjdhMjczOTI5YmZlMTNhNGRiYTc2MDEzYmY0YWFhZDE5MDYxNDI3OTgzMjgwNmRhMWQ3MjI2OQ%3D%3D" alt="[App] [Promo] [Giveaway] Omit launcher v1.4 A launcher that have it all (100 promos)" loading="lazy"&gt; &lt;a href="https://v.redd.it/qn04wfabp1bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/HowToMen/comments/1yyorx0/app_promo_giveaway_omit_launcher_v14_a_launcher/"/>
-    <link href="https://v.redd.it/qn04wfabp1bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801422318%2CYzE0YzM2NWJhMTNmMjkyZGRkM2M2MDRkODU3MGUxNTU5MTU5ZGFkZWQzZDUyN2E2MjBlZmIzOTI3ZTc5MTczMg%3D%3D"/>
+    <link href="https://v.redd.it/qn04wfabp1bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801428982%2CYWYxODZlZjQzZjdhMjczOTI5YmZlMTNhNGRiYTc2MDEzYmY0YWFhZDE5MDYxNDI3OTgzMjgwNmRhMWQ3MjI2OQ%3D%3D"/>
     <published>2027-01-01T07:27:15.900000+00:00</published>
   </entry>
   <entry>
@@ -300,53 +353,5 @@
     <link href="https://i.redd.it/2q75ehjpb1bi1.png" rel="enclosure" type="image/png"/>
     <link href="https://i.redd.it/6x809ijpb1bi1.png" rel="enclosure" type="image/png"/>
     <published>2027-01-01T06:11:01.110000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/HowToMen/comments/1yymgkl/app_promo_i_got_tired_of_installing_a_separate/</id>
-    <title>[App] [Promo] I got tired of installing a separate app for every small task, so I built an Android toolbox</title>
-    <updated>2027-01-01T05:00:26.040000+00:00</updated>
-    <author>
-      <name>/u/jrdeveloper200</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/hrc6qca8w0bi1.png" alt="[App] [Promo] I got tired of installing a separate app for every small task, so I built an Android toolbox" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yymgkl"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/HowToMen/comments/1yymgkl/app_promo_i_got_tired_of_installing_a_separate/"/>
-    <link href="https://i.redd.it/hrc6qca8w0bi1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/ktkngca8w0bi1.png" rel="enclosure" type="image/png"/>
-    <published>2027-01-01T05:00:26.040000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/HowToMen/comments/1yyjhun/apppromo_widgethub_create_custom_android_widgets/</id>
-    <title>[APP][PROMO] WidgetHub – Create custom android widgets (dm for Free Lifetime Codes!)</title>
-    <updated>2027-01-01T01:57:40.415000+00:00</updated>
-    <author>
-      <name>/u/Big-Worth-7405</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/no69k3np20bi1.jpeg" alt="[APP][PROMO] WidgetHub – Create custom android widgets (dm for Free Lifetime Codes!)" loading="lazy"&gt; &lt;a href="https://i.redd.it/no69k3np20bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/HowToMen/comments/1yyjhun/apppromo_widgethub_create_custom_android_widgets/"/>
-    <link href="https://i.redd.it/no69k3np20bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2027-01-01T01:57:40.415000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/HowToMen/comments/1yyjdiu/promotion_atrium_launcher_search_feature/</id>
-    <title>[Promotion] Atrium Launcher - Search Feature</title>
-    <updated>2027-01-01T01:50:22.721000+00:00</updated>
-    <author>
-      <name>/u/Extreme-Snow435</name>
-    </author>
-    <content type="html">&lt;img src="https://v.redd.it/zb6q29gb10bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801422318%2CMTY4NmY0OTQxOTE0MWJiNTA0YWRkOTZlODM5ZDk0YjM4YTIzNmY1MDdhM2M3ZjE5ZTAwMDJhMDJhODVmODM5Zg%3D%3D" alt="[Promotion] Atrium Launcher - Search Feature" loading="lazy"&gt; &lt;a href="https://v.redd.it/zb6q29gb10bi1"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/HowToMen/comments/1yyjdiu/promotion_atrium_launcher_search_feature/"/>
-    <link href="https://v.redd.it/zb6q29gb10bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801422318%2CMTY4NmY0OTQxOTE0MWJiNTA0YWRkOTZlODM5ZDk0YjM4YTIzNmY1MDdhM2M3ZjE5ZTAwMDJhMDJhODVmODM5Zg%3D%3D"/>
-    <published>2027-01-01T01:50:22.721000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/HowToMen/comments/1yyj9sa/app_promotion/</id>
-    <title>[App] [Promotion]</title>
-    <updated>2027-01-01T01:44:03.660000+00:00</updated>
-    <author>
-      <name>/u/DriftChecker</name>
-    </author>
-    <content type="html">I made an app that lets you see the cause of your stick drift on your ps5 controller!&lt;br&gt;&lt;br&gt;For a limited time you can pickup premium for just USD $0.03&lt;br&gt;&lt;br&gt;https://play.google.com/store/apps/details?id=com.fboistudios.driftcheck &lt;a href="https://youtu.be/ZHRaR3U3JAQ?feature=shared"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/HowToMen/comments/1yyj9sa/app_promotion/"/>
-    <published>2027-01-01T01:44:03.660000+00:00</published>
   </entry>
 </feed>

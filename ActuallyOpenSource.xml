@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/ActuallyOpenSource/.rss</id>
   <title>r/ActuallyOpenSource</title>
-  <updated>2027-01-01T14:29:54.767000+00:00</updated>
+  <updated>2027-01-01T20:24:34.709000+00:00</updated>
   <link href="https://www.reddit.com/r/ActuallyOpenSource/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/ActuallyOpenSource</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yz3vm9/i_opensourced_the_watcher_mit_a_100_local_android/</id>
+    <title>I open-sourced The Watcher (MIT) – a 100% local Android content guard, lockable focus scheduler &amp; TimeLock with zero cloud or telemetry</title>
+    <updated>2027-01-01T20:24:34.709000+00:00</updated>
+    <author>
+      <name>/u/Howkiii</name>
+    </author>
+    <content type="html">Hey r/ActuallyOpenSource! I just published v1.0.0 of The Watcher for Android under the MIT license (100% free, zero ads, zero accounts, zero cloud servers). &lt;br&gt;&lt;br&gt;I built it because most accountability and app-blocking tools either charge monthly subscriptions, send your screen/browsing data to remote servers, or let you undo your own rules in 5 seconds during a moment of impulse. &lt;br&gt;&lt;br&gt;Architecture (all 100% on-device):&lt;br&gt;&lt;br&gt;Layer 0 — Local DNS Sinkhole (VpnService): 12-thread concurrent DNS filter on Wi-Fi &amp;amp; 5G with boot auto-restart&lt;br&gt;&lt;br&gt;Layer 1 — App-Launch &amp;amp; Browser-URL Guard: Blocks restricted apps &amp;amp; opened domains while ignoring passive links in notes/chats&lt;br&gt;&lt;br&gt;Layer 2/3 — Local Visual &amp;amp; Text Classification: Bundled NudeNet 320n.onnx + offline OCR with frame-diff battery saving&lt;br&gt;&lt;br&gt;Lockable Schedules (Any Day &amp;amp; Time): Custom Work, Study, Late-Night, or Weekend focus blocks with an extend-only undo lock&lt;br&gt;&lt;br&gt;8-Item Extend-Only Master Lock: Clock-tamper resistant using dual wall-clock + monotonic elapsedRealtime + BOOT_COUNT deadlines&lt;br&gt;&lt;br&gt;Opt-In Settings Tamper Guard: Off by default; requires typing CONFIRM (1h, 24h, 3d, 7d, 30d, or Permanent)&lt;br&gt;&lt;br&gt;Cooldown Overlay Gallery Photo Shuffle: Crossfade your favorite local photos behind a dark glass tint during cooldowns&lt;br&gt;&lt;br&gt;Fail-Closed Hardware Encryption: Android Keystore AES-256-GCM for local logs/thumbnails, plus Results-Only mode&lt;br&gt;&lt;br&gt;Repo &amp;amp; Signed APK (v1.0.0): https://github.com/HawkiiSpyder/the-watcher-android &lt;br&gt;&lt;br&gt;Happy to answer any technical questions or take feedback/PRs—especially from folks testing on Samsung, OnePlus, or Xiaomi devices! &lt;img src="https://i.redd.it/155jhehyj5bi1.png" alt="I open-sourced The Watcher (MIT) – a 100% local Android content guard, lockable focus scheduler &amp;amp; TimeLock with zero cloud or telemetry" loading="lazy"&gt; &lt;a href="https://www.reddit.com/r/foss/comments/1yz3uhr/i_opensourced_the_watcher_mit_a_100_local_android/"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yz3vm9/i_opensourced_the_watcher_mit_a_100_local_android/"/>
+    <link href="https://i.redd.it/155jhehyj5bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-01T20:24:34.709000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yyvm18/biblioteca_musical_mitlicensed_android_practice/</id>
     <title>Biblioteca Musical: MIT-licensed Android practice app for musicians, open to code and music contributions</title>
@@ -47,9 +59,9 @@
     <author>
       <name>/u/Normal_Passion_845</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/gmwzu1r9h3bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801421831%2CZWI0ZTIzY2JjZTYyZmRlOTQzNTcxZmE4ZWY4NDk1OTQ0NDlmOGJkYmFiYzU4YjcxNzVmYzYxMWY5ODc5Yzg1Yg%3D%3D" alt="Infinity Bar — I built a lightweight, open-source macOS-inspired menu bar for Windows in Rust, with a built-in online music player." loading="lazy"&gt; &lt;a href="https://v.redd.it/gmwzu1r9h3bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/gmwzu1r9h3bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801428497%2CZWVjZTVkZDAzNjI3ZjE0YjNkZDVkMmYyN2M2YWE1NmViM2M3ZGU5ODZhZDM0ODEzN2VhZDVjZmY0OWU4M2EwYQ%3D%3D" alt="Infinity Bar — I built a lightweight, open-source macOS-inspired menu bar for Windows in Rust, with a built-in online music player." loading="lazy"&gt; &lt;a href="https://v.redd.it/gmwzu1r9h3bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yyucg8/infinity_bar_i_built_a_lightweight_opensource/"/>
-    <link href="https://v.redd.it/gmwzu1r9h3bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801421831%2CZWI0ZTIzY2JjZTYyZmRlOTQzNTcxZmE4ZWY4NDk1OTQ0NDlmOGJkYmFiYzU4YjcxNzVmYzYxMWY5ODc5Yzg1Yg%3D%3D"/>
+    <link href="https://v.redd.it/gmwzu1r9h3bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801428497%2CZWVjZTVkZDAzNjI3ZjE0YjNkZDVkMmYyN2M2YWE1NmViM2M3ZGU5ODZhZDM0ODEzN2VhZDVjZmY0OWU4M2EwYQ%3D%3D"/>
     <published>2027-01-01T13:24:56.667000+00:00</published>
   </entry>
   <entry>
@@ -71,9 +83,9 @@
     <author>
       <name>/u/Advanced_Ferret_</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/y6pf5got72bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801421831%2CZDM0MmRlYzhhOTdkMTY4N2RjY2U4NmI0M2RiN2Y4ZmJjNmNlNDViMDQzNmUyMzQ3OWIzYWNlNGYwZDQ2YTA1OA%3D%3D" alt="I built SimpleMuteMac – open-source macOS global mic mute with two-way meeting sync" loading="lazy"&gt; &lt;a href="https://v.redd.it/y6pf5got72bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/y6pf5got72bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801428497%2CZjg4N2FjZTU3ZTUxZmQzM2UyYmIxOWYwZWIzNzJjYzQ3MGY3MTBmMGIzZTlhY2IyNmFlNmYwYjJjYjc1YjlmZg%3D%3D" alt="I built SimpleMuteMac – open-source macOS global mic mute with two-way meeting sync" loading="lazy"&gt; &lt;a href="https://v.redd.it/y6pf5got72bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yyqb9y/i_built_simplemutemac_opensource_macos_global_mic/"/>
-    <link href="https://v.redd.it/y6pf5got72bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801421831%2CZDM0MmRlYzhhOTdkMTY4N2RjY2U4NmI0M2RiN2Y4ZmJjNmNlNDViMDQzNmUyMzQ3OWIzYWNlNGYwZDQ2YTA1OA%3D%3D"/>
+    <link href="https://v.redd.it/y6pf5got72bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801428497%2CZjg4N2FjZTU3ZTUxZmQzM2UyYmIxOWYwZWIzNzJjYzQ3MGY3MTBmMGIzZTlhY2IyNmFlNmYwYjJjYjc1YjlmZg%3D%3D"/>
     <published>2027-01-01T09:09:57.654000+00:00</published>
   </entry>
   <entry>
@@ -162,9 +174,9 @@
     <author>
       <name>/u/1iFabi</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/sgxemxvzxuai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801421831%2CMzFkOTliYmM1ZjBiZTYxYjFhYTgwZWQyZTdkMTkxMGQxN2JhZDczMjhjZGVjODNlOTlhNjllN2VmNDZmYTE5NQ%3D%3D" alt="Vitral: pick your wallpaper from a fan across the whole screen, and the desktop takes its colours (Windows 11, Rust, GPL-3.0)" loading="lazy"&gt; &lt;a href="https://v.redd.it/sgxemxvzxuai1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/sgxemxvzxuai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801428497%2CZjM5NzA3OWYzZDZkM2QxNmYwODhiNjBhMTQxN2ViNDFkNWIwNGMwMDAwNjE3M2I3MzlhOTMwYjNjMjZiNGVkZg%3D%3D" alt="Vitral: pick your wallpaper from a fan across the whole screen, and the desktop takes its colours (Windows 11, Rust, GPL-3.0)" loading="lazy"&gt; &lt;a href="https://v.redd.it/sgxemxvzxuai1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yxzw26/vitral_pick_your_wallpaper_from_a_fan_across_the/"/>
-    <link href="https://v.redd.it/sgxemxvzxuai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801421831%2CMzFkOTliYmM1ZjBiZTYxYjFhYTgwZWQyZTdkMTkxMGQxN2JhZDczMjhjZGVjODNlOTlhNjllN2VmNDZmYTE5NQ%3D%3D"/>
+    <link href="https://v.redd.it/sgxemxvzxuai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801428497%2CZjM5NzA3OWYzZDZkM2QxNmYwODhiNjBhMTQxN2ViNDFkNWIwNGMwMDAwNjE3M2I3MzlhOTMwYjNjMjZiNGVkZg%3D%3D"/>
     <published>2026-12-31T09:19:07.556000+00:00</published>
   </entry>
   <entry>
@@ -289,20 +301,9 @@
     <author>
       <name>/u/LucasDelcloo</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/kg0ctzclqlai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801421831%2CNzExOWM5NTM4ZDVhNmE5NjFkMjYxZDM4ZGFiOWVlOTQ4Y2MwODdjZDc4MTlhYWNjYmEwNDBkMWExNThhNDcyMQ%3D%3D" alt="Ik heb een notch voor Windows gemaakt, met een klein robotje/mascotte erin (gratis en opensource)" loading="lazy"&gt; &lt;a href="https://v.redd.it/kg0ctzclqlai1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/kg0ctzclqlai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801428497%2CNmRhMjI5ZTBjMzRmMmU5ZDBhOGY5ZTE1NDkyZThkYWRlYTJiNzgxNjY1NWM3YjRhYzBhMThjOGM5OTVkZTU3NQ%3D%3D" alt="Ik heb een notch voor Windows gemaakt, met een klein robotje/mascotte erin (gratis en opensource)" loading="lazy"&gt; &lt;a href="https://v.redd.it/kg0ctzclqlai1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1ywxlpf/ik_heb_een_notch_voor_windows_gemaakt_met_een/"/>
-    <link href="https://v.redd.it/kg0ctzclqlai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801421831%2CNzExOWM5NTM4ZDVhNmE5NjFkMjYxZDM4ZGFiOWVlOTQ4Y2MwODdjZDc4MTlhYWNjYmEwNDBkMWExNThhNDcyMQ%3D%3D"/>
+    <link href="https://v.redd.it/kg0ctzclqlai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801428497%2CNmRhMjI5ZTBjMzRmMmU5ZDBhOGY5ZTE1NDkyZThkYWRlYTJiNzgxNjY1NWM3YjRhYzBhMThjOGM5OTVkZTU3NQ%3D%3D"/>
     <published>2026-12-30T01:44:44.158000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1ywskvw/used_claude_to_make_myself_a_windows_pc/</id>
-    <title>Used claude to make myself a windows pc performance monitor. Free and oss, check it out if you'd like and leave feedback! &lt;3</title>
-    <updated>2026-12-29T22:00:01.623000+00:00</updated>
-    <author>
-      <name>/u/5ollys</name>
-    </author>
-    <content type="html">Howdy! I work as a SWE and love using grafana dashboards, but I wanted my own custom dashboard for my own pc without needing to worry about prometheus or grafana setups so I used claude and codex to make swissolly. &lt;br&gt;&lt;br&gt;It tracks pc performance metrics like cpu usage or memory usage, or disk space and displays them in a time-series manner so you can collect data and see how your pc did a day ago, a month ago, etc. It&amp;#x27;s free and oss, check it out and lmk what ya think! Just pushed a new version today with an auto update button. &lt;a href="https://www.reddit.com/r/foss/comments/1ywsk6u/used_claude_to_make_myself_a_windows_pc/"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1ywskvw/used_claude_to_make_myself_a_windows_pc/"/>
-    <published>2026-12-29T22:00:01.623000+00:00</published>
   </entry>
 </feed>

@@ -2,10 +2,76 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/linuxquestions/.rss</id>
   <title>r/linuxquestions</title>
-  <updated>2027-01-01T18:46:27.274000+00:00</updated>
+  <updated>2027-01-01T20:29:28.784000+00:00</updated>
   <link href="https://www.reddit.com/r/linuxquestions/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/linuxquestions</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yz3znl/game_disappear_on_linux_steam/</id>
+    <title>Game disappear on linux ( steam)</title>
+    <updated>2027-01-01T20:29:28.784000+00:00</updated>
+    <author>
+      <name>/u/Consistent-Light-121</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/linuxquestions/comments/1yz3znl/game_disappear_on_linux_steam/"&gt;Game disappear on linux ( steam)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yz3znl/game_disappear_on_linux_steam/"/>
+    <published>2027-01-01T20:29:28.784000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yz3z0l/hdd_wont_appear/</id>
+    <title>HDD won't appear?</title>
+    <updated>2027-01-01T20:28:39.895000+00:00</updated>
+    <author>
+      <name>/u/Just_Union_5551</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/linuxquestions/comments/1yz3z0l/hdd_wont_appear/"&gt;HDD won&amp;#x27;t appear?&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yz3z0l/hdd_wont_appear/"/>
+    <published>2027-01-01T20:28:39.895000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yz3xc4/possibly_a_stupid_question_what_is_the_real/</id>
+    <title>(Possibly a stupid question:) what is the real threat level of not verifying an ISO before installing it?</title>
+    <updated>2027-01-01T20:26:40.829000+00:00</updated>
+    <author>
+      <name>/u/MSRI_117</name>
+    </author>
+    <content type="html">I’m going to be honest, I never did it when installing mine the first time. (Mint 22 then moved to Mint 27) &lt;br&gt;&lt;br&gt;I always download my ISOs from the official pages. I started messing around with VMs and collecting many different ISOs. I decided to actually verify them and see if they are legit including the ISO I used to make my system. They all came out clean &lt;br&gt;&lt;br&gt;Does this only apply to “Shady website ISOs” or can can they be real fucky even from official websites?</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yz3xc4/possibly_a_stupid_question_what_is_the_real/"/>
+    <published>2027-01-01T20:26:40.829000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yz3jst/wanna_switch_to_linux_but_dont_wanna_waste_my/</id>
+    <title>Wanna switch to linux but dont wanna waste my time by fixing bugs and stuff and learning a whole programming language need help</title>
+    <updated>2027-01-01T20:10:30.248000+00:00</updated>
+    <author>
+      <name>/u/Aggravating-Law-6338</name>
+    </author>
+    <content type="html">i sold my gaming laptop and now building my own pc and i just wanna only play pc games with some schoolwork on the side but i dont want to stare at a terminal bug fixing wasting my time but i hate that widows takes so much ram and i know linux isnt the scary boogie man its cracked up to be but should i switch? if so how and i heard there are different versions of linux which is best and why for my needs.</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yz3jst/wanna_switch_to_linux_but_dont_wanna_waste_my/"/>
+    <published>2027-01-01T20:10:30.248000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yz2ct0/can_i_use_my_game_drive_for_windows_games_and/</id>
+    <title>Can I use my game drive for windows games and linux?</title>
+    <updated>2027-01-01T19:19:56.141000+00:00</updated>
+    <author>
+      <name>/u/GhostBlood22</name>
+    </author>
+    <content type="html">Hey, sorry if this question has been asked before I&amp;#x27;m sure it has but when I look it up I get confused and I think I need extra help in general and for my specific case. &lt;br&gt;&lt;br&gt;I recently made a duel boot from my windows and have cachyos, I have 3 ssd&amp;#x27;s in my pc:&lt;br&gt;1tb - windows&lt;br&gt;4tb - games/videos&lt;br&gt;-256gb - cachyos&lt;br&gt;My linux drive is small because it&amp;#x27;s a drive I just had but never used it for anything on windows.&lt;br&gt;Basically as I&amp;#x27;ve been using cachyos recently and I do like it quite a bit but when I want to game I do have to switch back to windows, which doesn&amp;#x27;t take that long or anything so if there isn&amp;#x27;t a good solution I can stick to that.&lt;br&gt;I want to be able to play my games while I&amp;#x27;m using linux but have the games be installed onto my game drive but the issue is that drive is ntfs which from what little I know is an issue.&lt;br&gt;Is there a way I can make a separate folder on that drive to have the games I install on linux go there and steam can put proton and whatnot into that and have it not affect my games installed on windows (I really don&amp;#x27;t know how this works a lot lol). &lt;br&gt;&lt;br&gt;for example I wanted to try this out with 1 game first before I start doing more but I have deadlock installed on windows right now and I want to delete it and reinstall it while I&amp;#x27;m on linux but have it go to that games drive so I can boot it up while on linux. &lt;br&gt;&lt;br&gt;Is this possible? and if so could you explain as if you&amp;#x27;re talking to a complete idiot ty &amp;lt;3</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yz2ct0/can_i_use_my_game_drive_for_windows_games_and/"/>
+    <published>2027-01-01T19:19:56.141000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yz29y5/would_love_a_sanity_check_or_suggestions_on_what/</id>
+    <title>Would love a sanity check or suggestions on what I could optimize further. My main goal was to get the best balance of speed, coding accuracy, and deep reasoning out of a single 16GB card while keeping background RAG and sandboxing fast and clean.</title>
+    <updated>2027-01-01T19:16:41.764000+00:00</updated>
+    <author>
+      <name>/u/Axismundi007</name>
+    </author>
+    <content type="html">Hardware &amp;amp; Ollama Tuning&lt;br&gt;&lt;br&gt;OS / Rig: Ubuntu 24.04 LTS | NVIDIA RTX 5060 Ti (16GB VRAM) | 32GB DDR5-5600 | SAMSUNG PRO 990 NVMe SSD 1TB&lt;br&gt;&lt;br&gt;Ollama Service Flags: OLLAMA_FLASH_ATTENTION=1, OLLAMA_KV_CACHE_TYPE=q8_0, OLLAMA_MAX_LOADED_MODELS=2, and OLLAMA_KEEP_ALIVE=20m so embeddings and active models coexist smoothly.&lt;br&gt;&lt;br&gt;Model Lineup &amp;amp; Baked Parameters&lt;br&gt;&lt;br&gt;gemma4-fixed (7.2GB, 32K ctx): Fast everyday chat (100% GPU).&lt;br&gt;&lt;br&gt;devstral-small-2 (14GB, 16K ctx, temp 0.15**,** min_p 0.05**):** Coding, debugging, and autonomous agent loops (96% GPU).&lt;br&gt;&lt;br&gt;gemma4:26b (18GB MoE, 16K ctx, temp 0.6**,** min_p 0.05**):** Deep reasoning, vision, knowledge synthesis, and multi-agent debates (77% GPU / 23% DDR5).&lt;br&gt;&lt;br&gt;nomic-embed-text + qwen2.5:1.5b**:** Lightweight helpers for ChromaDB/document embeddings, chat titles, tags, and note summarization.&lt;br&gt;&lt;br&gt;Interfaces &amp;amp; Security Boundary&lt;br&gt;&lt;br&gt;I keep two separate web interfaces running with a strict isolation boundary between them:&lt;br&gt;&lt;br&gt;Open WebUI (:8080): Browser-sandboxed daily workspace with Hybrid Search RAG, DuckDuckGo web search, local Whisper STT, and in-browser Pyodide Python execution.&lt;br&gt;&lt;br&gt;Custom FastAPI Orchestrator (:13510): Handles mode-based model routing (chat -&amp;gt; 12B, coding -&amp;gt; Devstral, knowledge/debate -&amp;gt; Gemma 26B + Devstral), SQLite WAL history, ChromaDB RAG with an automated inbox file watcher, local SearXNG (:8888) live typing prefetch, and a hardened read-only Docker sandbox (--network=none, --cap-drop=ALL) for Plan -&amp;gt; Act -&amp;gt; Verify coding loops.&lt;br&gt;&lt;br&gt;Questions for the Community&lt;br&gt;&lt;br&gt;For anyone running a 16GB card with q8_0 KV cache, are there any other llama.cpp / Ollama flags worth tuning for MoE models like gemma4:26b?&lt;br&gt;&lt;br&gt;Any tips for minimizing model-swap latency when switching between a 14GB coding model and an 18GB MoE reasoning model on 16GB VRAM?&lt;br&gt;&lt;br&gt;Anything obvious missing from this setup?&lt;br&gt;&lt;br&gt;Appreciate any feedback!</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yz29y5/would_love_a_sanity_check_or_suggestions_on_what/"/>
+    <published>2027-01-01T19:16:41.764000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yz1jay/linuxonmac/</id>
     <title>LinuxonMAC</title>
@@ -16,17 +82,6 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/linuxquestions/comments/1yz1jay/linuxonmac/"&gt;LinuxonMAC&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yz1jay/linuxonmac/"/>
     <published>2027-01-01T18:46:27.274000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yz16d6/home_tv_turn_an_old_laptop_into_a_linuxpowered/</id>
-    <title>Home TV – Turn an old laptop into a Linux-powered Smart TV</title>
-    <updated>2027-01-01T18:31:36.630000+00:00</updated>
-    <author>
-      <name>/u/Ok_Kick_8376</name>
-    </author>
-    <content type="html">A lightweight Debian-based TV launcher designed for older computers.&lt;br&gt;&lt;br&gt;Full-screen TV interface&lt;br&gt;&lt;br&gt;Remote control navigation&lt;br&gt;&lt;br&gt;YouTube, Kodi and MPV integration&lt;br&gt;&lt;br&gt;HDMI display management&lt;br&gt;&lt;br&gt;Wi-Fi and Bluetooth controls&lt;br&gt;&lt;br&gt;. Currently available as a source build.&lt;br&gt;&lt;br&gt;GitHub</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yz16d6/home_tv_turn_an_old_laptop_into_a_linuxpowered/"/>
-    <published>2027-01-01T18:31:36.630000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yyyhpl/random_sigmachip_usb_device_detected_on_my_pc/</id>
@@ -225,60 +280,5 @@
     <content type="html">[MX LINUX - PRINTER PROBLEM] I got a Brother HL-L1232W and it is simply impossible to cancel a print job. I tried all the scripts and IA recommendations and nothing works unless I unplug the machine. When I try to print something new, it randomly reprints pages I print long before and don&amp;#x27;t evev need anyjore. I am at loos as to why such basically is absence. I am using MX Linux KDE Plasma, which has a printer widget, but again it produces no effect whatsover. Anyone has any tips for me? I particulary enjoy printing both sides of a page and that has proven impossible as well. THanks for the help! &lt;br&gt;&lt;br&gt;Here&amp;#x27;s my fastfetch: &lt;br&gt;&lt;br&gt;OS: MX 25.4 Infinity x86_64&lt;br&gt;Kernel: Linux 7.3.8-1-liquorix-amd64&lt;br&gt;DE: KDE Plasma 6.3.6&lt;br&gt;WM: KWin (Wayland)&lt;br&gt;CPU: AMD Ryzen 5 2400G (8) @ 3.90 GHz&lt;br&gt;GPU: NVIDIA GeForce RTX 2060 12GB [Discrete]&lt;br&gt;Memory: 5.09 GiB / 62.67 GiB (8%)&lt;br&gt;Monitor (ED320QR S): 1920x1080 px @ 144.001 Hz - 609x348 mm (27.61 inches, 79.77 ppi)&lt;br&gt;OpenGL: 4.6.0 NVIDIA 580.178.04&lt;br&gt;Physical Disk (ATA ST31000528AS): 931.51 GiB [HDD, Fixed]&lt;br&gt;Physical Disk (KINGSTON SKC3000D2048G): 1.86 TiB [SSD, Fixed]&lt;br&gt;Physical Disk (SanDisk Cruzer Blade): 14.34 GiB [HDD, Removable]</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yyk8l0/i_cannot_interrupt_a_print_job/"/>
     <published>2027-01-01T02:42:45.523000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yyjlxg/please_help/</id>
-    <title>Please Help!</title>
-    <updated>2027-01-01T02:04:21.479000+00:00</updated>
-    <author>
-      <name>/u/Biskotton</name>
-    </author>
-    <content type="html">Please help!&lt;br&gt;I just did the transition from Windows to Linux (specifically Antix) and i mistakenly selected the option to encrypt my disk, I remember the password and everything so I can access my PC.&lt;br&gt;But I don&amp;#x27;t want this encryption!&lt;br&gt;Is there any way to remove it? &lt;br&gt;&lt;br&gt;Also, sometimes my screen randomly blacks out for a second, is there a fix? &lt;br&gt;&lt;br&gt;Thanks in advance! :p</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyjlxg/please_help/"/>
-    <published>2027-01-01T02:04:21.479000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yyio1r/how_do_i_fix_this_issue_installing_howdy/</id>
-    <title>How do i fix this issue installing Howdy?</title>
-    <updated>2027-01-01T01:07:41.669000+00:00</updated>
-    <author>
-      <name>/u/VoidTheGamer25</name>
-    </author>
-    <content type="html">I want to be able to use my Thinkpad T480&amp;#x27;s IR camera for biometric verification (to unlock the PC). I came across a guide that uses something called &amp;quot;howdy&amp;quot;. The thing is, when i try to install it (yay -S howdy) i get this same error. Always at 92%. Running arch (btw) with KDE. &lt;br&gt;&lt;br&gt;[ 88%] Building CXX object CMakeFiles/_dlib_pybind11.dir/src/rectangles.cpp.o&lt;br&gt;[ 89%] Building CXX object CMakeFiles/_dlib_pybind11.dir/src/object_detection.cpp.o&lt;br&gt;[ 90%] Building CXX object CMakeFiles/_dlib_pybind11.dir/src/shape_predictor.cpp.o&lt;br&gt;[ 91%] Building CXX object CMakeFiles/_dlib_pybind11.dir/src/correlation_tracker.cpp.o&lt;br&gt;[ 92%] Building CXX object CMakeFiles/_dlib_pybind11.dir/src/face_recognition.cpp.o&lt;br&gt;Assembler messages:&lt;br&gt;{standard input}:1012946: Warning: end of file not at end of a line; newline inserted&lt;br&gt;{standard input}:1013586: Error: no such instruction: `s&amp;#x27;&lt;br&gt;{standard input}: Error: open CFI at the end of file; missing .cfi_endproc directive&lt;br&gt;c++: fatal error: Killed signal terminated program cc1plus&lt;br&gt;compilation terminated.&lt;br&gt;make[2]: *** [CMakeFiles/_dlib_pybind11.dir/build.make:247: CMakeFiles/_dlib_pybind11.dir/src/image2.cpp.o] Error 1&lt;br&gt;make[2]: *** Waiting for unfinished jobs....&lt;br&gt;^Cmake[2]: *** Deleting file &amp;#x27;CMakeFiles/_dlib_pybind11.dir/src/face_recognition.cpp.o&amp;#x27;&lt;br&gt;make[2]: *** [CMakeFiles/_dlib_pybind11.dir/build.make:345: CMakeFiles/_dlib_pybind11.dir/src/face_recognition.cpp.o] Interrupt&lt;br&gt;make[1]: *** [CMakeFiles/Makefile2:132: CMakeFiles/_dlib_pybind11.dir/all] Interrupt&lt;br&gt;make: *** [Makefile:91: all] Interrupt&lt;br&gt;-&amp;gt; Failed to install layer, rolling up to next layer.error:error making: python-dlib - signal: killed&lt;br&gt;-&amp;gt; error making: python-dlib-context canceled&lt;br&gt;-&amp;gt; error making: howdy-context canceled&lt;br&gt;-&amp;gt; Failed to install the following packages. Manual intervention is required:&lt;br&gt;python-dlib - context canceled&lt;br&gt;howdy - context canceled&lt;br&gt;interrupted&lt;br&gt;[Void@arch-t480 ~]$&lt;br&gt;&lt;br&gt;Thanks in advance, and happy new year! &lt;br&gt;&lt;br&gt;EDIT: Solved by adding swap and using the command &lt;br&gt;&lt;br&gt;MAKEFLAGS=&amp;quot;-j1&amp;quot; yay -S howdy &lt;br&gt;&lt;br&gt;Thanks u/Free_Spring652 !!</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyio1r/how_do_i_fix_this_issue_installing_howdy/"/>
-    <published>2027-01-01T01:07:41.669000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yyh7ec/thinkpad_x1_yoga_gen_1_validity_vfs7500_138a0090/</id>
-    <title>ThinkPad X1 Yoga Gen 1 – Validity VFS7500 (138a:0090) on Ubuntu 26.04: stuck on Failed: 0401</title>
-    <updated>2026-12-31T23:48:40.175000+00:00</updated>
-    <author>
-      <name>/u/Marouane_Mouhout</name>
-    </author>
-    <content type="html">Hi everyone, &lt;br&gt;&lt;br&gt;I tried setting up the Validity VFS7500 (138a:0090) fingerprint sensor on my ThinkPad X1 Yoga Gen 1 running Ubuntu 26.04 (resolute) using open-fprintd and python3-validity (by changing the PPA suite to noble). &lt;br&gt;&lt;br&gt;When running fprintd-enroll, it immediately fails with enroll-failed and the logs show: &lt;br&gt;&lt;br&gt;Exception: Failed: 0401&lt;br&gt;&lt;br&gt;I tried stopping python3-validity.service to run validity-sensors-firmware and reset the sensor, but kept hitting Job for python3-validity.service canceled, followed by AttributeError: &amp;#x27;NoneType&amp;#x27; object has no attribute &amp;#x27;EnrollStart&amp;#x27;, list_devices failed, and USBTimeoutError: [Errno 110] Operation timed out (a full shutdown/power drain fixed the timeout temporarily, but 0401 remained). &lt;br&gt;&lt;br&gt;I ended up reverting everything back to stock for now. Has anyone gotten the 138a:0090 sensor past Failed: 0401 on Ubuntu 26.04, or knows a clean way to wipe its internal memory?</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyh7ec/thinkpad_x1_yoga_gen_1_validity_vfs7500_138a0090/"/>
-    <published>2026-12-31T23:48:40.175000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yyh4r3/do_you_use_linux_for_pragmatic_reasons_or_for/</id>
-    <title>Do you use Linux for pragmatic reasons or for ideological reasons, primarily?</title>
-    <updated>2026-12-31T23:44:30.713000+00:00</updated>
-    <author>
-      <name>/u/epluchette_de_banane</name>
-    </author>
-    <content type="html">Perhaps this is just a twist on the old &amp;quot;free software vs open source&amp;quot; debate. &lt;br&gt;&lt;br&gt;But, browsing reddit, I keep seeing questions like &amp;quot;Why should I use Linux?&amp;quot; answered with purely pragmatic arguments, about it being faster/more secure/more customizable/less spyware/etc. &lt;br&gt;&lt;br&gt;However, to me it seems that this all comes second to the fact that linux/foss gives power to the users rather than the providers, people rather than companies. The rest is just the logical ramifications of that. Nobody wants to get spied on, so of course if users have the power they won&amp;#x27;t let it happen. Nobody wants their perfectly good computer get deprecated by forced updates, so of course that wouldnt happen to a free system. &lt;br&gt;&lt;br&gt;Am I alone in thinking we kind of tend to flip the cause and the effect on its head, as a community, and that the philosophical argument should be at least as advertised as the pragmatic stuff? And what do you feel is your main motivation? &lt;br&gt;&lt;br&gt;*Ie, if you had to choose between a slightly less powerful but free software OS, and a slightly more powerful but proprietary OS, what would you do?* &lt;br&gt;&lt;br&gt;Edit: typos</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyh4r3/do_you_use_linux_for_pragmatic_reasons_or_for/"/>
-    <published>2026-12-31T23:44:30.713000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yyh377/file_chooser_save_as_dialog_only_shows_one_type/</id>
-    <title>File chooser (save as... dialog) only shows one type of file by default; can I force it to show All files by default instead?</title>
-    <updated>2026-12-31T23:42:03.107000+00:00</updated>
-    <author>
-      <name>/u/rrdaud</name>
-    </author>
-    <content type="html">When I download a file in Firefox, say a .srt subtitle for a movie, it opens a dialog (the file-chooser from xdg-desktop-portal, I assume) that allows me to choose where and with whatever name I want to save that file. Alas, I want to save it with the exact same name as the movie, but the file chooser only shows me like .srt files, not .mkv etc ones, and I must go to a specific setting to make it show all files, and it has to be done every time, for each new file. &lt;br&gt;&lt;br&gt;Where are these defaults and settings stored, and how can I change them so when I download a file the file chooser shows all files by default, and not just the ones with the same extension as the one I&amp;#x27;m saving? &lt;br&gt;&lt;br&gt;BTW, this is using xdg-desktop-portal-gtk, but any solution would be welcome.</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyh377/file_chooser_save_as_dialog_only_shows_one_type/"/>
-    <published>2026-12-31T23:42:03.107000+00:00</published>
   </entry>
 </feed>

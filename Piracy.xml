@@ -2,10 +2,89 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2027-01-01T18:38:32.447000+00:00</updated>
+  <updated>2027-01-01T20:20:47.017000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yz3sfd/batcave_bug/</id>
+    <title>Batcave bug!!</title>
+    <updated>2027-01-01T20:20:47.017000+00:00</updated>
+    <author>
+      <name>/u/Saathukudi</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/ef4cbf1jj5bi1.jpeg" alt="Batcave bug!!" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yz3sfd"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yz3sfd/batcave_bug/"/>
+    <link href="https://i.redd.it/ef4cbf1jj5bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/0bm6a8ajj5bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T20:20:47.017000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yz3ojr/camera_raw_ai_models/</id>
+    <title>Camera Raw AI models</title>
+    <updated>2027-01-01T20:16:13.226000+00:00</updated>
+    <author>
+      <name>/u/Upstairs-Ad-4500</name>
+    </author>
+    <content type="html">Has anyone ever gotten all the AI models downloaded and working. Ive only gotten version 18.3.2 working in regards to Lens blur, but in all other versions I cant get any AI model to work since it wont download it</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yz3ojr/camera_raw_ai_models/"/>
+    <published>2027-01-01T20:16:13.226000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yz3c3m/missing_animepahe_badly/</id>
+    <title>Missing AnimePahe badly</title>
+    <updated>2027-01-01T20:01:28.485000+00:00</updated>
+    <author>
+      <name>/u/kichu67</name>
+    </author>
+    <content type="html">In mobile it had simple no nonsense interface. Simple to navigate, search and access. Don&amp;#x27;t know if any other matches it&amp;#x27;s comfortness.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yz3c3m/missing_animepahe_badly/"/>
+    <published>2027-01-01T20:01:28.485000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yz385b/gotta_be_honest_im_not_into_these_ai_upscaled_or/</id>
+    <title>Gotta be honest, im not into these ai upscaled or frame interpolated torrents. People who do this think they're creating cool things but I'd rather watch a movie as it was intended.</title>
+    <updated>2027-01-01T19:57:03.951000+00:00</updated>
+    <author>
+      <name>/u/stupidlittlekids</name>
+    </author>
+    <content type="html">Maybe I&amp;#x27;m too old school?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yz385b/gotta_be_honest_im_not_into_these_ai_upscaled_or/"/>
+    <published>2027-01-01T19:57:03.951000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yz2ylf/is_this_leak_overloading_download_sites/</id>
+    <title>Is this Leak Overloading Download Sites?</title>
+    <updated>2027-01-01T19:45:43.216000+00:00</updated>
+    <author>
+      <name>/u/DeathToSocialMedia</name>
+    </author>
+    <content type="html">I went to a favorite site of mine, now private unfortunately, and got this: &lt;br&gt;&lt;br&gt;SQL ERROR [ mysqli ] &lt;br&gt;&lt;br&gt;Too many connections [1040] &lt;br&gt;&lt;br&gt;This site is now invite only, so I&amp;#x27;m kind of surprised that it could still get overwhelmed like this? If that is indeed what is happening. Which I think it is.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yz2ylf/is_this_leak_overloading_download_sites/"/>
+    <published>2027-01-01T19:45:43.216000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yz270c/how_to_install_torrentio_on_nuvio/</id>
+    <title>How to install Torrentio on Nuvio?</title>
+    <updated>2027-01-01T19:13:22.622000+00:00</updated>
+    <author>
+      <name>/u/Emaothe3rd</name>
+    </author>
+    <content type="html">I&amp;#x27;ve been told Nuvio is the &amp;#x27;better streamio&amp;#x27; and I&amp;#x27;ve been wanting to check it out myself. Slight problem: it comes with nothing and you actually have to find the addons yourself rather than in an in-app browser &lt;br&gt;&lt;br&gt;Now, one of my go-to addons for Streamio was Torrentio and wanna get that puppy installed on Nuvio. Trouble is I have no idea how to get intalled. Anyone know how to do this? &lt;br&gt;&lt;br&gt;I&amp;#x27;d ask this on r/nuvioaddons but I have a feeling they&amp;#x27;ll take the post down due to wanting to engage in a lil&amp;#x27; piracy</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yz270c/how_to_install_torrentio_on_nuvio/"/>
+    <published>2027-01-01T19:13:22.622000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yz20j8/srstop_down/</id>
+    <title>Srstop down</title>
+    <updated>2027-01-01T19:05:49.452000+00:00</updated>
+    <author>
+      <name>/u/TiaT1312</name>
+    </author>
+    <content type="html">Anyone else having trouble with srstop(dot)link? Any new links for this?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yz20j8/srstop_down/"/>
+    <published>2027-01-01T19:05:49.452000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yz1cec/breakdown_clearing_up_the_avengers_doomsday_leak/</id>
     <title>[Breakdown] Clearing up the Avengers: Doomsday leak confusion — what's real, what's mislabeled, and whether the 4K is an AI upscale (with native frame &amp; MediaInfo checks)</title>
@@ -216,84 +295,5 @@
     <content type="html">I&amp;#x27;m having trouble with opening csrinru. browser window shows it loading, but after a few seconds i get a firefox error. worked just fine less than a day ago. &lt;br&gt;&lt;br&gt;i&amp;#x27;ve tried setting up 1.1.1.1 dns, switching to chrome and edge and clearing cookies, didn&amp;#x27;t work</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yyqx96/csrinru_wont_load_for_the_past_20_hours/"/>
     <published>2027-01-01T09:51:48.702000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yyq4ga/made_for_10yr_olds_btw/</id>
-    <title>Made for 10yr olds btw</title>
-    <updated>2027-01-01T08:57:43.244000+00:00</updated>
-    <author>
-      <name>/u/ar_torres</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/gminvrjm52bi1.png" alt="Made for 10yr olds btw" loading="lazy"&gt; &lt;a href="https://i.redd.it/gminvrjm52bi1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yyq4ga/made_for_10yr_olds_btw/"/>
-    <link href="https://i.redd.it/gminvrjm52bi1.png" rel="enclosure" type="image/png"/>
-    <published>2027-01-01T08:57:43.244000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yypynj/i_just_tried_to_dl_mirc_since_1998/</id>
-    <title>I just tried to DL mIRC since 1998..</title>
-    <updated>2027-01-01T08:46:39.238000+00:00</updated>
-    <author>
-      <name>/u/kyree2</name>
-    </author>
-    <content type="html">why is it making me pay? is it legit?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yypynj/i_just_tried_to_dl_mirc_since_1998/"/>
-    <published>2027-01-01T08:46:39.238000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yypryr/is_it_possible_to_find_imax_1431_movies_digitally/</id>
-    <title>Is it possible to find IMAX 1.43:1 movies digitally?</title>
-    <updated>2027-01-01T08:33:53.634000+00:00</updated>
-    <author>
-      <name>/u/PuzzledChoice444</name>
-    </author>
-    <content type="html">Basically just the title, I want to know whether it exists</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yypryr/is_it_possible_to_find_imax_1431_movies_digitally/"/>
-    <published>2027-01-01T08:33:53.634000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yypox3/happy_new_years_doomsday_dcp_just_leaked/</id>
-    <title>Happy new years, Doomsday DCP just leaked</title>
-    <updated>2027-01-01T08:28:21.012000+00:00</updated>
-    <author>
-      <name>/u/Baumbauer1</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/np8ps3xf02bi1.jpeg" alt="Happy new years, Doomsday DCP just leaked" loading="lazy"&gt; &lt;a href="https://i.redd.it/np8ps3xf02bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yypox3/happy_new_years_doomsday_dcp_just_leaked/"/>
-    <link href="https://i.redd.it/np8ps3xf02bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2027-01-01T08:28:21.012000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yynwok/sharing_fox_nation_subscription_for_raf/</id>
-    <title>Sharing Fox Nation subscription for RAF?</title>
-    <updated>2027-01-01T06:31:11.178000+00:00</updated>
-    <author>
-      <name>/u/Curb71</name>
-    </author>
-    <content type="html">I want to get Fox Nation for RAF just because I&amp;#x27;m tired of the streams that are always freezing up. I have a couple buddies willing to chip in on it but from what I can find online it only allows one stream at a time? any solutions for sharing a live stream?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yynwok/sharing_fox_nation_subscription_for_raf/"/>
-    <published>2027-01-01T06:31:11.178000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yynmd2/google_mullvad_vpn_ublock_lite/</id>
-    <title>Google + mullvad vpn + ublock lite</title>
-    <updated>2027-01-01T06:12:37.861000+00:00</updated>
-    <author>
-      <name>/u/Long_Personality_506</name>
-    </author>
-    <content type="html">I am a beginner but I am wondering if this is a good combination for pirating. So far, i’ve used sites such as himovies and steamrip.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yynmd2/google_mullvad_vpn_ublock_lite/"/>
-    <published>2027-01-01T06:12:37.861000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yyngi1/other_sites_like_f95zonepawchive_for/</id>
-    <title>Other sites like F95zone/Pawchive for fanbox/patreon content?</title>
-    <updated>2027-01-01T06:02:19.242000+00:00</updated>
-    <author>
-      <name>/u/Mission-Builder-1683</name>
-    </author>
-    <content type="html">I need to dig for old stuff that has been deleted by the artist themselves for various reasons (uncesored stuff deleted from fanbox, password protected stuff no longer distributed, etc) so I can complete a few of my archives. &lt;br&gt;&lt;br&gt;Are there alternatives to these?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yyngi1/other_sites_like_f95zonepawchive_for/"/>
-    <published>2027-01-01T06:02:19.242000+00:00</published>
   </entry>
 </feed>

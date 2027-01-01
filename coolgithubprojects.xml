@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2027-01-01T18:32:19.605000+00:00</updated>
+  <updated>2027-01-01T20:40:32.431000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz16zu/bava_free_desktop_app_to_write_notes_and_draw/</id>
-    <title>bava - free desktop app to write notes and draw diagrams side by side, saved as markdown files</title>
-    <updated>2027-01-01T18:32:19.605000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz48t5/rusteam_opensource_rust_mod_for_the_steam_client/</id>
+    <title>RuSteam – open-source Rust mod for the Steam client (themes, game tools, lower RAM while gaming)</title>
+    <updated>2027-01-01T20:40:32.431000+00:00</updated>
     <author>
-      <name>/u/TeneshVignesan</name>
+      <name>/u/RuSteamDev</name>
     </author>
-    <content type="html">I liked eraser.io for having notes and diagram side by side but couldn&amp;#x27;t pay for it, so I built my own. It&amp;#x27;s called bava.&lt;br&gt;&lt;br&gt;- every page has a canvas next to it, and both are saved in one markdown file, so you can keep it in git&lt;br&gt;&lt;br&gt;- you can write D2 code and it becomes normal shapes you can move and edit&lt;br&gt;&lt;br&gt;- SQL tables, UML classes, arrows that stay attached when you move things&lt;br&gt;&lt;br&gt;- export to PDF, PNG and SVG&lt;br&gt;&lt;br&gt;- works offline, no account and no telemetry&lt;br&gt;&lt;br&gt;Built with Go, Wails v3, Svelte 5 and Konva. Apache-2.0, works on mac, windows and linux.&lt;br&gt;&lt;br&gt;I want to be honest, the code is heavily written by AI (Claude Code). I did the research and made the decisions on what to build and how it should work.&lt;br&gt;&lt;br&gt;First version came out on december 26, so you may find bugs. Mac and windows will show a warning when you open it first time, because i didn&amp;#x27;t pay for the certificate.&lt;br&gt;&lt;br&gt;https://github.com/tharabyte/bava&lt;br&gt;&lt;br&gt;Can you try it and tell me if you&amp;#x27;d keep using it, and if not, why? Issues on GitHub are welcome too. &lt;a href="https://github.com/tharabyte/bava"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz16zu/bava_free_desktop_app_to_write_notes_and_draw/"/>
-    <published>2027-01-01T18:32:19.605000+00:00</published>
+    <content type="html">I made RuSteam, a free GPL-3.0 mod for the official Steam client on Windows. It adds themes, save backups, PCGamingWiki info, custom artwork and a Sleep Mode that shrinks the Steam UI&amp;#x27;s physical memory while a game runs (about 480 → 90 MB on my PC; private memory doesn&amp;#x27;t drop).&lt;br&gt;&lt;br&gt;It doesn&amp;#x27;t inject DLLs or touch game processes. It uses Steam&amp;#x27;s CEF debug port, which any local program can reach while it&amp;#x27;s open, so please read the Security section first. The binaries aren&amp;#x27;t code-signed yet, so Windows may warn you.&lt;br&gt;&lt;br&gt;Feedback and bug reports are very welcome. &lt;a href="https://github.com/RuSteamDev/RuSteam"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz48t5/rusteam_opensource_rust_mod_for_the_steam_client/"/>
+    <published>2027-01-01T20:40:32.431000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz0afs/i_built_a_tool_that_cleans_up_after_ai_coding/</id>
-    <title>I built a tool that cleans up after AI coding agents without spending a single token</title>
-    <updated>2027-01-01T17:55:18.937000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz467f/desktop_goose_unleashed_she_steals_your_mouse_but/</id>
+    <title>Desktop Goose Unleashed: she steals your mouse, but she also does your chores (Rust, Windows, macOS, Linux)</title>
+    <updated>2027-01-01T20:37:27.984000+00:00</updated>
     <author>
-      <name>/u/ygrxwzs</name>
+      <name>/u/junkerderprovinz</name>
     </author>
-    <content type="html">Ever finished a coding session with an AI agent and wondered how many files it left behind?&lt;br&gt;&lt;br&gt;Debug logs, temporary files, abandoned caches, leftover build directories. They accumulate across projects, and asking another AI agent to clean them up costs even more tokens.&lt;br&gt;&lt;br&gt;So I built BloodCleaner.&lt;br&gt;&lt;br&gt;A lightweight Windows CLI and MCP server written in Blood that handles cleanup using deterministic, local rules.&lt;br&gt;&lt;br&gt;Zero tokens. Zero API calls. No AI inference.&lt;br&gt;&lt;br&gt;What does it do?&lt;br&gt;&lt;br&gt;Agent cleanup — Detects logs and temporary artifacts from tools like Claude Code, Codex, Gemini and Aider.&lt;br&gt;&lt;br&gt;Cache detection — Finds build outputs, Python caches, Next.js caches and more.&lt;br&gt;&lt;br&gt;Git awareness — Checks for tracked files before collecting candidates.&lt;br&gt;&lt;br&gt;Custom exclusions — Keep specific files and projects out of future scans.&lt;br&gt;&lt;br&gt;Background automation — Schedule cleanup through Windows Task Scheduler.&lt;br&gt;&lt;br&gt;MCP integration — Expose scanning, storage inspection and cleanup to compatible clients.&lt;br&gt;&lt;br&gt;A little test&lt;br&gt;&lt;br&gt;I created a folder with four files:&lt;br&gt;&lt;br&gt;File	Scan result&lt;br&gt;&lt;br&gt;codex-debug.log	Agent log&lt;br&gt;draft.tmp	Temporary file&lt;br&gt;portfolio.bak	Temporary file&lt;br&gt;notes.md	Ignored&lt;br&gt;&lt;br&gt;I wanted to keep the backup, so I added its path to whitelist.txt and scanned again.&lt;br&gt;&lt;br&gt;Three matches became two. All four files stayed intact.&lt;br&gt;&lt;br&gt;Try it yourself&lt;br&gt;&lt;br&gt;Start with a read-only scan:&lt;br&gt;&lt;br&gt;bloodcleaner scan&lt;br&gt;&lt;br&gt;Inspect the collected files:&lt;br&gt;&lt;br&gt;bloodcleaner status&lt;br&gt;&lt;br&gt;Important: Running BloodCleaner without arguments moves matching files and can permanently delete up to 10 stored items. Always review a scan first.&lt;br&gt;&lt;br&gt;GitHub: github.com/ygorxwzs-ui/bloodcleaner&lt;br&gt;&lt;br&gt;I&amp;#x27;m curious what other developers are finding left behind by their coding agents.&lt;br&gt;&lt;br&gt;Which files or directories would you add to the cleanup rules? &lt;a href="https://github.com/ygorxwzs-ui/bloodcleaner"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz0afs/i_built_a_tool_that_cleans_up_after_ai_coding/"/>
-    <published>2027-01-01T17:55:18.937000+00:00</published>
+    <content type="html">Remember Desktop Goose? This one still grabs your pointer and lays an egg right where you wanted to click. But you can also click her, type something like &amp;quot;why is my computer so slow&amp;quot; and she goes and has a look. She asks before she changes a file or runs anything.&lt;br&gt;&lt;br&gt;You have to bring the brain yourself. Claude Code, Codex, a key for some cloud model, or something local with Ollama. And if geese aren&amp;#x27;t your thing there&amp;#x27;s a ghost and a raccoon.&lt;br&gt;&lt;br&gt;It&amp;#x27;s only been out since December, so there&amp;#x27;s probably stuff I haven&amp;#x27;t found yet. Windows will warn you because it&amp;#x27;s not signed, and on Wayland she only notices apps that run through XWayland.&lt;br&gt;&lt;br&gt;I&amp;#x27;m the dev, it&amp;#x27;s free (AGPL), and AI helped me with the code. The idea is samperson&amp;#x27;s, but it&amp;#x27;s my own code and art and there&amp;#x27;s no connection to the original. &lt;a href="https://github.com/junkerderprovinz/desktop-goose-unleashed"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz467f/desktop_goose_unleashed_she_steals_your_mouse_but/"/>
+    <published>2027-01-01T20:37:27.984000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz04sj/lyriccanvas_spicy_lyricsstyle_animated_lyrics_as/</id>
-    <title>lyric-canvas: Spicy Lyrics-style animated lyrics as a Rust library, no GPU or browser (AGPL, my project, mostly AI-written)</title>
-    <updated>2027-01-01T17:48:47.306000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz3xd9/contextflow_a_local_windows_workspace_switcher/</id>
+    <title>ContextFlow: a local Windows workspace switcher that restores your apps, tabs, folders, and the note you left yourself (Rust, MIT/Apache-2.0)</title>
+    <updated>2027-01-01T20:26:42.659000+00:00</updated>
     <author>
-      <name>/u/Mediocre-Market1246</name>
+      <name>/u/Maximusking12</name>
     </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yz04sj/lyriccanvas_spicy_lyricsstyle_animated_lyrics_as/"&gt;lyric-canvas: Spicy Lyrics-style animated lyrics as a Rust library, no GPU or browser (AGPL, my project, mostly AI-written)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz04sj/lyriccanvas_spicy_lyricsstyle_animated_lyrics_as/"/>
-    <published>2027-01-01T17:48:47.306000+00:00</published>
+    <content type="html">After I shared an earlier version of my project ContextFlow on Reddit, someone pointed out that reopening the right browser tab doesn&amp;#x27;t help much if you still can&amp;#x27;t remember what you meant to do with it—and that a short return note (like a reminder to reply to a pricing objection) would be more useful than a perfectly restored window.&lt;br&gt;&lt;br&gt;ContextFlow already let you leave a note when switching away, but you had to open the app afterward to see it. Now the note box asks &amp;quot;What&amp;#x27;s next?&amp;quot; as you leave, and the note you left pops up on the corner card when you switch back (including via Park/Resume).&lt;br&gt;&lt;br&gt;What it does&lt;br&gt;&lt;br&gt;ContextFlow is a free, open-source (MIT / Apache-2.0) Windows 10/11 workspace switcher built with Rust, Tauri, and React. Everything stays local in SQLite—no account, no cloud, no telemetry.&lt;br&gt;&lt;br&gt;Press Ctrl+Alt+W, type a few letters of a workspace name, and press Enter (or set a per-workspace hotkey with F2, or use a desktop shortcut). Your current desk is saved and minimized to the taskbar rather than closed, and the other workspace comes back in place:&lt;br&gt;&lt;br&gt;Chrome &amp;amp; Edge: tabs, pinned tabs, tab groups, and profiles&lt;br&gt;&lt;br&gt;Dev tools &amp;amp; files: VS Code folders, Visual Studio solutions, JetBrains projects, and File Explorer folders&lt;br&gt;&lt;br&gt;Windows Terminal: tabs and working folders (optional PowerShell hook for cd tracking)&lt;br&gt;&lt;br&gt;Also included: layout preview before switching (optional local window pictures are off by default), snapshot history/compare, opt-in local Word/Excel/PowerPoint reopen, Focus rules to close chosen distractions, and per-workspace start/stop commands&lt;br&gt;&lt;br&gt;Caveats&lt;br&gt;&lt;br&gt;Windows 10/11 only.&lt;br&gt;&lt;br&gt;Unsigned installer: Windows SmartScreen warns (More info → Run anyway); SHA256SUMS.txt is on Releases, or you can build from source.&lt;br&gt;&lt;br&gt;Browser extension is installed by hand: it isn&amp;#x27;t in the Chrome/Edge store yet, so restoring tabs requires loading it unpacked once (ContextFlow opens the extension folder from Settings).&lt;br&gt;&lt;br&gt;Unsaved work is never restored: save your files before closing apps or shutting down.&lt;br&gt;&lt;br&gt;AI disclosure: AI coding agents (Claude, ChatGPT, and Gemini) were used heavily to write and test the code under my direction.&lt;br&gt;&lt;br&gt;GitHub: https://github.com/MaxMil45/ContextFlow&lt;br&gt;&lt;br&gt;When you get pulled off a task and come back hours later, what slows you down more—reopening the apps and tabs, or remembering what you were about to do next? &lt;a href="https://github.com/MaxMil45/ContextFlow"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz3xd9/contextflow_a_local_windows_workspace_switcher/"/>
+    <published>2027-01-01T20:26:42.659000+00:00</published>
   </entry>
 </feed>
