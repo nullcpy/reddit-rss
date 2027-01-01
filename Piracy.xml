@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2026-12-31T23:34:06.124000+00:00</updated>
+  <updated>2027-01-01T00:12:49.946000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yyhpgt/live_feeds_for_cnn_tonight/</id>
+    <title>Live feeds for CNN tonight?</title>
+    <updated>2027-01-01T00:12:49.946000+00:00</updated>
+    <author>
+      <name>/u/Upstairs-Chicken592</name>
+    </author>
+    <content type="html">Wanna see Andy and Andy :/ help me out please</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yyhpgt/live_feeds_for_cnn_tonight/"/>
+    <published>2027-01-01T00:12:49.946000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yyhcvs/my_country_starting_antipiracy_laws_mexico/</id>
+    <title>my country starting antipiracy laws (mexico)</title>
+    <updated>2026-12-31T23:57:22.436000+00:00</updated>
+    <author>
+      <name>/u/Kindly-List-1886</name>
+    </author>
+    <content type="html">hi, my country will start doing that on jan 1 and it seems similar to the us and canada but my issue is that because nobody cared about fighting piracy here i never got to learn how to do it correctly (i just went to download a game or a movie/series or software and that&amp;#x27;s it) &lt;br&gt;&lt;br&gt;i read the FAQ about it and from what i understand direct links don&amp;#x27;t usually trigger anything and if i use a vpn i should be fine, and that known distributors are the ones more likely to get hit than the usual person, and that one could just ignore the notices and ask to re-enable the service &lt;br&gt;&lt;br&gt;but i wanted to know what else should i keep into account or not to do and i wonder if you had some tips or knowledge that i didn&amp;#x27;t take into account if that&amp;#x27;s ok</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yyhcvs/my_country_starting_antipiracy_laws_mexico/"/>
+    <published>2026-12-31T23:57:22.436000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yygxz0/fitgirl_wishes_us_all_a_happy_new_year/</id>
     <title>FitGirl wishes us all a Happy New Year</title>
@@ -264,27 +286,5 @@
     <content type="html">I&amp;#x27;ll always prefer print, but lately I&amp;#x27;ve found a lot of things to read I simply can&amp;#x27;t get on paper (until I find a cheap print-on-demand that binds nicely and does really low runs, even 1 of 1). &lt;br&gt;&lt;br&gt;Until then, I&amp;#x27;m looking for an E-Reader. &lt;br&gt;&lt;br&gt;I&amp;#x27;m also looking for something that can reliably turn PDFs into EPubs. (Yes, I know PDF is designed to hold the formatting, but on smaller e-Readers the formatting needs to change to fit the screen size). &lt;br&gt;&lt;br&gt;Any recommendations?</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yxv92k/hardware_recommended_eink_reader/"/>
     <published>2026-12-31T04:46:45.338000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yxtnq7/stuck_at_587_and_confused/</id>
-    <title>Stuck at 58.7% and confused</title>
-    <updated>2026-12-31T03:23:18.030000+00:00</updated>
-    <author>
-      <name>/u/Bruhmcbruhthefirst</name>
-    </author>
-    <content type="html">I&amp;#x27;m using qbittorrent and I&amp;#x27;m stuck at 58.7% for one of my downloads. My seeds usually say 0(10) and peers 0(14) and my download is stalled. I occasionally get my seeds at 1(10) or even my peers at 1(14) but it stays for a few seconds before going back to 0 and I&amp;#x27;m not downloading anything while I&amp;#x27;m seemingly connected to the sources. I have another torrent that&amp;#x27;s downloading fine alongside it. I haven&amp;#x27;t been doing this too long so I don&amp;#x27;t know if it&amp;#x27;s a me problem or a file problem. I tried changing my port number, force re-announce, force download and past that I&amp;#x27;m unsure.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yxtnq7/stuck_at_587_and_confused/"/>
-    <published>2026-12-31T03:23:18.030000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yxs6g0/pirating_on_ps5/</id>
-    <title>Pirating on PS5?</title>
-    <updated>2026-12-31T02:10:00.558000+00:00</updated>
-    <author>
-      <name>/u/squoid_</name>
-    </author>
-    <content type="html">I usually pirate on my PC, but recently I don’t have access to it anymore. I would just stream to my tv, but I enjoy watching movies with my headphones because of the better sound quality and because I don’t want to bother my roommates who go to bed early. Are there any good options for pirating on PS5 that don’t require access to a PC or am I just out of luck?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yxs6g0/pirating_on_ps5/"/>
-    <published>2026-12-31T02:10:00.558000+00:00</published>
   </entry>
 </feed>

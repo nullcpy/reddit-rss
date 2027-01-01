@@ -40,17 +40,6 @@
     <published>2026-12-31T23:42:03.107000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yygyzv/file_chooser_save_as_dialog_shows_me_only_files/</id>
-    <title>File chooser (save as... dialog) shows me only files of a given extension; how can I force it to show all files in certain circumstances?</title>
-    <updated>2026-12-31T23:35:39.857000+00:00</updated>
-    <author>
-      <name>/u/rrdaud</name>
-    </author>
-    <content type="html">When I download a file in Firefox, for instance an .srt subtitle for a movie, xdg-desktop-portal (I suppose) gives me a file chooser dialog, &amp;quot;save as&amp;quot;. All is fine and dandy, since I can then choose where and with whatever name I want to save that file. Alas, I want to save it as exactly the name of the movie file, except for the extension. &lt;br&gt;&lt;br&gt;But the chooser only shows me like .srt files, not .mkv etc. So I have to manually click the filetype chooser to make it show &amp;quot;all files&amp;quot;. I can imagine other situations as well when I would want the file chooser to show a different type of file than the one I am saving, since linux is very wise in treating files in spite of their given extensions. &lt;br&gt;&lt;br&gt;The question, then, is this: where are those defaults stored, and am I able to change them? especifically to force the file chooser under Firefox to always show All Files by default, instead of just the ones alike the one I am trying to save?</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yygyzv/file_chooser_save_as_dialog_shows_me_only_files/"/>
-    <published>2026-12-31T23:35:39.857000+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yyg20n/braseros_being_generally_annoying_main_issue_is/</id>
     <title>Brasero's being generally annoying. Main issue is that it cant burn anyththing at all, but ill list the other problems.</title>
     <updated>2026-12-31T22:45:06.676000+00:00</updated>
@@ -280,5 +269,16 @@
     <content type="html">Hey everybody &lt;br&gt;&lt;br&gt;I need some advice on cloning a drive. I have been using an old mechanical drive temporarily until I can afford a ssd. I am getting a ssd soon and would like to know what is the best way to clone a mechanical drive to a ssd. &lt;br&gt;&lt;br&gt;can I just use DD? &lt;br&gt;&lt;br&gt;Thank you</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yxuzz7/drive_cloning/"/>
     <published>2026-12-31T04:32:59.601000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yxumia/kde_plasma_or_cinnamon/</id>
+    <title>KDE Plasma or Cinnamon?</title>
+    <updated>2026-12-31T04:13:15.579000+00:00</updated>
+    <author>
+      <name>/u/Technical_Rich_3080</name>
+    </author>
+    <content type="html">How does KDE Plasma and Cinnamon stack up to each other? &lt;br&gt;&lt;br&gt;Is it simply a matter of taste or are there other considerations? Are they both Windows-like in the same sense? &lt;br&gt;&lt;br&gt;Is there a significant difference in resource usage? Customization? Settings options?</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxumia/kde_plasma_or_cinnamon/"/>
+    <published>2026-12-31T04:13:15.579000+00:00</published>
   </entry>
 </feed>

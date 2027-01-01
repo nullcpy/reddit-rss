@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2026-12-31T23:35:06.852000+00:00</updated>
+  <updated>2027-01-01T00:11:37.125000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyhop2/mm_freefall_v070_free_localfirst_voice_assistant/</id>
+    <title>Mm Freefall v0.7.0 — free, local-first voice assistant for Burmese speakers</title>
+    <updated>2027-01-01T00:11:37.125000+00:00</updated>
+    <author>
+      <name>/u/hidecard</name>
+    </author>
+    <content type="html">I&amp;#x27;m the maker. Mm Freefall is a free, open-source (MIT) desktop voice assistant for Burmese speakers that runs on your own machine — no account, no subscription, no telemetry.&lt;br&gt;&lt;br&gt;v0.7.0 adds voice on Windows, continuous screen mode (with a private mode), and a docs site: https://hidecard.github.io/mm-freefall/&lt;br&gt;&lt;br&gt;It does push-to-talk voice chat (Whisper + Burmese TTS), vision from your screen, and tools like opening apps, web search, file search, and memory between sessions. Pair it with Ollama for fully local use, or plug in a free API key and it rotates providers on rate limits.&lt;br&gt;&lt;br&gt;Honest limits: it&amp;#x27;s a hobby project with rough edges, and small local models are hit-or-miss on Burmese.&lt;br&gt;&lt;br&gt;Disclosure: this project and this post were made with AI assistance.&lt;br&gt;&lt;br&gt;Feedback and Burmese-language corrections welcome: https://github.com/hidecard/mm-freefall &lt;a href="https://github.com/hidecard/mm-freefall"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyhop2/mm_freefall_v070_free_localfirst_voice_assistant/"/>
+    <published>2027-01-01T00:11:37.125000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yygym2/cerebro_skill_studio_inspect_edit_and_package/</id>
     <title>Cerebro Skill Studio: inspect, edit and package SKILL.md files in the browser (MIT)</title>
@@ -27,16 +38,5 @@
     <content type="html">I wanted a lyric visualizer that actually felt physical instead of the usual smooth glowing text over a blurred album cover, so I spent the last bit building Splat for Windows.&lt;br&gt;&lt;br&gt;The main thing I played with is mixed framerate: the album-art ink background runs smoothly at 60 fps (WebGL2), while the typography and word effects deliberately step &amp;quot;on 3s&amp;quot; at 8 fps so they look like cardstock cutouts pasted onto paper.&lt;br&gt;&lt;br&gt;A few other things it does:&lt;br&gt;&lt;br&gt;Semantic word effects: Words react to what they mean—things like drip/rain, burn/fire, freeze/cold, stitch, cut/break, gold, chaos, etc.—plus color words pull matching swatches.&lt;br&gt;&lt;br&gt;Album-art palettes: Pulls a 5-color palette from the track cover and shifts between light and dark paper polarity.&lt;br&gt;&lt;br&gt;Desktop overlay / live sync: Runs on Tauri v2 + Rust with LRCLIB sync, and has an in-app auto-updater hooked up to GitHub Releases.&lt;br&gt;&lt;br&gt;It’s free, open-source (MIT), and has no ads or accounts.&lt;br&gt;&lt;br&gt;Still tweaking a few of the effects, so if any animation feels distracting or you have a good stress-test song with dense lyrics, let me know. &lt;a href="https://github.com/AwusA/splat"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yygtpp/github_awusasplat_audioreactive_kinetic/"/>
     <published>2026-12-31T23:27:24.540000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yygoy0/time_capsule_drive_use_an_apple_time_capsule_on/</id>
-    <title>Time Capsule Drive: use an Apple Time Capsule on Windows without SMB1 (my free, open-source project)</title>
-    <updated>2026-12-31T23:20:00.330000+00:00</updated>
-    <author>
-      <name>/u/iSteklorez</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yygoy0/time_capsule_drive_use_an_apple_time_capsule_on/"&gt;Time Capsule Drive: use an Apple Time Capsule on Windows without SMB1 (my free, open-source project)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yygoy0/time_capsule_drive_use_an_apple_time_capsule_on/"/>
-    <published>2026-12-31T23:20:00.330000+00:00</published>
   </entry>
 </feed>

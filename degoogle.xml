@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/degoogle/.rss</id>
   <title>r/degoogle</title>
-  <updated>2026-12-31T23:25:13.104000+00:00</updated>
+  <updated>2027-01-01T00:11:38.084000+00:00</updated>
   <link href="https://www.reddit.com/r/degoogle/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/degoogle</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yyhopg/protonvpn_has_no_app_tittle_and_icon_in_android/</id>
+    <title>ProtonVPN Has No App Tittle and Icon in Android Recent Apps Preview</title>
+    <updated>2027-01-01T00:11:38.084000+00:00</updated>
+    <author>
+      <name>/u/rabbitissmall</name>
+    </author>
+    <content type="html">What&amp;#x27;s causing it? Is anybody else experiencing this issue? &lt;br&gt;&lt;br&gt;The App Tittle and Icon are just missing, or is it actually an intended feature?</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yyhopg/protonvpn_has_no_app_tittle_and_icon_in_android/"/>
+    <published>2027-01-01T00:11:38.084000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/degoogle/comments/1yygsb3/how_to_stop_my_photos_and_videos_appearing_in/</id>
     <title>How to stop my photos and videos appearing in Google pictures?</title>
@@ -277,16 +288,5 @@
     <content type="html">Got a new phone after my old one became too old to work with my banking app. It&amp;#x27;s a Samsung A08. &lt;br&gt;&lt;br&gt;Spent all morning removing as many app permissions as possible and uninstalling as many of the default apps as possible and disabling others. &lt;br&gt;&lt;br&gt;I haven&amp;#x27;t added a samsung or google account, and hope I can avoid doing so. &lt;br&gt;&lt;br&gt;Is Aurora a viable alternative to the samsung/google app stores, and can you still securely download and operate apps like banking apps without additional risks? &lt;br&gt;&lt;br&gt;I&amp;#x27;ve heard it&amp;#x27;s down over the last day or two, but my question is for when it is operating as usual.</content>
     <link href="https://www.reddit.com/r/degoogle/comments/1yxzfj0/is_aurora_when_its_not_down_still_safe_and_viable/"/>
     <published>2026-12-31T08:49:15.099000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yxygyo/need_alternatives_what_are_roots/</id>
-    <title>need alternatives + what are roots?</title>
-    <updated>2026-12-31T07:48:16.602000+00:00</updated>
-    <author>
-      <name>/u/trashsoup__frogman</name>
-    </author>
-    <content type="html">urgently need android alternatives for Play Games and Gboard. I&amp;#x27;m also not sure how to transfer my data from Play Games withiut losing my progress in the game. Also, what are roots? please explain like i&amp;#x27;m five and don&amp;#x27;t understand anything... because i don&amp;#x27;t understand anything.</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yxygyo/need_alternatives_what_are_roots/"/>
-    <published>2026-12-31T07:48:16.602000+00:00</published>
   </entry>
 </feed>
