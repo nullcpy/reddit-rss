@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/linuxquestions/.rss</id>
   <title>r/linuxquestions</title>
-  <updated>2027-01-01T18:31:36.630000+00:00</updated>
+  <updated>2027-01-01T18:46:27.274000+00:00</updated>
   <link href="https://www.reddit.com/r/linuxquestions/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/linuxquestions</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yz1jay/linuxonmac/</id>
+    <title>LinuxonMAC</title>
+    <updated>2027-01-01T18:46:27.274000+00:00</updated>
+    <author>
+      <name>/u/Algorithm_Plus0110</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/linuxquestions/comments/1yz1jay/linuxonmac/"&gt;LinuxonMAC&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yz1jay/linuxonmac/"/>
+    <published>2027-01-01T18:46:27.274000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yz16d6/home_tv_turn_an_old_laptop_into_a_linuxpowered/</id>
     <title>Home TV – Turn an old laptop into a Linux-powered Smart TV</title>
@@ -269,16 +280,5 @@
     <content type="html">When I download a file in Firefox, say a .srt subtitle for a movie, it opens a dialog (the file-chooser from xdg-desktop-portal, I assume) that allows me to choose where and with whatever name I want to save that file. Alas, I want to save it with the exact same name as the movie, but the file chooser only shows me like .srt files, not .mkv etc ones, and I must go to a specific setting to make it show all files, and it has to be done every time, for each new file. &lt;br&gt;&lt;br&gt;Where are these defaults and settings stored, and how can I change them so when I download a file the file chooser shows all files by default, and not just the ones with the same extension as the one I&amp;#x27;m saving? &lt;br&gt;&lt;br&gt;BTW, this is using xdg-desktop-portal-gtk, but any solution would be welcome.</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yyh377/file_chooser_save_as_dialog_only_shows_one_type/"/>
     <published>2026-12-31T23:42:03.107000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yyg20n/braseros_being_generally_annoying_main_issue_is/</id>
-    <title>Brasero's being generally annoying. Main issue is that it cant burn anyththing at all, but ill list the other problems.</title>
-    <updated>2026-12-31T22:45:06.676000+00:00</updated>
-    <author>
-      <name>/u/hulloiliketrucks</name>
-    </author>
-    <content type="html">So the main thing is when I actually try burning the disk itself, it just hangs on the &amp;quot;Writing CD Text Information&amp;quot; forever. It has not proceeded past this point, ever. &lt;br&gt;&lt;br&gt;I can hear the drive whirring and spinning the disk around, but no actual burning happens. &lt;br&gt;&lt;br&gt;Number 2: &amp;quot;Error while burning disk&amp;quot;&lt;br&gt;This one kind of has me pointing the blame towards the CD&amp;#x27;s themselves, since a similar error happened back on windows on disks that were either completely borked or could only burn up to a certain amount before it failed. But 4 disks so far with errors? Failures are expected with these old disks, but normally id get a good disk by number 2 or 3. &lt;br&gt;&lt;br&gt;Number 3, the program says the CD&amp;#x27;s i have only have about 25 minutes of playtime, despite them having 80. It still proceeds into the menu for burning without any errors, so i dont know what the clue with that is. &lt;br&gt;&lt;br&gt;And number 4, I can&amp;#x27;t burn at a lower speed. It only has 24x or full speed. &lt;br&gt;&lt;br&gt;I know that for most modern stereos that&amp;#x27;s not an issue but my boombox was made in the stone age and doesn&amp;#x27;t play nice with anything burned more than maybe 4 or 5. &lt;br&gt;&lt;br&gt;Is it my drive causing these issues? I&amp;#x27;m just mostly confused atp. &lt;br&gt;&lt;br&gt;I guess its not that dire since I can just borrow my sisters windows laptop if push comes to shove, but i&amp;#x27;d like this sorted.</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyg20n/braseros_being_generally_annoying_main_issue_is/"/>
-    <published>2026-12-31T22:45:06.676000+00:00</published>
   </entry>
 </feed>

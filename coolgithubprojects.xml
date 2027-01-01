@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2027-01-01T18:24:40.288000+00:00</updated>
+  <updated>2027-01-01T18:32:19.605000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz10b8/i_made_a_free_open_source_frame_generation_app/</id>
-    <title>I made a free, open source frame generation app for Windows, and it's out now</title>
-    <updated>2027-01-01T18:24:40.288000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz16zu/bava_free_desktop_app_to_write_notes_and_draw/</id>
+    <title>bava - free desktop app to write notes and draw diagrams side by side, saved as markdown files</title>
+    <updated>2027-01-01T18:32:19.605000+00:00</updated>
     <author>
-      <name>/u/Accurate_Event_4590</name>
+      <name>/u/TeneshVignesan</name>
     </author>
-    <content type="html">Hi everyone,&lt;br&gt;&lt;br&gt;I have been working on Tween, a free frame generation app for Windows 10 and 11. It draws extra frames between the real ones so games look smoother.&lt;br&gt;&lt;br&gt;What it does:&lt;br&gt;&lt;br&gt;- Works from outside the game, in windowed or borderless mode. Nothing is injected into the game.&lt;br&gt;&lt;br&gt;- x2, x3, x4, or a target FPS&lt;br&gt;&lt;br&gt;- A smooth mode and a low delay mode&lt;br&gt;&lt;br&gt;- A small motion model that runs on your graphics card, not tied to one brand&lt;br&gt;&lt;br&gt;Anti-cheat rules differ per game, so check before using it online&lt;br&gt;&lt;br&gt;It&amp;#x27;s out now and open source: https://tweenfps.app &lt;a href="https://github.com/Twelex/Tween"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz10b8/i_made_a_free_open_source_frame_generation_app/"/>
-    <published>2027-01-01T18:24:40.288000+00:00</published>
+    <content type="html">I liked eraser.io for having notes and diagram side by side but couldn&amp;#x27;t pay for it, so I built my own. It&amp;#x27;s called bava.&lt;br&gt;&lt;br&gt;- every page has a canvas next to it, and both are saved in one markdown file, so you can keep it in git&lt;br&gt;&lt;br&gt;- you can write D2 code and it becomes normal shapes you can move and edit&lt;br&gt;&lt;br&gt;- SQL tables, UML classes, arrows that stay attached when you move things&lt;br&gt;&lt;br&gt;- export to PDF, PNG and SVG&lt;br&gt;&lt;br&gt;- works offline, no account and no telemetry&lt;br&gt;&lt;br&gt;Built with Go, Wails v3, Svelte 5 and Konva. Apache-2.0, works on mac, windows and linux.&lt;br&gt;&lt;br&gt;I want to be honest, the code is heavily written by AI (Claude Code). I did the research and made the decisions on what to build and how it should work.&lt;br&gt;&lt;br&gt;First version came out on december 26, so you may find bugs. Mac and windows will show a warning when you open it first time, because i didn&amp;#x27;t pay for the certificate.&lt;br&gt;&lt;br&gt;https://github.com/tharabyte/bava&lt;br&gt;&lt;br&gt;Can you try it and tell me if you&amp;#x27;d keep using it, and if not, why? Issues on GitHub are welcome too. &lt;a href="https://github.com/tharabyte/bava"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz16zu/bava_free_desktop_app_to_write_notes_and_draw/"/>
+    <published>2027-01-01T18:32:19.605000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz0afs/i_built_a_tool_that_cleans_up_after_ai_coding/</id>

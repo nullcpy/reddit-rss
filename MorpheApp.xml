@@ -2,10 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/MorpheApp/.rss</id>
   <title>r/MorpheApp</title>
-  <updated>2027-01-01T18:26:35.003000+00:00</updated>
+  <updated>2027-01-01T18:41:48.787000+00:00</updated>
   <link href="https://www.reddit.com/r/MorpheApp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/MorpheApp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yz1f93/cant_create_a_parent_comment_or_reply_to_parent/</id>
+    <title>Can't create a parent comment or reply to parent comments in YouTube Morphe.</title>
+    <updated>2027-01-01T18:41:48.787000+00:00</updated>
+    <author>
+      <name>/u/Remarkable_Breath545</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/np82rdyv15bi1.png" alt="Can&amp;#x27;t create a parent comment or reply to parent comments in YouTube Morphe." loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yz1f93"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yz1f93/cant_create_a_parent_comment_or_reply_to_parent/"/>
+    <link href="https://i.redd.it/np82rdyv15bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/sa9tct1w15bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-01T18:41:48.787000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/MorpheApp/comments/1yz1205/instagram_patches_source/</id>
     <title>Instagram patches - source?</title>
@@ -300,16 +313,5 @@
     <link href="https://i.redd.it/sw3byzk7a2bi1.png" rel="enclosure" type="image/png"/>
     <link href="https://i.redd.it/5scc3es7a2bi1.png" rel="enclosure" type="image/png"/>
     <published>2027-01-01T09:23:08.620000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yyqe9l/help_me_find_a_gboard_app_patch_that_allows/</id>
-    <title>Help me find a GBoard app patch that allows autocorrect on the “Alphabet layout” (yes, it exists)</title>
-    <updated>2027-01-01T09:15:25.430000+00:00</updated>
-    <author>
-      <name>/u/Gravity4789</name>
-    </author>
-    <content type="html">So basically, the “Alphabet” layout is identical to the normal English QWERTY layout, except that it has more diacritic options. The catch is autocorrect doesn&amp;#x27;t apply, while swipe to type and suggestions do. &lt;br&gt;&lt;br&gt;p.s. I also want holding/swiping the w key to type a forward slash instead of the stupid backslash…</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyqe9l/help_me_find_a_gboard_app_patch_that_allows/"/>
-    <published>2027-01-01T09:15:25.430000+00:00</published>
   </entry>
 </feed>

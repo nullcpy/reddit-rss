@@ -2,10 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2027-01-01T18:23:44.009000+00:00</updated>
+  <updated>2027-01-01T18:38:32.447000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yz1cec/breakdown_clearing_up_the_avengers_doomsday_leak/</id>
+    <title>[Breakdown] Clearing up the Avengers: Doomsday leak confusion — what's real, what's mislabeled, and whether the 4K is an AI upscale (with native frame &amp; MediaInfo checks)</title>
+    <updated>2027-01-01T18:38:32.447000+00:00</updated>
+    <author>
+      <name>/u/The_umm-who-_-</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/dln06a6915bi1.jpeg" alt="[Breakdown] Clearing up the Avengers: Doomsday leak confusion — what&amp;#x27;s real, what&amp;#x27;s mislabeled, and whether the 4K is an AI upscale (with native frame &amp;amp; MediaInfo checks)" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yz1cec"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yz1cec/breakdown_clearing_up_the_avengers_doomsday_leak/"/>
+    <link href="https://i.redd.it/dln06a6915bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/jyf9u1f915bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/cqxrcsl915bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/e0ol1ts915bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/xmgz78z915bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/k6108xha15bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/mcdq14na15bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/5suixosa15bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/flarr6xa15bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/3w81d30b15bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T18:38:32.447000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yz1ay6/downloading_movies_on_ipad/</id>
+    <title>Downloading movies on ipad?</title>
+    <updated>2027-01-01T18:36:50.732000+00:00</updated>
+    <author>
+      <name>/u/AbooTea_</name>
+    </author>
+    <content type="html">I want to download movies on ipad for traveling, but I&amp;#x27;m not able to find reliable sources</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yz1ay6/downloading_movies_on_ipad/"/>
+    <published>2027-01-01T18:36:50.732000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yz0zja/anywhere_to_get_passes_content_or_easy_way_to/</id>
     <title>Anywhere to get Passes content or easy way to download from there?</title>
@@ -16,18 +48,6 @@
     <content type="html">Hi all, &lt;br&gt;&lt;br&gt;I&amp;#x27;m currently looking to find a website that share Passes content similar to Pawchive. &lt;br&gt;&lt;br&gt;Additionally, is there a workaround to downloading pictures/whole profiles of accounts you have subscriptions too? It&amp;#x27;s currently a massive pain in the ass trying to screenshot everything.</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yz0zja/anywhere_to_get_passes_content_or_easy_way_to/"/>
     <published>2027-01-01T18:23:44.009000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yz0ygs/gonna_keep_seeding_this_one/</id>
-    <title>Gonna keep seeding this one!</title>
-    <updated>2027-01-01T18:22:31.632000+00:00</updated>
-    <author>
-      <name>/u/The_umm-who-_-</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/whiiypzfy4bi1.jpeg" alt="Gonna keep seeding this one!" loading="lazy"&gt; &lt;a href="https://i.redd.it/whiiypzfy4bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yz0ygs/gonna_keep_seeding_this_one/"/>
-    <link href="https://i.redd.it/whiiypzfy4bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2027-01-01T18:22:31.632000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yyztd9/is_their_a_repository_for_switch_1_game_update/</id>
@@ -275,16 +295,5 @@
     <content type="html">I need to dig for old stuff that has been deleted by the artist themselves for various reasons (uncesored stuff deleted from fanbox, password protected stuff no longer distributed, etc) so I can complete a few of my archives. &lt;br&gt;&lt;br&gt;Are there alternatives to these?</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yyngi1/other_sites_like_f95zonepawchive_for/"/>
     <published>2027-01-01T06:02:19.242000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yylqrf/itchiogumroad_scraper/</id>
-    <title>Itch.io/gumroad scraper?</title>
-    <updated>2027-01-01T04:14:24.057000+00:00</updated>
-    <author>
-      <name>/u/Icy-Log-567</name>
-    </author>
-    <content type="html">I’ve been looking for a scraper/downloader for either/and itch.io and gumroad. Does anyone know any? (I’ve tried pawchive and kem ono (yes Ik it’s broken), but I can’t find them there). Any help would be appreciated, thanks!</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yylqrf/itchiogumroad_scraper/"/>
-    <published>2027-01-01T04:14:24.057000+00:00</published>
   </entry>
 </feed>

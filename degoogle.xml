@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/degoogle/.rss</id>
   <title>r/degoogle</title>
-  <updated>2027-01-01T18:23:47.007000+00:00</updated>
+  <updated>2027-01-01T18:44:38.597000+00:00</updated>
   <link href="https://www.reddit.com/r/degoogle/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/degoogle</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yz1hq5/how_to_remove_ask_gemini_from_context_menu_of/</id>
+    <title>How to remove 'Ask Gemini' from context menu of selected text in any app?</title>
+    <updated>2027-01-01T18:44:38.597000+00:00</updated>
+    <author>
+      <name>/u/SiSRT</name>
+    </author>
+    <content type="html">I have degoogled my Android 15 phone quite a bit. Only thing left is:&lt;br&gt;&lt;br&gt;Google PlayStore&lt;br&gt;&lt;br&gt;phone connected to a google account&lt;br&gt;&lt;br&gt;I have uninstalled/deactivated many default Google Apps or dont even use them. &lt;br&gt;&lt;br&gt;I don&amp;#x27;t have Google Gemini installed! &lt;br&gt;&lt;br&gt;But in every App where I can select a text (say for copy purpose) the context menu does show a &amp;#x27;Ask Gemini&amp;#x27; - even in my Online Banking App!&lt;br&gt;&lt;br&gt;How can I disable that option?&lt;br&gt;&lt;br&gt;Why is it there even if I dont have Gemini installed nor a Gemini Account?&lt;br&gt;&lt;br&gt;Can I somehow replace that option with &amp;#x27;Ask/Search DuckDuckGo&amp;#x27;?&lt;br&gt;&lt;br&gt;Is that option ist a privacy issue?&lt;br&gt;&lt;br&gt;Thank you</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yz1hq5/how_to_remove_ask_gemini_from_context_menu_of/"/>
+    <published>2027-01-01T18:44:38.597000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/degoogle/comments/1yz0zkp/wm_keyboard/</id>
     <title>Wm keyboard</title>
@@ -13,7 +24,7 @@
     <author>
       <name>/u/Extra3-</name>
     </author>
-    <content type="html">I downloaded the no internet version of WMkeyboard and I want to use romanized urdu for swipe typing and voice typing &amp;quot;locally&amp;quot; if that&amp;#x27;s possible if so how? &lt;br&gt;&lt;br&gt;(Note: I am quite slow so I would appreciate a step by step guide, thanks!)</content>
+    <content type="html">I downloaded the no internet version of WMkeyboard and I want to use romanized urdu for swipe typing and voice typing &amp;quot;locally&amp;quot; if that&amp;#x27;s possible if so how? &lt;br&gt;&lt;br&gt;(Note: I am bit slow so I would appreciate a step by step guide, thanks!)</content>
     <link href="https://www.reddit.com/r/degoogle/comments/1yz0zkp/wm_keyboard/"/>
     <published>2027-01-01T18:23:47.007000+00:00</published>
   </entry>
@@ -27,16 +38,5 @@
     <content type="html">(...)&lt;br&gt;&lt;br&gt;To juice Gemini’s growth, Google decided it was time to “go big” on AI for kids “to get to the top of mind early” for this population of future users, according to internal company communications. Executives would allegedly go on to fast-track the launch of a version of Gemini for kids under 13, in some cases explicitly denying employees’ attempts to add safety features. Central to the launch strategy was reducing the barriers between kids and Gemini, which included taking away parents and teachers’ ability to initially consent to their children and students using the new technology.&lt;br&gt;&lt;br&gt;(...)&lt;br&gt;&lt;br&gt;Of course, 1 billion is peanuts for them. Unfortunately. &lt;a href="https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/degoogle/comments/1yyxdfe/google_treated_consent_as_a_speed_bump_in_the_ai/"/>
     <published>2027-01-01T15:51:57.233000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yywl4s/morphe_app/</id>
-    <title>Morphe app.</title>
-    <updated>2027-01-01T15:15:55.321000+00:00</updated>
-    <author>
-      <name>/u/Soft-Current-3816</name>
-    </author>
-    <content type="html">What is you guys opinion of morphe modded apps as a viable alternative to try and degoogle?</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yywl4s/morphe_app/"/>
-    <published>2027-01-01T15:15:55.321000+00:00</published>
   </entry>
 </feed>

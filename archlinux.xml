@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/archlinux/.rss</id>
   <title>r/archlinux</title>
-  <updated>2027-01-01T14:18:12.951000+00:00</updated>
+  <updated>2027-01-01T18:44:47.302000+00:00</updated>
   <link href="https://www.reddit.com/r/archlinux/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/archlinux</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1yz1hue/knaiqua_wayland_mac_os_x_102_jaguar_styled/</id>
+    <title>Knaiqua - Wayland Mac OS X 10.2 Jaguar Styled Desktop for Arch Linux [AUR]</title>
+    <updated>2027-01-01T18:44:47.302000+00:00</updated>
+    <author>
+      <name>/u/shawn_blackk</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/archlinux/comments/1yz1hue/knaiqua_wayland_mac_os_x_102_jaguar_styled/"&gt;Knaiqua - Wayland Mac OS X 10.2 Jaguar Styled Desktop for Arch Linux [AUR]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yz1hue/knaiqua_wayland_mac_os_x_102_jaguar_styled/"/>
+    <published>2027-01-01T18:44:47.302000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/archlinux/comments/1yyvdft/after_much_deliberation_i_choose_arch_to_be_my/</id>
     <title>After much deliberation i choose arch to be my next distro</title>
@@ -269,16 +280,5 @@
     <content type="html">I recently started working on my own terminal. Which one would you focus on, do people even use the &amp;quot;advanced&amp;quot; features which are available in a terminal?</content>
     <link href="https://www.reddit.com/r/archlinux/comments/1ywbjj5/aesthetics_or_function_which_do_you_value_in_a/"/>
     <published>2026-12-29T09:11:15.956000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/archlinux/comments/1yvz9fi/i_want_to_buy_a_laptop_to_tinker_with_arch_as/</id>
-    <title>I want to buy a laptop to tinker with arch as much as i want, what is the min requirement i should look for Arch+KDE machine</title>
-    <updated>2026-12-28T22:46:17.334000+00:00</updated>
-    <author>
-      <name>/u/Clausab</name>
-    </author>
-    <content type="html">I live in Morocco and the used computers scene is not very cheap and i want to buy a laptop to install arch with KDE, what is the minimum requirements so that arch+kde works well?</content>
-    <link href="https://www.reddit.com/r/archlinux/comments/1yvz9fi/i_want_to_buy_a_laptop_to_tinker_with_arch_as/"/>
-    <published>2026-12-28T22:46:17.334000+00:00</published>
   </entry>
 </feed>
