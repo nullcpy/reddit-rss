@@ -2,10 +2,24 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/degoogle/.rss</id>
   <title>r/degoogle</title>
-  <updated>2027-01-01T22:28:27.022000+00:00</updated>
+  <updated>2027-01-01T22:56:14.896000+00:00</updated>
   <link href="https://www.reddit.com/r/degoogle/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/degoogle</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yz7azb/google_what_are_u_tryin_to_hide_exactly/</id>
+    <title>Google.. what are u tryin to hide exactly ?</title>
+    <updated>2027-01-01T22:56:14.896000+00:00</updated>
+    <author>
+      <name>/u/elansky89</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/2rjvifa9b6bi1.jpeg" alt="Google.. what are u tryin to hide exactly ?" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yz7azb"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yz7azb/google_what_are_u_tryin_to_hide_exactly/"/>
+    <link href="https://i.redd.it/2rjvifa9b6bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/riv9e3o9b6bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/qvc82xv9b6bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T22:56:14.896000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/degoogle/comments/1yz6owa/how_i_moved_my_phone_photos_off_google_photos_to/</id>
     <title>How I moved my phone photos off Google Photos to Immich on an old PC</title>
@@ -262,7 +276,7 @@
     <author>
       <name>/u/fsnufan</name>
     </author>
-    <content type="html">Apps that don&amp;#x27;t -use google or google play services -not run or owned or benefit big tech -not self hosted (e.g location sharing) -are most similar to typical main stream options in terms of functionality an easeof use -no trackers &lt;br&gt;&lt;br&gt;I like or am using Graphene (OS) Brave (browser) Tidal (music, tried Boomplay, Audiosmack, and Bandcamp as well) Here we go (maps) A Better Route Planner (maps for EV) Proton (email) Aurora (Play Store) Futo (Speech to Text) Graphene (Text to Speech) Beatfile/Audile (music recognition) Open Camera Morphe (exploring this app for Reddit) Smartube (for YouTube client, tried libretube and freetube as well but they don&amp;#x27;t seem to work great) Loops (Tic Toc/Instagram) Other for social media - PeerTube, Pixelfed, Tusky, Mastadon</content>
+    <content type="html">Apps that don&amp;#x27;t -use google or google play services -not run or owned or benefit big tech -not self hosted (e.g location sharing) -are most similar to typical main stream options in terms of functionality an easeof use -no trackers &lt;br&gt;&lt;br&gt;I like or am using *Graphene (OS) *Brave (browser) *Tidal (music, tried Boomplay, *Audiosmack, and Bandcamp as well) *Here we go (maps) *A Better Route Planner (maps for EV) *Proton (email) *Aurora (Play Store) *Futo (Speech to Text) *Graphene (Text to Speech) *Beatfind/Audile (music recognition) Open Camera *Morphe (exploring this app for Reddit) *Smartube (for YouTube client, tried libretube and freetube as well but they don&amp;#x27;t seem to work great) *Loops (Tic Toc/Instagram) *Other for social media - PeerTube, Pixelfed, Tusky, Mastadon *Grid (Location sharing - doesn&amp;#x27;t really work)</content>
     <link href="https://www.reddit.com/r/degoogle/comments/1yyjhc9/what_are_your_favorite_apps/"/>
     <published>2027-01-01T01:56:50.265000+00:00</published>
   </entry>
@@ -287,16 +301,5 @@
     <content type="html">What&amp;#x27;s causing it? Is anybody else experiencing this issue? &lt;br&gt;&lt;br&gt;The App Tittle and Icon are just missing, or is it actually an intended feature?</content>
     <link href="https://www.reddit.com/r/degoogle/comments/1yyhopg/protonvpn_has_no_app_tittle_and_icon_in_android/"/>
     <published>2027-01-01T00:11:38.084000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yygsb3/how_to_stop_my_photos_and_videos_appearing_in/</id>
-    <title>How to stop my photos and videos appearing in Google pictures?</title>
-    <updated>2026-12-31T23:25:13.104000+00:00</updated>
-    <author>
-      <name>/u/A_circle_of_crows</name>
-    </author>
-    <content type="html">I am trying to de-google, and I&amp;#x27;m starting by getting all my pictures and videos off of Google pictures. Just yesterday I emptied my entire account, nothing left. Then I went in both the Google picture app and my normal photo app and disabled my camera getting saved to google pics. But behold, all pictures I took this evening are in my google pics app. How? Why? If I de-install it, will that stop it? &lt;br&gt;&lt;br&gt;I didn&amp;#x27;t de-install it because I was a bit scared that my pics would still end up there, only I wouldn&amp;#x27;t be able to check. &lt;br&gt;&lt;br&gt;Edit: when I go into my settings I don&amp;#x27;t even see Google pics as an App. How will I get it off of my phone if it&amp;#x27;s not officially installed? I hate this. No matter if I disable backup, disable sync, tell both google pics and my Gallery app to not interact, all my pics are in google pics.</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yygsb3/how_to_stop_my_photos_and_videos_appearing_in/"/>
-    <published>2026-12-31T23:25:13.104000+00:00</published>
   </entry>
 </feed>

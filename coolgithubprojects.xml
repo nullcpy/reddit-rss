@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2027-01-01T22:31:38.496000+00:00</updated>
+  <updated>2027-01-01T22:44:44.604000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz71rn/doxa_libre_selfhosted_play_books_without_google/</id>
+    <title>Doxa Libre: Self-Hosted Play Books without Google</title>
+    <updated>2027-01-01T22:44:44.604000+00:00</updated>
+    <author>
+      <name>/u/RamIsMyWife</name>
+    </author>
+    <content type="html">Aloha, I&amp;#x27;ve always liked the interaction pattern of Play Books, the way TTS works in it, the animations, etc. But I&amp;#x27;ve been trying to get away from Google. So I hard-forked Episteme Reader, refactored, optimized, and debugged the hell out of it, improved the interface dramatically, built some neat heuristic tools, tore out WebKit by the roots, and built a Gitolite-inspired daemonless server that works completely over SSH alone.&lt;br&gt;&lt;br&gt;All you need is a shell, and the friendly Cloud Librarian Doxa-tan will hop in and get your library set up!&lt;br&gt;&lt;br&gt;Once you&amp;#x27;ve set up your library, you can invite your family, friends, dogs, cats, snakes, and even strangers with a single QR code invitation. You can even invite your own devices to synchronize your personal notes, highlights, and bookmarks as well as have your entire e-library available on-demand with full deduplication. It&amp;#x27;s so simple even a trilobyte could do it!&lt;br&gt;&lt;br&gt;Also, I mentioned refactoring Episteme and bugfixing the crap out of it. All told, I removed tens of thousands of lines of code while adding tons of new features, an AOSP-16-inspired quick-settings shade, ported the high-speed overview mode from Play Books, built a new sentence splitter extending ICU, developed a heuristic to keep footnote references and other annoying superscripts out of your ears!&lt;br&gt;&lt;br&gt;Github — Benchmarks — Cloud Library Spec&lt;br&gt;&lt;br&gt;I really hope you&amp;#x27;ll come by and give me a piece of your mind.&lt;br&gt;&lt;br&gt;Also, it&amp;#x27;s free as in free beer! My own personal contributions are licensed under CC0, so you can even steal all of my improvements without credit! Good luck!&lt;br&gt;&lt;br&gt;Disclosure: Oh, right, I used AI to refactor the crap out of Episteme because it was a really rough codebase. &lt;a href="https://github.com/fpqc/doxa"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz71rn/doxa_libre_selfhosted_play_books_without_google/"/>
+    <published>2027-01-01T22:44:44.604000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz6rhh/strand_update_v20270101/</id>
     <title>Strand update v2027-01-01</title>
@@ -16,17 +27,6 @@
     <content type="html">Java source scanner - strand scan --lang java via tree-sitter-java, with package/import/supertype resolution, wildcard + static imports, and synthetic jpkg: package nodes.&lt;br&gt;&lt;br&gt;Monorepo-aware scanning - strand monorepo detects packages by manifest (npm, cargo, pyproject, go.mod, pubspec, Package.swift), partitions sources per package, and emits per-package .strand graphs plus a root monorepo.strand with pkg -&amp;gt; pkg edges from workspace/path/file deps and cross-package imports.&lt;br&gt;&lt;br&gt;LSP shim - strand lsp, a stdio JSON-RPC language server: on didSave it rescans, rebuilds the graph, and publishes diagnostics showing transitive blast radius.&lt;br&gt;&lt;br&gt;Dependabot fixes - serde_json, zbus/zvariant bumped; cargo audit fully clean.&lt;br&gt;&lt;br&gt;Version bumps + publish - all 6 crates patched and published to crates.io.&lt;br&gt;&lt;br&gt;Linux build fix - owned_ttf_parser 0.25.2+ broke ab_glyph; resolved via ab_glyph 0.2.33, which also fixed cargo install strand-gui on Linux for crates.io users.&lt;br&gt;&lt;br&gt;Windows smoke fix - unzip missing on Git Bash runners; zips now extract via PowerShell Expand-Archive. &lt;a href="https://github.com/Biggest-Bee/Strand"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz6rhh/strand_update_v20270101/"/>
     <published>2027-01-01T22:31:38.496000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz6j73/sirius_shell_a_complete_quickshell_desktop_shell/</id>
-    <title>Sirius Shell, a complete Quickshell desktop shell for Hyprland</title>
-    <updated>2027-01-01T22:21:11.101000+00:00</updated>
-    <author>
-      <name>/u/LooksToSirius</name>
-    </author>
-    <content type="html">Sirius Shell is a complete desktop shell for Hyprland that I built from scratch with Quickshell and QML.&lt;br&gt;&lt;br&gt;It includes: • A capsule bar with eight ready styles, plus a custom style with up to three rows and movable modules • A start menu and one central menu for media, audio, display, network, Bluetooth, weather, calendar and notifications • A launcher, wallpaper picker and theme settings, with a palette that can follow your wallpaper through matugen • A media player with a 96 band analyzer, lyrics and cover art • Notifications, clipboard history, a lock screen, capture tools, desktop icons and widgets • Editable keybinds, eight interface languages and settings with live previews&lt;br&gt;&lt;br&gt;Sirius is free and complete, with no paid tier and no locked features. It is licensed under GPL-3.0.&lt;br&gt;&lt;br&gt;No video because screen recording stutters on my PC, it is literally a PS4 Slim running Arch.&lt;br&gt;&lt;br&gt;GitHub: https://github.com/LooksToSirius/Sirius-Shell Website: https://lookstosirius.github.io/sirius-shell-site/ Discord: https://discord.gg/nSwua24WVe&lt;br&gt;&lt;br&gt;Feedback, bug reports and pull requests are welcome. Thank you for taking a look.&lt;br&gt;&lt;br&gt;Sirius Shell by LooksToSirius. &lt;a href="https://github.com/LooksToSirius/Sirius-Shell"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz6j73/sirius_shell_a_complete_quickshell_desktop_shell/"/>
-    <published>2027-01-01T22:21:11.101000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz6382/i_built_gitshelf_a_native_rust_slint_app_store/</id>
