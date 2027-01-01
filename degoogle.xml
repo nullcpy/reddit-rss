@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/degoogle/.rss</id>
   <title>r/degoogle</title>
-  <updated>2027-01-01T20:34:00.094000+00:00</updated>
+  <updated>2027-01-01T22:28:27.022000+00:00</updated>
   <link href="https://www.reddit.com/r/degoogle/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/degoogle</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yz6owa/how_i_moved_my_phone_photos_off_google_photos_to/</id>
+    <title>How I moved my phone photos off Google Photos to Immich on an old PC</title>
+    <updated>2027-01-01T22:28:27.022000+00:00</updated>
+    <author>
+      <name>/u/KellysWorkbench</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/6f2l0i0966bi1.jpeg" alt="How I moved my phone photos off Google Photos to Immich on an old PC" loading="lazy"&gt; &lt;a href="https://i.redd.it/6f2l0i0966bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yz6owa/how_i_moved_my_phone_photos_off_google_photos_to/"/>
+    <link href="https://i.redd.it/6f2l0i0966bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T22:28:27.022000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/degoogle/comments/1yz43cs/meta_demetas_itself/</id>
     <title>Meta DeMeta's itself</title>
@@ -286,20 +298,5 @@
     <content type="html">I am trying to de-google, and I&amp;#x27;m starting by getting all my pictures and videos off of Google pictures. Just yesterday I emptied my entire account, nothing left. Then I went in both the Google picture app and my normal photo app and disabled my camera getting saved to google pics. But behold, all pictures I took this evening are in my google pics app. How? Why? If I de-install it, will that stop it? &lt;br&gt;&lt;br&gt;I didn&amp;#x27;t de-install it because I was a bit scared that my pics would still end up there, only I wouldn&amp;#x27;t be able to check. &lt;br&gt;&lt;br&gt;Edit: when I go into my settings I don&amp;#x27;t even see Google pics as an App. How will I get it off of my phone if it&amp;#x27;s not officially installed? I hate this. No matter if I disable backup, disable sync, tell both google pics and my Gallery app to not interact, all my pics are in google pics.</content>
     <link href="https://www.reddit.com/r/degoogle/comments/1yygsb3/how_to_stop_my_photos_and_videos_appearing_in/"/>
     <published>2026-12-31T23:25:13.104000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yyfto1/redmi_note_4_snapdragon_android_17_vanilla_build/</id>
-    <title>Redmi Note 4 Snapdragon, Android 17 vanilla build</title>
-    <updated>2026-12-31T22:32:08.428000+00:00</updated>
-    <author>
-      <name>/u/Orange_Kittens7172</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/mojyezt12zai1.png" alt="Redmi Note 4 Snapdragon, Android 17 vanilla build" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yyfto1"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yyfto1/redmi_note_4_snapdragon_android_17_vanilla_build/"/>
-    <link href="https://i.redd.it/mojyezt12zai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/p0sbdu122zai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/amwcpy822zai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/zvdgh6g22zai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-31T22:32:08.428000+00:00</published>
   </entry>
 </feed>

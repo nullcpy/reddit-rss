@@ -2,10 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2027-01-01T21:40:32.850000+00:00</updated>
+  <updated>2027-01-01T21:59:32.033000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yz61l4/does_anyone_have_this/</id>
+    <title>Does anyone have this?</title>
+    <updated>2027-01-01T21:59:32.033000+00:00</updated>
+    <author>
+      <name>/u/No_Afternoon3387</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/50orv3o516bi1.png" alt="Does anyone have this?" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yz61l4"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yz61l4/does_anyone_have_this/"/>
+    <link href="https://i.redd.it/50orv3o516bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/4d2k04o516bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-01T21:59:32.033000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yz5mi1/notification_issues/</id>
     <title>Notification issues</title>
@@ -279,16 +292,5 @@
     <link href="https://www.reddit.com/r/whatsapp/comments/1yy82ah/whatsapp_api_tier_upgrade_stuck_at_2k_since/"/>
     <link href="https://i.redd.it/45jq3d1n9xai1.png" rel="enclosure" type="image/png"/>
     <published>2026-12-31T16:31:05.591000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yy6cde/whatsapp_last_seen_issue/</id>
-    <title>whatsapp last seen issue</title>
-    <updated>2026-12-31T15:16:37.626000+00:00</updated>
-    <author>
-      <name>/u/Chance-Ocelot2501</name>
-    </author>
-    <content type="html">my frnd saw my text today at 4.40 pm on whatsapp which i sent earlier. but her last seen still showing &amp;quot;last seen Mon 11.28 am&amp;quot; &lt;br&gt;&lt;br&gt;This has happened 1–2 times... but whenever she messages me, the last seen updates correctly. However, once earlier and today this happened. What could be the reason? &lt;br&gt;&lt;br&gt;edit: She didn&amp;#x27;t reply to me... the message was just seen</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yy6cde/whatsapp_last_seen_issue/"/>
-    <published>2026-12-31T15:16:37.626000+00:00</published>
   </entry>
 </feed>

@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/linuxquestions/.rss</id>
   <title>r/linuxquestions</title>
-  <updated>2027-01-01T21:47:29.484000+00:00</updated>
+  <updated>2027-01-01T22:02:38.425000+00:00</updated>
   <link href="https://www.reddit.com/r/linuxquestions/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/linuxquestions</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yz648z/former_windows_users_which_windows_habit_was_the/</id>
+    <title>Former Windows users: which Windows habit was the hardest to unlearn on Linux?</title>
+    <updated>2027-01-01T22:02:38.425000+00:00</updated>
+    <author>
+      <name>/u/General-Tone-3207</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/linuxquestions/comments/1yz648z/former_windows_users_which_windows_habit_was_the/"&gt;Former Windows users: which Windows habit was the hardest to unlearn on Linux?&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yz648z/former_windows_users_which_windows_habit_was_the/"/>
+    <published>2027-01-01T22:02:38.425000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yz5s2p/what_insanely_light_distro_should_i_get_for_my_15/</id>
     <title>What insanely light distro should i get for my 15 years old laptop just for storing pictures and videos in its hdd</title>
@@ -269,16 +280,5 @@
     <content type="html">Hi.&lt;br&gt;I have been running Mint since april 2024 and I have not once considered to change anything. &lt;br&gt;&lt;br&gt;Seen on diffrent reddits and it seems like changing distro is almost like a must once or twice a year.&lt;br&gt;How often do you folks change distro ?</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yyt8yk/how_often_do_you_change_distro/"/>
     <published>2027-01-01T12:22:00.128000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yyt0m4/linux_as_your_first_operating_system/</id>
-    <title>Linux as your first operating system?</title>
-    <updated>2027-01-01T12:07:40.466000+00:00</updated>
-    <author>
-      <name>/u/Seba813474</name>
-    </author>
-    <content type="html">Hi everyone! &lt;br&gt;&lt;br&gt;I&amp;#x27;ve been reading various opinions about Linux, and I&amp;#x27;m curious if there are people in this community who started their computing journey with Linux. I mean people who didn&amp;#x27;t start with Windows like I did. &lt;br&gt;&lt;br&gt;I&amp;#x27;m also interested in how old you were when you first started using Linux. &lt;br&gt;&lt;br&gt;Best regards!</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyt0m4/linux_as_your_first_operating_system/"/>
-    <published>2027-01-01T12:07:40.466000+00:00</published>
   </entry>
 </feed>

@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2027-01-01T21:44:31.397000+00:00</updated>
+  <updated>2027-01-01T22:31:38.496000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz5pog/openplayx_a_free_opensource_media_player_for/</id>
-    <title>OpenPlayX: a free, open-source media player for Android TV, Apple TV, phones, tablets and desktop</title>
-    <updated>2027-01-01T21:44:31.397000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz6rhh/strand_update_v20270101/</id>
+    <title>Strand update v2027-01-01</title>
+    <updated>2027-01-01T22:31:38.496000+00:00</updated>
     <author>
-      <name>/u/No-Character-2667</name>
+      <name>/u/B33TheCoder</name>
     </author>
-    <content type="html">I solve playback problems for a living, but at home I just wanted one clean player for my own library — so I hand-built the one I&amp;#x27;d always imagined, as a side project. That&amp;#x27;s OpenPlayX. I&amp;#x27;m its developer.&lt;br&gt;&lt;br&gt;It puts Jellyfin, Emby, Plex and plain NAS folders (SMB/WebDAV) into one poster wall, with Continue Watching and resume points synced across devices. Playback is libmpv-based, so MKV/HEVC/AV1, external subtitles and DVD menus just work. Local playback needs no account, and it bundles no content — it&amp;#x27;s only a player for media you already have.&lt;br&gt;&lt;br&gt;There&amp;#x27;s also an optional AI assistant (bring your own model) if you want to find and play things by asking, but the player is complete without it.&lt;br&gt;&lt;br&gt;AI disclosure: I used AI tools while building parts of this project and drafting this post.&lt;br&gt;&lt;br&gt;I&amp;#x27;d love feedback, especially: what server/NAS setup do you run, and what breaks first? Bug reports turn into fixes — that&amp;#x27;s the loop I&amp;#x27;m running. &lt;a href="https://github.com/openplayx/openplayx"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz5pog/openplayx_a_free_opensource_media_player_for/"/>
-    <published>2027-01-01T21:44:31.397000+00:00</published>
+    <content type="html">Java source scanner - strand scan --lang java via tree-sitter-java, with package/import/supertype resolution, wildcard + static imports, and synthetic jpkg: package nodes.&lt;br&gt;&lt;br&gt;Monorepo-aware scanning - strand monorepo detects packages by manifest (npm, cargo, pyproject, go.mod, pubspec, Package.swift), partitions sources per package, and emits per-package .strand graphs plus a root monorepo.strand with pkg -&amp;gt; pkg edges from workspace/path/file deps and cross-package imports.&lt;br&gt;&lt;br&gt;LSP shim - strand lsp, a stdio JSON-RPC language server: on didSave it rescans, rebuilds the graph, and publishes diagnostics showing transitive blast radius.&lt;br&gt;&lt;br&gt;Dependabot fixes - serde_json, zbus/zvariant bumped; cargo audit fully clean.&lt;br&gt;&lt;br&gt;Version bumps + publish - all 6 crates patched and published to crates.io.&lt;br&gt;&lt;br&gt;Linux build fix - owned_ttf_parser 0.25.2+ broke ab_glyph; resolved via ab_glyph 0.2.33, which also fixed cargo install strand-gui on Linux for crates.io users.&lt;br&gt;&lt;br&gt;Windows smoke fix - unzip missing on Git Bash runners; zips now extract via PowerShell Expand-Archive. &lt;a href="https://github.com/Biggest-Bee/Strand"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz6rhh/strand_update_v20270101/"/>
+    <published>2027-01-01T22:31:38.496000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz5cmi/transfuse_a_236_mb_postman_alternative_written_in/</id>
-    <title>Transfuse: a 2.36 MB Postman alternative written in Blood</title>
-    <updated>2027-01-01T21:28:32.740000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz6j73/sirius_shell_a_complete_quickshell_desktop_shell/</id>
+    <title>Sirius Shell, a complete Quickshell desktop shell for Hyprland</title>
+    <updated>2027-01-01T22:21:11.101000+00:00</updated>
     <author>
-      <name>/u/_skris</name>
+      <name>/u/LooksToSirius</name>
     </author>
-    <content type="html">I kept seeing great things about Blood, a new programming language, and wanted to give it a shot. I was also tired of Postman, so I built an alternative to see how small and fast it could be.&lt;br&gt;&lt;br&gt;Postman is 502 MB on my Mac. Transfuse is 2.36 MB, and uses about 52 MB of memory when idle. You don&amp;#x27;t need an account, and each request is a plain .http file you can keep in git.&lt;br&gt;&lt;br&gt;I put it on GitHub this week, and it already has more than 800 stars. I didn&amp;#x27;t expect that.&lt;br&gt;&lt;br&gt;It works on Mac, Windows and Linux, and it&amp;#x27;s MIT licensed.&lt;br&gt;&lt;br&gt;https://github.com/s-kris/transfuse &lt;a href="https://github.com/s-kris/transfuse"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz5cmi/transfuse_a_236_mb_postman_alternative_written_in/"/>
-    <published>2027-01-01T21:28:32.740000+00:00</published>
+    <content type="html">Sirius Shell is a complete desktop shell for Hyprland that I built from scratch with Quickshell and QML.&lt;br&gt;&lt;br&gt;It includes: • A capsule bar with eight ready styles, plus a custom style with up to three rows and movable modules • A start menu and one central menu for media, audio, display, network, Bluetooth, weather, calendar and notifications • A launcher, wallpaper picker and theme settings, with a palette that can follow your wallpaper through matugen • A media player with a 96 band analyzer, lyrics and cover art • Notifications, clipboard history, a lock screen, capture tools, desktop icons and widgets • Editable keybinds, eight interface languages and settings with live previews&lt;br&gt;&lt;br&gt;Sirius is free and complete, with no paid tier and no locked features. It is licensed under GPL-3.0.&lt;br&gt;&lt;br&gt;No video because screen recording stutters on my PC, it is literally a PS4 Slim running Arch.&lt;br&gt;&lt;br&gt;GitHub: https://github.com/LooksToSirius/Sirius-Shell Website: https://lookstosirius.github.io/sirius-shell-site/ Discord: https://discord.gg/nSwua24WVe&lt;br&gt;&lt;br&gt;Feedback, bug reports and pull requests are welcome. Thank you for taking a look.&lt;br&gt;&lt;br&gt;Sirius Shell by LooksToSirius. &lt;a href="https://github.com/LooksToSirius/Sirius-Shell"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz6j73/sirius_shell_a_complete_quickshell_desktop_shell/"/>
+    <published>2027-01-01T22:21:11.101000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz5al9/code_no_work_find_ur_bug/</id>
-    <title>code no work? find ur bug</title>
-    <updated>2027-01-01T21:26:03.979000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz6382/i_built_gitshelf_a_native_rust_slint_app_store/</id>
+    <title>I built GitShelf — a native Rust + Slint app store for GitHub, GitLab, Codeberg, Flathub &amp; AUR (no Electron, built-in README rendering &amp; translation)</title>
+    <updated>2027-01-01T22:01:22.366000+00:00</updated>
     <author>
-      <name>/u/nimbuscr1</name>
+      <name>/u/astro1961</name>
     </author>
-    <content type="html">Runs your project, and when it crashes, tells you why in plain English. It works with Node, Python, and C++. &lt;a href="https://github.com/NimbusCR/codenowork"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz5al9/code_no_work_find_ur_bug/"/>
-    <published>2027-01-01T21:26:03.979000+00:00</published>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yz6382/i_built_gitshelf_a_native_rust_slint_app_store/"&gt;I built GitShelf — a native Rust + Slint app store for GitHub, GitLab, Codeberg, Flathub &amp;amp; AUR (no Electron, built-in README rendering &amp;amp; translation)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz6382/i_built_gitshelf_a_native_rust_slint_app_store/"/>
+    <published>2027-01-01T22:01:22.366000+00:00</published>
   </entry>
 </feed>
