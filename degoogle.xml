@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/degoogle/.rss</id>
   <title>r/degoogle</title>
-  <updated>2027-01-01T00:11:38.084000+00:00</updated>
+  <updated>2027-01-01T01:12:50.717000+00:00</updated>
   <link href="https://www.reddit.com/r/degoogle/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/degoogle</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yyir8p/any_benefit_to_using_alternate_front_end_apps_for/</id>
+    <title>Any benefit to using alternate front end apps for Google services?</title>
+    <updated>2027-01-01T01:12:50.717000+00:00</updated>
+    <author>
+      <name>/u/ava_the_cam_op</name>
+    </author>
+    <content type="html">I&amp;#x27;m pretty new at this and I&amp;#x27;m not too tied to being 100% Google free in every aspect of my life, but I do want to untangle some of my data from Google services and get a little better at privacy. &lt;br&gt;&lt;br&gt;I&amp;#x27;m switching to Proton for my mail/drive/calendar/etc, Fossify for my default samsung apps (clock, notes, gallery, etc), Firefox for my browser app, and looking for alternatives for other apps. &lt;br&gt;&lt;br&gt;However there are some services like Google maps and YouTube that I can&amp;#x27;t find a viable replacement for that actually meets the needs I have for the apps. &lt;br&gt;&lt;br&gt;Is there any benefit to using alternative front end apps for things like Maps and YouTube? Or is it exactly the same privacy wise? &lt;br&gt;&lt;br&gt;Trying to figure out if it&amp;#x27;s marginally better, or just a new coat of paint with no actual benefits whatsoever. &lt;br&gt;&lt;br&gt;(I&amp;#x27;m aware of the irony of asking this on the degoogle sub, but I figured y&amp;#x27;all would know best what the benefits and drawbacks are to these apps.)</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yyir8p/any_benefit_to_using_alternate_front_end_apps_for/"/>
+    <published>2027-01-01T01:12:50.717000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/degoogle/comments/1yyhopg/protonvpn_has_no_app_tittle_and_icon_in_android/</id>
     <title>ProtonVPN Has No App Tittle and Icon in Android Recent Apps Preview</title>
@@ -277,16 +288,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/degoogle/comments/1yy0fk1/which_one_is_better_and_why_installer_xrevived/"&gt;which one is better (and why?) -Installer Xrevived -InstallWithOptions -Other(comments)&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/degoogle/comments/1yy0fk1/which_one_is_better_and_why_installer_xrevived/"/>
     <published>2026-12-31T09:54:49.292000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yxzfj0/is_aurora_when_its_not_down_still_safe_and_viable/</id>
-    <title>Is Aurora (when it's not down) still safe and viable for the only app store on a Samsung?</title>
-    <updated>2026-12-31T08:49:15.099000+00:00</updated>
-    <author>
-      <name>/u/ava_the_cam_op</name>
-    </author>
-    <content type="html">Got a new phone after my old one became too old to work with my banking app. It&amp;#x27;s a Samsung A08. &lt;br&gt;&lt;br&gt;Spent all morning removing as many app permissions as possible and uninstalling as many of the default apps as possible and disabling others. &lt;br&gt;&lt;br&gt;I haven&amp;#x27;t added a samsung or google account, and hope I can avoid doing so. &lt;br&gt;&lt;br&gt;Is Aurora a viable alternative to the samsung/google app stores, and can you still securely download and operate apps like banking apps without additional risks? &lt;br&gt;&lt;br&gt;I&amp;#x27;ve heard it&amp;#x27;s down over the last day or two, but my question is for when it is operating as usual.</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yxzfj0/is_aurora_when_its_not_down_still_safe_and_viable/"/>
-    <published>2026-12-31T08:49:15.099000+00:00</published>
   </entry>
 </feed>

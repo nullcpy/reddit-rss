@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2027-01-01T00:11:37.125000+00:00</updated>
+  <updated>2027-01-01T01:15:52.477000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyit2j/volna_ai_run_lfm317b_locally_on_a_mac_with_faster/</id>
+    <title>Volna AI: run LFM3-1.7B locally on a Mac, with faster prose and much faster repetitive tool calls</title>
+    <updated>2027-01-01T01:15:52.477000+00:00</updated>
+    <author>
+      <name>/u/RadioLast5093</name>
+    </author>
+    <content type="html">Volna AI runs Liquid AI&amp;#x27;s small LFM3 models on your own devices. On a Mac it does chat, tool calls, images and audio. There&amp;#x27;s also a benchmark app for iPhone and Android. The code is free and MIT-licensed.&lt;br&gt;&lt;br&gt;It&amp;#x27;s a patched llama.cpp with speculative decoding: a small draft model guesses a few tokens ahead and the main model checks them in one pass. On top of that there&amp;#x27;s custom Metal code and a predictor for the fields that keep repeating in tool calls.&lt;br&gt;&lt;br&gt;Here are the speeds on LFM3-1.7B, with the same build and weights, speculation off → on.&lt;br&gt;&lt;br&gt;Prose:&lt;br&gt;&lt;br&gt;M4 Max: 217 → 351 tok/s (1.6x)&lt;br&gt;&lt;br&gt;iPhone 15 Pro: 38 → 63 tok/s (1.7x)&lt;br&gt;&lt;br&gt;Galaxy S20+ (Exynos, CPU only): 16 → 8 tok/s, so slower&lt;br&gt;&lt;br&gt;Repetitive tool calls:&lt;br&gt;&lt;br&gt;M4 Max: 216 → 1974 tok/s (9.1x)&lt;br&gt;&lt;br&gt;iPhone 15 Pro: 37 → 261 tok/s (7.1x)&lt;br&gt;&lt;br&gt;Galaxy S20+: 16 → 40 tok/s (2.5x)&lt;br&gt;&lt;br&gt;The tool call numbers are a best case: two tasks with very repetitive calls. Varied ones will gain less. The phone numbers come from short runs, and both phones hit heat limits when tests ran back to back. I haven&amp;#x27;t compared it with Liquid&amp;#x27;s own lfm3-metal yet.&lt;br&gt;&lt;br&gt;To try it on a Mac, run these three commands:&lt;br&gt;&lt;br&gt;git clone https://github.com/PatternVoid/Volna-AI.git&lt;br&gt;&lt;br&gt;cd Volna-AI&lt;br&gt;&lt;br&gt;/bin/bash Volna.command --stats&lt;br&gt;&lt;br&gt;You need Apple silicon, 8 GB of RAM, macOS 13.3+, Python 3.9+ and Command Line Tools. The first run downloads about 1.3 GB and builds the engine. The phone apps have to be built from source for now.&lt;br&gt;&lt;br&gt;If you run it on an Air, a mini, any base chip or another phone, post your tok/s, even if it&amp;#x27;s slow. &lt;a href="https://github.com/PatternVoid/Volna-AI"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyit2j/volna_ai_run_lfm317b_locally_on_a_mac_with_faster/"/>
+    <published>2027-01-01T01:15:52.477000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyhop2/mm_freefall_v070_free_localfirst_voice_assistant/</id>
     <title>Mm Freefall v0.7.0 — free, local-first voice assistant for Burmese speakers</title>
@@ -27,16 +38,5 @@
     <content type="html">I maintain Cerebro Skill Studio under Cerebro Híbrido. It is a small MIT-licensed visual editor for Agent Skills, designed for people who want to inspect their SKILL.md and its supporting files before handing them to an agent.&lt;br&gt;&lt;br&gt;The v0.1.0 browser demo lets you:&lt;br&gt;&lt;br&gt;Import, edit and preview SKILL.md.&lt;br&gt;&lt;br&gt;Add optional supporting files and check basic YAML frontmatter, folder names, paths and references.&lt;br&gt;&lt;br&gt;Export the reviewed folder as a ZIP.&lt;br&gt;&lt;br&gt;The file-handling flow was tested in desktop Chrome and a mobile-sized viewport; the exported ZIP was downloaded and its CRC checked independently. That is not a guarantee of security or compatibility with every agent. The tool does not execute or install skills.&lt;br&gt;&lt;br&gt;AI disclosure: AI assisted the implementation, documentation and drafting of this post.&lt;br&gt;&lt;br&gt;For people who maintain Agent Skills: which validation rule would make a local editor more useful to you: stricter frontmatter syntax, detecting missing relative references, or checks against specific agent compatibility requirements? I would especially appreciate examples of valid edge cases that a basic validator might incorrectly reject. &lt;a href="https://github.com/danielconstante8-cyber/cerebro-skill-studio"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yygym2/cerebro_skill_studio_inspect_edit_and_package/"/>
     <published>2026-12-31T23:35:06.852000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yygtpp/github_awusasplat_audioreactive_kinetic/</id>
-    <title>GitHub - AwusA/splat: Audio-reactive kinetic typography and live lyrics visualizer for Windows</title>
-    <updated>2026-12-31T23:27:24.540000+00:00</updated>
-    <author>
-      <name>/u/Awus_reddit</name>
-    </author>
-    <content type="html">I wanted a lyric visualizer that actually felt physical instead of the usual smooth glowing text over a blurred album cover, so I spent the last bit building Splat for Windows.&lt;br&gt;&lt;br&gt;The main thing I played with is mixed framerate: the album-art ink background runs smoothly at 60 fps (WebGL2), while the typography and word effects deliberately step &amp;quot;on 3s&amp;quot; at 8 fps so they look like cardstock cutouts pasted onto paper.&lt;br&gt;&lt;br&gt;A few other things it does:&lt;br&gt;&lt;br&gt;Semantic word effects: Words react to what they mean—things like drip/rain, burn/fire, freeze/cold, stitch, cut/break, gold, chaos, etc.—plus color words pull matching swatches.&lt;br&gt;&lt;br&gt;Album-art palettes: Pulls a 5-color palette from the track cover and shifts between light and dark paper polarity.&lt;br&gt;&lt;br&gt;Desktop overlay / live sync: Runs on Tauri v2 + Rust with LRCLIB sync, and has an in-app auto-updater hooked up to GitHub Releases.&lt;br&gt;&lt;br&gt;It’s free, open-source (MIT), and has no ads or accounts.&lt;br&gt;&lt;br&gt;Still tweaking a few of the effects, so if any animation feels distracting or you have a good stress-test song with dense lyrics, let me know. &lt;a href="https://github.com/AwusA/splat"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yygtpp/github_awusasplat_audioreactive_kinetic/"/>
-    <published>2026-12-31T23:27:24.540000+00:00</published>
   </entry>
 </feed>

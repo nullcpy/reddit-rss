@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2026-12-31T23:32:04.368000+00:00</updated>
+  <updated>2027-01-01T01:00:04.695000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yyij30/whatsapp_releases_sim_binding_in_india_on_android/</id>
+    <title>WhatsApp releases SIM binding in India on Android and iOS!</title>
+    <updated>2027-01-01T01:00:04.695000+00:00</updated>
+    <author>
+      <name>/u/WABetaInfo</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1yyij30/whatsapp_releases_sim_binding_in_india_on_android/"&gt;WhatsApp releases SIM binding in India on Android and iOS!&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yyij30/whatsapp_releases_sim_binding_in_india_on_android/"/>
+    <published>2027-01-01T01:00:04.695000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yygwpg/storage_issues/</id>
     <title>Storage issues</title>
@@ -29,16 +40,5 @@
     <link href="https://www.reddit.com/r/whatsapp/comments/1yydyth/we_need_a_recorded_voice_call_mode_with_consent/"/>
     <link href="https://i.redd.it/e07mjv8ilyai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-31T20:59:18.796000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yybx0s/researchers_find_198_analytics_fields_for_a/</id>
-    <title>Researchers find 198 analytics fields for a single WhatsApp chat on Mac</title>
-    <updated>2026-12-31T19:21:22.301000+00:00</updated>
-    <author>
-      <name>/u/ryanmerket</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1yybx0s/researchers_find_198_analytics_fields_for_a/"&gt;Researchers find 198 analytics fields for a single WhatsApp chat on Mac&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yybx0s/researchers_find_198_analytics_fields_for_a/"/>
-    <published>2026-12-31T19:21:22.301000+00:00</published>
   </entry>
 </feed>

@@ -2,10 +2,66 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2027-01-01T00:12:49.946000+00:00</updated>
+  <updated>2027-01-01T01:40:56.247000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yyj7zi/presumtive_tax_on_storage/</id>
+    <title>Presumtive tax on storage.</title>
+    <updated>2027-01-01T01:40:56.247000+00:00</updated>
+    <author>
+      <name>/u/Fanastik</name>
+    </author>
+    <content type="html">We have whats called a &amp;quot;Tape&amp;quot; tax sins the old days of recording from the radio or copy tapes.. &lt;br&gt;&lt;br&gt;Now it includes all media with a memory. That will distribute the money to media creators world wide. &lt;br&gt;&lt;br&gt;Is there then any way to get prosecuted for being in possession when i paid the so called &amp;quot;stim tax&amp;quot;(local name)?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yyj7zi/presumtive_tax_on_storage/"/>
+    <published>2027-01-01T01:40:56.247000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yyix9i/piracy_is_a_crime/</id>
+    <title>Piracy Is A Crime</title>
+    <updated>2027-01-01T01:22:47.661000+00:00</updated>
+    <author>
+      <name>/u/SpinachOver640</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/cl4ia5kiwzai1.jpeg" alt="Piracy Is A Crime" loading="lazy"&gt; &lt;a href="https://i.redd.it/cl4ia5kiwzai1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yyix9i/piracy_is_a_crime/"/>
+    <link href="https://i.redd.it/cl4ia5kiwzai1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T01:22:47.661000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yyig6q/is_it_me_or_have_english_cams_diminished_lately/</id>
+    <title>Is it me or have english cams diminished lately</title>
+    <updated>2027-01-01T00:55:22.412000+00:00</updated>
+    <author>
+      <name>/u/RedOnTheHead-86</name>
+    </author>
+    <content type="html">I remember there basically always being at least a tolerable english language cam within a couple days of a release and now it&amp;#x27;s like weeks of only a russian or other language cam. Some big crackdown happen at US theaters or something?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yyig6q/is_it_me_or_have_english_cams_diminished_lately/"/>
+    <published>2027-01-01T00:55:22.412000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yyi678/video_downloader_extensionsprograms/</id>
+    <title>Video Downloader Extensions/Programs?</title>
+    <updated>2027-01-01T00:39:03.524000+00:00</updated>
+    <author>
+      <name>/u/DotHatrix51</name>
+    </author>
+    <content type="html">There are certain adult video websites that I would like to save the videos they have available. I usually use 4K Video Downloader+ for one particular site that works perfectly well (xvideos), but I&amp;#x27;ve found some other sites where this program doesn&amp;#x27;t work. I&amp;#x27;ve also tried a browser extension for firefox for video downloads, but they don&amp;#x27;t work with it either. &lt;br&gt;&lt;br&gt;Any suggestions on a fool-proof extension or program I could use for this? &lt;br&gt;&lt;br&gt;Thank you!</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yyi678/video_downloader_extensionsprograms/"/>
+    <published>2027-01-01T00:39:03.524000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yyhrb4/what_do_you_guys_use_to_check_for_potential/</id>
+    <title>What do you guys use to check for potential viruses?</title>
+    <updated>2027-01-01T00:15:44.418000+00:00</updated>
+    <author>
+      <name>/u/AralusShadow</name>
+    </author>
+    <content type="html">Let’s say I download something from DownloadPirate, FileCR, or any other website. What precautions do you guys take before opening or running the downloaded file? How do you check if it’s safe, and what steps do you take afterward to ensure your computer is secure and hasn’t been compromised?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yyhrb4/what_do_you_guys_use_to_check_for_potential/"/>
+    <published>2027-01-01T00:15:44.418000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yyhpgt/live_feeds_for_cnn_tonight/</id>
     <title>Live feeds for CNN tonight?</title>
@@ -230,61 +286,5 @@
     <link href="https://www.reddit.com/r/Piracy/comments/1yxyepp/welib_is_likely_involved_in_laundering_money_for/"/>
     <link href="https://i.redd.it/lxpn0xt8nuai1.png" rel="enclosure" type="image/png"/>
     <published>2026-12-31T07:44:19.348000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yxxrof/are_there_any_good_alternatives_to_steamidra/</id>
-    <title>Are there any good alternatives to Steamidra?</title>
-    <updated>2026-12-31T07:05:37.754000+00:00</updated>
-    <author>
-      <name>/u/Shaktiman355</name>
-    </author>
-    <content type="html">Hey everyone, &lt;br&gt;&lt;br&gt;Since Steamidra is no longer actively maintained and seems to have been abandoned, I&amp;#x27;ve been looking for a reliable alternative. &lt;br&gt;&lt;br&gt;I really loved its manifest-based approach to downloading Steam games. The whole process was simple and convenient. &lt;br&gt;&lt;br&gt;Are there any similar tools that are still actively maintained? I&amp;#x27;d love to hear your experiences. &lt;br&gt;&lt;br&gt;Thanks in advance!</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yxxrof/are_there_any_good_alternatives_to_steamidra/"/>
-    <published>2026-12-31T07:05:37.754000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yxxiik/offline_genshin_impact/</id>
-    <title>Offline Genshin Impact</title>
-    <updated>2026-12-31T06:50:38.520000+00:00</updated>
-    <author>
-      <name>/u/fekul0</name>
-    </author>
-    <content type="html">Is there anybody who&amp;#x27;s rebuilt the server software for Genshin and paired it with the client in order to launch it offline? I want to cheat in a bunch of characters and Replay through the story. I don&amp;#x27;t care if it&amp;#x27;s quite a few updates behind. That&amp;#x27;s to be expected. &lt;br&gt;&lt;br&gt;I have seen a few projects on GitHub, but I can&amp;#x27;t tell if they&amp;#x27;re full of viruses. Also, I do run Linux, so it might be a bit harder. I&amp;#x27;m on Cachy OS. &lt;br&gt;&lt;br&gt;I did see that there was someone who put Genshin characters in Breath of the Wild, so I&amp;#x27;d expect that they&amp;#x27;d have at least somewhat of a decomp by now.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yxxiik/offline_genshin_impact/"/>
-    <published>2026-12-31T06:50:38.520000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yxxhiq/streaming_on_roku_tv/</id>
-    <title>Streaming on Roku TV?</title>
-    <updated>2026-12-31T06:49:02.301000+00:00</updated>
-    <author>
-      <name>/u/haunting_girl</name>
-    </author>
-    <content type="html">I just recently got a roku tv and want to stream movies and shows but there&amp;#x27;s no way in hell i&amp;#x27;m getting like 3 different $20 subscriptions. I&amp;#x27;m pretty experienced with piracy on pc but as far as tvs go I&amp;#x27;m completely in the dark. I usually just use fmhy but i&amp;#x27;m guessing that&amp;#x27;s not an option here. I see that jellyfin is an app on here and i do have a jellyfin server but i&amp;#x27;ve heard it sucks on roku. Any advice on how i can make this work (keeping in mind i have no experience with this)? also will i need a vpn or anything? any advice would be much appreciated.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yxxhiq/streaming_on_roku_tv/"/>
-    <published>2026-12-31T06:49:02.301000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yxx0yw/mihon_giving_me_this_batcavekeiyoushi/</id>
-    <title>Mihon giving me this - batcave/keiyoushi</title>
-    <updated>2026-12-31T06:22:22.176000+00:00</updated>
-    <author>
-      <name>/u/noodleth_cassette</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/ct7xlu019uai1.jpeg" alt="Mihon giving me this - batcave/keiyoushi" loading="lazy"&gt; &lt;a href="https://i.redd.it/ct7xlu019uai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yxx0yw/mihon_giving_me_this_batcavekeiyoushi/"/>
-    <link href="https://i.redd.it/ct7xlu019uai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-31T06:22:22.176000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yxv92k/hardware_recommended_eink_reader/</id>
-    <title>Hardware: Recommended E-Ink Reader?</title>
-    <updated>2026-12-31T04:46:45.338000+00:00</updated>
-    <author>
-      <name>/u/Timeless-Story</name>
-    </author>
-    <content type="html">I&amp;#x27;ll always prefer print, but lately I&amp;#x27;ve found a lot of things to read I simply can&amp;#x27;t get on paper (until I find a cheap print-on-demand that binds nicely and does really low runs, even 1 of 1). &lt;br&gt;&lt;br&gt;Until then, I&amp;#x27;m looking for an E-Reader. &lt;br&gt;&lt;br&gt;I&amp;#x27;m also looking for something that can reliably turn PDFs into EPubs. (Yes, I know PDF is designed to hold the formatting, but on smaller e-Readers the formatting needs to change to fit the screen size). &lt;br&gt;&lt;br&gt;Any recommendations?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yxv92k/hardware_recommended_eink_reader/"/>
-    <published>2026-12-31T04:46:45.338000+00:00</published>
   </entry>
 </feed>

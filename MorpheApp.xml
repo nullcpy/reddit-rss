@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/MorpheApp/.rss</id>
   <title>r/MorpheApp</title>
-  <updated>2027-01-01T00:08:09.325000+00:00</updated>
+  <updated>2027-01-01T01:05:07.173000+00:00</updated>
   <link href="https://www.reddit.com/r/MorpheApp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/MorpheApp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yyimhi/captions_on_by_default_for_every_video_after/</id>
+    <title>Captions on by default for every video after update</title>
+    <updated>2027-01-01T01:05:07.173000+00:00</updated>
+    <author>
+      <name>/u/WildBTK</name>
+    </author>
+    <content type="html">The base YouTube settings show they are off, but captions are on by default for every video after Morphe patch update to YT version 21.35.448. Morphe patch version is 2.8.0. How can I stop them by default?</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyimhi/captions_on_by_default_for_every_video_after/"/>
+    <published>2027-01-01T01:05:07.173000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/MorpheApp/comments/1yyhmcw/shorts_running_at_30_fps/</id>
     <title>Shorts running at 30 fps?</title>
@@ -284,16 +295,5 @@
     <link href="https://i.redd.it/gc0wjr0ifwai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <link href="https://i.redd.it/2mjehyk1gwai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-31T13:46:29.442000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yy377d/rooted_finally_managed_to_login_to_morphe_reddit/</id>
-    <title>[ROOTED] Finally managed to login to Morphe reddit after trying literally everything!</title>
-    <updated>2026-12-31T12:44:04.379000+00:00</updated>
-    <author>
-      <name>/u/notorioushumans</name>
-    </author>
-    <content type="html">So I&amp;#x27;ve been trying to get patched Reddit working for quite some time now. Previously tried it with ReVanced too but google login never worked and even with the correct username and password it would say invalid credentials. So I just gave up and continued using the stock Reddit app. &lt;br&gt;&lt;br&gt;Today I decided to give Morphe Manager a try and went through the pinned troubleshooting post. &lt;br&gt;&lt;br&gt;Tried pretty much everythingg&lt;br&gt;&lt;br&gt;Patched 2024.02.0 with only spoof signature enabled&lt;br&gt;&lt;br&gt;Removed reddit from accounts and sync&lt;br&gt;&lt;br&gt;Cleared app data&lt;br&gt;&lt;br&gt;Switched to mobile data since I have adguard running on my router&lt;br&gt;&lt;br&gt;Temporarily disabled google play services while logging in&lt;br&gt;&lt;br&gt;Tried both email and username with password&lt;br&gt;&lt;br&gt;Even verified my credentials through firefox private browsing which worked perfectly fine&lt;br&gt;&lt;br&gt;Still nothing lmao. &lt;br&gt;&lt;br&gt;Then I realised I&amp;#x27;m literally rooted so why am I even doing all this 😭 &lt;br&gt;&lt;br&gt;This worked for me&lt;br&gt;&lt;br&gt;Uninstalled patched reddit and installed the official reddit from play store.&lt;br&gt;&lt;br&gt;Logged into my account normally. In my case it automatically logged me back in somehow lol.&lt;br&gt;&lt;br&gt;Granted Morphe Manager superuser access through Magisk.&lt;br&gt;&lt;br&gt;Went to Settings &amp;gt; Installation and selected Root install and Root mount mode.&lt;br&gt;&lt;br&gt;My installed reddit version was 2026.50.0 so I had to enable pre-release patches and experimental app versions under Sources &amp;gt; Morphe Patches.&lt;br&gt;&lt;br&gt;Selected recommended patches (106 in my case).&lt;br&gt;&lt;br&gt;Patched it and tapped Mount.&lt;br&gt;&lt;br&gt;Opened Reddit and boommm already logged in with all the Morphe settings available. &lt;br&gt;&lt;br&gt;My setup&lt;br&gt;&lt;br&gt;Magisk&lt;br&gt;&lt;br&gt;Morphe Manager 2.13.0&lt;br&gt;&lt;br&gt;Morphe Patches 2.9.0-dev.8&lt;br&gt;&lt;br&gt;Reddit 2026.50.0&lt;br&gt;&lt;br&gt;Make sure you disable automatic updates for reddit in play store since an update can mess up the mount. Also you don&amp;#x27;t need experimental patches if your installed version is already supported by stable patches. &lt;br&gt;&lt;br&gt;Idk if this is already common knowledge among rooted users but I couldn&amp;#x27;t find a recent dedicated post about this so thought I&amp;#x27;d share my experience in case someone else is struggling with the same issue. &lt;br&gt;&lt;br&gt;Hopefully this saves someone a couple hours of messing around with random settings lol.</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy377d/rooted_finally_managed_to_login_to_morphe_reddit/"/>
-    <published>2026-12-31T12:44:04.379000+00:00</published>
   </entry>
 </feed>

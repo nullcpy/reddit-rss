@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/linuxquestions/.rss</id>
   <title>r/linuxquestions</title>
-  <updated>2026-12-31T23:48:40.175000+00:00</updated>
+  <updated>2027-01-01T01:07:41.669000+00:00</updated>
   <link href="https://www.reddit.com/r/linuxquestions/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/linuxquestions</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yyio1r/how_do_i_fix_this_issue_installing_howdy/</id>
+    <title>How do i fix this issue installing Howdy?</title>
+    <updated>2027-01-01T01:07:41.669000+00:00</updated>
+    <author>
+      <name>/u/VoidTheGamer25</name>
+    </author>
+    <content type="html">I want to be able to use my Thinkpad T480&amp;#x27;s IR camera for biometric verification (to unlock the PC). I came across a guide that uses something called &amp;quot;howdy&amp;quot;. The thing is, when i try to install it (yay -S howdy) i get this same error. Always at 92%. Running arch (btw) with KDE. &lt;br&gt;&lt;br&gt;[ 88%] Building CXX object CMakeFiles/_dlib_pybind11.dir/src/rectangles.cpp.o&lt;br&gt;[ 89%] Building CXX object CMakeFiles/_dlib_pybind11.dir/src/object_detection.cpp.o&lt;br&gt;[ 90%] Building CXX object CMakeFiles/_dlib_pybind11.dir/src/shape_predictor.cpp.o&lt;br&gt;[ 91%] Building CXX object CMakeFiles/_dlib_pybind11.dir/src/correlation_tracker.cpp.o&lt;br&gt;[ 92%] Building CXX object CMakeFiles/_dlib_pybind11.dir/src/face_recognition.cpp.o&lt;br&gt;Assembler messages:&lt;br&gt;{standard input}:1012946: Warning: end of file not at end of a line; newline inserted&lt;br&gt;{standard input}:1013586: Error: no such instruction: `s&amp;#x27;&lt;br&gt;{standard input}: Error: open CFI at the end of file; missing .cfi_endproc directive&lt;br&gt;c++: fatal error: Killed signal terminated program cc1plus&lt;br&gt;compilation terminated.&lt;br&gt;make[2]: *** [CMakeFiles/_dlib_pybind11.dir/build.make:247: CMakeFiles/_dlib_pybind11.dir/src/image2.cpp.o] Error 1&lt;br&gt;make[2]: *** Waiting for unfinished jobs....&lt;br&gt;^Cmake[2]: *** Deleting file &amp;#x27;CMakeFiles/_dlib_pybind11.dir/src/face_recognition.cpp.o&amp;#x27;&lt;br&gt;make[2]: *** [CMakeFiles/_dlib_pybind11.dir/build.make:345: CMakeFiles/_dlib_pybind11.dir/src/face_recognition.cpp.o] Interrupt&lt;br&gt;make[1]: *** [CMakeFiles/Makefile2:132: CMakeFiles/_dlib_pybind11.dir/all] Interrupt&lt;br&gt;make: *** [Makefile:91: all] Interrupt&lt;br&gt;-&amp;gt; Failed to install layer, rolling up to next layer.error:error making: python-dlib - signal: killed&lt;br&gt;-&amp;gt; error making: python-dlib-context canceled&lt;br&gt;-&amp;gt; error making: howdy-context canceled&lt;br&gt;-&amp;gt; Failed to install the following packages. Manual intervention is required:&lt;br&gt;python-dlib - context canceled&lt;br&gt;howdy - context canceled&lt;br&gt;interrupted&lt;br&gt;[Void@arch-t480 ~]$&lt;br&gt;&lt;br&gt;Thanks in advance, and happy new year!</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyio1r/how_do_i_fix_this_issue_installing_howdy/"/>
+    <published>2027-01-01T01:07:41.669000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yyh7ec/thinkpad_x1_yoga_gen_1_validity_vfs7500_138a0090/</id>
     <title>ThinkPad X1 Yoga Gen 1 – Validity VFS7500 (138a:0090) on Ubuntu 26.04: stuck on Failed: 0401</title>
@@ -269,16 +280,5 @@
     <content type="html">Hey everybody &lt;br&gt;&lt;br&gt;I need some advice on cloning a drive. I have been using an old mechanical drive temporarily until I can afford a ssd. I am getting a ssd soon and would like to know what is the best way to clone a mechanical drive to a ssd. &lt;br&gt;&lt;br&gt;can I just use DD? &lt;br&gt;&lt;br&gt;Thank you</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yxuzz7/drive_cloning/"/>
     <published>2026-12-31T04:32:59.601000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yxumia/kde_plasma_or_cinnamon/</id>
-    <title>KDE Plasma or Cinnamon?</title>
-    <updated>2026-12-31T04:13:15.579000+00:00</updated>
-    <author>
-      <name>/u/Technical_Rich_3080</name>
-    </author>
-    <content type="html">How does KDE Plasma and Cinnamon stack up to each other? &lt;br&gt;&lt;br&gt;Is it simply a matter of taste or are there other considerations? Are they both Windows-like in the same sense? &lt;br&gt;&lt;br&gt;Is there a significant difference in resource usage? Customization? Settings options?</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxumia/kde_plasma_or_cinnamon/"/>
-    <published>2026-12-31T04:13:15.579000+00:00</published>
   </entry>
 </feed>
