@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/linuxquestions/.rss</id>
   <title>r/linuxquestions</title>
-  <updated>2027-01-01T02:04:21.479000+00:00</updated>
+  <updated>2027-01-01T03:01:58.235000+00:00</updated>
   <link href="https://www.reddit.com/r/linuxquestions/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/linuxquestions</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yykk7z/proton_pass_to_unix_pass_migration/</id>
+    <title>Proton Pass to Unix Pass migration</title>
+    <updated>2027-01-01T03:01:58.235000+00:00</updated>
+    <author>
+      <name>/u/Nicola_QV</name>
+    </author>
+    <content type="html">Hello, as per title I&amp;#x27;d like to migrate from Proton Pass to pass, the default unix password manager, following latest news regarding Proton, but I can&amp;#x27;t find a tool to do that (I have too many passwords to do it manually). &lt;br&gt;&lt;br&gt;The pass-import tool supports 60-ish password managers, except for Proton of course, (and I&amp;#x27;ve tried anyways, unsuccessfully, with all three export methods available on Proton Pass). Even some script of some sort would help, thanks!</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yykk7z/proton_pass_to_unix_pass_migration/"/>
+    <published>2027-01-01T03:01:58.235000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yyk8l0/i_cannot_interrupt_a_print_job/</id>
+    <title>I cannot interrupt a print job</title>
+    <updated>2027-01-01T02:42:45.523000+00:00</updated>
+    <author>
+      <name>/u/macacolouco</name>
+    </author>
+    <content type="html">[MX LINUX - PRINTER PROBLEM] I got a Brother HL-L1232W and it is simply impossible to cancel a print job. I tried all the scripts and IA recommendations and nothing works unless I unplug the machine. When I try to print something new, it randomly reprints pages I print long before and don&amp;#x27;t evev need anyjore. I am at loos as to why such basically is absence. I am using MX Linux KDE Plasma, which has a printer widget, but again it produces no effect whatsover. Anyone has any tips for me? I particulary enjoy printing both sides of a page and that has proven impossible as well. THanks for the help! &lt;br&gt;&lt;br&gt;Here&amp;#x27;s my fastfetch: &lt;br&gt;&lt;br&gt;OS: MX 25.4 Infinity x86_64&lt;br&gt;Kernel: Linux 7.3.8-1-liquorix-amd64&lt;br&gt;DE: KDE Plasma 6.3.6&lt;br&gt;WM: KWin (Wayland)&lt;br&gt;CPU: AMD Ryzen 5 2400G (8) @ 3.90 GHz&lt;br&gt;GPU: NVIDIA GeForce RTX 2060 12GB [Discrete]&lt;br&gt;Memory: 5.09 GiB / 62.67 GiB (8%)&lt;br&gt;Monitor (ED320QR S): 1920x1080 px @ 144.001 Hz - 609x348 mm (27.61 inches, 79.77 ppi)&lt;br&gt;OpenGL: 4.6.0 NVIDIA 580.178.04&lt;br&gt;Physical Disk (ATA ST31000528AS): 931.51 GiB [HDD, Fixed]&lt;br&gt;Physical Disk (KINGSTON SKC3000D2048G): 1.86 TiB [SSD, Fixed]&lt;br&gt;Physical Disk (SanDisk Cruzer Blade): 14.34 GiB [HDD, Removable]</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyk8l0/i_cannot_interrupt_a_print_job/"/>
+    <published>2027-01-01T02:42:45.523000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yyjlxg/please_help/</id>
     <title>Please Help!</title>
@@ -258,27 +280,5 @@
     <content type="html">I currently use foot, i love it but it doesnt support ligatures. Used kitty for a good while but found it too heavy compared to foot+tmux. Any recommendations?</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yxzekm/lightweight_terminal_emulator_with_font_ligature/"/>
     <published>2026-12-31T08:47:29.622000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yxwnni/linux_for_battery_life/</id>
-    <title>Linux for battery life</title>
-    <updated>2026-12-31T06:01:23.477000+00:00</updated>
-    <author>
-      <name>/u/megnm9</name>
-    </author>
-    <content type="html">I have a laptop with a degraded battery, and I&amp;#x27;m looking for a bare-metal Linux distribution that consumes as little power as possible. &lt;br&gt;&lt;br&gt;I&amp;#x27;m also looking for an extremely lightweight and power-efficient window manager. &lt;br&gt;&lt;br&gt;Any advice guys?</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxwnni/linux_for_battery_life/"/>
-    <published>2026-12-31T06:01:23.477000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yxvvv6/linux_mint_coil_whine_issue/</id>
-    <title>Linux mint coil whine issue</title>
-    <updated>2026-12-31T05:19:18.854000+00:00</updated>
-    <author>
-      <name>/u/SouvikSaha07</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/linuxquestions/comments/1yxvvv6/linux_mint_coil_whine_issue/"&gt;Linux mint coil whine issue&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yxvvv6/linux_mint_coil_whine_issue/"/>
-    <published>2026-12-31T05:19:18.854000+00:00</published>
   </entry>
 </feed>

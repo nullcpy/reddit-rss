@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2027-01-01T01:00:04.695000+00:00</updated>
+  <updated>2027-01-01T02:54:15.405000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yykfgh/meta_ai_write_support/</id>
+    <title>Meta AI write support?</title>
+    <updated>2027-01-01T02:54:15.405000+00:00</updated>
+    <author>
+      <name>/u/Sure-Guest1588</name>
+    </author>
+    <content type="html">Just curious, who of you got “waiting tools” in the text box? I like the idea but for some reason as European we don’t get this integrated except that we get just the meta ai bot.</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yykfgh/meta_ai_write_support/"/>
+    <published>2027-01-01T02:54:15.405000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yyij30/whatsapp_releases_sim_binding_in_india_on_android/</id>
     <title>WhatsApp releases SIM binding in India on Android and iOS!</title>
@@ -28,17 +39,5 @@
     <link href="https://www.reddit.com/r/whatsapp/comments/1yygwpg/storage_issues/"/>
     <link href="https://i.redd.it/ybeth0jrczai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-31T23:32:04.368000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yydyth/we_need_a_recorded_voice_call_mode_with_consent/</id>
-    <title>We need a Recorded Voice Call mode with consent built-in</title>
-    <updated>2026-12-31T20:59:18.796000+00:00</updated>
-    <author>
-      <name>/u/Rapha_elix</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/e07mjv8ilyai1.jpeg" alt="We need a Recorded Voice Call mode with consent built-in" loading="lazy"&gt; &lt;a href="https://i.redd.it/e07mjv8ilyai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yydyth/we_need_a_recorded_voice_call_mode_with_consent/"/>
-    <link href="https://i.redd.it/e07mjv8ilyai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-31T20:59:18.796000+00:00</published>
   </entry>
 </feed>

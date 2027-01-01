@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/MorpheApp/.rss</id>
   <title>r/MorpheApp</title>
-  <updated>2027-01-01T02:05:10.107000+00:00</updated>
+  <updated>2027-01-01T02:24:52.738000+00:00</updated>
   <link href="https://www.reddit.com/r/MorpheApp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/MorpheApp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yyjy4r/google_lockout_info/</id>
+    <title>Google Lockout Info</title>
+    <updated>2027-01-01T02:24:52.738000+00:00</updated>
+    <author>
+      <name>/u/brittishice</name>
+    </author>
+    <content type="html">Hello, &lt;br&gt;&lt;br&gt;With Google doing what they are doing tomorrow, will Morphe still work? &lt;br&gt;&lt;br&gt;If not, what steps do I need to go through to get it to work? Or a helpful direction on where to find such info would be nice. &lt;br&gt;&lt;br&gt;I&amp;#x27;m sure this has been asked, but I&amp;#x27;m not a Reddit pro. Thank you.</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyjy4r/google_lockout_info/"/>
+    <published>2027-01-01T02:24:52.738000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/MorpheApp/comments/1yyjmey/restaurar_o_toque_na_barra_de_progresso/</id>
     <title>Restaurar o toque na barra de progresso</title>
@@ -279,17 +290,5 @@
     <content type="html">Is any Snapchat ghost mode with ads off patch available &lt;br&gt;&lt;br&gt;Specially need to hide story and message &lt;br&gt;&lt;br&gt;Along advertisement off</content>
     <link href="https://www.reddit.com/r/MorpheApp/comments/1yy59n4/snapchat_ghost_mode_with_ads_off/"/>
     <published>2026-12-31T14:27:20.182000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yy4uwe/i_think_morphe_patches_might_have_caused_my/</id>
-    <title>I think Morphe patches might have caused my YouTube account to require age verification</title>
-    <updated>2026-12-31T14:08:03.910000+00:00</updated>
-    <author>
-      <name>/u/Emergency_Writer7174</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/qm7npxy4kwai1.jpeg" alt="I think Morphe patches might have caused my YouTube account to require age verification" loading="lazy"&gt; &lt;a href="https://i.redd.it/qm7npxy4kwai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy4uwe/i_think_morphe_patches_might_have_caused_my/"/>
-    <link href="https://i.redd.it/qm7npxy4kwai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-31T14:08:03.910000+00:00</published>
   </entry>
 </feed>

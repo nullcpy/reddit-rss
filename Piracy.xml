@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2027-01-01T01:53:11.494000+00:00</updated>
+  <updated>2027-01-01T02:22:22.932000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yyjf6s/i_dont_know_how_to_title_it_so_just_read_it/</id>
-    <title>I don't know how to title it so just read it</title>
-    <updated>2027-01-01T01:53:11.494000+00:00</updated>
+    <id>https://www.reddit.com/r/Piracy/comments/1yyjwpi/help_me_find_a_live_feed_for_abc_trying_to_watch/</id>
+    <title>Help me find a live feed for ABC - Trying to watch Dick Clark New Years Eve! Cheers! I've checked the Megathread but with no luck..</title>
+    <updated>2027-01-01T02:22:22.932000+00:00</updated>
     <author>
-      <name>/u/dem0lishment</name>
+      <name>/u/canadachris44</name>
     </author>
-    <content type="html">I&amp;#x27;m a pirate myself, I absolutely love torrenting and yet I cringe every singular time I see this connection between piracy and being a left leaning fanatic with extreme US centrism. Why do I have to be associated with those fucks? I want to fucking pirate games, movies, shows, etc... not to try to look like a moral hero. Yeah, many companies are in fact shit, but I&amp;#x27;m still dirty, filthy pirate &lt;br&gt;&lt;br&gt;And most importantly: I&amp;#x27;m able to admit it, I owe to it. Feel free to disagree with me, but that&amp;#x27;s just what i think. Sorry for my ESLtardation.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yyjf6s/i_dont_know_how_to_title_it_so_just_read_it/"/>
-    <published>2027-01-01T01:53:11.494000+00:00</published>
+    <content type="html">Forgive me if im an idiot and its on the Megathread but I cant see it.. &lt;br&gt;&lt;br&gt;please help me out! I use to use theTVapp. to but it isnt working anymore..</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yyjwpi/help_me_find_a_live_feed_for_abc_trying_to_watch/"/>
+    <published>2027-01-01T02:22:22.932000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yyj7zi/presumtive_tax_on_storage/</id>
@@ -50,17 +50,6 @@
     <content type="html">I remember there basically always being at least a tolerable english language cam within a couple days of a release and now it&amp;#x27;s like weeks of only a russian or other language cam. Some big crackdown happen at US theaters or something?</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yyig6q/is_it_me_or_have_english_cams_diminished_lately/"/>
     <published>2027-01-01T00:55:22.412000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yyi678/video_downloader_extensionsprograms/</id>
-    <title>Video Downloader Extensions/Programs?</title>
-    <updated>2027-01-01T00:39:03.524000+00:00</updated>
-    <author>
-      <name>/u/DotHatrix51</name>
-    </author>
-    <content type="html">There are certain adult video websites that I would like to save the videos they have available. I usually use 4K Video Downloader+ for one particular site that works perfectly well (xvideos), but I&amp;#x27;ve found some other sites where this program doesn&amp;#x27;t work. I&amp;#x27;ve also tried a browser extension for firefox for video downloads, but they don&amp;#x27;t work with it either. &lt;br&gt;&lt;br&gt;Any suggestions on a fool-proof extension or program I could use for this? &lt;br&gt;&lt;br&gt;Thank you!</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yyi678/video_downloader_extensionsprograms/"/>
-    <published>2027-01-01T00:39:03.524000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yyhrb4/what_do_you_guys_use_to_check_for_potential/</id>
@@ -285,5 +274,16 @@
     <link href="https://www.reddit.com/r/Piracy/comments/1yxyepp/welib_is_likely_involved_in_laundering_money_for/"/>
     <link href="https://i.redd.it/lxpn0xt8nuai1.png" rel="enclosure" type="image/png"/>
     <published>2026-12-31T07:44:19.348000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yxxrof/are_there_any_good_alternatives_to_steamidra/</id>
+    <title>Are there any good alternatives to Steamidra?</title>
+    <updated>2026-12-31T07:05:37.754000+00:00</updated>
+    <author>
+      <name>/u/Shaktiman355</name>
+    </author>
+    <content type="html">Hey everyone, &lt;br&gt;&lt;br&gt;Since Steamidra is no longer actively maintained and seems to have been abandoned, I&amp;#x27;ve been looking for a reliable alternative. &lt;br&gt;&lt;br&gt;I really loved its manifest-based approach to downloading Steam games. The whole process was simple and convenient. &lt;br&gt;&lt;br&gt;Are there any similar tools that are still actively maintained? I&amp;#x27;d love to hear your experiences. &lt;br&gt;&lt;br&gt;Thanks in advance!</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yxxrof/are_there_any_good_alternatives_to_steamidra/"/>
+    <published>2026-12-31T07:05:37.754000+00:00</published>
   </entry>
 </feed>
