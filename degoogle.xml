@@ -2,10 +2,28 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/degoogle/.rss</id>
   <title>r/degoogle</title>
-  <updated>2027-01-01T02:54:10.797000+00:00</updated>
+  <updated>2027-01-01T03:34:53.615000+00:00</updated>
   <link href="https://www.reddit.com/r/degoogle/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/degoogle</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yyl3rx/dumbify_os_the_degoogled_experience_based_on/</id>
+    <title>Dumbify OS, the degoogled experience based on Lineage OS</title>
+    <updated>2027-01-01T03:34:53.615000+00:00</updated>
+    <author>
+      <name>/u/Pleasant-Intern-3195</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/y7nv13zqj0bi1.jpeg" alt="Dumbify OS, the degoogled experience based on Lineage OS" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yyl3rx"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yyl3rx/dumbify_os_the_degoogled_experience_based_on/"/>
+    <link href="https://i.redd.it/y7nv13zqj0bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/ywbk83zqj0bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/vx63n3zqj0bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/wm22u3zqj0bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/r4q8e3zqj0bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/tliub3zqj0bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/0mkc53zqj0bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T03:34:53.615000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/degoogle/comments/1yykfes/actualización_fluxa_v220_nuevo_diseño_barra/</id>
     <title>[ACTUALIZACIÓN] Fluxa v2.2.0 — Nuevo diseño, barra flotante, miniplayer renovado y más.</title>
@@ -278,16 +296,5 @@
     <link href="https://www.reddit.com/r/degoogle/comments/1yy1om0/about_the_developer_verification_isnt/"/>
     <link href="https://i.redd.it/pn2sy8fuovai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-31T11:13:42.816000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yy1aba/unable_to_delete_some_vivo_apps_and_services_with/</id>
-    <title>Unable to delete some Vivo apps and services with Shizuku and Canta.</title>
-    <updated>2026-12-31T10:49:52.160000+00:00</updated>
-    <author>
-      <name>/u/ABC7142</name>
-    </author>
-    <content type="html">I recently started debloating my Vivo phone using Shizuku and Canta, but a few apps and services like Feedback, Music, etc. won&amp;#x27;t uninstall. Does anyone know how to remove them? Any help would be appreciated!</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yy1aba/unable_to_delete_some_vivo_apps_and_services_with/"/>
-    <published>2026-12-31T10:49:52.160000+00:00</published>
   </entry>
 </feed>
