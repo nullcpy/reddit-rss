@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2027-01-01T07:08:37.694000+00:00</updated>
+  <updated>2027-01-01T08:00:57.626000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyp9pq/i_built_cutloom_an_mitlicensed_localfirst_browser/</id>
+    <title>I built Cutloom, an MIT-licensed, local-first browser video editor (CapCut alternative) — looking for feedback &amp; contributors</title>
+    <updated>2027-01-01T08:00:57.626000+00:00</updated>
+    <author>
+      <name>/u/YJ_GAMING12</name>
+    </author>
+    <content type="html">I built Cutloom, an open-source, browser-based video editor inspired by CapCut&amp;#x27;s workflow. It runs completely locally with no accounts, watermarks, or cloud uploads.&lt;br&gt;&lt;br&gt;Live demo: https://yughcodesshi.github.io/cutloom/ Repo (MIT): https://github.com/yughcodesshi/cutloom&lt;br&gt;&lt;br&gt;What works right now (v1.1.0):&lt;br&gt;&lt;br&gt;Multi-track timeline (Video, Overlay, Effects, Text/Captions, Music, SFX) with drag/move across tracks, trim handles, magnetic snap, split, ripple delete, freeze frame, undo/redo, and waveform bars&lt;br&gt;&lt;br&gt;Real-time Canvas 2D preview (16:9, 9:16, 1:1, 4:5), on-canvas drag repositioning, color grading/filters, effects (grain, vignette, RGB fringe, 2.39:1 letterbox, halation, scanlines), and transitions&lt;br&gt;&lt;br&gt;Live Captions via the browser Web Speech API, paste-script auto-splitter, word-by-word karaoke highlight styles, and .srt / .vtt import &amp;amp; export&lt;br&gt;&lt;br&gt;10 built-in one-click editable templates + procedural starter clips and locally synthesized Web Audio loops/SFX so you can test immediately without uploading files&lt;br&gt;&lt;br&gt;Browser export via MediaRecorder (WebM / MP4 where supported) plus a generated local FFmpeg CLI command tab&lt;br&gt;&lt;br&gt;Known limitations (honest list):&lt;br&gt;&lt;br&gt;Browser MediaRecorder export runs in real time (not WebCodecs fast-encode yet)&lt;br&gt;&lt;br&gt;Live mic captions depend on browser Web Speech API support (Chrome/Edge/Safari)&lt;br&gt;&lt;br&gt;Imported local video files currently play silently until audio mixing is wired up&lt;br&gt;&lt;br&gt;I filed 20 real, scoped issues (8 tagged &amp;quot;good first issue&amp;quot;, 12 &amp;quot;help wanted&amp;quot;) with exact file/line pointers if anyone wants to jump in: https://github.com/yughcodesshi/cutloom/issues&lt;br&gt;&lt;br&gt;Happy to hear feedback on the UX, bugs you hit, or features you&amp;#x27;d want next. &lt;a href="https://github.com/yughcodesshi/cutloom"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyp9pq/i_built_cutloom_an_mitlicensed_localfirst_browser/"/>
+    <published>2027-01-01T08:00:57.626000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyp3ii/whats4linux_a_native_whatsapp_desktop_client/</id>
+    <title>Whats4Linux - A native WhatsApp desktop client built with Go and GTK 4</title>
+    <updated>2027-01-01T07:49:50.065000+00:00</updated>
+    <author>
+      <name>/u/No_Engine_4080</name>
+    </author>
+    <content type="html">We got tired of keeping a WhatsApp Web tab hogging ~1GB of our precious RAM just to reply to messages, only for it to still lag painfully. So, we started building Whats4Linux. The name is just a slightly dumb pun on asking Meta &amp;quot;What&amp;#x27;s for Linux?&amp;quot;.&lt;br&gt;&lt;br&gt;Whats4linux is built with Go + GTK4 using whatsmeow under the hood, so there&amp;#x27;s no Electron. It currently averages around 200MB of RAM usage during normal use. It covers most of our daily use: media sharing, voice notes, polls, communities, channels, group admin tools, message search, notifications, tray integration, themes, and voice/video calls.&lt;br&gt;&lt;br&gt;Also supports Windows, because Meta decided to ditch its native Windows app in favour of a not so Progressive Web App. MacOS release is coming soon.&lt;br&gt;&lt;br&gt;it&amp;#x27;s unofficial and still rough around the edges, especially around edge cases in WhatsApp&amp;#x27;s protocol and UI/UX.&lt;br&gt;&lt;br&gt;We&amp;#x27;ve just released our first beta and would love for you to give it a try. Bug reports, feedback, and contributions are very welcome! &lt;a href="https://github.com/lugvitc/whats4linux/"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyp3ii/whats4linux_a_native_whatsapp_desktop_client/"/>
+    <published>2027-01-01T07:49:50.065000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyohr6/repotopromo_turn_any_github_repo_into_a_19s_promo/</id>
     <title>repo-to-promo: Turn any GitHub repo into a 19s promo MP4 &amp; README GIF in 1 command</title>
@@ -16,27 +38,5 @@
     <content type="html">Got tired of spending 2 hours screen-recording and editing launch demos for every side project, so I built repo-to-promo (Python 3.10+, MIT, runs locally with zero API keys).&lt;br&gt;&lt;br&gt;GitHub: https://github.com/Srg719/repo-to-promo &lt;a href="https://github.com/Srg719/repo-to-promo"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyohr6/repotopromo_turn_any_github_repo_into_a_19s_promo/"/>
     <published>2027-01-01T07:08:37.694000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyoc3m/sb_audio_buff_i_built_a_free_windows_utility_that/</id>
-    <title>SB Audio Buff – I built a free Windows utility that turns your phone into a wireless PC speaker, no phone app required</title>
-    <updated>2027-01-01T06:58:57.520000+00:00</updated>
-    <author>
-      <name>/u/ShrimpBrime</name>
-    </author>
-    <content type="html">Hi I&amp;#x27;m Jon aka ShrimpBrime, Happy New Year!&lt;br&gt;&lt;br&gt;About the app, SB Audio Buff started with my desktop Bluetooth speaker dying, so I decided to create an app that connects the PC and uses your cell phone as a remote speaker. I designed it so there&amp;#x27;s no need to download an app to your mobile device. Connect up to 6 mobile devices.&lt;br&gt;&lt;br&gt;That idea eventually evolved into a lightweight Windows audio equalizer, mixer, diagnostics and wireless audio streaming utility. Signed and open source. Free no ads, not for profit, and used a coding assistant all in line coding.&lt;br&gt;&lt;br&gt;Tech stuff&lt;br&gt;&lt;br&gt;C# / .NET Framework / WinForms - Main Windows application and interface.&lt;br&gt;&lt;br&gt;C++ / MSVC - Native audio effects and limiter components.&lt;br&gt;&lt;br&gt;Windows Core Audio / WASAPI - Loopback audio capture, session management and diagnostics.&lt;br&gt;&lt;br&gt;HTML, CSS and JavaScript - Browser-based audio receiver and remote controls.&lt;br&gt;&lt;br&gt;Local HTTP server - Wireless audio distribution and QR code connectivity.&lt;br&gt;&lt;br&gt;16-bit PCM stereo - Audio streaming with adjustable buffering and multi-device synchronization.&lt;br&gt;&lt;br&gt;Equalizer APO - Optional desktop equalization.&lt;br&gt;&lt;br&gt;Other features&lt;br&gt;&lt;br&gt;Support for up to six simultaneous browser receivers.&lt;br&gt;&lt;br&gt;15-band equalizer and seven audio effects.&lt;br&gt;&lt;br&gt;Per-application volume mixer.&lt;br&gt;&lt;br&gt;Real-time spectrum analyzer.&lt;br&gt;&lt;br&gt;Audio limiter and stereo channel controls.&lt;br&gt;&lt;br&gt;Audio latency estimation and speaker diagnostics.&lt;br&gt;&lt;br&gt;Browser-based remote audio controls.&lt;br&gt;&lt;br&gt;The WinForms interface is C#, rather than using drag-and-drop designer-generated layouts. The phone receiver uses embedded HTML, CSS and JavaScript, keeping the Windows application self-contained without requiring a separate web framework or mobile application.&lt;br&gt;&lt;br&gt;During development testing on my PC, CPU utilization was typically around 0.2%, occasionally reaching approximately 0.5%. The CPU is a 9800X3D. The project was developed with a coding assistant, but with a lot of testing with a few different mobile devices and a few different PCs, I feal comfortable sharing it.&lt;br&gt;&lt;br&gt;The complete v1.0.0 source tree is on GitHub, including C# and C++ source files, build scripts, automated tests, architecture documentation and the GPL license.&lt;br&gt;&lt;br&gt;The application is free, portable and licensed under GPL-2.0-or-later. No advertisements, mandatory accounts, developer telemetry or cloud audio processing.&lt;br&gt;&lt;br&gt;GitHub: https://github.com/ShrimpBrime/SB_Audio_Buff&lt;br&gt;&lt;br&gt;Thanks for taking a peek!&lt;br&gt;&lt;br&gt;~Jon &lt;a href="https://github.com/ShrimpBrime/SB_Audio_Buff"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyoc3m/sb_audio_buff_i_built_a_free_windows_utility_that/"/>
-    <published>2027-01-01T06:58:57.520000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yyo5pg/every_fps_booster_i_tried_felt_like_malware_or/</id>
-    <title>Every "FPS booster" I tried felt like malware or broke my registry, so I built a transparent, open-source one in Rust</title>
-    <updated>2027-01-01T06:47:13.116000+00:00</updated>
-    <author>
-      <name>/u/BareFrameApp</name>
-    </author>
-    <content type="html">Every &amp;quot;game booster&amp;quot; I tried either wanted a monthly sub for basic registry edits, left a background process running, or broke stuff with no easy way to undo it.&lt;br&gt;&lt;br&gt;I wanted something I could actually trust on my main PC, so I built BareFrame in Rust and Tauri.&lt;br&gt;&lt;br&gt;Before it changes anything, it snapshots your current Windows and game config files so you can revert back to stock in one click. Everything is open source so you can read the exact code before running it.&lt;br&gt;&lt;br&gt;Right now it handles Windows timer resolution (0.5 ms), trims background bloat, and sets clean FPS caps using standard local configs (no kernel drivers, no memory injection, and nothing running in the background while you play).&lt;br&gt;&lt;br&gt;Still actively working on it, so if you check out the code or try it out, let me know what tweaks you&amp;#x27;d want added next.&lt;br&gt;&lt;br&gt;GitHub: https://github.com/BareFrame/BareFrame&lt;br&gt;Site: https://bareframe.app/ &lt;a href="https://github.com/BareFrame/BareFrame"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yyo5pg/every_fps_booster_i_tried_felt_like_malware_or/"/>
-    <published>2027-01-01T06:47:13.116000+00:00</published>
   </entry>
 </feed>

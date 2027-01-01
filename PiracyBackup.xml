@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/PiracyBackup/.rss</id>
   <title>r/PiracyBackup</title>
-  <updated>2027-01-01T07:11:46.718000+00:00</updated>
+  <updated>2027-01-01T08:09:16.810000+00:00</updated>
   <link href="https://www.reddit.com/r/PiracyBackup/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/PiracyBackup</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yypege/any_alternatives_to_pokopowcom/</id>
+    <title>Any alternatives to pokopow.com</title>
+    <updated>2027-01-01T08:09:16.810000+00:00</updated>
+    <author>
+      <name>/u/Glittering-Storm-283</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/PiracyBackup/comments/1yypege/any_alternatives_to_pokopowcom/"&gt;Any alternatives to pokopow.com&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yypege/any_alternatives_to_pokopowcom/"/>
+    <published>2027-01-01T08:09:16.810000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/PiracyBackup/comments/1yyojjm/is_there_a_safe_site_to_pirate_this_app/</id>
     <title>Is there a safe site to pirate this app? (Preferably a trusted site from fmhy)</title>
@@ -281,17 +292,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/PiracyBackup/comments/1yyaej5/any_website_where_i_can_watchdownload_donghua/"&gt;Any website where I can watch/download Donghua?&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/PiracyBackup/comments/1yyaej5/any_website_where_i_can_watchdownload_donghua/"/>
     <published>2026-12-31T18:13:37.915000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yy9gpy/how_can_i_get_movies_to_download_to_my_torrent/</id>
-    <title>how can i get movies to download to my torrent with my custom library app?</title>
-    <updated>2026-12-31T17:31:45.822000+00:00</updated>
-    <author>
-      <name>/u/fghfn</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/63jr6x0dkxai1.png" alt="how can i get movies to download to my torrent with my custom library app?" loading="lazy"&gt; &lt;a href="https://i.redd.it/63jr6x0dkxai1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yy9gpy/how_can_i_get_movies_to_download_to_my_torrent/"/>
-    <link href="https://i.redd.it/63jr6x0dkxai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-31T17:31:45.822000+00:00</published>
   </entry>
 </feed>

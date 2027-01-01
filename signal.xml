@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/signal/.rss</id>
   <title>r/signal</title>
-  <updated>2026-12-31T23:05:28.361000+00:00</updated>
+  <updated>2027-01-01T08:02:18.346000+00:00</updated>
   <link href="https://www.reddit.com/r/signal/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/signal</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/signal/comments/1yypan0/has_anyone_managed_to_get_signal_video_calls/</id>
+    <title>Has anyone managed to get Signal video calls working on a TV with an external webcam?</title>
+    <updated>2027-01-01T08:02:18.346000+00:00</updated>
+    <author>
+      <name>/u/Late_Disaster_2155</name>
+    </author>
+    <content type="html">I&amp;#x27;m thinking of installing Signal on my TV and connecting an all-in-one video conferencing system, similar to what you&amp;#x27;d find in an office meeting room, or just a webcam with a built-in microphone. &lt;br&gt;&lt;br&gt;My family lives abroad, and I&amp;#x27;d love to have video calls with them while we&amp;#x27;re sitting on the couch and the kids are playing in the living room, without having to constantly hold or reposition my phone. &lt;br&gt;&lt;br&gt;Has anyone tried sideloading Signal on Android TV and linking it as a secondary device? Does Signal recognize external USB cameras and microphones? &lt;br&gt;&lt;br&gt;Ideally, I&amp;#x27;d like to initiate calls from my phone and have the TV setup take over, but I&amp;#x27;m open to other solutions as well. &lt;br&gt;&lt;br&gt;Has anyone here built something similar? &lt;img src="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" alt="Has anyone managed to get Signal video calls working on a TV with an external webcam?" loading="lazy"&gt;</content>
+    <link href="https://www.reddit.com/r/signal/comments/1yypan0/has_anyone_managed_to_get_signal_video_calls/"/>
+    <link href="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T08:02:18.346000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/signal/comments/1yygfdy/i_cant_login_on_my_new_phone_old_phone_is_broken/</id>
     <title>I can't login on my new phone. Old phone is broken.</title>
@@ -296,17 +308,5 @@
     <link href="https://www.reddit.com/r/signal/comments/1ys0aci/last_couple_of_updates_causing_weird_app/"/>
     <link href="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-23T18:21:51.030000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/signal/comments/1yrq9v6/muse/</id>
-    <title>Muse</title>
-    <updated>2026-12-23T10:33:12.157000+00:00</updated>
-    <author>
-      <name>/u/SvenGriem</name>
-    </author>
-    <content type="html">Am I the only one that switched from WhatsApp to Signal after Meta launched their new assistent called Muse? &lt;img src="https://emoji.redditmedia.com/hxrobn3pfax11_t5_2s9g5/speech" alt="Muse" loading="lazy"&gt;</content>
-    <link href="https://www.reddit.com/r/signal/comments/1yrq9v6/muse/"/>
-    <link href="https://emoji.redditmedia.com/hxrobn3pfax11_t5_2s9g5/speech" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-23T10:33:12.157000+00:00</published>
   </entry>
 </feed>

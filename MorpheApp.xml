@@ -2,10 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/MorpheApp/.rss</id>
   <title>r/MorpheApp</title>
-  <updated>2027-01-01T06:57:32.885000+00:00</updated>
+  <updated>2027-01-01T08:15:09.284000+00:00</updated>
   <link href="https://www.reddit.com/r/MorpheApp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/MorpheApp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yypho6/hushgram_patch_solution/</id>
+    <title>Hushgram patch solution</title>
+    <updated>2027-01-01T08:15:09.284000+00:00</updated>
+    <author>
+      <name>/u/ScaryManufacturer553</name>
+    </author>
+    <content type="html">hey i used hushgram patches to patch my Instagram, but I couldn&amp;#x27;t find a solution to change the app font not just story font, please help me</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yypho6/hushgram_patch_solution/"/>
+    <published>2027-01-01T08:15:09.284000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yype13/which_patch_can_i_pair_my_spotify_premium_with/</id>
+    <title>which patch can i pair my Spotify premium with?</title>
+    <updated>2027-01-01T08:08:30.423000+00:00</updated>
+    <author>
+      <name>/u/rozvck</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/78enuk9ww1bi1.jpeg" alt="which patch can i pair my Spotify premium with?" loading="lazy"&gt; &lt;a href="https://i.redd.it/78enuk9ww1bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yype13/which_patch_can_i_pair_my_spotify_premium_with/"/>
+    <link href="https://i.redd.it/78enuk9ww1bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T08:08:30.423000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/MorpheApp/comments/1yyobc9/ultrons_patches_an_opensource_morphe_patch/</id>
     <title>Ultron's Patches – An open-source Morphe patch collection (2 Player Games, Instagram and more to come)</title>
@@ -28,17 +51,6 @@
     <link href="https://www.reddit.com/r/MorpheApp/comments/1yyo5df/any_way_to_remove_this_from_shorts_in_youtube/"/>
     <link href="https://i.redd.it/b56c0ws9i1bi1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2027-01-01T06:46:35.888000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yyo1gc/i_built_foxsway_an_opensource_alternative_for/</id>
-    <title>I built FoxSway – An open-source alternative for YouTube &amp; YouTube Music with uBlock Origin, no APK patching</title>
-    <updated>2027-01-01T06:39:32.562000+00:00</updated>
-    <author>
-      <name>/u/ironic_potato_69</name>
-    </author>
-    <content type="html">Hey everyone! &lt;br&gt;&lt;br&gt;I know many people here enjoy customizing their YouTube experience, so I wanted to share a little project I&amp;#x27;ve been working on. &lt;br&gt;&lt;br&gt;It&amp;#x27;s called FoxSway, a free and open-source Android app for people who want to enjoy YouTube and YouTube Music ad-free without having to patch APKs or install a separate browser. &lt;br&gt;&lt;br&gt;It uses Mozilla&amp;#x27;s GeckoView engine and supports uBlock Origin directly within the app. &lt;br&gt;&lt;br&gt;Features&lt;br&gt;&lt;br&gt;uBlock Origin support&lt;br&gt;&lt;br&gt;YouTube and YouTube Music in one app&lt;br&gt;&lt;br&gt;Background playback&lt;br&gt;&lt;br&gt;Picture-in-picture mode&lt;br&gt;&lt;br&gt;Google account sign-in support&lt;br&gt;&lt;br&gt;No root or MicroG required&lt;br&gt;&lt;br&gt;No subscriptions or in-app purchases&lt;br&gt;&lt;br&gt;It&amp;#x27;s still early in development, and I&amp;#x27;m actively improving performance and compatibility. Ad blocking, sign-in and background playback may vary. &lt;br&gt;&lt;br&gt;FoxSway is an independent project with no affiliation with Morphe. &lt;br&gt;&lt;br&gt;GitHub, screenshots and downloads &lt;br&gt;&lt;br&gt;https://github.com/Darshan-Bari/FoxSway &lt;br&gt;&lt;br&gt;I&amp;#x27;d love to hear what you guys think. What features from your current patched YouTube experience would you want to see in FoxSway? &lt;br&gt;&lt;br&gt;If you find the project interesting, consider giving it a star on GitHub. It would mean a lot!</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyo1gc/i_built_foxsway_an_opensource_alternative_for/"/>
-    <published>2027-01-01T06:39:32.562000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/MorpheApp/comments/1yyntlp/weird_casting_bug/</id>
@@ -279,16 +291,5 @@
     <link href="https://www.reddit.com/r/MorpheApp/comments/1yy9zbj/issues_with_the_latest_patches/"/>
     <link href="https://i.redd.it/5cojjg79oxai1.png" rel="enclosure" type="image/png"/>
     <published>2026-12-31T17:55:06.057000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yy9fvp/background_playing_in_youtube_morphe_issue/</id>
-    <title>Background playing in youtube morphe issue 🤔</title>
-    <updated>2026-12-31T17:30:43.004000+00:00</updated>
-    <author>
-      <name>/u/Sweet-Weight-2688</name>
-    </author>
-    <content type="html">Whenever I play any video and switch to another app it stops playing ☃️</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yy9fvp/background_playing_in_youtube_morphe_issue/"/>
-    <published>2026-12-31T17:30:43.004000+00:00</published>
   </entry>
 </feed>
