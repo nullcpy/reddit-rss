@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2027-01-02T01:37:24.841000+00:00</updated>
+  <updated>2027-01-02T01:58:52.186000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yzb66y/built_a_small_tray_app_that_shows_if_your_yubikey/</id>
+    <title>built a small tray app that shows if your yubikey is connected</title>
+    <updated>2027-01-02T01:58:52.186000+00:00</updated>
+    <author>
+      <name>/u/Adventurous_Pop_9811</name>
+    </author>
+    <content type="html">put together a simple tray app in rust that shows whether your yubikey is plugged in (green/red icon) and sends a notification when you connect or disconnect it&lt;br&gt;&lt;br&gt;built for linux, macos and windows, but i&amp;#x27;ve only tested it on linux so far. prebuilt binaries are on the releases page. if you try it on macos or windows, let me know if it works. you can change the notification messages and sound in a toml config&lt;br&gt;&lt;br&gt;it&amp;#x27;s open source (apache-2.0)&lt;br&gt;&lt;br&gt;lmk if you have any feedback &lt;a href="https://github.com/9hb/yubi-tray-rs"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yzb66y/built_a_small_tray_app_that_shows_if_your_yubikey/"/>
+    <published>2027-01-02T01:58:52.186000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yzb4vs/looking_for_contributors_a_free_offline_math_tool/</id>
+    <title>Looking for contributors: a free, offline math tool for students who can't handwrite</title>
+    <updated>2027-01-02T01:56:59.428000+00:00</updated>
+    <author>
+      <name>/u/NoLeadRequired</name>
+    </author>
+    <content type="html">I built No Lead Required (https://noleadrequired.com) so I could do my math coursework without handwriting. I have cerebral palsy, and writing math by hand isn&amp;#x27;t an option for me. It lets students type math with an on-screen keyboard, draw graphs, fill in PDF worksheets, and email the finished work to their professor. It&amp;#x27;s free, has no account, and works offline.&lt;br&gt;&lt;br&gt;It&amp;#x27;s plain HTML, CSS, and JavaScript with no build step, so it&amp;#x27;s easy to jump into. I&amp;#x27;m looking for people who want to help with:&lt;br&gt;&lt;br&gt;Accessibility (keyboard and screen reader improvements)&lt;br&gt;&lt;br&gt;Small bugs and UX fixes&lt;br&gt;&lt;br&gt;Tests for the backup and restore code&lt;br&gt;&lt;br&gt;The README and contributing guide explain how to run it locally. Comments and DMs welcome too.&lt;br&gt;&lt;br&gt;AI disclosure: I created this project with the assistance of generative AI. &lt;a href="https://github.com/N3DCP/no-lead-required"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yzb4vs/looking_for_contributors_a_free_offline_math_tool/"/>
+    <published>2027-01-02T01:56:59.428000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yzaraj/glasstube_a_100_purerust_crossplatform_native/</id>
     <title>GlassTube - A 100% pure-Rust, cross-platform native desktop client for YouTube Music with an optical Liquid Glass GPU interface, Advanced Playlist Intelligence, Local-First Music Discovery, and a WGSL Generative Visualizer Studio.</title>
@@ -16,27 +38,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yzaraj/glasstube_a_100_purerust_crossplatform_native/"&gt;GlassTube - A 100% pure-Rust, cross-platform native desktop client for YouTube Music with an optical Liquid Glass GPU interface, Advanced Playlist Intelligence, Local-First Music Discovery, and a WGSL Generative Visualizer Studio.&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yzaraj/glasstube_a_100_purerust_crossplatform_native/"/>
     <published>2027-01-02T01:37:24.841000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz9y9z/a_64kb_scripting_language_written_in_c/</id>
-    <title>A 64kb scripting language written in C++.</title>
-    <updated>2027-01-02T00:56:55.615000+00:00</updated>
-    <author>
-      <name>/u/PhosXD</name>
-    </author>
-    <content type="html">Showcasing Conway&amp;#x27;s Game of Life, 3 different 1D cellular automata, &amp;amp; a color noise image generator all implemented in just Ity: https://youtu.be/AKcc6DYxe1g&lt;br&gt;&lt;br&gt;Fibonacci sequence in Ity:&lt;br&gt;&lt;br&gt;const n = prompt:&amp;#x27;Number: &amp;#x27; -&amp;gt; U64;&lt;br&gt;&lt;br&gt;var F64 a = 0.0;&lt;br&gt;var F64 b = 1.0;&lt;br&gt;&lt;br&gt;for i in n;&lt;br&gt;  const c = (a+b);&lt;br&gt;  a=b; b=c;&lt;br&gt;  print:a;&lt;br&gt;/;&lt;br&gt;&lt;br&gt;Terminal output:&lt;br&gt;&lt;br&gt;&amp;gt; Number: 7&lt;br&gt;&amp;gt; 1&lt;br&gt;&amp;gt; 1&lt;br&gt;&amp;gt; 2&lt;br&gt;&amp;gt; 3&lt;br&gt;&amp;gt; 5&lt;br&gt;&amp;gt; 8&lt;br&gt;&amp;gt; 13 &lt;a href="https://github.com/phosxd/Ity"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz9y9z/a_64kb_scripting_language_written_in_c/"/>
-    <published>2027-01-02T00:56:55.615000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz9t1b/slidelogue_turns_lecture_videos_into_pdf_and/</id>
-    <title>Slidelogue turns lecture videos into PDF and searchable HTML notes with a transcript under each slide</title>
-    <updated>2027-01-02T00:49:41.530000+00:00</updated>
-    <author>
-      <name>/u/Far_Loan4911</name>
-    </author>
-    <content type="html">I built Slidelogue to make recorded lectures easier to skim.&lt;br&gt;&lt;br&gt;Paste a YouTube video or playlist link, or add local videos. For links, Slidelogue downloads the video to your computer. Whisper transcribes it locally.&lt;br&gt;&lt;br&gt;Each slide appears with its time range and what the speaker said underneath. You get a PDF per lecture and one searchable HTML page for the whole course. Click a timestamp to jump back to that point in the video. The README shows both formats.&lt;br&gt;&lt;br&gt;Free and open source (Apache-2.0) for Windows and Linux. The v0.1.2 installer is unsigned, so Windows may show a warning.&lt;br&gt;&lt;br&gt;AI-assisted development. &lt;a href="https://github.com/AndyLawQAQ0109/slidelogue/"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz9t1b/slidelogue_turns_lecture_videos_into_pdf_and/"/>
-    <published>2027-01-02T00:49:41.530000+00:00</published>
   </entry>
 </feed>

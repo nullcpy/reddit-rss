@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/InternetPiracy/.rss</id>
   <title>r/InternetPiracy</title>
-  <updated>2027-01-02T01:40:40.700000+00:00</updated>
+  <updated>2027-01-02T02:00:47.700000+00:00</updated>
   <link href="https://www.reddit.com/r/InternetPiracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/InternetPiracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/InternetPiracy/comments/1yzb7o9/can_someone_send_me_that_movie/</id>
+    <title>Can someone send me that movie</title>
+    <updated>2027-01-02T02:00:47.700000+00:00</updated>
+    <author>
+      <name>/u/Heavy-Ad-6985</name>
+    </author>
+    <content type="html">Don&amp;#x27;t downvote or hate saying cinemas are cheap my situation isnt the same as youres</content>
+    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yzb7o9/can_someone_send_me_that_movie/"/>
+    <published>2027-01-02T02:00:47.700000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/InternetPiracy/comments/1yzati4/tv_bro_browser_buffering_every_3_seconds_on_smart/</id>
     <title>TV Bro browser buffering every 3 seconds on Smart TV</title>
@@ -271,21 +282,5 @@
     <content type="html">i cannot find it for the life of me so if anyone has seen it anywhere id love that. i don’t have prime so can’t vpn it.</content>
     <link href="https://www.reddit.com/r/InternetPiracy/comments/1yyiv34/sunrise_on_the_reaping_extended/"/>
     <published>2027-01-01T01:19:13.446000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/InternetPiracy/comments/1yyigar/cyfer_streaming_is_back_and_better/</id>
-    <title>Cyfer Streaming - is back and better</title>
-    <updated>2027-01-01T00:55:34.590000+00:00</updated>
-    <author>
-      <name>/u/lordfortunas</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/b3z8m43nrzai1.png" alt="Cyfer Streaming - is back and better" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yyigar"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yyigar/cyfer_streaming_is_back_and_better/"/>
-    <link href="https://i.redd.it/b3z8m43nrzai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/4ezrv43nrzai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/pjht943nrzai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/rq8nr43nrzai1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/3hf3y43nrzai1.png" rel="enclosure" type="image/png"/>
-    <published>2027-01-01T00:55:34.590000+00:00</published>
   </entry>
 </feed>

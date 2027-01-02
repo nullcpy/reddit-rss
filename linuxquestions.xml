@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/linuxquestions/.rss</id>
   <title>r/linuxquestions</title>
-  <updated>2027-01-02T00:15:53.847000+00:00</updated>
+  <updated>2027-01-02T01:58:32.232000+00:00</updated>
   <link href="https://www.reddit.com/r/linuxquestions/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/linuxquestions</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yzb5xr/why_are_there_so_many_package_managers/</id>
+    <title>Why are there so many package managers</title>
+    <updated>2027-01-02T01:58:32.232000+00:00</updated>
+    <author>
+      <name>/u/bbobinsky</name>
+    </author>
+    <content type="html">I get the appeal of having different distros&lt;br&gt;But different package managers ?&lt;br&gt;aren’t all package managers doing literally the same thing ? Downloads and dependency resolution ? &lt;br&gt;&lt;br&gt;I wanna write my “generic” package manager&lt;br&gt;What resources should I follow ?&lt;br&gt;I asked gpt and it told me to look at moss ( aerynOS’s pacMan)&lt;br&gt;But it’s in rust and idk rust &lt;br&gt;&lt;br&gt;I’m new to “making” stuff in these languages I’ve only ever coded in ts/js even that with bun, not nodejs &lt;br&gt;&lt;br&gt;so if u guys share some resources or source code to read in c or just tell me if I need to learn rust for this kind of stuff in this day and age of Linux dev &lt;br&gt;&lt;br&gt;Thanks in advance;</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yzb5xr/why_are_there_so_many_package_managers/"/>
+    <published>2027-01-02T01:58:32.232000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yz93wy/installation_difficulties_help_needed_bazzite/</id>
     <title>Installation difficulties, help needed (Bazzite, linux noob here)</title>
@@ -269,16 +280,5 @@
     <content type="html">I recently booted XUbuntu on a secondary laptop, an Acer Chromebook 315 but was having difficulties attempting to get in and out of safemode from the developers home screen. &lt;br&gt;&lt;br&gt;When I started having trouble and ran into issues with the Chromebook × XUbuntu, I realized Chrombook may not be the best for running a Linux distro, I booted chrome and exchanged the Chromebook and some cash for an older but seemingly more compatible 2021 Dell Latitude. &lt;br&gt;&lt;br&gt;I really like the idea of having Linux on my extra laptop, but I wasn&amp;#x27;t the biggest fan of Xubuntu. &lt;br&gt;&lt;br&gt;Because of this experience, I now have questions that im hoping some of the passionate veteran IT proffesionals/hobbyists who follow this page are able to help answer. Diving right in.&lt;br&gt;&lt;br&gt;Im wondering if you suggest another Distro that might be more secure and more robust to run and conduct codeing and cyber security operations and why?&lt;br&gt;&lt;br&gt;Which device is your overall favorite pick for compatibility and performance for said distro and why? &lt;br&gt;&lt;br&gt;2) Is a 2021 Dell Latitude 5520 FHD I-7 Windows 11pro a good/great Laptop to run said Linux Distro and why? &lt;br&gt;&lt;br&gt;What rating from 1-10 would you give this device on capability running Linux distros? &lt;br&gt;&lt;br&gt;Do you recommend a better IOT and why? &lt;br&gt;&lt;br&gt;3) Do you recommend Partitioning? VM? External hard drive? USB? Or some alternative way to run Linux distro on said device and why? &lt;br&gt;&lt;br&gt;4) There&amp;#x27;s a lot of mixed results when navigating the web about Linux Security Tools on said Linux ecosystem and sometimes firsthand experience and knowledge out weights public opinion. &lt;br&gt;&lt;br&gt;What suite, repository, or individual app(s) do you recommend for best paid/unpaid security tools and for which Linux Distro and why? &lt;br&gt;&lt;br&gt;I understand these may be some difficult questions with varying answers and opinions, but I&amp;#x27;d appreciate, when able, if you could explain when answering as I will be researching and verifying the answers and then updating thread as I go. &lt;br&gt;&lt;br&gt;Also im not an expert so please forgive me if my technical language is incorrect, Like many interested in the field im a beginner but certainly appreciate the help. &lt;br&gt;&lt;br&gt;Thank You &lt;br&gt;&lt;br&gt;Happy New Year</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yyu59e/need_expert_advice_and_opinion/"/>
     <published>2027-01-01T13:13:47.691000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yytvwl/tidyverse_for_zorin182/</id>
-    <title>tidyverse for Zorin18.2</title>
-    <updated>2027-01-01T12:59:59.094000+00:00</updated>
-    <author>
-      <name>/u/LittleMoelleuse</name>
-    </author>
-    <content type="html">Hello! I&amp;#x27;m new to linux and just installed zorin 18.2 &lt;br&gt;&lt;br&gt;I have installed R 4.6.2 and Rstudio. Now I really need to install tidyverse but I have not managed to so far, I keep getting the error: &amp;quot;configuration failed for package &amp;#x27;fs&amp;#x27; &amp;quot; because it cannot find libuv. &lt;br&gt;&lt;br&gt;I tried a few things like changing the primary CRAN repository and installing the listed libraries from the terminal instead of from R but nothing seems to work. &lt;br&gt;&lt;br&gt;Online help mostly refers to previous zorin/R versions. &lt;br&gt;&lt;br&gt;Would anyone have a solution? &lt;br&gt;&lt;br&gt;Thank you in advance and happy new year!</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yytvwl/tidyverse_for_zorin182/"/>
-    <published>2027-01-01T12:59:59.094000+00:00</published>
   </entry>
 </feed>
