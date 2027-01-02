@@ -2,20 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/PiracyBackup/.rss</id>
   <title>r/PiracyBackup</title>
-  <updated>2027-01-02T02:15:03.074000+00:00</updated>
+  <updated>2027-01-02T02:40:13.723000+00:00</updated>
   <link href="https://www.reddit.com/r/PiracyBackup/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/PiracyBackup</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yzbhvv/tired_of_lootlabs_admaven_pandaauth_delta_links/</id>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yzbzf5/anyone_cracked_amplitube5_virtual_guitar_amp/</id>
+    <title>Anyone cracked amplitube5 - virtual guitar amp</title>
+    <updated>2027-01-02T02:40:13.723000+00:00</updated>
+    <author>
+      <name>/u/combxtcracks</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/aal1dpeze7bi1.png" alt="Anyone cracked amplitube5 - virtual guitar amp" loading="lazy"&gt; &lt;a href="https://i.redd.it/aal1dpeze7bi1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yzbzf5/anyone_cracked_amplitube5_virtual_guitar_amp/"/>
+    <link href="https://i.redd.it/aal1dpeze7bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-02T02:40:13.723000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yzbon6/tired_of_lootlabs_admaven_pandaauth_delta_links/</id>
     <title>Tired of LootLabs, AdMaven, PandaAuth &amp; Delta links?</title>
-    <updated>2027-01-02T02:15:03.074000+00:00</updated>
+    <updated>2027-01-02T02:24:44.271000+00:00</updated>
     <author>
       <name>/u/precisionflightdata</name>
     </author>
     <content type="html">Paste the link. Skip the wait. Get the clean destination. &lt;br&gt;&lt;br&gt;bypass.lc handles Linkvertise, LootLabs, AdMaven, PandaAuth, Delta, Rekonise, shorteners &amp;amp; paste sites — one quick check, no signup.</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yzbhvv/tired_of_lootlabs_admaven_pandaauth_delta_links/"/>
-    <published>2027-01-02T02:15:03.074000+00:00</published>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yzbon6/tired_of_lootlabs_admaven_pandaauth_delta_links/"/>
+    <published>2027-01-02T02:24:44.271000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/PiracyBackup/comments/1yzb617/u7buy_crypto_payment_methods_changed/</id>
@@ -272,16 +284,5 @@
     <link href="https://www.reddit.com/r/PiracyBackup/comments/1yyxbdt/when_will_lookmovie2_return_to_its_former_glory/"/>
     <link href="https://i.redd.it/rir12tfn64bi1.png" rel="enclosure" type="image/png"/>
     <published>2027-01-01T15:49:34.201000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yyvhrd/iptv_istuzioni_per_primo_utilizzo/</id>
-    <title>IPTV istuzioni per primo utilizzo.</title>
-    <updated>2027-01-01T14:24:06.569000+00:00</updated>
-    <author>
-      <name>/u/GlitteringPeak5036</name>
-    </author>
-    <content type="html">Vorrei iniziare con l iptv oltre a farmi un abbonamento cosa mi consigliati di fare ? Qualche accortezze? Uso una vpn ? Sono in italia.</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yyvhrd/iptv_istuzioni_per_primo_utilizzo/"/>
-    <published>2027-01-01T14:24:06.569000+00:00</published>
   </entry>
 </feed>

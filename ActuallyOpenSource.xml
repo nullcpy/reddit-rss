@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/ActuallyOpenSource/.rss</id>
   <title>r/ActuallyOpenSource</title>
-  <updated>2027-01-02T00:34:42.202000+00:00</updated>
+  <updated>2027-01-02T02:29:46.216000+00:00</updated>
   <link href="https://www.reddit.com/r/ActuallyOpenSource/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/ActuallyOpenSource</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yzbs6k/looking_for_opensource_maintainers_who_want/</id>
+    <title>Looking for open-source maintainers who want contributors</title>
+    <updated>2027-01-02T02:29:46.216000+00:00</updated>
+    <author>
+      <name>/u/590971</name>
+    </author>
+    <content type="html">Hey everyone!&lt;br&gt;&lt;br&gt;I’m trying something new. I’m planning to visit colleges and teach students how GitHub and open-source contributions work. &lt;br&gt;&lt;br&gt;After the session, I want to share beginner-friendly repositories and issues where students can get some hands-on experience. I’d love to include projects where maintainers are open to reviewing student pull requests and merging suitable contributions. I feel this would motivate students a lot more than sending them to random repositories. &lt;br&gt;&lt;br&gt;If you’d like your project to get more activity and attract new contributors, you can submit it here: &lt;br&gt;&lt;br&gt;https://docs.google.com/forms/d/e/1FAIpQLScQJlKw-otO0oysG0mlHJ7Uy__-gGvRS6Wf-KjYBpHX1N2lKQ/viewform &lt;br&gt;&lt;br&gt;I’m only collecting your GitHub profile and repository link. No phone numbers, email addresses, or other contact details are required. &lt;br&gt;&lt;br&gt;Thanks!</content>
+    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yzbs6k/looking_for_opensource_maintainers_who_want/"/>
+    <published>2027-01-02T02:29:46.216000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yz9i4v/metrowin_launcher_and_metrogram_271s_is_out_now/</id>
     <title>MetroWin Launcher and MetroGram 27.1S is out now!</title>
@@ -13,9 +24,9 @@
     <author>
       <name>/u/Kenshi12099</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/b5t8gdlss6bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801447695%2CZGUxZDhkNGZkZWVjMjAwZjhmMzUwODFmMzQ5NWY3N2E5YmMxOGIyMzJiNWM2MWRjOGQ5MmM5OTU3ZjI3ZmQxMg%3D%3D" alt="MetroWin Launcher and MetroGram 27.1S is out now!" loading="lazy"&gt; &lt;a href="https://v.redd.it/b5t8gdlss6bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/b5t8gdlss6bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801450830%2CNjg4YTM5NTQ5ZDY5N2MzMGFkYTA5NGQyOTY3NWQ5NTQ0OTg3MzdkZWMzYjdhMDBkMWRiMGIwNzcwNWQ5NTE1Nw%3D%3D" alt="MetroWin Launcher and MetroGram 27.1S is out now!" loading="lazy"&gt; &lt;a href="https://v.redd.it/b5t8gdlss6bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yz9i4v/metrowin_launcher_and_metrogram_271s_is_out_now/"/>
-    <link href="https://v.redd.it/b5t8gdlss6bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801447695%2CZGUxZDhkNGZkZWVjMjAwZjhmMzUwODFmMzQ5NWY3N2E5YmMxOGIyMzJiNWM2MWRjOGQ5MmM5OTU3ZjI3ZmQxMg%3D%3D"/>
+    <link href="https://v.redd.it/b5t8gdlss6bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801450830%2CNjg4YTM5NTQ5ZDY5N2MzMGFkYTA5NGQyOTY3NWQ5NTQ0OTg3MzdkZWMzYjdhMDBkMWRiMGIwNzcwNWQ5NTE1Nw%3D%3D"/>
     <published>2027-01-02T00:34:42.202000+00:00</published>
   </entry>
   <entry>
@@ -25,9 +36,9 @@
     <author>
       <name>/u/WasabiHistorical3848</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/8coeuyqlv5bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801447695%2CZWUyY2Y5MTNlZTY5MjEyMTc2MTk3MzZjZGVkZGJmMGRiM2Q1YWJlZmM3MmM2Zjg0NDVkMjk5NTM5OWUxZGExZQ%3D%3D" alt="Never Miss a Gaming Moment Again – Pulse Capture" loading="lazy"&gt; &lt;a href="https://v.redd.it/8coeuyqlv5bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/8coeuyqlv5bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801450830%2CYTQzZGM2NjU0Y2VmMGExZmM0ODljM2Y4NGVlNTcxZDIxMDVkODg4Y2E0NWVlYzNhOTgzYzQ3NzkwODE5YzIyNw%3D%3D" alt="Never Miss a Gaming Moment Again – Pulse Capture" loading="lazy"&gt; &lt;a href="https://v.redd.it/8coeuyqlv5bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yz5chm/never_miss_a_gaming_moment_again_pulse_capture/"/>
-    <link href="https://v.redd.it/8coeuyqlv5bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801447695%2CZWUyY2Y5MTNlZTY5MjEyMTc2MTk3MzZjZGVkZGJmMGRiM2Q1YWJlZmM3MmM2Zjg0NDVkMjk5NTM5OWUxZGExZQ%3D%3D"/>
+    <link href="https://v.redd.it/8coeuyqlv5bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801450830%2CYTQzZGM2NjU0Y2VmMGExZmM0ODljM2Y4NGVlNTcxZDIxMDVkODg4Y2E0NWVlYzNhOTgzYzQ3NzkwODE5YzIyNw%3D%3D"/>
     <published>2027-01-01T21:28:23.743000+00:00</published>
   </entry>
   <entry>
@@ -95,9 +106,9 @@
     <author>
       <name>/u/Normal_Passion_845</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/gmwzu1r9h3bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801447696%2CZTc3OGRiMTNjZjg3ZTljYWQ2NDkyZjE2MzFmN2YwNGRmYjRkZjIzYzQwNTE2Njc5M2Q1NTRiMGVkZDAxNTI5NQ%3D%3D" alt="Infinity Bar — I built a lightweight, open-source macOS-inspired menu bar for Windows in Rust, with a built-in online music player." loading="lazy"&gt; &lt;a href="https://v.redd.it/gmwzu1r9h3bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/gmwzu1r9h3bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801450831%2CNzM3NjVkZWYxNTM4Njk4ZWYyYmE2ZWQxNzgxZDg4M2YwNjEyMjAyN2RlYjVlNDU0ZTBmNDI2MDk0YTM4ZjA4Yg%3D%3D" alt="Infinity Bar — I built a lightweight, open-source macOS-inspired menu bar for Windows in Rust, with a built-in online music player." loading="lazy"&gt; &lt;a href="https://v.redd.it/gmwzu1r9h3bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yyucg8/infinity_bar_i_built_a_lightweight_opensource/"/>
-    <link href="https://v.redd.it/gmwzu1r9h3bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801447696%2CZTc3OGRiMTNjZjg3ZTljYWQ2NDkyZjE2MzFmN2YwNGRmYjRkZjIzYzQwNTE2Njc5M2Q1NTRiMGVkZDAxNTI5NQ%3D%3D"/>
+    <link href="https://v.redd.it/gmwzu1r9h3bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801450831%2CNzM3NjVkZWYxNTM4Njk4ZWYyYmE2ZWQxNzgxZDg4M2YwNjEyMjAyN2RlYjVlNDU0ZTBmNDI2MDk0YTM4ZjA4Yg%3D%3D"/>
     <published>2027-01-01T13:24:56.667000+00:00</published>
   </entry>
   <entry>
@@ -119,9 +130,9 @@
     <author>
       <name>/u/Advanced_Ferret_</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/y6pf5got72bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801447696%2CMzI4ODM3NGFhNTJlYzAwNzNiZjcxYjYwNjJiNTQ2YTM4NzM3OGI1MDVlYTFlMzczZDMxMDFlZWVhOTExYTJiOA%3D%3D" alt="I built SimpleMuteMac – open-source macOS global mic mute with two-way meeting sync" loading="lazy"&gt; &lt;a href="https://v.redd.it/y6pf5got72bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/y6pf5got72bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801450831%2CODI2MTJjZmU3YzRiYjI3NGU1MGFiMGYwM2JhYjg3MzJhZmYyYmIzNzliMDBlNjVkYzA1YTRiYWJiZDFkNzQ1NQ%3D%3D" alt="I built SimpleMuteMac – open-source macOS global mic mute with two-way meeting sync" loading="lazy"&gt; &lt;a href="https://v.redd.it/y6pf5got72bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yyqb9y/i_built_simplemutemac_opensource_macos_global_mic/"/>
-    <link href="https://v.redd.it/y6pf5got72bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801447696%2CMzI4ODM3NGFhNTJlYzAwNzNiZjcxYjYwNjJiNTQ2YTM4NzM3OGI1MDVlYTFlMzczZDMxMDFlZWVhOTExYTJiOA%3D%3D"/>
+    <link href="https://v.redd.it/y6pf5got72bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801450831%2CODI2MTJjZmU3YzRiYjI3NGU1MGFiMGYwM2JhYjg3MzJhZmYyYmIzNzliMDBlNjVkYzA1YTRiYWJiZDFkNzQ1NQ%3D%3D"/>
     <published>2027-01-01T09:09:57.654000+00:00</published>
   </entry>
   <entry>
@@ -210,9 +221,9 @@
     <author>
       <name>/u/1iFabi</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/sgxemxvzxuai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801447696%2CZjYzM2U0ZjU2ZjEzN2NiNGRlNzZkZjkzNDQ0NTE0N2I3YzVkMDA0MmViZjY5Yjk3OWQzNjViMjZhYzE5ZDU3ZA%3D%3D" alt="Vitral: pick your wallpaper from a fan across the whole screen, and the desktop takes its colours (Windows 11, Rust, GPL-3.0)" loading="lazy"&gt; &lt;a href="https://v.redd.it/sgxemxvzxuai1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/sgxemxvzxuai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801450831%2CYjUyNTBhZTMxYzMzMDQwYWU2NjUxMjY1MGI5YzY1N2UzZTk4OGFkMWMyNWNjMmM1NjgxNDdhYjQ1MDVmZTU1NA%3D%3D" alt="Vitral: pick your wallpaper from a fan across the whole screen, and the desktop takes its colours (Windows 11, Rust, GPL-3.0)" loading="lazy"&gt; &lt;a href="https://v.redd.it/sgxemxvzxuai1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yxzw26/vitral_pick_your_wallpaper_from_a_fan_across_the/"/>
-    <link href="https://v.redd.it/sgxemxvzxuai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801447696%2CZjYzM2U0ZjU2ZjEzN2NiNGRlNzZkZjkzNDQ0NTE0N2I3YzVkMDA0MmViZjY5Yjk3OWQzNjViMjZhYzE5ZDU3ZA%3D%3D"/>
+    <link href="https://v.redd.it/sgxemxvzxuai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801450831%2CYjUyNTBhZTMxYzMzMDQwYWU2NjUxMjY1MGI5YzY1N2UzZTk4OGFkMWMyNWNjMmM1NjgxNDdhYjQ1MDVmZTU1NA%3D%3D"/>
     <published>2026-12-31T09:19:07.556000+00:00</published>
   </entry>
   <entry>
@@ -296,16 +307,5 @@
     <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yxgaa4/android_pc_remote_thumb_remote/"/>
     <link href="https://i.redd.it/4qu1joa0hqai1.png" rel="enclosure" type="image/png"/>
     <published>2026-12-30T17:40:25.587000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/ActuallyOpenSource/comments/1yxbubt/built_a_liquid_glass_island_for_windows_11_that/</id>
-    <title>built a liquid glass island for windows 11 that handles claude code prompts and like 15 other things</title>
-    <updated>2026-12-30T14:41:58.912000+00:00</updated>
-    <author>
-      <name>/u/isit_anubhav</name>
-    </author>
-    <content type="html">hey lovely people, give it a try. i hope you will enjoy it. if you like it just give me a star plz plz plz &lt;a href="https://www.reddit.com/r/ClaudeCoding/comments/1yxas2f/built_a_liquid_glass_island_for_windows_11_that/"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/ActuallyOpenSource/comments/1yxbubt/built_a_liquid_glass_island_for_windows_11_that/"/>
-    <published>2026-12-30T14:41:58.912000+00:00</published>
   </entry>
 </feed>

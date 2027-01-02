@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/InternetPiracy/.rss</id>
   <title>r/InternetPiracy</title>
-  <updated>2027-01-02T02:00:47.700000+00:00</updated>
+  <updated>2027-01-02T02:25:10.875000+00:00</updated>
   <link href="https://www.reddit.com/r/InternetPiracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/InternetPiracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/InternetPiracy/comments/1yzboyo/lootlabs_admaven_pandaauth_delta_bypassed/</id>
+    <title>LootLabs. AdMaven. PandaAuth. Delta. Bypassed.</title>
+    <updated>2027-01-02T02:25:10.875000+00:00</updated>
+    <author>
+      <name>/u/precisionflightdata</name>
+    </author>
+    <content type="html">bypass.lc — paste any supported ad link and get the clean destination. &lt;br&gt;&lt;br&gt;Linkvertise, LootLabs, AdMaven, PandaAuth, Delta, Rekonise, shorteners &amp;amp; paste sites. Fast, free and no signup.</content>
+    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yzboyo/lootlabs_admaven_pandaauth_delta_bypassed/"/>
+    <published>2027-01-02T02:25:10.875000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/InternetPiracy/comments/1yzb7o9/can_someone_send_me_that_movie/</id>
     <title>Can someone send me that movie</title>
@@ -271,16 +282,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/InternetPiracy/comments/1yyixz2/how_long_is_doomsday_whenever_i_try_to_stream_it/"&gt;How long is doomsday, whenever I try to stream it, it says that it&amp;#x27;s 2:22 long but people say it&amp;#x27;s 2:30&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/InternetPiracy/comments/1yyixz2/how_long_is_doomsday_whenever_i_try_to_stream_it/"/>
     <published>2027-01-01T01:23:57.938000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/InternetPiracy/comments/1yyiv34/sunrise_on_the_reaping_extended/</id>
-    <title>sunrise on the reaping extended</title>
-    <updated>2027-01-01T01:19:13.446000+00:00</updated>
-    <author>
-      <name>/u/Ok-Palpitation9459</name>
-    </author>
-    <content type="html">i cannot find it for the life of me so if anyone has seen it anywhere id love that. i don’t have prime so can’t vpn it.</content>
-    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yyiv34/sunrise_on_the_reaping_extended/"/>
-    <published>2027-01-01T01:19:13.446000+00:00</published>
   </entry>
 </feed>

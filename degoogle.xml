@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/degoogle/.rss</id>
   <title>r/degoogle</title>
-  <updated>2027-01-02T01:29:55.655000+00:00</updated>
+  <updated>2027-01-02T03:00:04.505000+00:00</updated>
   <link href="https://www.reddit.com/r/degoogle/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/degoogle</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yzccwi/aurora_store_alternatives/</id>
+    <title>Aurora Store alternatives</title>
+    <updated>2027-01-02T03:00:04.505000+00:00</updated>
+    <author>
+      <name>/u/czizi077</name>
+    </author>
+    <content type="html">I&amp;#x27;ve been using Aurora Store for a while, but the experience has been pretty frustrating lately. It feels really slow, and I can&amp;#x27;t get any installer spoofing method to work so that apps recognize themselves as downloaded from the Google Play Store. &lt;br&gt;&lt;br&gt;I already have InstallerX Revived installed, so I&amp;#x27;m specifically looking for a better store/downloader alternative to Aurora Store that is faster, has a better UX, and works well with spoofing the installer source as com.android.vending. &lt;br&gt;&lt;br&gt;Thanks in advance!</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yzccwi/aurora_store_alternatives/"/>
+    <published>2027-01-02T03:00:04.505000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/degoogle/comments/1yzam10/googles_lockeddown_android_friday_no_in_march/</id>
     <title>Google’s “Locked-Down Android” Friday (No In March 2027) And The Uncertain Future Of Android (Updated January 1, 2027 )</title>
@@ -290,17 +301,5 @@
     <link href="https://i.redd.it/tliub3zqj0bi1.jpeg" rel="enclosure" type="image/jpeg"/>
     <link href="https://i.redd.it/0mkc53zqj0bi1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2027-01-01T03:34:53.615000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yykfes/actualización_fluxa_v220_nuevo_diseño_barra/</id>
-    <title>[ACTUALIZACIÓN] Fluxa v2.2.0 — Nuevo diseño, barra flotante, miniplayer renovado y más.</title>
-    <updated>2027-01-01T02:54:10.797000+00:00</updated>
-    <author>
-      <name>/u/Prudent-Building7719</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/bm73jqxl90bi1.jpeg" alt="[ACTUALIZACIÓN] Fluxa v2.2.0 — Nuevo diseño, barra flotante, miniplayer renovado y más." loading="lazy"&gt; &lt;a href="https://www.reddit.com/r/fluxadev/comments/1yyk554/actualización_fluxa_v220_nuevo_diseño_barra/"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yykfes/actualización_fluxa_v220_nuevo_diseño_barra/"/>
-    <link href="https://i.redd.it/bm73jqxl90bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2027-01-01T02:54:10.797000+00:00</published>
   </entry>
 </feed>

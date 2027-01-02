@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2027-01-02T01:58:52.186000+00:00</updated>
+  <updated>2027-01-02T02:43:12.224000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yzb66y/built_a_small_tray_app_that_shows_if_your_yubikey/</id>
-    <title>built a small tray app that shows if your yubikey is connected</title>
-    <updated>2027-01-02T01:58:52.186000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yzc1jc/we_built_custroll_a_selfhosted_server_that_allows/</id>
+    <title>We built Custroll, a self-hosted server that allows any AI agent to control your Windows and Android devices. Built with Rust.</title>
+    <updated>2027-01-02T02:43:12.224000+00:00</updated>
     <author>
-      <name>/u/Adventurous_Pop_9811</name>
+      <name>/u/MAKHLWF</name>
     </author>
-    <content type="html">put together a simple tray app in rust that shows whether your yubikey is plugged in (green/red icon) and sends a notification when you connect or disconnect it&lt;br&gt;&lt;br&gt;built for linux, macos and windows, but i&amp;#x27;ve only tested it on linux so far. prebuilt binaries are on the releases page. if you try it on macos or windows, let me know if it works. you can change the notification messages and sound in a toml config&lt;br&gt;&lt;br&gt;it&amp;#x27;s open source (apache-2.0)&lt;br&gt;&lt;br&gt;lmk if you have any feedback &lt;a href="https://github.com/9hb/yubi-tray-rs"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yzb66y/built_a_small_tray_app_that_shows_if_your_yubikey/"/>
-    <published>2027-01-02T01:58:52.186000+00:00</published>
+    <content type="html">CUSTROLL is a self-hosted server built with Rust that you can host on your Debian or Ubuntu server. It allows any AI agent to control your Android phone or Windows PC through a client that sends the current screen information through an accessibility tree and optionally a screenshot with perfect pixel matching.&lt;br&gt;&lt;br&gt;This allows for quick and fast actions for most apps with the possibilities of control drawing applications like games. The nature of an accessibility tree to make the process token efficient and precise item spotting. And it supports dragging and dropping and different gesture types.&lt;br&gt;&lt;br&gt;The setup is extremely easy and straightforward and has additional features that allow it to send and receive files, send you notifications, and even call your device once an operation has been finished. The application is fairly new and it gets updated as always. I&amp;#x27;m looking forward for your comments. Try that and let me know what do you think and how can we improve it. &lt;a href="https://github.com/sheko404/custroll"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yzc1jc/we_built_custroll_a_selfhosted_server_that_allows/"/>
+    <published>2027-01-02T02:43:12.224000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yzb4vs/looking_for_contributors_a_free_offline_math_tool/</id>
-    <title>Looking for contributors: a free, offline math tool for students who can't handwrite</title>
-    <updated>2027-01-02T01:56:59.428000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yzbz4z/gancrypt_i_created_a_filefolder_encrypter_for/</id>
+    <title>GanCrypt - I created a file/folder encrypter for windows</title>
+    <updated>2027-01-02T02:39:51.517000+00:00</updated>
     <author>
-      <name>/u/NoLeadRequired</name>
+      <name>/u/InversePinkyPromise</name>
     </author>
-    <content type="html">I built No Lead Required (https://noleadrequired.com) so I could do my math coursework without handwriting. I have cerebral palsy, and writing math by hand isn&amp;#x27;t an option for me. It lets students type math with an on-screen keyboard, draw graphs, fill in PDF worksheets, and email the finished work to their professor. It&amp;#x27;s free, has no account, and works offline.&lt;br&gt;&lt;br&gt;It&amp;#x27;s plain HTML, CSS, and JavaScript with no build step, so it&amp;#x27;s easy to jump into. I&amp;#x27;m looking for people who want to help with:&lt;br&gt;&lt;br&gt;Accessibility (keyboard and screen reader improvements)&lt;br&gt;&lt;br&gt;Small bugs and UX fixes&lt;br&gt;&lt;br&gt;Tests for the backup and restore code&lt;br&gt;&lt;br&gt;The README and contributing guide explain how to run it locally. Comments and DMs welcome too.&lt;br&gt;&lt;br&gt;AI disclosure: I created this project with the assistance of generative AI. &lt;a href="https://github.com/N3DCP/no-lead-required"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yzb4vs/looking_for_contributors_a_free_offline_math_tool/"/>
-    <published>2027-01-02T01:56:59.428000+00:00</published>
+    <content type="html">Hi!&lt;br&gt;&lt;br&gt;Some backstory, I used to use AESCrypt for quiet some time but then the developer decided to start charging for a license. I searched a ton online for alternatives and found PicoCrypt but that is now an archived project as of 2025.&lt;br&gt;&lt;br&gt;The fork PicoCrypt-NG was pretty much the same thing and although I used them quite a bit too, I found that it only had the option to use the XChaCha20 encryption algorithm and not AES-256. Some PCs are faster encrypting/decrypting AES256 because of special CPU instructions.&lt;br&gt;&lt;br&gt;I also found PicoCrypt had limited options on the context menu. I always wanted something like AESCrypt and its context menu, but didn&amp;#x27;t want to pay a license for it.&lt;br&gt;&lt;br&gt;I wanted to choose between XChaCha20 and AES-256, and I wanted to encrypt and decrypt files and folders directly from the Windows File Explorer right-click menu.&lt;br&gt;&lt;br&gt;That&amp;#x27;s why I created GanCrypt. It is written in C#/.NET 11 and uses libsodium for handling the encryption/decryption itself.&lt;br&gt;&lt;br&gt;What do you guys think? &lt;a href="https://github.com/Nexstrism/GanCrypt"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yzbz4z/gancrypt_i_created_a_filefolder_encrypter_for/"/>
+    <published>2027-01-02T02:39:51.517000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yzaraj/glasstube_a_100_purerust_crossplatform_native/</id>
-    <title>GlassTube - A 100% pure-Rust, cross-platform native desktop client for YouTube Music with an optical Liquid Glass GPU interface, Advanced Playlist Intelligence, Local-First Music Discovery, and a WGSL Generative Visualizer Studio.</title>
-    <updated>2027-01-02T01:37:24.841000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yzboey/looking_for_opensource_maintainers_who_want/</id>
+    <title>Looking for open-source maintainers who want beginner contributors</title>
+    <updated>2027-01-02T02:24:23.988000+00:00</updated>
     <author>
-      <name>/u/albatrossSKY</name>
+      <name>/u/590971</name>
     </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yzaraj/glasstube_a_100_purerust_crossplatform_native/"&gt;GlassTube - A 100% pure-Rust, cross-platform native desktop client for YouTube Music with an optical Liquid Glass GPU interface, Advanced Playlist Intelligence, Local-First Music Discovery, and a WGSL Generative Visualizer Studio.&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yzaraj/glasstube_a_100_purerust_crossplatform_native/"/>
-    <published>2027-01-02T01:37:24.841000+00:00</published>
+    <content type="html">Hey everyone!&lt;br&gt;&lt;br&gt;I’m trying something new. I’m planning to visit colleges in month end or next mnth...and teach students how GitHub and open-source contributions work.&lt;br&gt;&lt;br&gt;After the session, I want to share few repositories and issues where students can get some hands-on experience. I’d love to include projects where maintainers are open to reviewing student pull requests and merging suitable contributions. I feel this would motivate students a lot more than sending them to random repositories.&lt;br&gt;&lt;br&gt;If you’d like your project to get more activity and attract new contributors, you can submit it here:&lt;br&gt;&lt;br&gt;https://docs.google.com/forms/d/e/1FAIpQLScQJlKw-otO0oysG0mlHJ7Uy__-gGvRS6Wf-KjYBpHX1N2lKQ/viewform&lt;br&gt;&lt;br&gt;I’m only collecting your GitHub profile and repository link. No phone numbers, email addresses, or other contact details are required.&lt;br&gt;&lt;br&gt;Thanks! &lt;a href="https://github.com/sonalisrisivani"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yzboey/looking_for_opensource_maintainers_who_want/"/>
+    <published>2027-01-02T02:24:23.988000+00:00</published>
   </entry>
 </feed>

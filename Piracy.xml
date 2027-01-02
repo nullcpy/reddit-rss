@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2027-01-02T02:00:47.583000+00:00</updated>
+  <updated>2027-01-02T02:24:12.228000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yzboa8/are_there_any_issues_with_pirated_epub_files_on/</id>
+    <title>Are there any issues with pirated epub files on ereaders?</title>
+    <updated>2027-01-02T02:24:12.228000+00:00</updated>
+    <author>
+      <name>/u/tilertailor</name>
+    </author>
+    <content type="html">I&amp;#x27;m looking at that BOOX PICO. It would be my first ereader. Every epub file I&amp;#x27;ve downloaded seems to work fine on the apple books app. Is it just as easy putting stuff on one of these?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yzboa8/are_there_any_issues_with_pirated_epub_files_on/"/>
+    <published>2027-01-02T02:24:12.228000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yzb7o5/doomsday_dcp_censorship/</id>
     <title>Doomsday DCP Censorship</title>
@@ -13,9 +24,9 @@
     <author>
       <name>/u/Arniel_Gane</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/hvazznyx77bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder%2Cvp9%2ChlsMatchRes&amp;amp;v=1&amp;amp;a=1801447483%2CZGVmZTJhNmUwNDI0NWM2NDNkNzIzY2Q3ZWFhMDdiODQ5YWRiYTMyYzk2Y2U2ZDMyN2M3OTM3ZWI2ZjIzZjYwZA%3D%3D" alt="Doomsday DCP Censorship" loading="lazy"&gt; &lt;a href="https://v.redd.it/hvazznyx77bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/hvazznyx77bi1/HLSPlaylist.m3u8?f=hd%2ChlsSpecOrder%2Cvp9%2ChlsMatchRes&amp;amp;v=1&amp;amp;a=1801450618%2CNTViYmQyOGIyZDlhNzM5NTIzYjkzZmUyNDZjYmUxZDRmM2FlZGQwYzUxZDZjYTUwYmU0MmUwNTY1NzIwMmU2Nw%3D%3D" alt="Doomsday DCP Censorship" loading="lazy"&gt; &lt;a href="https://v.redd.it/hvazznyx77bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yzb7o5/doomsday_dcp_censorship/"/>
-    <link href="https://v.redd.it/hvazznyx77bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder%2Cvp9%2ChlsMatchRes&amp;v=1&amp;a=1801447483%2CZGVmZTJhNmUwNDI0NWM2NDNkNzIzY2Q3ZWFhMDdiODQ5YWRiYTMyYzk2Y2U2ZDMyN2M3OTM3ZWI2ZjIzZjYwZA%3D%3D"/>
+    <link href="https://v.redd.it/hvazznyx77bi1/HLSPlaylist.m3u8?f=hd%2ChlsSpecOrder%2Cvp9%2ChlsMatchRes&amp;v=1&amp;a=1801450618%2CNTViYmQyOGIyZDlhNzM5NTIzYjkzZmUyNDZjYmUxZDRmM2FlZGQwYzUxZDZjYTUwYmU0MmUwNTY1NzIwMmU2Nw%3D%3D"/>
     <published>2027-01-02T02:00:47.583000+00:00</published>
   </entry>
   <entry>
@@ -227,9 +238,9 @@
     <author>
       <name>/u/CoderLuii</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/ri97tqr515bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801447484%2CMzkzYmQ3NWUxZGYwYjFiMzhjNzU5NWU5N2JmZDc3NjUzZmZkNWMzOGNjMTRjMWZjMGRkYTY1Y2VhMGI5NTBkNA%3D%3D" alt="Made my own self-hosted Netflix. The whole thing is 20 MB" loading="lazy"&gt; &lt;a href="https://v.redd.it/ri97tqr515bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/ri97tqr515bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801450619%2CMzJkYzY5MThiNjNmOWYzZjEwN2YyNzgyODY1NzczODZmZDdiNGNlNWJlNzQ4MTkzZWI3M2YxMjNmMWViNTljNQ%3D%3D" alt="Made my own self-hosted Netflix. The whole thing is 20 MB" loading="lazy"&gt; &lt;a href="https://v.redd.it/ri97tqr515bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yz2dal/made_my_own_selfhosted_netflix_the_whole_thing_is/"/>
-    <link href="https://v.redd.it/ri97tqr515bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801447484%2CMzkzYmQ3NWUxZGYwYjFiMzhjNzU5NWU5N2JmZDc3NjUzZmZkNWMzOGNjMTRjMWZjMGRkYTY1Y2VhMGI5NTBkNA%3D%3D"/>
+    <link href="https://v.redd.it/ri97tqr515bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801450619%2CMzJkYzY5MThiNjNmOWYzZjEwN2YyNzgyODY1NzczODZmZDdiNGNlNWJlNzQ4MTkzZWI3M2YxMjNmMWViNTljNQ%3D%3D"/>
     <published>2027-01-01T19:20:29.173000+00:00</published>
   </entry>
   <entry>
@@ -285,16 +296,5 @@
     <content type="html">Hi all, &lt;br&gt;&lt;br&gt;I&amp;#x27;m currently looking to find a website that share Passes content similar to Pawchive. &lt;br&gt;&lt;br&gt;Additionally, is there a workaround to downloading pictures/whole profiles of accounts you have subscriptions too? It&amp;#x27;s currently a massive pain in the ass trying to screenshot everything.</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yz0zja/anywhere_to_get_passes_content_or_easy_way_to/"/>
     <published>2027-01-01T18:23:44.009000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yyztd9/is_their_a_repository_for_switch_1_game_update/</id>
-    <title>Is their a repository for Switch 1 Game Update files?</title>
-    <updated>2027-01-01T17:35:14.860000+00:00</updated>
-    <author>
-      <name>/u/AliceTheAlice</name>
-    </author>
-    <content type="html">I owned a CFW Switch 1 however in early 2025 it borked. The system is in a box almost useless however I was in the habit of creating mass back-ups due to how Switch handled game memory. The back-up&amp;#x27;s allowed me to rewind the console&amp;#x27;s memory of some games to remove the updates. &lt;br&gt;&lt;br&gt;Barely a week prior to the hardware failure, I had recently dumped the entire console&amp;#x27;s system files as a back-up. Firmware to system keys to games all backed up. Thanks to the 2026 Recompilation boom has allowed me to start playing most of these back-ups on a PC with Linux which has been awesome. &lt;br&gt;&lt;br&gt;Unfortunately, some of the games that I owned received game updates after my systems deaths and a couple of these Recomp&amp;#x27;s require the newer Update files that I never was able to obtain. &lt;br&gt;&lt;br&gt;Is there any repository for Switch 1 Game Update files?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yyztd9/is_their_a_repository_for_switch_1_game_update/"/>
-    <published>2027-01-01T17:35:14.860000+00:00</published>
   </entry>
 </feed>
