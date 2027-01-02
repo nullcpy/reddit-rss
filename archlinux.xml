@@ -2,21 +2,10 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/archlinux/.rss</id>
   <title>r/archlinux</title>
-  <updated>2027-01-02T07:49:21.448000+00:00</updated>
+  <updated>2027-01-01T14:15:46.307000+00:00</updated>
   <link href="https://www.reddit.com/r/archlinux/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/archlinux</subtitle>
-  <entry>
-    <id>https://www.reddit.com/r/archlinux/comments/1yzhilf/how_do_i_maintain_a_common_home/</id>
-    <title>How do I maintain a common /home</title>
-    <updated>2027-01-02T07:49:21.448000+00:00</updated>
-    <author>
-      <name>/u/paramint</name>
-    </author>
-    <content type="html">I tried mounting a existing separate home disk of one distro and dual booting another keeping the same disk partition. but it cleaned the existing disk. &lt;br&gt;&lt;br&gt;how do I keep the same disk partition for both.</content>
-    <link href="https://www.reddit.com/r/archlinux/comments/1yzhilf/how_do_i_maintain_a_common_home/"/>
-    <published>2027-01-02T07:49:21.448000+00:00</published>
-  </entry>
   <entry>
     <id>https://www.reddit.com/r/archlinux/comments/1yyvbkf/throttling_problem/</id>
     <title>Throttling problem</title>
@@ -280,5 +269,16 @@
     <content type="html">I recently learned that official arch packages can be built locally by trusted contributors and then those built packages are uploaded to the official repos, isn&amp;#x27;t that a security risk? What happens if the contributor machine is infected and malware somehow ends up in the final package? &lt;br&gt;&lt;br&gt;I&amp;#x27;m sorry if this is a dumb question, but i&amp;#x27;m genuinely curious.</content>
     <link href="https://www.reddit.com/r/archlinux/comments/1yvxntm/about_arch_packages/"/>
     <published>2026-12-28T21:37:14.784000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/archlinux/comments/1yvugw0/windows_broke_it_and_i_dont_know_what_to_do/</id>
+    <title>Windows broke it and I don’t know what to do</title>
+    <updated>2026-12-28T19:27:25.973000+00:00</updated>
+    <author>
+      <name>/u/Kaijuking99</name>
+    </author>
+    <content type="html">I have arch, dual booted, alongside windows, and one other distro called parrot. Anyway, when I was logging onto windows for something it decided to update itself, and then my computer restarted and dumped me in the grub rescue command area thing. Can I please have some help? I have no goddamn what I’m doing or what happened…</content>
+    <link href="https://www.reddit.com/r/archlinux/comments/1yvugw0/windows_broke_it_and_i_dont_know_what_to_do/"/>
+    <published>2026-12-28T19:27:25.973000+00:00</published>
   </entry>
 </feed>

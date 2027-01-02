@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2027-01-02T07:06:19.837000+00:00</updated>
+  <updated>2027-01-02T09:30:03.892000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yzj48n/whatsapp_liquid_glass_magnification_adds_a/</id>
+    <title>WhatsApp liquid glass magnification adds a premium touch to everyday messaging</title>
+    <updated>2027-01-02T09:30:03.892000+00:00</updated>
+    <author>
+      <name>/u/No-Weekend-7073</name>
+    </author>
+    <content type="html">&lt;img src="https://v.redd.it/rsc01ig7g9bi1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801474728%2CZTI0ODI0ZjY4YzUyOGMwMmNhN2E0ZWQ4MjMzYTllODAxMTJiODk2MmU3ZjFmMTRjMmE4ZGZhYzE1NzcyNGI4Yg%3D%3D" alt="WhatsApp liquid glass magnification adds a premium touch to everyday messaging" loading="lazy"&gt; &lt;a href="https://www.reddit.com/r/poprant/comments/1yzj3sf/whatsapp_liquid_glass_magnification_adds_a/"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yzj48n/whatsapp_liquid_glass_magnification_adds_a/"/>
+    <link href="https://v.redd.it/rsc01ig7g9bi1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801474728%2CZTI0ODI0ZjY4YzUyOGMwMmNhN2E0ZWQ4MjMzYTllODAxMTJiODk2MmU3ZjFmMTRjMmE4ZGZhYzE1NzcyNGI4Yg%3D%3D"/>
+    <published>2027-01-02T09:30:03.892000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yzgt6s/whatsapp_deleting_from_phone_on_its_own/</id>
     <title>WhatsApp deleting from phone on its own.</title>
@@ -275,16 +287,5 @@
     <content type="html">Just curious, who of you got “waiting tools” in the text box? I like the idea but for some reason as European we don’t get this integrated except that we get just the meta ai bot.</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yykfgh/meta_ai_write_support/"/>
     <published>2027-01-01T02:54:15.405000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yyij30/whatsapp_releases_sim_binding_in_india_on_android/</id>
-    <title>WhatsApp releases SIM binding in India on Android and iOS!</title>
-    <updated>2027-01-01T01:00:04.695000+00:00</updated>
-    <author>
-      <name>/u/WABetaInfo</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1yyij30/whatsapp_releases_sim_binding_in_india_on_android/"&gt;WhatsApp releases SIM binding in India on Android and iOS!&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yyij30/whatsapp_releases_sim_binding_in_india_on_android/"/>
-    <published>2027-01-01T01:00:04.695000+00:00</published>
   </entry>
 </feed>

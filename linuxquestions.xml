@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/linuxquestions/.rss</id>
   <title>r/linuxquestions</title>
-  <updated>2027-01-02T06:27:41.764000+00:00</updated>
+  <updated>2027-01-02T09:46:14.323000+00:00</updated>
   <link href="https://www.reddit.com/r/linuxquestions/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/linuxquestions</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yzjd4i/have_i_just_completely_spoiled_myself/</id>
+    <title>Have I just completely spoiled myself?</title>
+    <updated>2027-01-02T09:46:14.323000+00:00</updated>
+    <author>
+      <name>/u/J3S5null</name>
+    </author>
+    <content type="html">I&amp;#x27;m not entirely sure where to post this, if someone has a better idea lmk and I&amp;#x27;ll post it there lol. &lt;br&gt;&lt;br&gt;Anyway, I keep seeing posts in various places, the content isn&amp;#x27;t the point, that has screenshots of their neofetch right? So, most of the time I see the drives and partitions and it&amp;#x27;s almost always a 500gb drive in total on all those partitions, including swap. And most of the time it appears to be an SSD. I have almost 4tb of m.2 storage on like 5 drives...one is an m.2 sata not nvme, but I&amp;#x27;m not sure that&amp;#x27;s important lol. &lt;br&gt;&lt;br&gt;So again, have I just utterly spoiled myself and spent way too much on storage? Because my new laptop has the least amount in it and I have one or two more drives already picked out to upgrade it again. Please help me, idk if I need to stop 😂</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yzjd4i/have_i_just_completely_spoiled_myself/"/>
+    <published>2027-01-02T09:46:14.323000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yzimht/should_i_partition_a_drive/</id>
+    <title>Should I Partition a drive?</title>
+    <updated>2027-01-02T08:58:59.056000+00:00</updated>
+    <author>
+      <name>/u/Ill-Marionberry3030</name>
+    </author>
+    <content type="html">Currently I have a 256gb sata ssd, with windows 10 on it. Now this isn&amp;#x27;t my main PC, and I wanted to try out Linux. I would want to install fedora and arch (yes I like tinkering), and in the near future probably NixOS, gentoo. &lt;br&gt;&lt;br&gt;At first I was like &amp;quot;I&amp;#x27;ll just partition the drive and that&amp;#x27;s it.&amp;quot;, but as I looked around on the Internet for not so long, people don&amp;#x27;t reccomend it as Windows writes over files etc... &lt;br&gt;&lt;br&gt;So now I&amp;#x27;m wondering to spend more money on an other SSD (most-likely 256gb) and dual-boot that way. But I don&amp;#x27;t know if I want to spend that money and if it&amp;#x27;s worth it at all. &lt;br&gt;&lt;br&gt;What do you recommend?</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yzimht/should_i_partition_a_drive/"/>
+    <published>2027-01-02T08:58:59.056000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yzg5cu/if_i_switch_to_mint_what_would_be_the_difficulties/</id>
     <title>If I switch to mint what would be the difficulties?</title>
@@ -258,27 +280,5 @@
     <content type="html">what is the best opensource game you&amp;#x27;ve played on linux(debian)&lt;br&gt;that actually can compared with closed source game &lt;br&gt;&lt;br&gt;any recommendations for shooter games?</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yyxvl0/what_is_the_best_opensource_game_youve_played_on/"/>
     <published>2027-01-01T16:13:23.349000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yyxmsq/which_exact_files_and_folders_do_i_need_to_copy/</id>
-    <title>Which exact files and folders do I need to copy from an old machine to a new one?</title>
-    <updated>2027-01-01T16:03:00.441000+00:00</updated>
-    <author>
-      <name>/u/largelcd</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/linuxquestions/comments/1yyxmsq/which_exact_files_and_folders_do_i_need_to_copy/"&gt;Which exact files and folders do I need to copy from an old machine to a new one?&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyxmsq/which_exact_files_and_folders_do_i_need_to_copy/"/>
-    <published>2027-01-01T16:03:00.441000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yyx1pj/can_you_focus_two_windows_at_the_same_time/</id>
-    <title>Can you focus two windows at the same time?</title>
-    <updated>2027-01-01T15:37:21.159000+00:00</updated>
-    <author>
-      <name>/u/Proof-Replacement113</name>
-    </author>
-    <content type="html">I use Fedora w/ GNOME (Wayland if that helps) I was watching a yt video (on Waterfox) and taking notes in Obsidian.. now I&amp;#x27;m watching it and at times I want to hold spacebar (that temporarily 2x&amp;#x27;s the speed) or smtimes use arrow keys to seek For this I gotta keep switching the windows (even if they&amp;#x27;re side by side, I gotta switch focus) And to make it worse for sm reason when I switch back to yt I have t pause and then play by tapping the video frame with mouse for the spacebar thing to become functional again... like what So yeah.. maybe I could be typing.. but when I press arrow keys or hold spacebar it goes to yt. &lt;br&gt;&lt;br&gt;Now on second thought I realize just how bad of an idea this is, but ig I&amp;#x27;ll still post so that if someone knows a diff way to solve this, or just to discuss focusing multiple windows... &lt;br&gt;&lt;br&gt;So yeahh.. All that.</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyx1pj/can_you_focus_two_windows_at_the_same_time/"/>
-    <published>2027-01-01T15:37:21.159000+00:00</published>
   </entry>
 </feed>

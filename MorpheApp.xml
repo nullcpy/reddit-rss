@@ -2,10 +2,69 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/MorpheApp/.rss</id>
   <title>r/MorpheApp</title>
-  <updated>2027-01-02T07:12:57.726000+00:00</updated>
+  <updated>2027-01-02T09:39:44.411000+00:00</updated>
   <link href="https://www.reddit.com/r/MorpheApp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/MorpheApp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yzj9m5/seeing_ads_on_youtube_feed/</id>
+    <title>Seeing ads on YouTube feed</title>
+    <updated>2027-01-02T09:39:44.411000+00:00</updated>
+    <author>
+      <name>/u/Aerothix</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/ugqltx0fh9bi1.png" alt="Seeing ads on YouTube feed" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yzj9m5"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yzj9m5/seeing_ads_on_youtube_feed/"/>
+    <link href="https://i.redd.it/ugqltx0fh9bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/6ak2iy0fh9bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/gtm8z21fh9bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-02T09:39:44.411000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yzj7tq/i_cant_install_the_patched_google_photos/</id>
+    <title>I can't install the patched Google Photos.</title>
+    <updated>2027-01-02T09:36:20.371000+00:00</updated>
+    <author>
+      <name>/u/kostan_</name>
+    </author>
+    <content type="html">I used KazeXor. Morphe says this app already exists. It&amp;#x27;s not installed as a clone, but rather attempts to replace it. &lt;br&gt;&lt;br&gt;Xiaomi Redmi Note 12S</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yzj7tq/i_cant_install_the_patched_google_photos/"/>
+    <published>2027-01-02T09:36:20.371000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yziwlg/two_inputs_for_keyboard_swipe_typing/</id>
+    <title>Two inputs for Keyboard Swipe typing</title>
+    <updated>2027-01-02T09:16:28.375000+00:00</updated>
+    <author>
+      <name>/u/FriedRiceIsNice</name>
+    </author>
+    <content type="html">Hi all. Is there a patch that enables the keyboard flow typing to allow two touch inputs? I&amp;#x27;m using a foldable and really enjoy swiping to type, and would be helpful if I can use both of my thumbs to swipe type one word, if you know what I mean? Thank you.</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yziwlg/two_inputs_for_keyboard_swipe_typing/"/>
+    <published>2027-01-02T09:16:28.375000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yzhwic/i_paid_for_google_photos_but_the_storage_is_full/</id>
+    <title>I paid for Google Photos, but the storage is full, so I have started using Morphe Photos instead.</title>
+    <updated>2027-01-02T08:12:56.660000+00:00</updated>
+    <author>
+      <name>/u/No_Instance_4411</name>
+    </author>
+    <content type="html">I have a quick inquiry regarding my storage plan: &lt;br&gt;&lt;br&gt;1.currently, I am paying for a 100 GB subscription for Google Photos, and I have just installed the morphe photo Loki patches. Would it be advisable for me to proceed with cancelling my existing yearly subscription, or is it necessary for me to maintain the subscription? &lt;br&gt;&lt;br&gt;2. is there a risk of getting banned? I have been using my main account for photos; would it be acceptable to use a secondary account to connect to MicroG and share the album with my main account? Will that account continue to have unlimited access?</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yzhwic/i_paid_for_google_photos_but_the_storage_is_full/"/>
+    <published>2027-01-02T08:12:56.660000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yzhkfo/how_to_disable_this/</id>
+    <title>How to disable this?</title>
+    <updated>2027-01-02T07:52:41.113000+00:00</updated>
+    <author>
+      <name>/u/zzakan8</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/w8rrslbwy8bi1.jpeg" alt="How to disable this?" loading="lazy"&gt; &lt;a href="https://i.redd.it/w8rrslbwy8bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yzhkfo/how_to_disable_this/"/>
+    <link href="https://i.redd.it/w8rrslbwy8bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-02T07:52:41.113000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/MorpheApp/comments/1yzgxbs/are_there_any_google_phone_patche_which_removes/</id>
     <title>Are there any Google phone patche which removes call record warning?</title>
@@ -140,9 +199,9 @@
     <author>
       <name>/u/Psychological-Mix727</name>
     </author>
-    <content type="html">Hello everyone, i hope everyone is having a Happy New Year. I&amp;#x27;ve noticed that every time I opened the YouTube morphed app, it directly opens the last reel I&amp;#x27;ve watched, instead of going to the home page. It&amp;#x27;s a minor bug, but an annoying bug regardless lol. Any help will be immensely appreciated 👍 &lt;img src="https://v.redd.it/4jqahazpk7bi1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801468341%2CNmZkMmRjZDVhZDU4MDljYTI2MWRiM2FkOGE0Y2Q5MTZmNDQ3YmExOGZmYmQxMjBlNjYxNTY0ZWUzZDY5YmM4MA%3D%3D" alt="How do I report this bug?" loading="lazy"&gt; &lt;a href="https://imgur.com/a/rF6m5cV"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">Hello everyone, i hope everyone is having a Happy New Year. I&amp;#x27;ve noticed that every time I opened the YouTube morphed app, it directly opens the last reel I&amp;#x27;ve watched, instead of going to the home page. It&amp;#x27;s a minor bug, but an annoying bug regardless lol. Any help will be immensely appreciated 👍 &lt;img src="https://v.redd.it/4jqahazpk7bi1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801475068%2CYzVlNGU4ZGNmYmY3NmI5NjE5NjA5ZTYwOTk2MGQ3OWQ2Y2FlNjBiZGQ4ZjlkODQ3NzM5YjQ3OWMyMzc4YzUxYw%3D%3D" alt="How do I report this bug?" loading="lazy"&gt; &lt;a href="https://imgur.com/a/rF6m5cV"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/MorpheApp/comments/1yzckka/how_do_i_report_this_bug/"/>
-    <link href="https://v.redd.it/4jqahazpk7bi1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801468341%2CNmZkMmRjZDVhZDU4MDljYTI2MWRiM2FkOGE0Y2Q5MTZmNDQ3YmExOGZmYmQxMjBlNjYxNTY0ZWUzZDY5YmM4MA%3D%3D"/>
+    <link href="https://v.redd.it/4jqahazpk7bi1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801475068%2CYzVlNGU4ZGNmYmY3NmI5NjE5NjA5ZTYwOTk2MGQ3OWQ2Y2FlNjBiZGQ4ZjlkODQ3NzM5YjQ3OWMyMzc4YzUxYw%3D%3D"/>
     <published>2027-01-02T03:10:54.238000+00:00</published>
   </entry>
   <entry>
@@ -240,60 +299,5 @@
     <link href="https://i.redd.it/i5kit7ayk5bi1.jpeg" rel="enclosure" type="image/jpeg"/>
     <link href="https://i.redd.it/a9gvkxbyk5bi1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2027-01-01T20:28:39.740000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yz34qt/alpha_apple_music_m3e_patches_are_out/</id>
-    <title>[Alpha] Apple Music M3E Patches are out</title>
-    <updated>2027-01-01T19:53:03.383000+00:00</updated>
-    <author>
-      <name>/u/SwipyWimpy</name>
-    </author>
-    <content type="html">It is still in alpha, so expect some bugs. Reporting bugs can be a great help. Tablets are not supported right now. Try it out and tell me your thoughts. &lt;a href="https://github.com/swipywimpy/swipywimpy-patches"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yz34qt/alpha_apple_music_m3e_patches_are_out/"/>
-    <published>2027-01-01T19:53:03.383000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yz32hw/is_there_a_way_to_make_morphe_desktop_recommend/</id>
-    <title>Is there a way to make Morphe Desktop recommend APK versions based on my Android version?</title>
-    <updated>2027-01-01T19:50:22.661000+00:00</updated>
-    <author>
-      <name>/u/QuirkyJicama5245</name>
-    </author>
-    <content type="html">I’m using Morphe Desktop 2.9.0 on Linux, and my phone is running Android 9. I noticed that the Morphe Android app automatically recommends compatible app versions based on the device’s Android version. Is there a way to get the same behavior in Morphe Desktop? At the moment, it recommends newer APK versions that aren’t compatible with Android 9. I can still manually select the correct version with Expert Mode enabled, but I have to find the recommended version in the Morphe Android app first and then download it through the desktop app. It would be great if Desktop could detect the connected device’s Android version via ADB and automatically suggest compatible APK versions, just like the Android app. Is this feature already available, or could it be added in a future update? &lt;br&gt;&lt;br&gt;Thanks!</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yz32hw/is_there_a_way_to_make_morphe_desktop_recommend/"/>
-    <published>2027-01-01T19:50:22.661000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yz2gj7/possible_feature_for_reddit_morphe/</id>
-    <title>Possible feature for Reddit Morphe</title>
-    <updated>2027-01-01T19:24:15.398000+00:00</updated>
-    <author>
-      <name>/u/syn46290</name>
-    </author>
-    <content type="html">I think it&amp;#x27;d be cool if we got an option to put the search bar or a search button in the navigation bar. What do you guys think?</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yz2gj7/possible_feature_for_reddit_morphe/"/>
-    <published>2027-01-01T19:24:15.398000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yz2dfp/music_track_stops_playing_and_keeps_restarting/</id>
-    <title>Music track stops playing and keeps restarting from the beginning. (YTM)</title>
-    <updated>2027-01-01T19:20:39.339000+00:00</updated>
-    <author>
-      <name>/u/Mohammad25077</name>
-    </author>
-    <content type="html">YTM Morphe Patch ver 2.9.0 dev 8 &lt;br&gt;&lt;br&gt;Morphe microG ver 8.1.0 dev 1 &lt;br&gt;&lt;br&gt;When I try to play songs and it end when it switches to the next track, the song just freezes for a second and then it starts playing, but then it only plays for like one or two seconds and then restarts the song like two or three times. Before it actually starts playing the full song. It does this to almost every song. &lt;br&gt;&lt;br&gt;And before you say try spoofing, I already tried all of them. Currently the one that works best is the microg spoofing.</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yz2dfp/music_track_stops_playing_and_keeps_restarting/"/>
-    <published>2027-01-01T19:20:39.339000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yz25xq/ntsc_color_filter/</id>
-    <title>Ntsc color filter?</title>
-    <updated>2027-01-01T19:12:07.558000+00:00</updated>
-    <author>
-      <name>/u/Somepers0n_heck</name>
-    </author>
-    <content type="html">Hii!!! I have a android tv box with morphe I installed into it and connected to my CRT. Is there any way to make the colors ntsc friendly so I don&amp;#x27;t accidentally destroy my CRT watching stuff?</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yz25xq/ntsc_color_filter/"/>
-    <published>2027-01-01T19:12:07.558000+00:00</published>
   </entry>
 </feed>

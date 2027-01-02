@@ -2,10 +2,66 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2027-01-02T07:41:33.441000+00:00</updated>
+  <updated>2027-01-02T09:18:10.421000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yzixji/is_leet_not_as_popular_for_torrents_anymore/</id>
+    <title>Is LEET not as popular for torrents anymore?</title>
+    <updated>2027-01-02T09:18:10.421000+00:00</updated>
+    <author>
+      <name>/u/ScreamSmart</name>
+    </author>
+    <content type="html">Went there to check for the new Spiderman and there were only 2 options. One&amp;#x27;s 28gig and another 3.5. &lt;br&gt;&lt;br&gt;Used the database to look for another site and they were loaded with options. &lt;br&gt;&lt;br&gt;Haven&amp;#x27;t checked the torrent ls for a while but did something change?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yzixji/is_leet_not_as_popular_for_torrents_anymore/"/>
+    <published>2027-01-02T09:18:10.421000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yziu1f/udemy_dl/</id>
+    <title>Udemy DL</title>
+    <updated>2027-01-02T09:11:56.627000+00:00</updated>
+    <author>
+      <name>/u/ankitcrk</name>
+    </author>
+    <content type="html">I have already used searched function and not able to find any useful on this.I see daily courses releasing by p2p groups, how they are downloading courses from udemy?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yziu1f/udemy_dl/"/>
+    <published>2027-01-02T09:11:56.627000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yzitzn/why_dont_other_opensource_apps_have_the_option_to/</id>
+    <title>Why don't other open-source apps have the option to bind a VPN network interface to them similar to how qBittorrent does?</title>
+    <updated>2027-01-02T09:11:50.397000+00:00</updated>
+    <author>
+      <name>/u/NoSnapchatHomie</name>
+    </author>
+    <content type="html">qBittorrent has the option of selecting an interface for which all traffic goes through it, thus masking your IP at all times and blocking any traffic not coming from said interface. &lt;br&gt;&lt;br&gt;Is it possible for other apps say, streaming apps or apps like Nuvio, Stremio to have this feature for maximum safety?</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yzitzn/why_dont_other_opensource_apps_have_the_option_to/"/>
+    <published>2027-01-02T09:11:50.397000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yzia27/looks_for_you_movie_app_that_i_just_download_and/</id>
+    <title>Looks for you movie app that i just download and start watching</title>
+    <updated>2027-01-02T08:36:50.196000+00:00</updated>
+    <author>
+      <name>/u/unknown-unown</name>
+    </author>
+    <content type="html">All I&amp;#x27;m looking for is an Android app that I can just download and start watching movies and series. &lt;br&gt;&lt;br&gt;I have used apps that required me to add sources to watch movies and series but searching for sources that have what I&amp;#x27;m looking for takes a long time and k!lls the mood when I get a break and want to watch and relax a little. &lt;br&gt;&lt;br&gt;It would be really helpful if you could suggest any app that I can just download and start watching and is reliable.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yzia27/looks_for_you_movie_app_that_i_just_download_and/"/>
+    <published>2027-01-02T08:36:50.196000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yzhjd6/licensing_issue/</id>
+    <title>licensing issue</title>
+    <updated>2027-01-02T07:50:42.973000+00:00</updated>
+    <author>
+      <name>/u/spring03052011</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/8ak3t262y8bi1.png" alt="licensing issue" loading="lazy"&gt; &lt;a href="https://i.redd.it/8ak3t262y8bi1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yzhjd6/licensing_issue/"/>
+    <link href="https://i.redd.it/8ak3t262y8bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-02T07:50:42.973000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yzhe9u/gaming_piracy_safe_website/</id>
     <title>Gaming piracy safe website</title>
@@ -126,9 +182,9 @@
     <author>
       <name>/u/Arniel_Gane</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/hvazznyx77bi1/HLSPlaylist.m3u8?f=hd%2ChlsSpecOrder%2Cvp9%2ChlsMatchRes&amp;amp;v=1&amp;amp;a=1801467935%2CZjIxNzQ4YjA5ZWYyMDE5MGFjYTBkZjI2MzczYWI3Zjk0NDI5NmY3ZDA0NDkzZjVhYjNhZDJiNTNkZGIzOTE5ZQ%3D%3D" alt="Doomsday DCP Censorship" loading="lazy"&gt; &lt;a href="https://v.redd.it/hvazznyx77bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/hvazznyx77bi1/HLSPlaylist.m3u8?f=hd%2ChlsSpecOrder%2Cvp9%2ChlsMatchRes&amp;amp;v=1&amp;amp;a=1801474660%2COGIxNzFmNmJhMDEyZTQ0NzBhYzhjNjEwYTliYTBhYTk0YWEzYWZlNmU1MDIwNTlhN2NmYTU5ZjVkOWI2N2FjMw%3D%3D" alt="Doomsday DCP Censorship" loading="lazy"&gt; &lt;a href="https://v.redd.it/hvazznyx77bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yzb7o5/doomsday_dcp_censorship/"/>
-    <link href="https://v.redd.it/hvazznyx77bi1/HLSPlaylist.m3u8?f=hd%2ChlsSpecOrder%2Cvp9%2ChlsMatchRes&amp;v=1&amp;a=1801467935%2CZjIxNzQ4YjA5ZWYyMDE5MGFjYTBkZjI2MzczYWI3Zjk0NDI5NmY3ZDA0NDkzZjVhYjNhZDJiNTNkZGIzOTE5ZQ%3D%3D"/>
+    <link href="https://v.redd.it/hvazznyx77bi1/HLSPlaylist.m3u8?f=hd%2ChlsSpecOrder%2Cvp9%2ChlsMatchRes&amp;v=1&amp;a=1801474660%2COGIxNzFmNmJhMDEyZTQ0NzBhYzhjNjEwYTliYTBhYTk0YWEzYWZlNmU1MDIwNTlhN2NmYTU5ZjVkOWI2N2FjMw%3D%3D"/>
     <published>2027-01-02T02:00:47.583000+00:00</published>
   </entry>
   <entry>
@@ -231,62 +287,5 @@
     <content type="html">I found a lot of stuff like their extension or backend source code leading to p-stream. why? i found it in FMHY but it&amp;#x27;s a new domain and i don&amp;#x27;t know about it&amp;#x27;s safety. it looks cool though.</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yz5wbx/i_catflix_just_a_fork_of_pstream/"/>
     <published>2027-01-01T21:52:54.580000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yz4jen/theres_a_secret_pink_room_on_the_internet_dont/</id>
-    <title>There's a secret pink room on the internet. don't knock, just enter.</title>
-    <updated>2027-01-01T20:53:21.071000+00:00</updated>
-    <author>
-      <name>/u/TheGreatTwnX</name>
-    </author>
-    <content type="html">ok you&amp;#x27;re in. close the door. &lt;br&gt;&lt;br&gt;this is PinkRoom: https://www.pinkroom.net &lt;br&gt;&lt;br&gt;it has every NEW Hentai. a lot of it, many categories, english subs, fast asf and no acc needed. i made it because every other site looks like it was made in 2009 (they were). &lt;br&gt;&lt;br&gt;you press play and it actually plays. i do a few banners cause the server isn&amp;#x27;t free tho. &lt;br&gt;&lt;br&gt;also i filmed the promo with my mic on, so 100k people on twitter heard a random grandma apologizing for disturbing. she didn&amp;#x27;t knock either. &lt;br&gt;&lt;br&gt;look around and tell me what&amp;#x27;s missing. i&amp;#x27;m fixing stuff tonight.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yz4jen/theres_a_secret_pink_room_on_the_internet_dont/"/>
-    <published>2027-01-01T20:53:21.071000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yz4ir1/why_is_there_no_mention_of_a_way_to_watch/</id>
-    <title>Why is there no mention of a way to watch motorsports?</title>
-    <updated>2027-01-01T20:52:32.763000+00:00</updated>
-    <author>
-      <name>/u/NoWheel3140</name>
-    </author>
-    <content type="html">Checked megathread, checked past posts i simply cannot find something definitive to watch motorsports like GT3 or lehmansmor WRC or Rallycross moto gp etc etc</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yz4ir1/why_is_there_no_mention_of_a_way_to_watch/"/>
-    <published>2027-01-01T20:52:32.763000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yz3sfd/batcave_bug/</id>
-    <title>Batcave bug!!</title>
-    <updated>2027-01-01T20:20:47.017000+00:00</updated>
-    <author>
-      <name>/u/Saathukudi</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/ef4cbf1jj5bi1.jpeg" alt="Batcave bug!!" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yz3sfd"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yz3sfd/batcave_bug/"/>
-    <link href="https://i.redd.it/ef4cbf1jj5bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/0bm6a8ajj5bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2027-01-01T20:20:47.017000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yz3ojr/camera_raw_ai_models/</id>
-    <title>Camera Raw AI models</title>
-    <updated>2027-01-01T20:16:13.226000+00:00</updated>
-    <author>
-      <name>/u/Upstairs-Ad-4500</name>
-    </author>
-    <content type="html">Has anyone ever gotten all the AI models downloaded and working. Ive only gotten version 18.3.2 working in regards to Lens blur, but in all other versions I cant get any AI model to work since it wont download it</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yz3ojr/camera_raw_ai_models/"/>
-    <published>2027-01-01T20:16:13.226000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yz3c3m/missing_animepahe_badly/</id>
-    <title>Missing AnimePahe badly</title>
-    <updated>2027-01-01T20:01:28.485000+00:00</updated>
-    <author>
-      <name>/u/kichu67</name>
-    </author>
-    <content type="html">In mobile it had simple no nonsense interface. Simple to navigate, search and access. Don&amp;#x27;t know if any other matches it&amp;#x27;s comfortness.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yz3c3m/missing_animepahe_badly/"/>
-    <published>2027-01-01T20:01:28.485000+00:00</published>
   </entry>
 </feed>
