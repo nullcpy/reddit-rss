@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/MorpheApp/.rss</id>
   <title>r/MorpheApp</title>
-  <updated>2027-01-02T00:31:34.957000+00:00</updated>
+  <updated>2027-01-02T01:35:40.195000+00:00</updated>
   <link href="https://www.reddit.com/r/MorpheApp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/MorpheApp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yzaq32/youtube_morphe_shorts_upload_time/</id>
+    <title>YouTube Morphe - Shorts upload time</title>
+    <updated>2027-01-02T01:35:40.195000+00:00</updated>
+    <author>
+      <name>/u/fyrill</name>
+    </author>
+    <content type="html">Is it possible to show shorts upload time on shorts shelves across the app just like regular video? e.g. feed page. Upload time doesn&amp;#x27;t show in the vanilla YouTube app so I&amp;#x27;m wondering if it&amp;#x27;s possible to do it in morphe. &lt;br&gt;&lt;br&gt;TIA. &lt;br&gt;&lt;br&gt;Patch version 2.8.0 &lt;br&gt;&lt;br&gt;I had to repost this because it got removed immediately, i think auto mod detects something inappropriate with my attached image. But if that&amp;#x27;s not the case I&amp;#x27;m sorry.</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yzaq32/youtube_morphe_shorts_upload_time/"/>
+    <published>2027-01-02T01:35:40.195000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yz9rb8/apk_para_notewise/</id>
+    <title>Apk para notewise</title>
+    <updated>2027-01-02T00:47:18.039000+00:00</updated>
+    <author>
+      <name>/u/Tall-Common8996</name>
+    </author>
+    <content type="html">Hola, tengo notewise pero al parecer ya no encuentro apks de las actualizaciones, estan en una versión 4.3 creo o más pero no encuentro apks modificados con la versión premium para actualizarlo y mantener todos mis apuntes, podrían compartir un link para descargarlo que tenga esas funciones?</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yz9rb8/apk_para_notewise/"/>
+    <published>2027-01-02T00:47:18.039000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/MorpheApp/comments/1yz9fwo/is_there_a_patch_for_1dm/</id>
     <title>Is there a patch for 1DM+??</title>
@@ -286,29 +308,5 @@
     <link href="https://i.redd.it/smxjl91a44bi1.jpeg" rel="enclosure" type="image/jpeg"/>
     <link href="https://i.redd.it/d8f1wd8a44bi1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2027-01-01T15:33:28.405000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yywrql/how_to_fix_this/</id>
-    <title>how to fix this?</title>
-    <updated>2027-01-01T15:24:29.766000+00:00</updated>
-    <author>
-      <name>/u/Own-Sandwich-185</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/47cd3jlo24bi1.jpeg" alt="how to fix this?" loading="lazy"&gt; &lt;a href="https://i.redd.it/47cd3jlo24bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yywrql/how_to_fix_this/"/>
-    <link href="https://i.redd.it/47cd3jlo24bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2027-01-01T15:24:29.766000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yywhjq/always_error_while_patching_the_mx_player_pro/</id>
-    <title>Always error while patching the MX player pro</title>
-    <updated>2027-01-01T15:11:20.222000+00:00</updated>
-    <author>
-      <name>/u/mikelit_toris</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/spu9r12c04bi1.jpeg" alt="Always error while patching the MX player pro" loading="lazy"&gt; &lt;a href="https://i.redd.it/spu9r12c04bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yywhjq/always_error_while_patching_the_mx_player_pro/"/>
-    <link href="https://i.redd.it/spu9r12c04bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2027-01-01T15:11:20.222000+00:00</published>
   </entry>
 </feed>

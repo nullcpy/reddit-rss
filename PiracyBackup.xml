@@ -2,10 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/PiracyBackup/.rss</id>
   <title>r/PiracyBackup</title>
-  <updated>2027-01-01T23:47:30.831000+00:00</updated>
+  <updated>2027-01-02T01:19:47.318000+00:00</updated>
   <link href="https://www.reddit.com/r/PiracyBackup/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/PiracyBackup</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yzaezk/heres_why_i_dont_go_to_the_movies/</id>
+    <title>Here's why I don't go to the movies.</title>
+    <updated>2027-01-02T01:19:47.318000+00:00</updated>
+    <author>
+      <name>/u/Additional-Date-5152</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/kjj3mfz007bi1.jpeg" alt="Here&amp;#x27;s why I don&amp;#x27;t go to the movies." loading="lazy"&gt; &lt;a href="https://i.redd.it/kjj3mfz007bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yzaezk/heres_why_i_dont_go_to_the_movies/"/>
+    <link href="https://i.redd.it/kjj3mfz007bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-02T01:19:47.318000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yz9uta/forgot_your_username_on_simpcity/</id>
+    <title>Forgot your username on SimpCity?</title>
+    <updated>2027-01-02T00:52:08.725000+00:00</updated>
+    <author>
+      <name>/u/Known_Trainer_3680</name>
+    </author>
+    <content type="html">Does anyone need help because they’ve forgotten their SimpCity username? Comment here with some clues on how to find your profile, and I’ll try to help.</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yz9uta/forgot_your_username_on_simpcity/"/>
+    <published>2027-01-02T00:52:08.725000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/PiracyBackup/comments/1yz8epn/site_de_filmes_copia_da_netflix/</id>
     <title>Site de filmes copia da netflix</title>
@@ -260,27 +283,5 @@
     <content type="html">Even een vraagje voor de mensen hier. Binnenkort mijn iptv verlengen maar opzoek naar misschien wat anders. Heb nu via een reseller en wil gaan kijken om via u7 te gaan kopen. Ik ben op zoek naar een abbo dat vooral met grote voetbal events niet vastloopt en gewoon basis nl zenders heeft. Maar wel veel series en films met nl ondertitels. De server die ik nu altijd moet invoeren heeft ott in de naam</content>
     <link href="https://www.reddit.com/r/PiracyBackup/comments/1yytkll/iptv_abonnement_for_the_netherlands/"/>
     <published>2027-01-01T12:41:41.786000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yytbl1/where_to_find_adobe_cs6_software_more/</id>
-    <title>Where to find Adobe CS6 software ? (More specifically After Effects, Illustrator and Photoshop)</title>
-    <updated>2027-01-01T12:26:30.461000+00:00</updated>
-    <author>
-      <name>/u/Patient_Plankton_242</name>
-    </author>
-    <content type="html">I&amp;#x27;ve been searching for normal download for these (not cracked) and while I found some stuff on the internet archives I was unsure of how safe they were, and for After Effects I wasn&amp;#x27;t capable of finding anything useful.&lt;br&gt;I would like to know if there&amp;#x27;s a place where you can download a safe version (that is not cracked)</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yytbl1/where_to_find_adobe_cs6_software_more/"/>
-    <published>2027-01-01T12:26:30.461000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yyt80x/streaming_website_that_can_adjust_quality_to_480/</id>
-    <title>Streaming website that can adjust quality to 480</title>
-    <updated>2027-01-01T12:20:18.992000+00:00</updated>
-    <author>
-      <name>/u/FadeToBlackEnjoyer</name>
-    </author>
-    <content type="html">Hello guys, happy new year to everyone reading this. Can anyone recommend me a good streaming website with no ads and can adjust the quality to 480. The reason is I&amp;#x27;m already used to watch movies/shows with 480 quality and i don&amp;#x27;t wanna risk getting fup on my local cellular data plan that I&amp;#x27;m using weekly.</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yyt80x/streaming_website_that_can_adjust_quality_to_480/"/>
-    <published>2027-01-01T12:20:18.992000+00:00</published>
   </entry>
 </feed>

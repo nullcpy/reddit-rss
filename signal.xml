@@ -116,19 +116,6 @@
     <published>2026-12-29T03:13:47.341000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/signal/comments/1yw130i/what_is_wrong_why_cant_i_join_this_group_i_was/</id>
-    <title>what is wrong why can’t i join this group. i was part of the group before and left and now get an error when trying to re join</title>
-    <updated>2026-12-29T00:03:17.056000+00:00</updated>
-    <author>
-      <name>/u/eevily</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/0v9hoy6i3eai1.jpeg" alt="what is wrong why can’t i join this group. i was part of the group before and left and now get an error when trying to re join" loading="lazy"&gt; &lt;a href="https://i.redd.it/0v9hoy6i3eai1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/signal/comments/1yw130i/what_is_wrong_why_cant_i_join_this_group_i_was/"/>
-    <link href="https://i.redd.it/0v9hoy6i3eai1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-29T00:03:17.056000+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.reddit.com/r/signal/comments/1yvgag3/why_the_additional_need_for_these_permissions/</id>
     <title>Why the additional need for these permissions when updating flatpak on Linux?</title>
     <updated>2026-12-28T08:16:20.219000+00:00</updated>
@@ -308,5 +295,17 @@
     <link href="https://www.reddit.com/r/signal/comments/1ys0aci/last_couple_of_updates_causing_weird_app/"/>
     <link href="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-23T18:21:51.030000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/signal/comments/1yrq9v6/muse/</id>
+    <title>Muse</title>
+    <updated>2026-12-23T10:33:12.157000+00:00</updated>
+    <author>
+      <name>/u/SvenGriem</name>
+    </author>
+    <content type="html">Am I the only one that switched from WhatsApp to Signal after Meta launched their new assistent called Muse? &lt;img src="https://emoji.redditmedia.com/hxrobn3pfax11_t5_2s9g5/speech" alt="Muse" loading="lazy"&gt;</content>
+    <link href="https://www.reddit.com/r/signal/comments/1yrq9v6/muse/"/>
+    <link href="https://emoji.redditmedia.com/hxrobn3pfax11_t5_2s9g5/speech" rel="enclosure" type="image/jpeg"/>
+    <published>2026-12-23T10:33:12.157000+00:00</published>
   </entry>
 </feed>

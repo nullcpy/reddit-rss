@@ -2,10 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/degoogle/.rss</id>
   <title>r/degoogle</title>
-  <updated>2027-01-02T00:03:17.171000+00:00</updated>
+  <updated>2027-01-02T01:29:55.655000+00:00</updated>
   <link href="https://www.reddit.com/r/degoogle/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/degoogle</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yzam10/googles_lockeddown_android_friday_no_in_march/</id>
+    <title>Google’s “Locked-Down Android” Friday (No In March 2027) And The Uncertain Future Of Android (Updated January 1, 2027 )</title>
+    <updated>2027-01-02T01:29:55.655000+00:00</updated>
+    <author>
+      <name>/u/OneSplit6102</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/zqabwk9k27bi1.jpeg" alt="Google’s “Locked-Down Android” Friday (No In March 2027) And The Uncertain Future Of Android (Updated January 1, 2027 )" loading="lazy"&gt; &lt;a href="https://i.redd.it/zqabwk9k27bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yzam10/googles_lockeddown_android_friday_no_in_march/"/>
+    <link href="https://i.redd.it/zqabwk9k27bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-02T01:29:55.655000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yzaisb/need_an_urgent_way_to_disable_google_play_store/</id>
+    <title>Need an Urgent Way to Disable Google Play Store</title>
+    <updated>2027-01-02T01:25:20.906000+00:00</updated>
+    <author>
+      <name>/u/East-Pear6980</name>
+    </author>
+    <content type="html">I&amp;#x27;ve been trying to lower my screentime to focus on work but every blocker app I&amp;#x27;ve used have ways to bypass them. As such, I need to tackle the problem at its core. &lt;br&gt;&lt;br&gt;My plan is simple:&lt;br&gt;1 - Use Android&amp;#x27;s Parental Controls feature to block unwanted apps or apps that can lead me to distractions (Namely the Galaxy Store and Chrome) [This step is done] &lt;br&gt;&lt;br&gt;2 - Create an elaborate passcode, give it to someone I trust, and forget about it. [This step is also done] &lt;br&gt;&lt;br&gt;3- Find a way to remove or permanelty block access to the Google Play Store since Parental Controls can&amp;#x27;t do that. [Currently on this step] &lt;br&gt;&lt;br&gt;My phone is a Galaxy S25 FE.&lt;br&gt;I only need to remove the Google Play Store and nothing else.&lt;br&gt;I only need Whatsapp, Gmail, Drive (and other such utilities) to work &lt;br&gt;&lt;br&gt;If anyone could share any sources that have tools compatible with my device, I&amp;#x27;d appreciate it. Also, if you&amp;#x27;ve ever been in a similar situation and found a simpler solution, PLEASE let me know.</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yzaisb/need_an_urgent_way_to_disable_google_play_store/"/>
+    <published>2027-01-02T01:25:20.906000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/degoogle/comments/1yz8tco/not_chrome_browser/</id>
     <title>Not Chrome Browser</title>
@@ -279,27 +302,5 @@
     <link href="https://www.reddit.com/r/degoogle/comments/1yykfes/actualización_fluxa_v220_nuevo_diseño_barra/"/>
     <link href="https://i.redd.it/bm73jqxl90bi1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2027-01-01T02:54:10.797000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yyjhc9/what_are_your_favorite_apps/</id>
-    <title>What are your favorite apps</title>
-    <updated>2027-01-01T01:56:50.265000+00:00</updated>
-    <author>
-      <name>/u/fsnufan</name>
-    </author>
-    <content type="html">Apps that don&amp;#x27;t -use google or google play services -not run or owned or benefit big tech -not self hosted (e.g location sharing) -are most similar to typical main stream options in terms of functionality an easeof use -no trackers &lt;br&gt;&lt;br&gt;I like or am using *Graphene (OS) *Brave (browser) *Tidal (music, tried Boomplay, *Audiosmack, and Bandcamp as well) *Here we go (maps) *A Better Route Planner (maps for EV) *Proton (email) *Aurora (Play Store) *Futo (Speech to Text) *Graphene (Text to Speech) *Beatfind/Audile (music recognition) Open Camera *Morphe (exploring this app for Reddit) *Smartube (for YouTube client, tried libretube and freetube as well but they don&amp;#x27;t seem to work great) *Loops (Tic Toc/Instagram) *Other for social media - PeerTube, Pixelfed, Tusky, Mastadon *Grid (Location sharing - doesn&amp;#x27;t really work)</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yyjhc9/what_are_your_favorite_apps/"/>
-    <published>2027-01-01T01:56:50.265000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yyir8p/any_benefit_to_using_alternate_front_end_apps_for/</id>
-    <title>Any benefit to using alternate front end apps for Google services?</title>
-    <updated>2027-01-01T01:12:50.717000+00:00</updated>
-    <author>
-      <name>/u/ava_the_cam_op</name>
-    </author>
-    <content type="html">I&amp;#x27;m pretty new at this and I&amp;#x27;m not too tied to being 100% Google free in every aspect of my life, but I do want to untangle some of my data from Google services and get a little better at privacy. &lt;br&gt;&lt;br&gt;I&amp;#x27;m switching to Proton for my mail/drive/calendar/etc, Fossify for my default samsung apps (clock, notes, gallery, etc), Firefox for my browser app, and looking for alternatives for other apps. &lt;br&gt;&lt;br&gt;However there are some services like Google maps and YouTube that I can&amp;#x27;t find a viable replacement for that actually meets the needs I have for the apps. &lt;br&gt;&lt;br&gt;Is there any benefit to using alternative front end apps for things like Maps and YouTube? Or is it exactly the same privacy wise? &lt;br&gt;&lt;br&gt;Trying to figure out if it&amp;#x27;s marginally better, or just a new coat of paint with no actual benefits whatsoever. &lt;br&gt;&lt;br&gt;(I&amp;#x27;m aware of the irony of asking this on the degoogle sub, but I figured y&amp;#x27;all would know best what the benefits and drawbacks are to these apps.)</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yyir8p/any_benefit_to_using_alternate_front_end_apps_for/"/>
-    <published>2027-01-01T01:12:50.717000+00:00</published>
   </entry>
 </feed>
