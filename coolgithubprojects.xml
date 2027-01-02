@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2027-01-02T09:22:13.922000+00:00</updated>
+  <updated>2027-01-02T10:06:34.005000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yzizv2/qune_reliable_messaging_built_in_rust/</id>
-    <title>Qune — Reliable Messaging, Built in Rust</title>
-    <updated>2027-01-02T09:22:13.922000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yzjoqy/github_foxhanuridevfoxedit_fast_lightweight/</id>
+    <title>GitHub - foxhanuri-dev/FoxEdit: Fast, lightweight native C++/Win32 code editor for Windows with syntax highlighting, function list, SFTP/FTP, and built-in SSH terminal. No telemetry, GPL-3.0.</title>
+    <updated>2027-01-02T10:06:34.005000+00:00</updated>
     <author>
-      <name>/u/Vlad_Knight</name>
+      <name>/u/PreferencePure8841</name>
     </author>
-    <content type="html">Building Qune, an open-source message broker written in Rust, focused on durable message storage, reliable delivery, and fault tolerance.&lt;br&gt;&lt;br&gt;The goal is to explore how ideas from CPU architecture, such as pipelining and out-of-order execution, can improve message-processing throughput while maintaining ordering and durability guarantees.&lt;br&gt;&lt;br&gt;Currently working on replication, consumer reliability, recovery mechanisms, retention policies, and scalability.&lt;br&gt;&lt;br&gt;No shortcuts on durability. No treating failure as an afterthought. Just building reliable messaging infrastructure from the ground up.&lt;br&gt;&lt;br&gt;⭐ If you find the project interesting, a GitHub star would mean a lot and help more developers discover it!&lt;br&gt;&lt;br&gt;https://github.com/malcommathela/Qune &lt;a href="https://github.com/malcommathela/Qune"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yzizv2/qune_reliable_messaging_built_in_rust/"/>
-    <published>2027-01-02T09:22:13.922000+00:00</published>
+    <content type="html">Hey everyone,&lt;br&gt;&lt;br&gt;I spend most of my day doing server work and PHP/web development on Windows, and I wanted tools that launch instantly, stay tiny, and don&amp;#x27;t nag me with ads or subscriptions. So I built three native C++/Win32 utilities and just open-sourced them under GPL-3.0. Both installers and portable ZIPs are available in each release:&lt;br&gt;&lt;br&gt;**FoxEdit (v1.0.51)** — Fast native code editor (4.4 MB portable / 5.3 MB installer)&lt;br&gt;&lt;br&gt;- Syntax highlighting (19 modes, built-in PHP function list &amp;amp; hints), function list panel, find/replace in files, diff, bookmarks, code folding, multi-cursor&lt;br&gt;&lt;br&gt;- Built-in SFTP/FTP editing with auto-upload &amp;amp; integrated SSH terminal&lt;br&gt;&lt;br&gt;- 8 languages, Light/Dark themes, live font rendering &amp;amp; line spacing preview&lt;br&gt;&lt;br&gt;- GitHub: https://github.com/foxhanuri-dev/FoxEdit&lt;br&gt;&lt;br&gt;**FoxSSH (v1.0.16)** — Tabbed SSH terminal (2.9 MB portable / 4.2 MB installer)&lt;br&gt;&lt;br&gt;- Session groups, up to 9 split panes (1x1 to 3x3 auto layout)&lt;br&gt;&lt;br&gt;- Multi-session command broadcast bar with safety prompts for destructive commands&lt;br&gt;&lt;br&gt;- 256/truecolor VT parser, 5,000-line scrollback, 8 languages&lt;br&gt;&lt;br&gt;- GitHub: https://github.com/foxhanuri-dev/FoxSSH&lt;br&gt;&lt;br&gt;**FoxSftp (v1.1.11)** — Dual-pane SFTP client (3.0 MB portable / 4.3 MB installer)&lt;br&gt;&lt;br&gt;- Natural column sorting, transfer queue, bidirectional drag-and-drop &amp;amp; Ctrl+C/V&lt;br&gt;&lt;br&gt;- Safe recursive delete, remote tar.gz/zip compression, built-in read-only-by-default FTP sharing server&lt;br&gt;&lt;br&gt;- 8 languages&lt;br&gt;&lt;br&gt;- GitHub: https://github.com/foxhanuri-dev/FoxSftp&lt;br&gt;&lt;br&gt;**A quick honest note on Windows SmartScreen:**&lt;br&gt;&lt;br&gt;All binaries are built directly from public source via GitHub Actions, and there is zero telemetry or tracking. Because these are brand-new indie open-source projects, releases are currently **unsigned** (SmartScreen will show &amp;quot;Unknown publisher&amp;quot; until code signing is set up — I plan to apply for SignPath Foundation once the projects have a bit of visibility). You can inspect every line of code or build them yourself from the repos.&lt;br&gt;&lt;br&gt;Would love any feedback, bug reports, or ideas — especially from other Windows devs and sysadmins! &lt;a href="https://github.com/foxhanuri-dev/FoxEdit"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yzjoqy/github_foxhanuridevfoxedit_fast_lightweight/"/>
+    <published>2027-01-02T10:06:34.005000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yzidoz/ferrash_windowsandroid_local_file_transfer_with/</id>
-    <title>Ferrash — Windows/Android local file transfer with resumable transfers, SHA-256 verification and QR pairing (Rust + Kotlin)</title>
-    <updated>2027-01-02T08:43:19.059000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yzjigs/handset_store_scans_your_phone_for_88261yr_in/</id>
+    <title>Handset Store scans your phone for $882.61/yr in paid apps and installs free FOSS, Morphe &amp; Reseam swaps</title>
+    <updated>2027-01-02T09:55:43.937000+00:00</updated>
     <author>
-      <name>/u/king1zams</name>
+      <name>/u/Different-Tale7</name>
     </author>
-    <content type="html">Ferrash is my open-source (MIT) local-network file sharing app between Windows (Rust) and Android (Kotlin), ~54k lines. No cloud or accounts; mDNS discovery, TLS 1.3 + mTLS with pinned fingerprints, QR pairing, resumable SHA-256-verified transfers, auto-batch for folders over 2,000 files. Downloads: https://github.com/king1zams/Ferrash/releases/tag/v2.2.0&lt;br&gt;&lt;br&gt;AI disclosure: I built Ferrash myself and used AI assistants along the way — including for adversarial security auditing of the code and implementing audit fixes under my direction. This post was also drafted with AI help. &lt;a href="https://github.com/king1zams/Ferrash"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yzidoz/ferrash_windowsandroid_local_file_transfer_with/"/>
-    <published>2027-01-02T08:43:19.059000+00:00</published>
+    <content type="html">Handset Store scans what&amp;#x27;s installed on your phone, adds up what the paid apps cost in a year ($882.61/yr on one phone), and lets you install free replacements directly from their project pages.&lt;br&gt;&lt;br&gt;Over 1,400 open-source apps from GitHub, GitLab, Codeberg, and F-Droid, plus 412 Shizuku tools and a non-root debloater.&lt;br&gt;&lt;br&gt;Separate Morphe (NullForge) and Reseam sections with ad-free/patched builds kept up to date alongside your other apps, with MicroG-RE right at the top.&lt;br&gt;&lt;br&gt;Paste or share any repo URL or Play Store link to check trackers, see free swaps, or track updates in Radar.&lt;br&gt;&lt;br&gt;Kotlin and Jetpack Compose, GPL-3.0, Android 8+, 10k+ APK downloads: https://github.com/sunraku-dev7/handset-store &lt;a href="https://github.com/sunraku-dev7/handset-store"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yzjigs/handset_store_scans_your_phone_for_88261yr_in/"/>
+    <published>2027-01-02T09:55:43.937000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yzib5z/kinetica_a_programming_language_made_for_ai/</id>
-    <title>Kinetica a programming language made for AI.</title>
-    <updated>2027-01-02T08:38:43.931000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yzjba6/cadaver_opens_dwg_files_without_autocad/</id>
+    <title>cadaver: opens DWG files without AutoCAD</title>
+    <updated>2027-01-02T09:42:52.368000+00:00</updated>
     <author>
-      <name>/u/DevP10TR</name>
+      <name>/u/haolamnm</name>
     </author>
-    <content type="html">Kinetica is a lightweight language for Windows. It bundles a compiler, library, documentation, and editor into a single executable file. It is written primarily in itself, with significant assistance from AI.&lt;br&gt;&lt;br&gt;When an error occurs, it displays the specific line, the cause, and often a ready-made fix.&lt;br&gt;&lt;br&gt;The AI ​​model requires only a 2 KB instruction set to get started.&lt;br&gt;&lt;br&gt;It includes built-in support for web pages, windowed and terminal-based applications, 3D graphics, and databases.&lt;br&gt;&lt;br&gt;In six of my own small-scale tests, it performed as fast as—or even faster than—C++ and Rust. (Results may vary for other types of programs.)&lt;br&gt;&lt;br&gt;I am currently using it to develop my other project, CMDAI CODE—an AI-powered programming agent for the terminal and web browser that works with both local and cloud-based AI models: https://github.com/DevP10TR/CMDAI-CODE&lt;br&gt;&lt;br&gt;This is an early-stage version, available exclusively for Windows x64. The .exe file is unsigned.&lt;br&gt;&lt;br&gt;The video itself was also created using Kinetica. What would you improve?&lt;br&gt;&lt;br&gt;https://github.com/DevP10TR/kinetica &lt;a href="https://github.com/DevP10TR/kinetica"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yzib5z/kinetica_a_programming_language_made_for_ai/"/>
-    <published>2027-01-02T08:38:43.931000+00:00</published>
+    <content type="html">i ported a dwg lib from rust to blood. now you can pull a W16 engine apart in your browser: https://cadaver.archee.studio&lt;br&gt;&lt;br&gt;and your own dwg works too, nothing gets uploaded.&lt;br&gt;&lt;br&gt;expect bugs, PRs welcome. &lt;a href="https://github.com/Archee-Studio/cadaver"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yzjba6/cadaver_opens_dwg_files_without_autocad/"/>
+    <published>2027-01-02T09:42:52.368000+00:00</published>
   </entry>
 </feed>

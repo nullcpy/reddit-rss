@@ -2,22 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/InternetPiracy/.rss</id>
   <title>r/InternetPiracy</title>
-  <updated>2027-01-02T09:18:59.610000+00:00</updated>
+  <updated>2027-01-02T09:50:52.864000+00:00</updated>
   <link href="https://www.reddit.com/r/InternetPiracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/InternetPiracy</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/InternetPiracy/comments/1yziy02/this_is_good_and_free_no_use_how_long_but_it_is/</id>
-    <title>This is good and free. No use how long but it is</title>
-    <updated>2027-01-02T09:18:59.610000+00:00</updated>
+    <id>https://www.reddit.com/r/InternetPiracy/comments/1yzjfoj/steallaris_dlc/</id>
+    <title>Steallaris dlc?</title>
+    <updated>2027-01-02T09:50:52.864000+00:00</updated>
     <author>
-      <name>/u/heroutbs99</name>
+      <name>/u/Affectionate-Row-780</name>
     </author>
-    <content type="html">&lt;img src="https://i.redd.it/ld47ouyde9bi1.png" alt="This is good and free. No use how long but it is" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yziy02"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yziy02/this_is_good_and_free_no_use_how_long_but_it_is/"/>
-    <link href="https://i.redd.it/ld47ouyde9bi1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/e3aghuyde9bi1.png" rel="enclosure" type="image/png"/>
-    <published>2027-01-02T09:18:59.610000+00:00</published>
+    <content type="html">Where can i find free stellaris dlcs?</content>
+    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yzjfoj/steallaris_dlc/"/>
+    <published>2027-01-02T09:50:52.864000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/InternetPiracy/comments/1yzi5po/where_can_i_watch_avengers_doomsday_in_hindi_in/</id>

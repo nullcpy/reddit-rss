@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/signal/.rss</id>
   <title>r/signal</title>
-  <updated>2027-01-02T06:45:09.046000+00:00</updated>
+  <updated>2027-01-02T09:57:16.577000+00:00</updated>
   <link href="https://www.reddit.com/r/signal/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/signal</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/signal/comments/1yzjjb4/hi_all_anyway_to_stop_myself_creating_new_signal/</id>
+    <title>Hi all, anyway to stop myself creating new Signal accounts?</title>
+    <updated>2027-01-02T09:57:16.577000+00:00</updated>
+    <author>
+      <name>/u/Acceptable-Gate-6125</name>
+    </author>
+    <content type="html">Probably reaching here… but have some issues with addiction, and deleting my Signal account simply doesn’t work… can always create it again and add the dealer. Anyway to blacklist my number or something? &lt;img src="https://emoji.redditmedia.com/hxrobn3pfax11_t5_2s9g5/speech" alt="Hi all, anyway to stop myself creating new Signal accounts?" loading="lazy"&gt;</content>
+    <link href="https://www.reddit.com/r/signal/comments/1yzjjb4/hi_all_anyway_to_stop_myself_creating_new_signal/"/>
+    <link href="https://emoji.redditmedia.com/hxrobn3pfax11_t5_2s9g5/speech" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-02T09:57:16.577000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/signal/comments/1yzgg6q/explain_signal_to_me_like_im_5_please/</id>
     <title>Explain Signal to me like I’m 5, please</title>
@@ -295,17 +307,5 @@
     <link href="https://www.reddit.com/r/signal/comments/1ysipmm/ways_you_have_convinced_people_to_switch_to_signal/"/>
     <link href="https://emoji.redditmedia.com/hxrobn3pfax11_t5_2s9g5/speech" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-24T10:27:43.211000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/signal/comments/1ys0aci/last_couple_of_updates_causing_weird_app/</id>
-    <title>Last couple of updates causing weird app behaviour for others??</title>
-    <updated>2026-12-23T18:21:51.030000+00:00</updated>
-    <author>
-      <name>/u/wipplelp</name>
-    </author>
-    <content type="html">It’s kinda hard to explain this issue but it’s really frustrating. &lt;br&gt;&lt;br&gt;I’ve never had issues with Signal before now but I updated recently and now if I get a message and already am in a chat it causes issues. When I press “back” or swipe back to get to my main chat inbox I end up swiping into previous chats. And I sometimes have to swipe between 3 and 10 times to get back to my full inbox. &lt;br&gt;&lt;br&gt;I’m on iOS 18.2 on an iPhone 16. Maybe this is part of the problem? &lt;br&gt;&lt;br&gt;I don’t want to have to delete the app to reinstall because I want to retain my chats. &lt;img src="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" alt="Last couple of updates causing weird app behaviour for others??" loading="lazy"&gt;</content>
-    <link href="https://www.reddit.com/r/signal/comments/1ys0aci/last_couple_of_updates_causing_weird_app/"/>
-    <link href="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-23T18:21:51.030000+00:00</published>
   </entry>
 </feed>

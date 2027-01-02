@@ -2,10 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2027-01-02T09:30:03.892000+00:00</updated>
+  <updated>2027-01-02T10:07:14.496000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yzjp4f/whatsapp_says_no_backup_found_despite_389_gb/</id>
+    <title>WhatsApp says “No backup found” despite 3.89 GB backup visible in Google One</title>
+    <updated>2027-01-02T10:07:14.496000+00:00</updated>
+    <author>
+      <name>/u/Broad_Enthusiasm6817</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/q3gp7vzxm9bi1.png" alt="WhatsApp says “No backup found” despite 3.89 GB backup visible in Google One" loading="lazy"&gt; &lt;a href="https://i.redd.it/q3gp7vzxm9bi1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yzjp4f/whatsapp_says_no_backup_found_despite_389_gb/"/>
+    <link href="https://i.redd.it/q3gp7vzxm9bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-02T10:07:14.496000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yzjj0f/a_second_line_for_my_phone/</id>
+    <title>a second line for my phone</title>
+    <updated>2027-01-02T09:56:47.483000+00:00</updated>
+    <author>
+      <name>/u/Basic_Background_70</name>
+    </author>
+    <content type="html">hi guys. i wanted to know how i can find another phone line so that i can create another whatsapp account. i want to learn the most sound and tested option because i dont want to waste away my money. i am especially taking a note of this because i tried airalo but it failed. that line will be used for my part time job. it need not to be a business line btw</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yzjj0f/a_second_line_for_my_phone/"/>
+    <published>2027-01-02T09:56:47.483000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yzj48n/whatsapp_liquid_glass_magnification_adds_a/</id>
     <title>WhatsApp liquid glass magnification adds a premium touch to everyday messaging</title>
@@ -13,9 +36,9 @@
     <author>
       <name>/u/No-Weekend-7073</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/rsc01ig7g9bi1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801474728%2CZTI0ODI0ZjY4YzUyOGMwMmNhN2E0ZWQ4MjMzYTllODAxMTJiODk2MmU3ZjFmMTRjMmE4ZGZhYzE1NzcyNGI4Yg%3D%3D" alt="WhatsApp liquid glass magnification adds a premium touch to everyday messaging" loading="lazy"&gt; &lt;a href="https://www.reddit.com/r/poprant/comments/1yzj3sf/whatsapp_liquid_glass_magnification_adds_a/"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/rsc01ig7g9bi1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801476592%2CNjhlMmU2NTY2MjI4MjI4NjI4YmUzNWI2NDEyNDMyMWVmZTBkZDRjYmQxNDRkNmYwOTU5YmI5NzE0YTc4Y2M0Mg%3D%3D" alt="WhatsApp liquid glass magnification adds a premium touch to everyday messaging" loading="lazy"&gt; &lt;a href="https://www.reddit.com/r/poprant/comments/1yzj3sf/whatsapp_liquid_glass_magnification_adds_a/"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yzj48n/whatsapp_liquid_glass_magnification_adds_a/"/>
-    <link href="https://v.redd.it/rsc01ig7g9bi1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801474728%2CZTI0ODI0ZjY4YzUyOGMwMmNhN2E0ZWQ4MjMzYTllODAxMTJiODk2MmU3ZjFmMTRjMmE4ZGZhYzE1NzcyNGI4Yg%3D%3D"/>
+    <link href="https://v.redd.it/rsc01ig7g9bi1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801476592%2CNjhlMmU2NTY2MjI4MjI4NjI4YmUzNWI2NDEyNDMyMWVmZTBkZDRjYmQxNDRkNmYwOTU5YmI5NzE0YTc4Y2M0Mg%3D%3D"/>
     <published>2027-01-02T09:30:03.892000+00:00</published>
   </entry>
   <entry>
@@ -265,27 +288,5 @@
     <content type="html">A weird question but I&amp;#x27;m really curious.</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yymipk/read_receipts_are_blue_ticks_still_sent_to_the/"/>
     <published>2027-01-01T05:03:25.987000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yylupr/abrir_whatsapp_en_otro_telefono_sin_tener_que/</id>
-    <title>Abrir Whatsapp en otro telefono sin tener que aceptar el nuevo inicio de sesion</title>
-    <updated>2027-01-01T04:21:19.063000+00:00</updated>
-    <author>
-      <name>/u/bycisne</name>
-    </author>
-    <content type="html">Se rompió mi celular y el táctil de la pantalla física quedó inutilizable, así que intenté abrir Whatsapp en otro celular y poniendo mi chip, pero al intentar iniciar sesion me dice que debo poner &amp;quot;aceptar&amp;quot; en mi antiguo celular en el cual aún está mi cuenta, pero no puedo hacerlo. ¿Hay alguna solución para esto? Gracias!</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yylupr/abrir_whatsapp_en_otro_telefono_sin_tener_que/"/>
-    <published>2027-01-01T04:21:19.063000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yykfgh/meta_ai_write_support/</id>
-    <title>Meta AI write support?</title>
-    <updated>2027-01-01T02:54:15.405000+00:00</updated>
-    <author>
-      <name>/u/Sure-Guest1588</name>
-    </author>
-    <content type="html">Just curious, who of you got “waiting tools” in the text box? I like the idea but for some reason as European we don’t get this integrated except that we get just the meta ai bot.</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yykfgh/meta_ai_write_support/"/>
-    <published>2027-01-01T02:54:15.405000+00:00</published>
   </entry>
 </feed>

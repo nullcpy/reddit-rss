@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/PiracyBackup/.rss</id>
   <title>r/PiracyBackup</title>
-  <updated>2027-01-02T07:46:32.394000+00:00</updated>
+  <updated>2027-01-02T09:55:32.029000+00:00</updated>
   <link href="https://www.reddit.com/r/PiracyBackup/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/PiracyBackup</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/PiracyBackup/comments/1yzjicx/is_the_user_named_in_the_description_safe/</id>
+    <title>Is the user named in the description safe?</title>
+    <updated>2027-01-02T09:55:32.029000+00:00</updated>
+    <author>
+      <name>/u/Rare_Detail_5799</name>
+    </author>
+    <content type="html">There is a user named clementine5555 on github providing a vodka build. is it safe and virus free and how does one stay safe sailing the 7 seas?</content>
+    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yzjicx/is_the_user_named_in_the_description_safe/"/>
+    <published>2027-01-02T09:55:32.029000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/PiracyBackup/comments/1yzhh04/i_downloaded_terraria_but_its_not_working/</id>
     <title>I downloaded terraria but its not working</title>
@@ -277,16 +288,5 @@
     <content type="html">As title, im looking for an paid printed model for free. &lt;br&gt;&lt;br&gt;So anyone know where to download it for free and thanks.</content>
     <link href="https://www.reddit.com/r/PiracyBackup/comments/1yz5no5/3d_models_where_to_find_the_paid_models_for_free/"/>
     <published>2027-01-01T21:42:02.797000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/PiracyBackup/comments/1yz4gfj/где_могу_спиратить_голодные_игры_рассвет_жатвы/</id>
-    <title>Где могу спиратить Голодные Игры: Рассвет Жатвы?</title>
-    <updated>2027-01-01T20:49:47.474000+00:00</updated>
-    <author>
-      <name>/u/Chatch699</name>
-    </author>
-    <content type="html">С прокатов сняли, в яндекс не добавили, киного плохое качество, есть где в хорошем качестве глянуть теперь &lt;a href="https://www.reddit.com/r/PiracyBackup/comments/1yz4gfj/%D0%B3%D0%B4%D0%B5_%D0%BC%D0%BE%D0%B3%D1%83_%D1%81%D0%BF%D0%B8%D1%80%D0%B0%D1%82%D0%B8%D1%82%D1%8C_%D0%B3%D0%BE%D0%BB%D0%BE%D0%B4%D0%BD%D1%8B%D0%B5_%D0%B8%D0%B3%D1%80%D1%8B_%D1%80%D0%B0%D1%81%D1%81%D0%B2%D0%B5%D1%82_%D0%B6%D0%B0%D1%82%D0%B2%D1%8B/"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/PiracyBackup/comments/1yz4gfj/где_могу_спиратить_голодные_игры_рассвет_жатвы/"/>
-    <published>2027-01-01T20:49:47.474000+00:00</published>
   </entry>
 </feed>
