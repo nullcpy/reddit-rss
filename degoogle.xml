@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/degoogle/.rss</id>
   <title>r/degoogle</title>
-  <updated>2027-01-02T04:29:45.124000+00:00</updated>
+  <updated>2027-01-02T07:34:19.571000+00:00</updated>
   <link href="https://www.reddit.com/r/degoogle/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/degoogle</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yzha2x/need_advice/</id>
+    <title>need advice</title>
+    <updated>2027-01-02T07:34:19.571000+00:00</updated>
+    <author>
+      <name>/u/floweredpot</name>
+    </author>
+    <content type="html">disabling google play services on phone has made it way faster and battery life way better too, but random apps keep sending me notifications to enable google play services, even when there&amp;#x27;s no internet, so is there a way to actually de-google without custom OS installation or a PC? any advice would be nice, I don&amp;#x27;t wanna risk breaking my phone, but what apps should I delete incase I get on a PC? or which apps should I disable?</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yzha2x/need_advice/"/>
+    <published>2027-01-02T07:34:19.571000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/degoogle/comments/1yze0vl/any_good_apps_for_bookmarks_and_reading_pdfsword/</id>
     <title>Any good apps for bookmarks and reading pdfs/word docs!</title>
@@ -279,20 +290,5 @@
     <link href="https://www.reddit.com/r/degoogle/comments/1yynivb/hny_2027_is_the_year_to_break_up_with_big_tech/"/>
     <link href="https://i.redd.it/jhy0rd1ea1bi1.png" rel="enclosure" type="image/png"/>
     <published>2027-01-01T06:06:30.873000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yyltxo/just_sharing_my_fdroid_apps/</id>
-    <title>Just sharing my fdroid apps</title>
-    <updated>2027-01-01T04:20:04.265000+00:00</updated>
-    <author>
-      <name>/u/Orange_Kittens7172</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/e4osg0u4s0bi1.png" alt="Just sharing my fdroid apps" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yyltxo"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yyltxo/just_sharing_my_fdroid_apps/"/>
-    <link href="https://i.redd.it/e4osg0u4s0bi1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/q8yq1a15s0bi1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/q6mrsx45s0bi1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/shv1y685s0bi1.png" rel="enclosure" type="image/png"/>
-    <published>2027-01-01T04:20:04.265000+00:00</published>
   </entry>
 </feed>

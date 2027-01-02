@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2027-01-02T06:34:14.051000+00:00</updated>
+  <updated>2027-01-02T07:41:33.441000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yzhe9u/gaming_piracy_safe_website/</id>
+    <title>Gaming piracy safe website</title>
+    <updated>2027-01-02T07:41:33.441000+00:00</updated>
+    <author>
+      <name>/u/Awkwardbrat0</name>
+    </author>
+    <content type="html">So i started gaming and dont want to buy games&lt;br&gt;I am starting with assassins creed 1 and cant find any safe(which isn blocked by windows) website.&lt;br&gt;Saw mixed review of steamrip and dodi&lt;br&gt;what should i do</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yzhe9u/gaming_piracy_safe_website/"/>
+    <published>2027-01-02T07:41:33.441000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yzg9it/doomsday_1080_quality_confusion/</id>
     <title>Doomsday 1080 quality confusion</title>
@@ -28,18 +39,6 @@
     <content type="html">I&amp;#x27;m trying to download Dune from Z Lib, but whenever I do it returns &amp;quot;Daily limit reached&amp;quot; even though I haven&amp;#x27;t even downloaded a single book. And it&amp;#x27;s been this way for several days now to the point where I&amp;#x27;m getting frustrated. I miss Anna 😢</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yzfia4/z_library_issues/"/>
     <published>2027-01-02T05:52:01.977000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yzexwk/doomsday_4k_has_leaked/</id>
-    <title>Doomsday 4k has leaked</title>
-    <updated>2027-01-02T05:19:39.836000+00:00</updated>
-    <author>
-      <name>/u/Openmystry</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/zvcv9hko78bi1.png" alt="Doomsday 4k has leaked" loading="lazy"&gt; &lt;a href="https://i.redd.it/zvcv9hko78bi1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yzexwk/doomsday_4k_has_leaked/"/>
-    <link href="https://i.redd.it/zvcv9hko78bi1.png" rel="enclosure" type="image/png"/>
-    <published>2027-01-02T05:19:39.836000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yzeqzf/alguien_ha_usado_kryoto/</id>
@@ -88,6 +87,17 @@
     <published>2027-01-02T03:25:52.990000+00:00</published>
   </entry>
   <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yzcsie/monetization_for_hosting_sites/</id>
+    <title>Monetization for hosting sites.</title>
+    <updated>2027-01-02T03:22:43.478000+00:00</updated>
+    <author>
+      <name>/u/minifishdroplet</name>
+    </author>
+    <content type="html">Old pirating sites made sense to me, but how does something like cinejoy make money? no ads, no popups, etc. is all the money from data mining? I assume they are not hosting the actual movies, but still I am confused.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yzcsie/monetization_for_hosting_sites/"/>
+    <published>2027-01-02T03:22:43.478000+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yzcgv7/cinejoy_not_opening_in_brave_browser/</id>
     <title>Cinejoy not opening in brave browser</title>
     <updated>2027-01-02T03:05:33.922000+00:00</updated>
@@ -116,9 +126,9 @@
     <author>
       <name>/u/Arniel_Gane</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/hvazznyx77bi1/HLSPlaylist.m3u8?f=hd%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801466064%2CMjNkOWViYTE4MTc1ZTYwMmI5ZGRlNzYxZTFiOGZmYmFiNWEzZDEzZGJmMzM2ZjY5ZDI3YjM2MzVlODUwNmU3NA%3D%3D" alt="Doomsday DCP Censorship" loading="lazy"&gt; &lt;a href="https://v.redd.it/hvazznyx77bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/hvazznyx77bi1/HLSPlaylist.m3u8?f=hd%2ChlsSpecOrder%2Cvp9%2ChlsMatchRes&amp;amp;v=1&amp;amp;a=1801467935%2CZjIxNzQ4YjA5ZWYyMDE5MGFjYTBkZjI2MzczYWI3Zjk0NDI5NmY3ZDA0NDkzZjVhYjNhZDJiNTNkZGIzOTE5ZQ%3D%3D" alt="Doomsday DCP Censorship" loading="lazy"&gt; &lt;a href="https://v.redd.it/hvazznyx77bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yzb7o5/doomsday_dcp_censorship/"/>
-    <link href="https://v.redd.it/hvazznyx77bi1/HLSPlaylist.m3u8?f=hd%2ChlsSpecOrder&amp;v=1&amp;a=1801466064%2CMjNkOWViYTE4MTc1ZTYwMmI5ZGRlNzYxZTFiOGZmYmFiNWEzZDEzZGJmMzM2ZjY5ZDI3YjM2MzVlODUwNmU3NA%3D%3D"/>
+    <link href="https://v.redd.it/hvazznyx77bi1/HLSPlaylist.m3u8?f=hd%2ChlsSpecOrder%2Cvp9%2ChlsMatchRes&amp;v=1&amp;a=1801467935%2CZjIxNzQ4YjA5ZWYyMDE5MGFjYTBkZjI2MzczYWI3Zjk0NDI5NmY3ZDA0NDkzZjVhYjNhZDJiNTNkZGIzOTE5ZQ%3D%3D"/>
     <published>2027-01-02T02:00:47.583000+00:00</published>
   </entry>
   <entry>
@@ -131,17 +141,6 @@
     <content type="html">Is Piracy really the Barbara Streisand effect in this economy? &lt;br&gt;&lt;br&gt;What I mean by the question is does increasing subscription pricing, Geo Locked content, DRM among other things really result in the Barbara Streisand effect where more people flock to piracy because of said issues? &lt;br&gt;&lt;br&gt;I would say yes given that there was massive global scale jump in 2025 &lt;br&gt;&lt;br&gt;One example I found is the release of Soulm8te (M3gan spinoff film) where it was basically geo locked &amp;amp; really the only way to watch it was through piracy &lt;br&gt;&lt;br&gt;People often point to the now famous Gabe Newell video where he says &amp;quot;Piracy is often a service issue &amp;amp; not a pricing issue&amp;quot; &lt;br&gt;&lt;br&gt;But these days it seems like it&amp;#x27;s both &lt;br&gt;&lt;br&gt;I think people would be happy to pay for a service if it did indeed deliver a great service with little to no restrictions &lt;br&gt;&lt;br&gt;Netflix is a great example, Started out as a affordable subscription with plenty of content &lt;br&gt;&lt;br&gt;Now it&amp;#x27;s overly priced, Content constantly being removed, Geo locked &lt;br&gt;&lt;br&gt;Anyways, I could ramble on but hopefully this resonates with others</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yzb5bf/the_barbara_streisand_effect_of_piracy/"/>
     <published>2027-01-02T01:57:38.087000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yz9qnw/student_discounts_proof_of_acceptance_letter/</id>
-    <title>Student discounts proof of acceptance letter</title>
-    <updated>2027-01-02T00:46:25.775000+00:00</updated>
-    <author>
-      <name>/u/Syn1134</name>
-    </author>
-    <content type="html">Anyone know of a website or free software I can use to get an acceptance or proof of enrollment letter for college discounts?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yz9qnw/student_discounts_proof_of_acceptance_letter/"/>
-    <published>2027-01-02T00:46:25.775000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yz9768/get_yourself_a_jellyfin_server_and_you_can_do/</id>

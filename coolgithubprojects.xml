@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2027-01-02T07:12:20.714000+00:00</updated>
+  <updated>2027-01-02T07:28:35.004000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yzh6nl/lumenweave_fast_and_efficient_rendering_engine/</id>
+    <title>Lumenweave. Fast and Efficient rendering engine written in Rust</title>
+    <updated>2027-01-02T07:28:35.004000+00:00</updated>
+    <author>
+      <name>/u/ElkMysterious2181</name>
+    </author>
+    <content type="html">Meet Lumenweave, a rendering engine built for AI agents. Developed by the team behind OpenMontage.&lt;br&gt;&lt;br&gt;There are a few problems with the current set of rendering engines like Remotion and Hyperframes:&lt;br&gt;&lt;br&gt;- They run on headless Chrome. A browser has to start before anything renders, and then every frame is captured from a web page.&lt;br&gt;&lt;br&gt;- Small edits mean a full render. Changing one title means rendering the whole video again. Agents make a lot of small edits, so this adds up quickly.&lt;br&gt;&lt;br&gt;- They use a lot of memory. A 30-second 4K video took 9 GB in Hyperframes and 16 GB in Remotion in some of our tests.&lt;br&gt;&lt;br&gt;Lumenweave is written in Rust and doesn&amp;#x27;t need a browser at all. There is no Chrome to download or start, so it begins rendering almost immediately and uses far less memory. When you change something, it renders only that part of the video and reuses the rest.&lt;br&gt;&lt;br&gt;We found it 5x - 10x times faster than Remotion and HyperFrames being 2x - 6x times memory efficient in a controlled test environment. Full benchmarks in the repo&lt;br&gt;&lt;br&gt;It&amp;#x27;s currently in alpha, and it will soon be the default rendering engine inside OpenMontage too.&lt;br&gt;&lt;br&gt;Available across Windows, Mac (Apple silicon) or Linux with Node 22+:&lt;br&gt;&lt;br&gt;```&lt;br&gt;&lt;br&gt;npx lumenweave init my-video&lt;br&gt;&lt;br&gt;cd my-video&lt;br&gt;&lt;br&gt;npx lumenweave render&lt;br&gt;&lt;br&gt;```&lt;br&gt;Try it, contribute to it, and help us make it even more awesome.&lt;br&gt;https://github.com/OpenMontageInc/Lumenweave &lt;a href="https://github.com/OpenMontageInc/Lumenweave"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yzh6nl/lumenweave_fast_and_efficient_rendering_engine/"/>
+    <published>2027-01-02T07:28:35.004000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yzgwxp/i_made_this_open_source_python_tool_that_lets_any/</id>
     <title>I made this open source python tool that lets any model work on huge aerial photos too big to open in one go.</title>
@@ -27,16 +38,5 @@
     <content type="html">Hey Everyone! I got tired of digging through settings every time an app added AI, so I put all the steps in one place.&lt;br&gt;&lt;br&gt;Every app gets a grade from A to F depending on the ways to turn of AI.&lt;br&gt;&lt;br&gt;Each page has the steps, a link to the company&amp;#x27;s own help page, and the date it was checked. There are also copy and paste commands for Windows, with an undo. It&amp;#x27;s free and open source, with no ads, tracking or account.&lt;br&gt;&lt;br&gt;Most steps come from the help pages, so they haven&amp;#x27;t all been tried on a real device yet. If you have two minutes, try an app you use and tell me what&amp;#x27;s wrong.&lt;br&gt;&lt;br&gt;Thank you!&lt;br&gt;&lt;br&gt;https://justturnitoff.github.io&lt;br&gt;&lt;br&gt;Code: https://github.com/justturnitoff/justturnitoff.github.io &lt;a href="https://github.com/justturnitoff/justturnitoff.github.io"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yzgpdm/hey_everyone_i_just_recently_made_a_free_site/"/>
     <published>2027-01-02T07:00:14.292000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yzfr1c/droidsend_my_first_opensource_repo_send_files/</id>
-    <title>DroidSend, my first open-source repo (send files between Android phones)</title>
-    <updated>2027-01-02T06:05:21.274000+00:00</updated>
-    <author>
-      <name>/u/vahan_gev</name>
-    </author>
-    <content type="html">I wanted to start learning how open source works, so I published a small side project I built for fun: https://github.com/vahan-gev/droidsend&lt;br&gt;&lt;br&gt;DroidSend sends photos, videos, files, notes, and links between Android phones. You pick a nearby phone straight from the share sheet, and transfers go over local Wi-Fi or directly with Wi-Fi Aware. They&amp;#x27;re encrypted, and nothing arrives until the receiver accepts it.&lt;br&gt;&lt;br&gt;It does the basics right now, and I&amp;#x27;d love to make it weirder and more fun. What feels missing? Clipboard sync, sending to a laptop, group sends, something I haven&amp;#x27;t thought of? Any idea is welcome, even the silly ones. &lt;a href="https://github.com/vahan-gev/droidsend"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yzfr1c/droidsend_my_first_opensource_repo_send_files/"/>
-    <published>2027-01-02T06:05:21.274000+00:00</published>
   </entry>
 </feed>
