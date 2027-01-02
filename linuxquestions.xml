@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/linuxquestions/.rss</id>
   <title>r/linuxquestions</title>
-  <updated>2027-01-01T23:44:00.689000+00:00</updated>
+  <updated>2027-01-02T00:15:53.847000+00:00</updated>
   <link href="https://www.reddit.com/r/linuxquestions/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/linuxquestions</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yz93wy/installation_difficulties_help_needed_bazzite/</id>
+    <title>Installation difficulties, help needed (Bazzite, linux noob here)</title>
+    <updated>2027-01-02T00:15:53.847000+00:00</updated>
+    <author>
+      <name>/u/WinedDinedn69ed</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/linuxquestions/comments/1yz93wy/installation_difficulties_help_needed_bazzite/"&gt;Installation difficulties, help needed (Bazzite, linux noob here)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yz93wy/installation_difficulties_help_needed_bazzite/"/>
+    <published>2027-01-02T00:15:53.847000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yz8c48/help_being_able_to_emulate_android_and_also/</id>
     <title>help being able to emulate android and also screenshare</title>
@@ -269,16 +280,5 @@
     <content type="html">Hello! I&amp;#x27;m new to linux and just installed zorin 18.2 &lt;br&gt;&lt;br&gt;I have installed R 4.6.2 and Rstudio. Now I really need to install tidyverse but I have not managed to so far, I keep getting the error: &amp;quot;configuration failed for package &amp;#x27;fs&amp;#x27; &amp;quot; because it cannot find libuv. &lt;br&gt;&lt;br&gt;I tried a few things like changing the primary CRAN repository and installing the listed libraries from the terminal instead of from R but nothing seems to work. &lt;br&gt;&lt;br&gt;Online help mostly refers to previous zorin/R versions. &lt;br&gt;&lt;br&gt;Would anyone have a solution? &lt;br&gt;&lt;br&gt;Thank you in advance and happy new year!</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yytvwl/tidyverse_for_zorin182/"/>
     <published>2027-01-01T12:59:59.094000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yyt90p/why_does_arch_use_pacman_as_its_package_manager/</id>
-    <title>Why does arch use pacman as it's package manager?</title>
-    <updated>2027-01-01T12:22:06.793000+00:00</updated>
-    <author>
-      <name>/u/Money-Panda-1044</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/linuxquestions/comments/1yyt90p/why_does_arch_use_pacman_as_its_package_manager/"&gt;Why does arch use pacman as it&amp;#x27;s package manager?&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyt90p/why_does_arch_use_pacman_as_its_package_manager/"/>
-    <published>2027-01-01T12:22:06.793000+00:00</published>
   </entry>
 </feed>

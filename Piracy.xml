@@ -2,10 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2027-01-02T00:03:03.075000+00:00</updated>
+  <updated>2027-01-02T00:20:08.432000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yz9768/get_yourself_a_jellyfin_server_and_you_can_do/</id>
+    <title>Get yourself a Jellyfin server and you can do stupid shit like this</title>
+    <updated>2027-01-02T00:20:08.432000+00:00</updated>
+    <author>
+      <name>/u/darthkyle22</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/llmrr629q6bi1.jpeg" alt="Get yourself a Jellyfin server and you can do stupid shit like this" loading="lazy"&gt; &lt;a href="https://i.redd.it/llmrr629q6bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yz9768/get_yourself_a_jellyfin_server_and_you_can_do/"/>
+    <link href="https://i.redd.it/llmrr629q6bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-02T00:20:08.432000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yz92o9/news_about_android_apk_modding_you_can_no_longer/</id>
+    <title>News about Android APK modding: You can no longer do it...</title>
+    <updated>2027-01-02T00:14:22.379000+00:00</updated>
+    <author>
+      <name>/u/Blustalgia_MSM</name>
+    </author>
+    <content type="html">They made it so modding apks make the app unusable and causes the modded app to redirect you to a message about getting the app from Google Play! &lt;br&gt;&lt;br&gt;Unless there is a way to bypass it, modders like me are doomed because there is no current way to show our ideas off or get a certain game in free will in such way...</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yz92o9/news_about_android_apk_modding_you_can_no_longer/"/>
+    <published>2027-01-02T00:14:22.379000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yz8t64/say_you_like_making_relaxation_music_bluray_for/</id>
     <title>Say you like making relaxation music Blu-ray for people with downloaded YouTube music? Could you turn that into a job?</title>
@@ -170,9 +193,9 @@
     <author>
       <name>/u/CoderLuii</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/ri97tqr515bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801440202%2CNTgzNTZjMGQyMjgzMTMxMGYyYjk1NTEzZDgxODZkZjhhYzRjMmE5YjE0N2ZiNTE3OGJjZGJmMTQ2NTA3ZWQ5OQ%3D%3D" alt="Made my own self-hosted Netflix. The whole thing is 20 MB" loading="lazy"&gt; &lt;a href="https://v.redd.it/ri97tqr515bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/ri97tqr515bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder%2Cvp9%2ChlsMatchRes&amp;amp;v=1&amp;amp;a=1801442030%2CNjdhZjhmMmNmMjNmZWIwZmQ1MzRkZWEzMzY2MDNlNzJlOTk2YjQ3MTMxMGU4MGE5Mjc0ZjFkYWI3NmM4NjliMA%3D%3D" alt="Made my own self-hosted Netflix. The whole thing is 20 MB" loading="lazy"&gt; &lt;a href="https://v.redd.it/ri97tqr515bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yz2dal/made_my_own_selfhosted_netflix_the_whole_thing_is/"/>
-    <link href="https://v.redd.it/ri97tqr515bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801440202%2CNTgzNTZjMGQyMjgzMTMxMGYyYjk1NTEzZDgxODZkZjhhYzRjMmE5YjE0N2ZiNTE3OGJjZGJmMTQ2NTA3ZWQ5OQ%3D%3D"/>
+    <link href="https://v.redd.it/ri97tqr515bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder%2Cvp9%2ChlsMatchRes&amp;v=1&amp;a=1801442030%2CNjdhZjhmMmNmMjNmZWIwZmQ1MzRkZWEzMzY2MDNlNzJlOTk2YjQ3MTMxMGU4MGE5Mjc0ZjFkYWI3NmM4NjliMA%3D%3D"/>
     <published>2027-01-01T19:20:29.173000+00:00</published>
   </entry>
   <entry>
@@ -273,28 +296,5 @@
     <link href="https://www.reddit.com/r/Piracy/comments/1yyzqcm/asked_the_piracy_gods_how_2027_could_top_2026/"/>
     <link href="https://i.redd.it/2hmc68tdp4bi1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2027-01-01T17:31:42.571000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yyxy3c/best_youtube_downloader_that_still_works/</id>
-    <title>Best YouTube downloader that still works?</title>
-    <updated>2027-01-01T16:16:26.034000+00:00</updated>
-    <author>
-      <name>/u/iApple111</name>
-    </author>
-    <content type="html">Apart from yt-dlp, are there any YouTube downloaders that still work reliably? Ideally desktop/android app and not a website. The past few weeks a lot of downloaders I&amp;#x27;ve been using are having issues..</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yyxy3c/best_youtube_downloader_that_still_works/"/>
-    <published>2027-01-01T16:16:26.034000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yywaj7/how_or_where_do_you_guys_go_to_report_or/</id>
-    <title>How or where do you guys go to report or otherwise when you find a torrent with malicious code or trojans in it?</title>
-    <updated>2027-01-01T15:02:37.672000+00:00</updated>
-    <author>
-      <name>/u/AbandonedPlanet</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/mihg44ocy3bi1.png" alt="How or where do you guys go to report or otherwise when you find a torrent with malicious code or trojans in it?" loading="lazy"&gt; &lt;a href="https://i.redd.it/mihg44ocy3bi1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yywaj7/how_or_where_do_you_guys_go_to_report_or/"/>
-    <link href="https://i.redd.it/mihg44ocy3bi1.png" rel="enclosure" type="image/png"/>
-    <published>2027-01-01T15:02:37.672000+00:00</published>
   </entry>
 </feed>

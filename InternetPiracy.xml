@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/InternetPiracy/.rss</id>
   <title>r/InternetPiracy</title>
-  <updated>2027-01-02T00:08:15.318000+00:00</updated>
+  <updated>2027-01-02T00:15:52.591000+00:00</updated>
   <link href="https://www.reddit.com/r/InternetPiracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/InternetPiracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/InternetPiracy/comments/1yz93uy/what_are_some_good_safe_websites_to_pirate_games/</id>
+    <title>what are some good safe websites to pirate games</title>
+    <updated>2027-01-02T00:15:52.591000+00:00</updated>
+    <author>
+      <name>/u/MastermindG</name>
+    </author>
+    <content type="html">i just got a new cpu upgrade and i want to get ready or not</content>
+    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yz93uy/what_are_some_good_safe_websites_to_pirate_games/"/>
+    <published>2027-01-02T00:15:52.591000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/InternetPiracy/comments/1yz8xz9/where_can_i_watch_nfl_live_matches_without_any/</id>
     <title>Where Can I Watch NFL Live Matches Without Any Cable?</title>
@@ -273,20 +284,9 @@
     <author>
       <name>/u/Potential_Crow3127</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/4i8s3pk5kzai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801440544%2CZGEyMzVjMDE0MDRkZDJlZjIxZTcwZTRjMDRkZDUwMjFiMjViZDdjZmQxNzA1OWRlM2ZiN2VhMmNmOGRlNzYxNg%3D%3D" alt="Sideloading on iOS - install Apps outside the AppStore" loading="lazy"&gt; &lt;a href="https://v.redd.it/4i8s3pk5kzai1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/4i8s3pk5kzai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801442369%2CZTc5ZGE4ZDc3MzlmZDg1MDI3ZjY3YTc0ZTY4N2NmZGNhMmM1YzI4YTZmOTcxZTNkODQ4Njk2ZjU3ODc5ODMyZA%3D%3D" alt="Sideloading on iOS - install Apps outside the AppStore" loading="lazy"&gt; &lt;a href="https://v.redd.it/4i8s3pk5kzai1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/InternetPiracy/comments/1yyhq3k/sideloading_on_ios_install_apps_outside_the/"/>
-    <link href="https://v.redd.it/4i8s3pk5kzai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801440544%2CZGEyMzVjMDE0MDRkZDJlZjIxZTcwZTRjMDRkZDUwMjFiMjViZDdjZmQxNzA1OWRlM2ZiN2VhMmNmOGRlNzYxNg%3D%3D"/>
+    <link href="https://v.redd.it/4i8s3pk5kzai1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801442369%2CZTc5ZGE4ZDc3MzlmZDg1MDI3ZjY3YTc0ZTY4N2NmZGNhMmM1YzI4YTZmOTcxZTNkODQ4Njk2ZjU3ODc5ODMyZA%3D%3D"/>
     <published>2027-01-01T00:13:52.100000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/InternetPiracy/comments/1yydnfy/best_phone_emulators_for_old_consoles_with_no_ads/</id>
-    <title>Best phone emulators for old consoles with no ads during gameplay?</title>
-    <updated>2026-12-31T20:43:36.960000+00:00</updated>
-    <author>
-      <name>/u/Jason13fridaypt3</name>
-    </author>
-    <content type="html">I&amp;#x27;m trying to play S3&amp;amp;K, SA1, SA2, Metroid, all thst stuff on mobile, but everything I can find has ads in tge middle of gameplay, corrupted audio, or unnatural speedup.</content>
-    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yydnfy/best_phone_emulators_for_old_consoles_with_no_ads/"/>
-    <published>2026-12-31T20:43:36.960000+00:00</published>
   </entry>
 </feed>

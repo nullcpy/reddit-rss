@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/MorpheApp/.rss</id>
   <title>r/MorpheApp</title>
-  <updated>2027-01-01T23:29:19.807000+00:00</updated>
+  <updated>2027-01-02T00:31:34.957000+00:00</updated>
   <link href="https://www.reddit.com/r/MorpheApp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/MorpheApp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yz9fwo/is_there_a_patch_for_1dm/</id>
+    <title>Is there a patch for 1DM+??</title>
+    <updated>2027-01-02T00:31:34.957000+00:00</updated>
+    <author>
+      <name>/u/keikunsama</name>
+    </author>
+    <content type="html">I am looking for a patch for 1DM+, I am currently using the app from playstore.</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yz9fwo/is_there_a_patch_for_1dm/"/>
+    <published>2027-01-02T00:31:34.957000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/MorpheApp/comments/1yz817b/why_can_i_not_activate_the_search_button/</id>
     <title>Why can I not activate the search button?</title>
@@ -39,5 +50,265 @@
     <content type="html">It is still in alpha, so expect some bugs. Reporting bugs can be a great help. Tablets are not supported right now. Try it out and tell me your thoughts. &lt;a href="https://github.com/swipywimpy/swipywimpy-patches"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/MorpheApp/comments/1yz34qt/alpha_apple_music_m3e_patches_are_out/"/>
     <published>2027-01-01T19:53:03.383000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yz32hw/is_there_a_way_to_make_morphe_desktop_recommend/</id>
+    <title>Is there a way to make Morphe Desktop recommend APK versions based on my Android version?</title>
+    <updated>2027-01-01T19:50:22.661000+00:00</updated>
+    <author>
+      <name>/u/QuirkyJicama5245</name>
+    </author>
+    <content type="html">I’m using Morphe Desktop 2.9.0 on Linux, and my phone is running Android 9. I noticed that the Morphe Android app automatically recommends compatible app versions based on the device’s Android version. Is there a way to get the same behavior in Morphe Desktop? At the moment, it recommends newer APK versions that aren’t compatible with Android 9. I can still manually select the correct version with Expert Mode enabled, but I have to find the recommended version in the Morphe Android app first and then download it through the desktop app. It would be great if Desktop could detect the connected device’s Android version via ADB and automatically suggest compatible APK versions, just like the Android app. Is this feature already available, or could it be added in a future update? &lt;br&gt;&lt;br&gt;Thanks!</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yz32hw/is_there_a_way_to_make_morphe_desktop_recommend/"/>
+    <published>2027-01-01T19:50:22.661000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yz2gj7/possible_feature_for_reddit_morphe/</id>
+    <title>Possible feature for Reddit Morphe</title>
+    <updated>2027-01-01T19:24:15.398000+00:00</updated>
+    <author>
+      <name>/u/syn46290</name>
+    </author>
+    <content type="html">I think it&amp;#x27;d be cool if we got an option to put the search bar or a search button in the navigation bar. What do you guys think?</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yz2gj7/possible_feature_for_reddit_morphe/"/>
+    <published>2027-01-01T19:24:15.398000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yz2dfp/music_track_stops_playing_and_keeps_restarting/</id>
+    <title>Music track stops playing and keeps restarting from the beginning. (YTM)</title>
+    <updated>2027-01-01T19:20:39.339000+00:00</updated>
+    <author>
+      <name>/u/Mohammad25077</name>
+    </author>
+    <content type="html">YTM Morphe Patch ver 2.9.0 dev 8 &lt;br&gt;&lt;br&gt;Morphe microG ver 8.1.0 dev 1 &lt;br&gt;&lt;br&gt;When I try to play songs and it end when it switches to the next track, the song just freezes for a second and then it starts playing, but then it only plays for like one or two seconds and then restarts the song like two or three times. Before it actually starts playing the full song. It does this to almost every song. &lt;br&gt;&lt;br&gt;And before you say try spoofing, I already tried all of them. Currently the one that works best is the microg spoofing.</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yz2dfp/music_track_stops_playing_and_keeps_restarting/"/>
+    <published>2027-01-01T19:20:39.339000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yz25xq/ntsc_color_filter/</id>
+    <title>Ntsc color filter?</title>
+    <updated>2027-01-01T19:12:07.558000+00:00</updated>
+    <author>
+      <name>/u/Somepers0n_heck</name>
+    </author>
+    <content type="html">Hii!!! I have a android tv box with morphe I installed into it and connected to my CRT. Is there any way to make the colors ntsc friendly so I don&amp;#x27;t accidentally destroy my CRT watching stuff?</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yz25xq/ntsc_color_filter/"/>
+    <published>2027-01-01T19:12:07.558000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yz1f93/cant_create_a_parent_comment_or_reply_to_parent/</id>
+    <title>Can't create a parent comment or reply to parent comments in YouTube Morphe.</title>
+    <updated>2027-01-01T18:41:48.787000+00:00</updated>
+    <author>
+      <name>/u/Remarkable_Breath545</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/np82rdyv15bi1.png" alt="Can&amp;#x27;t create a parent comment or reply to parent comments in YouTube Morphe." loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yz1f93"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yz1f93/cant_create_a_parent_comment_or_reply_to_parent/"/>
+    <link href="https://i.redd.it/np82rdyv15bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/sa9tct1w15bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-01T18:41:48.787000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yz1205/instagram_patches_source/</id>
+    <title>Instagram patches - source?</title>
+    <updated>2027-01-01T18:26:35.003000+00:00</updated>
+    <author>
+      <name>/u/honzous00</name>
+    </author>
+    <content type="html">Hi, &lt;br&gt;&lt;br&gt;which source do you use for Instagram? &lt;br&gt;&lt;br&gt;I&amp;#x27;ve used InstaPrime for a long time, but it became kinda buggy so I want to try something else. I know there are few bannable premium features, so if anyone knows, which patches do not use and which source is best (Piko?, Hushgram?, ...). &lt;br&gt;&lt;br&gt;Thanks in advance ❤️</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yz1205/instagram_patches_source/"/>
+    <published>2027-01-01T18:26:35.003000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yz10y8/does_anyone_else_have_this_issue/</id>
+    <title>Does anyone else have this issue?</title>
+    <updated>2027-01-01T18:25:21.707000+00:00</updated>
+    <author>
+      <name>/u/Desperate_Report_695</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/dspyefbyy4bi1.jpeg" alt="Does anyone else have this issue?" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yz10y8"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yz10y8/does_anyone_else_have_this_issue/"/>
+    <link href="https://i.redd.it/dspyefbyy4bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/m1kuvmdyy4bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/4v54tveyy4bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T18:25:21.707000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yz0r8l/sorry_a_dumb_question_how_can_i_create_my_own/</id>
+    <title>Sorry a dumb question. How can i create my own custom feed in youtube app</title>
+    <updated>2027-01-01T18:14:07.025000+00:00</updated>
+    <author>
+      <name>/u/reddut_3003</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/u9eylrulu4bi1.png" alt="Sorry a dumb question. How can i create my own custom feed in youtube app" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yz0r8l"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yz0r8l/sorry_a_dumb_question_how_can_i_create_my_own/"/>
+    <link href="https://i.redd.it/u9eylrulu4bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/0b6akkbww4bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/2utp1kbww4bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T18:14:07.025000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yz03vp/youtube_smart_tv_activity_running_on_the/</id>
+    <title>YouTube smart TV activity running on the background</title>
+    <updated>2027-01-01T17:47:44.767000+00:00</updated>
+    <author>
+      <name>/u/mhn89013</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/y8zjt1o8s4bi1.jpeg" alt="YouTube smart TV activity running on the background" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yz03vp"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yz03vp/youtube_smart_tv_activity_running_on_the/"/>
+    <link href="https://i.redd.it/y8zjt1o8s4bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/dow31mr8s4bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T17:47:44.767000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yyzp4q/what_does_this_setting_do_in_yt/</id>
+    <title>What does this setting do in YT?</title>
+    <updated>2027-01-01T17:30:17.153000+00:00</updated>
+    <author>
+      <name>/u/hotice890</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/i85o0qj4p4bi1.jpeg" alt="What does this setting do in YT?" loading="lazy"&gt; &lt;a href="https://i.redd.it/i85o0qj4p4bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyzp4q/what_does_this_setting_do_in_yt/"/>
+    <link href="https://i.redd.it/i85o0qj4p4bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T17:30:17.153000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yyynn8/button_like_invisible/</id>
+    <title>Button Like Invisible</title>
+    <updated>2027-01-01T16:47:05.006000+00:00</updated>
+    <author>
+      <name>/u/United_Fault_</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/j9hooi1fh4bi1.jpeg" alt="Button Like Invisible" loading="lazy"&gt; &lt;a href="https://i.redd.it/j9hooi1fh4bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyynn8/button_like_invisible/"/>
+    <link href="https://i.redd.it/j9hooi1fh4bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T16:47:05.006000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yyyhu7/reddit_no_adver/</id>
+    <title>Reddit no adver</title>
+    <updated>2027-01-01T16:40:15.803000+00:00</updated>
+    <author>
+      <name>/u/Financial_Vast_6340</name>
+    </author>
+    <content type="html">Is there any patch from someone without ads? I now have this one: binoculars-patches and this still shows ads</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyyhu7/reddit_no_adver/"/>
+    <published>2027-01-01T16:40:15.803000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yyye9k/como_se_quita_la_barra_esa_del_teclado/</id>
+    <title>Como se quita la barra esa del teclado</title>
+    <updated>2027-01-01T16:35:56.730000+00:00</updated>
+    <author>
+      <name>/u/Benyamin_DP</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/5uirp0iff4bi1.jpeg" alt="Como se quita la barra esa del teclado" loading="lazy"&gt; &lt;a href="https://i.redd.it/5uirp0iff4bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyye9k/como_se_quita_la_barra_esa_del_teclado/"/>
+    <link href="https://i.redd.it/5uirp0iff4bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T16:35:56.730000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yyy8gp/reddit_morphe_has_an_issue_with_my_main_reddit/</id>
+    <title>Reddit Morphe has an issue with my main Reddit account.</title>
+    <updated>2027-01-01T16:28:57.078000+00:00</updated>
+    <author>
+      <name>/u/EL-PAPU-XD</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/tkhohhf6e4bi1.jpeg" alt="Reddit Morphe has an issue with my main Reddit account." loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yyy8gp"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyy8gp/reddit_morphe_has_an_issue_with_my_main_reddit/"/>
+    <link href="https://i.redd.it/tkhohhf6e4bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/j8m4rrj6e4bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/lzw26zn6e4bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T16:28:57.078000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yyy3jq/i_want_to_get_the_best_apps_in_morphe/</id>
+    <title>i want to get the best apps in morphe</title>
+    <updated>2027-01-01T16:22:56.910000+00:00</updated>
+    <author>
+      <name>/u/stivan_kecita</name>
+    </author>
+    <content type="html">new to morphe patching thing..., i want to get the best apps with the patches and any advice from y&amp;#x27;all</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyy3jq/i_want_to_get_the_best_apps_in_morphe/"/>
+    <published>2027-01-01T16:22:56.910000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yyxz4i/google_photos_is_hiding/</id>
+    <title>Google photos is hiding!</title>
+    <updated>2027-01-01T16:17:43.411000+00:00</updated>
+    <author>
+      <name>/u/Ramin_what</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/vy375fi6c4bi1.png" alt="Google photos is hiding!" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yyxz4i"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyxz4i/google_photos_is_hiding/"/>
+    <link href="https://i.redd.it/vy375fi6c4bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/c0fwgcl6c4bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-01T16:17:43.411000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yyxtcl/update_gboard_rambler_enhancements_v430_private/</id>
+    <title>[Update] Gboard Rambler Enhancements v4.3.0: private dictation(Telegram's TinyASR) &amp; see what the AI changed</title>
+    <updated>2027-01-01T16:10:35.950000+00:00</updated>
+    <author>
+      <name>/u/nothinkonlyact</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/qzbp3kgwa4bi1.png" alt="[Update] Gboard Rambler Enhancements v4.3.0: private dictation(Telegram&amp;#x27;s TinyASR) &amp;amp; see what the AI changed" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yyxtcl"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyxtcl/update_gboard_rambler_enhancements_v430_private/"/>
+    <link href="https://i.redd.it/qzbp3kgwa4bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/6lmg6qmwa4bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/ntulrpowa4bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/okgbokqwa4bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/ug79oeswa4bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/i8exyeuwa4bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-01T16:10:35.950000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yyxg1s/reddit_app_can_prevent_feed_from_auto_refreshing/</id>
+    <title>reddit app can prevent feed from auto refreshing like twitter</title>
+    <updated>2027-01-01T15:55:16.070000+00:00</updated>
+    <author>
+      <name>/u/Raffamoez</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/w2m27f6684bi1.jpeg" alt="reddit app can prevent feed from auto refreshing like twitter" loading="lazy"&gt; &lt;a href="https://i.redd.it/w2m27f6684bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyxg1s/reddit_app_can_prevent_feed_from_auto_refreshing/"/>
+    <link href="https://i.redd.it/w2m27f6684bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T15:55:16.070000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yywypb/gave_vlc_a_new_look/</id>
+    <title>Gave VLC a New Look</title>
+    <updated>2027-01-01T15:33:28.405000+00:00</updated>
+    <author>
+      <name>/u/Faizaan8899</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/smxjl91a44bi1.jpeg" alt="Gave VLC a New Look" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yywypb"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yywypb/gave_vlc_a_new_look/"/>
+    <link href="https://i.redd.it/smxjl91a44bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/d8f1wd8a44bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T15:33:28.405000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yywrql/how_to_fix_this/</id>
+    <title>how to fix this?</title>
+    <updated>2027-01-01T15:24:29.766000+00:00</updated>
+    <author>
+      <name>/u/Own-Sandwich-185</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/47cd3jlo24bi1.jpeg" alt="how to fix this?" loading="lazy"&gt; &lt;a href="https://i.redd.it/47cd3jlo24bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yywrql/how_to_fix_this/"/>
+    <link href="https://i.redd.it/47cd3jlo24bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T15:24:29.766000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yywhjq/always_error_while_patching_the_mx_player_pro/</id>
+    <title>Always error while patching the MX player pro</title>
+    <updated>2027-01-01T15:11:20.222000+00:00</updated>
+    <author>
+      <name>/u/mikelit_toris</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/spu9r12c04bi1.jpeg" alt="Always error while patching the MX player pro" loading="lazy"&gt; &lt;a href="https://i.redd.it/spu9r12c04bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yywhjq/always_error_while_patching_the_mx_player_pro/"/>
+    <link href="https://i.redd.it/spu9r12c04bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T15:11:20.222000+00:00</published>
   </entry>
 </feed>
