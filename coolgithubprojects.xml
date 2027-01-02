@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2027-01-01T22:44:44.604000+00:00</updated>
+  <updated>2027-01-01T23:45:53.341000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz71rn/doxa_libre_selfhosted_play_books_without_google/</id>
-    <title>Doxa Libre: Self-Hosted Play Books without Google</title>
-    <updated>2027-01-01T22:44:44.604000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz8dhe/mimvox_clone_your_own_voice_on_your_own_computer/</id>
+    <title>Mimvox: clone your own voice on your own computer, and now edit recordings speaker by speaker</title>
+    <updated>2027-01-01T23:45:53.341000+00:00</updated>
     <author>
-      <name>/u/RamIsMyWife</name>
+      <name>/u/Secret_Experience_17</name>
     </author>
-    <content type="html">Aloha, I&amp;#x27;ve always liked the interaction pattern of Play Books, the way TTS works in it, the animations, etc. But I&amp;#x27;ve been trying to get away from Google. So I hard-forked Episteme Reader, refactored, optimized, and debugged the hell out of it, improved the interface dramatically, built some neat heuristic tools, tore out WebKit by the roots, and built a Gitolite-inspired daemonless server that works completely over SSH alone.&lt;br&gt;&lt;br&gt;All you need is a shell, and the friendly Cloud Librarian Doxa-tan will hop in and get your library set up!&lt;br&gt;&lt;br&gt;Once you&amp;#x27;ve set up your library, you can invite your family, friends, dogs, cats, snakes, and even strangers with a single QR code invitation. You can even invite your own devices to synchronize your personal notes, highlights, and bookmarks as well as have your entire e-library available on-demand with full deduplication. It&amp;#x27;s so simple even a trilobyte could do it!&lt;br&gt;&lt;br&gt;Also, I mentioned refactoring Episteme and bugfixing the crap out of it. All told, I removed tens of thousands of lines of code while adding tons of new features, an AOSP-16-inspired quick-settings shade, ported the high-speed overview mode from Play Books, built a new sentence splitter extending ICU, developed a heuristic to keep footnote references and other annoying superscripts out of your ears!&lt;br&gt;&lt;br&gt;Github — Benchmarks — Cloud Library Spec&lt;br&gt;&lt;br&gt;I really hope you&amp;#x27;ll come by and give me a piece of your mind.&lt;br&gt;&lt;br&gt;Also, it&amp;#x27;s free as in free beer! My own personal contributions are licensed under CC0, so you can even steal all of my improvements without credit! Good luck!&lt;br&gt;&lt;br&gt;Disclosure: Oh, right, I used AI to refactor the crap out of Episteme because it was a really rough codebase. &lt;a href="https://github.com/fpqc/doxa"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz71rn/doxa_libre_selfhosted_play_books_without_google/"/>
-    <published>2027-01-01T22:44:44.604000+00:00</published>
+    <content type="html">Four weeks ago I posted Mimvox here for the second time. It is at 2,900 stars and 25,000 downloads now, thank you. kept building, and this is what versions 0.14 and 0.15 added.&lt;br&gt;&lt;br&gt;For anyone new: Mimvox is a desktop app that clones your voice on your own computer. Then you type text in any of 70 languages and hear it in your voice, dub videos into another language, or have whole books read aloud.&lt;br&gt;&lt;br&gt;New since December:&lt;br&gt;&lt;br&gt;Studio: splits a recording into tracks, one for each speaker, one for the music and one for the other sounds. Mute or cut a track, add your own audio, or give one speaker another voice with the same words and timing. Export as audio or with the original picture.&lt;br&gt;&lt;br&gt;A queue for everything: texts, books, dubs and voice trainings wait their turn. The queue is still there after a restart, and a job that fails does not stop the others.&lt;br&gt;&lt;br&gt;Several computers on one job: a second computer, or a second graphics card, can make speech for the first, so a book is read on both at once. This one needs the commercial license on the main computer.&lt;br&gt;&lt;br&gt;Older and smaller hardware: GTX 1060, 1070 and 1080 now run the models on the card, and there are Linux builds for ARM64 (AppImage and .deb).&lt;br&gt;&lt;br&gt;Two more voice models: Qwen3-TTS clones in ten languages and makes new voices from a text description. ZONOS3-Small speaks all 70 languages, but it needs Linux and an NVIDIA H100-class card with 80 GB, so only a few computers can run it.&lt;br&gt;&lt;br&gt;Fewer mistakes in the speech: Mimvox notices when a model left words out and makes that piece again. Every sentence is equally loud, and loud breaths and the noise some models add after the last word are cut.&lt;br&gt;&lt;br&gt;Dubs keep the rhythm of the original: no more seconds of silence when your voice speaks faster than the speaker in the video.&lt;br&gt;&lt;br&gt;A voice from three seconds of speech: that is enough to start now; more still makes it closer to you.&lt;br&gt;&lt;br&gt;Numbers read correctly: &amp;quot;1,250 dollars&amp;quot; is an amount, not a year, and &amp;quot;90 min.&amp;quot; is &amp;quot;ninety minutes&amp;quot;.&lt;br&gt;&lt;br&gt;A smaller first install: setup now selects one voice model, and you add the others when you want them.&lt;br&gt;&lt;br&gt;For scripts and AI assistants: the local OpenAI-compatible API and the MCP server can use the queue and books.&lt;br&gt;&lt;br&gt;One change I want to say plainly, because my earlier posts said &amp;quot;no cloud&amp;quot;. 0.15 adds an optional, paid cloud: rented graphics cards make a long text, a book, a dub or a voice training for you, and they run ZONOS3-Small for those without such a card. Nothing is sent there unless you choose it for a job. You see the price and the time before you send anything, what you sent is deleted there when the job ends, and it needs the commercial license. Everything else still runs on your own computer, with no account.&lt;br&gt;&lt;br&gt;Windows, Linux and macOS (Apple Silicon). A GPU is recommended (NVIDIA, AMD, Intel or Apple Silicon); without one it works on the processor, several times slower.&lt;br&gt;&lt;br&gt;License: the code is source-available (PolyForm Noncommercial), not open source. Personal use is free. Paid work needs a commercial license, $29 plus tax, paid once.&lt;br&gt;&lt;br&gt;What&amp;#x27;s new in 0.14, as a video: https://www.youtube.com/watch?v=9vaXVmf35jA&lt;br&gt;&lt;br&gt;Please clone only your own voice, or a voice you have permission for. &lt;a href="https://github.com/tarpetos/mimvox"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz8dhe/mimvox_clone_your_own_voice_on_your_own_computer/"/>
+    <published>2027-01-01T23:45:53.341000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz6rhh/strand_update_v20270101/</id>
-    <title>Strand update v2027-01-01</title>
-    <updated>2027-01-01T22:31:38.496000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz8alw/latchcode_selfhosted_login_codes_over_the/</id>
+    <title>Latchcode: self-hosted login codes over the official WhatsApp API, SMS and email, with automatic fallback (Node.js, MIT)</title>
+    <updated>2027-01-01T23:41:55.859000+00:00</updated>
     <author>
-      <name>/u/B33TheCoder</name>
+      <name>/u/omermaksutii</name>
     </author>
-    <content type="html">Java source scanner - strand scan --lang java via tree-sitter-java, with package/import/supertype resolution, wildcard + static imports, and synthetic jpkg: package nodes.&lt;br&gt;&lt;br&gt;Monorepo-aware scanning - strand monorepo detects packages by manifest (npm, cargo, pyproject, go.mod, pubspec, Package.swift), partitions sources per package, and emits per-package .strand graphs plus a root monorepo.strand with pkg -&amp;gt; pkg edges from workspace/path/file deps and cross-package imports.&lt;br&gt;&lt;br&gt;LSP shim - strand lsp, a stdio JSON-RPC language server: on didSave it rescans, rebuilds the graph, and publishes diagnostics showing transitive blast radius.&lt;br&gt;&lt;br&gt;Dependabot fixes - serde_json, zbus/zvariant bumped; cargo audit fully clean.&lt;br&gt;&lt;br&gt;Version bumps + publish - all 6 crates patched and published to crates.io.&lt;br&gt;&lt;br&gt;Linux build fix - owned_ttf_parser 0.25.2+ broke ab_glyph; resolved via ab_glyph 0.2.33, which also fixed cargo install strand-gui on Linux for crates.io users.&lt;br&gt;&lt;br&gt;Windows smoke fix - unzip missing on Git Bash runners; zips now extract via PowerShell Expand-Archive. &lt;a href="https://github.com/Biggest-Bee/Strand"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz6rhh/strand_update_v20270101/"/>
-    <published>2027-01-01T22:31:38.496000+00:00</published>
+    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yz8alw/latchcode_selfhosted_login_codes_over_the/"&gt;Latchcode: self-hosted login codes over the official WhatsApp API, SMS and email, with automatic fallback (Node.js, MIT)&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz8alw/latchcode_selfhosted_login_codes_over_the/"/>
+    <published>2027-01-01T23:41:55.859000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz6382/i_built_gitshelf_a_native_rust_slint_app_store/</id>
-    <title>I built GitShelf — a native Rust + Slint app store for GitHub, GitLab, Codeberg, Flathub &amp; AUR (no Electron, built-in README rendering &amp; translation)</title>
-    <updated>2027-01-01T22:01:22.366000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yz7uvs/i_built_a_voicecontrolled_remote_desktop_for/</id>
+    <title>I built a voice-controlled remote desktop for smart glasses. Here's how Google Glass streams my Mac using GPT-Live, WebRTC and SkyDive</title>
+    <updated>2027-01-01T23:21:05.009000+00:00</updated>
     <author>
-      <name>/u/astro1961</name>
+      <name>/u/jaafarskafi</name>
     </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/coolgithubprojects/comments/1yz6382/i_built_gitshelf_a_native_rust_slint_app_store/"&gt;I built GitShelf — a native Rust + Slint app store for GitHub, GitLab, Codeberg, Flathub &amp;amp; AUR (no Electron, built-in README rendering &amp;amp; translation)&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz6382/i_built_gitshelf_a_native_rust_slint_app_store/"/>
-    <published>2027-01-01T22:01:22.366000+00:00</published>
+    <content type="html">I built an AI assistant that lets you see and control your Mac through smart glasses from anywhere in the world.&lt;br&gt;&lt;br&gt;Each Mac runs its own AI agent, so you can switch between computers, delegate tasks by voice, or ask questions about what you&amp;#x27;re looking at through the camera.&lt;br&gt;&lt;br&gt;I&amp;#x27;ve started publishing the underlying Java and Node.js connection code, including an offline demo you can run without owning any glasses.&lt;br&gt;&lt;br&gt;GitHub: https://github.com/jeffskafi/stem&lt;br&gt;&lt;br&gt;Demos: https://getstem.ai &lt;a href="https://github.com/jeffskafi/stem"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yz7uvs/i_built_a_voicecontrolled_remote_desktop_for/"/>
+    <published>2027-01-01T23:21:05.009000+00:00</published>
   </entry>
 </feed>

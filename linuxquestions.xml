@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/linuxquestions/.rss</id>
   <title>r/linuxquestions</title>
-  <updated>2027-01-01T22:02:38.425000+00:00</updated>
+  <updated>2027-01-01T23:44:00.689000+00:00</updated>
   <link href="https://www.reddit.com/r/linuxquestions/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/linuxquestions</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yz8c48/help_being_able_to_emulate_android_and_also/</id>
+    <title>help being able to emulate android and also screenshare</title>
+    <updated>2027-01-01T23:44:00.689000+00:00</updated>
+    <author>
+      <name>/u/poorwittlewriter</name>
+    </author>
+    <content type="html">ok, hi i asked what OS to choose a few months ago, went with cachyOS; barely know what i&amp;#x27;m doing but i like it and like how it works &lt;br&gt;&lt;br&gt;i&amp;#x27;ve used it to livestream a few times, went ok &lt;br&gt;&lt;br&gt;i&amp;#x27;m trying to set up to livestream a phone game, so i need to emulate android for it. i tried to set up waydroid and i got that running [ couldn&amp;#x27;t get the internet connected but that&amp;#x27;s a bridge i&amp;#x27;ll cross when i get to it ] &lt;br&gt;&lt;br&gt;the thing i need help with is having my thing in wayland while also still having OBS and discord be able to capture my screen / applications because i need to be able to share my screen to my friend while i play what i&amp;#x27;m trying to play &lt;br&gt;&lt;br&gt;i only use the linux pc for games and i&amp;#x27;m kinda Stupid so please attempt to explain any advice like it&amp;#x27;s to a novice if you can. i can also provide more info if it&amp;#x27;s needed like i said i barely know what i&amp;#x27;m doing</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yz8c48/help_being_able_to_emulate_android_and_also/"/>
+    <published>2027-01-01T23:44:00.689000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yz648z/former_windows_users_which_windows_habit_was_the/</id>
     <title>Former Windows users: which Windows habit was the hardest to unlearn on Linux?</title>
@@ -269,16 +280,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/linuxquestions/comments/1yyt90p/why_does_arch_use_pacman_as_its_package_manager/"&gt;Why does arch use pacman as it&amp;#x27;s package manager?&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yyt90p/why_does_arch_use_pacman_as_its_package_manager/"/>
     <published>2027-01-01T12:22:06.793000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yyt8yk/how_often_do_you_change_distro/</id>
-    <title>How often do you change distro ?</title>
-    <updated>2027-01-01T12:22:00.128000+00:00</updated>
-    <author>
-      <name>/u/Juukamen</name>
-    </author>
-    <content type="html">Hi.&lt;br&gt;I have been running Mint since april 2024 and I have not once considered to change anything. &lt;br&gt;&lt;br&gt;Seen on diffrent reddits and it seems like changing distro is almost like a must once or twice a year.&lt;br&gt;How often do you folks change distro ?</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyt8yk/how_often_do_you_change_distro/"/>
-    <published>2027-01-01T12:22:00.128000+00:00</published>
   </entry>
 </feed>

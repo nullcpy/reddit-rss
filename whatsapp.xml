@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2027-01-01T21:59:32.033000+00:00</updated>
+  <updated>2027-01-01T23:30:06.029000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yz81sd/my_friend_account_seems_to_be_hacked/</id>
+    <title>My friend account seems to be hacked</title>
+    <updated>2027-01-01T23:30:06.029000+00:00</updated>
+    <author>
+      <name>/u/Woody_within_woods69</name>
+    </author>
+    <content type="html">My friends account seems to be hacked. &lt;br&gt;&lt;br&gt;She never receives messages unless she is online in the chat, and someone called her saying that she was calling him on WhatsApp calls and keeps spamming him with messages all day. The purpose of the messages are not clear, and they keep changing the group admin settings for random old group chats. &lt;br&gt;&lt;br&gt;She updated her IPhone to the latest version, and did the 2FA and the usual security procedure, and it didn&amp;#x27;t work out, she then deleted it and wasn&amp;#x27;t able to sign in again. &lt;br&gt;&lt;br&gt;My question is do they have access to our old chat history and photos and videos? And is there a way to solve this mess?</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yz81sd/my_friend_account_seems_to_be_hacked/"/>
+    <published>2027-01-01T23:30:06.029000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yz61l4/does_anyone_have_this/</id>
     <title>Does anyone have this?</title>
@@ -18,6 +29,17 @@
     <link href="https://i.redd.it/50orv3o516bi1.png" rel="enclosure" type="image/png"/>
     <link href="https://i.redd.it/4d2k04o516bi1.png" rel="enclosure" type="image/png"/>
     <published>2027-01-01T21:59:32.033000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yz5zup/whatsapp_business_status_freezing_20000_contacts/</id>
+    <title>WhatsApp Business Status Freezing – 20,000 Contacts and 4 Months Without a Solution!</title>
+    <updated>2027-01-01T21:57:15.789000+00:00</updated>
+    <author>
+      <name>/u/malinatsheh</name>
+    </author>
+    <content type="html">WhatsApp Business Status Freezing – 20,000 Contacts, 4,000–6,000 Views, and Four Months Without a Solution!&lt;br&gt;I run an online clothing business in Palestine with approximately 20,000 contacts and 4,000–6,000 daily Status views.&lt;br&gt;For the past four months, I have been experiencing serious issues with WhatsApp Business on my iPhone 17 Pro Max.&lt;br&gt;My business depends heavily on publishing 50–80 Status updates daily.&lt;br&gt;The main problems are:&lt;br&gt;WhatsApp freezes or crashes after publishing only 5–10 photos.&lt;br&gt;The problem becomes significantly worse during peak hours.&lt;br&gt;Loading accumulated Status views in the morning takes 2–3 hours.&lt;br&gt;My iPhone heats up significantly.&lt;br&gt;Publishing Status updates late at night is noticeably easier.&lt;br&gt;I have tried reinstalling WhatsApp, updating iOS, switching between WhatsApp and WhatsApp Business, resetting network settings, and testing another iPhone.&lt;br&gt;Nothing has permanently resolved the issue.&lt;br&gt;WhatsApp Support has escalated my report, but after four months, there is still no solution or clear timeframe.&lt;br&gt;Are other business owners with large contact lists experiencing the same problem?&lt;br&gt;I would like to connect with affected users worldwide so we can collectively escalate this issue to Meta and demand a permanent solution.&lt;br&gt;WhatsApp Status is essential to our businesses. We deserve real solutions, not endless automated responses.</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yz5zup/whatsapp_business_status_freezing_20000_contacts/"/>
+    <published>2027-01-01T21:57:15.789000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yz5mi1/notification_issues/</id>
@@ -269,28 +291,5 @@
     <link href="https://www.reddit.com/r/whatsapp/comments/1yy8bft/update_and_what_to_do_next/"/>
     <link href="https://i.redd.it/ryehp9knbxai1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-31T16:42:18.106000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yy89o7/urgent_need_help/</id>
-    <title>Urgent need help</title>
-    <updated>2026-12-31T16:40:00.235000+00:00</updated>
-    <author>
-      <name>/u/Alert-Sprinkles9312</name>
-    </author>
-    <content type="html">I changed phones and took a backup but to access it I need the E2E key but I do not have that is there any way I can restore the old chats it&amp;#x27;s very important if anyone knows or has suggestions please do help &lt;br&gt;&lt;br&gt;Thank you</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yy89o7/urgent_need_help/"/>
-    <published>2026-12-31T16:40:00.235000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/whatsapp/comments/1yy82ah/whatsapp_api_tier_upgrade_stuck_at_2k_since/</id>
-    <title>WhatsApp API Tier Upgrade Stuck at 2K Since December 24 – Anyone Else?</title>
-    <updated>2026-12-31T16:31:05.591000+00:00</updated>
-    <author>
-      <name>/u/vitorpcpc</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/45jq3d1n9xai1.png" alt="WhatsApp API Tier Upgrade Stuck at 2K Since December 24 – Anyone Else?" loading="lazy"&gt; &lt;a href="https://i.redd.it/45jq3d1n9xai1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/whatsapp/comments/1yy82ah/whatsapp_api_tier_upgrade_stuck_at_2k_since/"/>
-    <link href="https://i.redd.it/45jq3d1n9xai1.png" rel="enclosure" type="image/png"/>
-    <published>2026-12-31T16:31:05.591000+00:00</published>
   </entry>
 </feed>

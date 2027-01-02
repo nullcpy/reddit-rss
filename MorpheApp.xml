@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/MorpheApp/.rss</id>
   <title>r/MorpheApp</title>
-  <updated>2027-01-01T21:15:36.859000+00:00</updated>
+  <updated>2027-01-01T23:29:19.807000+00:00</updated>
   <link href="https://www.reddit.com/r/MorpheApp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/MorpheApp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yz817b/why_can_i_not_activate_the_search_button/</id>
+    <title>Why can I not activate the search button?</title>
+    <updated>2027-01-01T23:29:19.807000+00:00</updated>
+    <author>
+      <name>/u/Mission-Raspberry466</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/j945l5k6h6bi1.jpeg" alt="Why can I not activate the search button?" loading="lazy"&gt; &lt;a href="https://i.redd.it/j945l5k6h6bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yz817b/why_can_i_not_activate_the_search_button/"/>
+    <link href="https://i.redd.it/j945l5k6h6bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-01T23:29:19.807000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/MorpheApp/comments/1yz521l/need_advice_and_guidance/</id>
     <title>Need advice and guidance</title>
@@ -27,16 +39,5 @@
     <content type="html">It is still in alpha, so expect some bugs. Reporting bugs can be a great help. Tablets are not supported right now. Try it out and tell me your thoughts. &lt;a href="https://github.com/swipywimpy/swipywimpy-patches"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/MorpheApp/comments/1yz34qt/alpha_apple_music_m3e_patches_are_out/"/>
     <published>2027-01-01T19:53:03.383000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yz32hw/is_there_a_way_to_make_morphe_desktop_recommend/</id>
-    <title>Is there a way to make Morphe Desktop recommend APK versions based on my Android version?</title>
-    <updated>2027-01-01T19:50:22.661000+00:00</updated>
-    <author>
-      <name>/u/QuirkyJicama5245</name>
-    </author>
-    <content type="html">I’m using Morphe Desktop 2.9.0 on Linux, and my phone is running Android 9. I noticed that the Morphe Android app automatically recommends compatible app versions based on the device’s Android version. Is there a way to get the same behavior in Morphe Desktop? At the moment, it recommends newer APK versions that aren’t compatible with Android 9. I can still manually select the correct version with Expert Mode enabled, but I have to find the recommended version in the Morphe Android app first and then download it through the desktop app. It would be great if Desktop could detect the connected device’s Android version via ADB and automatically suggest compatible APK versions, just like the Android app. Is this feature already available, or could it be added in a future update? &lt;br&gt;&lt;br&gt;Thanks!</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yz32hw/is_there_a_way_to_make_morphe_desktop_recommend/"/>
-    <published>2027-01-01T19:50:22.661000+00:00</published>
   </entry>
 </feed>

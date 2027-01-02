@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/degoogle/.rss</id>
   <title>r/degoogle</title>
-  <updated>2027-01-01T22:56:14.896000+00:00</updated>
+  <updated>2027-01-02T00:03:17.171000+00:00</updated>
   <link href="https://www.reddit.com/r/degoogle/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/degoogle</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yz8tco/not_chrome_browser/</id>
+    <title>Not Chrome Browser</title>
+    <updated>2027-01-02T00:03:17.171000+00:00</updated>
+    <author>
+      <name>/u/KingMonchichi</name>
+    </author>
+    <content type="html">Hello. I really want to start replacing as many Google related apps off my phone as I can and while most of them have pretty easy replacements, Chrome is where I&amp;#x27;m struggling. Like obviously there are lots of other browsers but I unfortunately became very reliant on the group tabs feature. A couple months back I tried to switch over to Firefox, and they do seem to have a similar feature but it&amp;#x27;s a lot more clunky and seems to be in its beta. So I guess my question is if anyone knows if either Firefox has updated that at all or if there are any other browsers that use a group tabbing feature. Thanks.</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yz8tco/not_chrome_browser/"/>
+    <published>2027-01-02T00:03:17.171000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/degoogle/comments/1yz7azb/google_what_are_u_tryin_to_hide_exactly/</id>
     <title>Google.. what are u tryin to hide exactly ?</title>
@@ -290,16 +301,5 @@
     <content type="html">I&amp;#x27;m pretty new at this and I&amp;#x27;m not too tied to being 100% Google free in every aspect of my life, but I do want to untangle some of my data from Google services and get a little better at privacy. &lt;br&gt;&lt;br&gt;I&amp;#x27;m switching to Proton for my mail/drive/calendar/etc, Fossify for my default samsung apps (clock, notes, gallery, etc), Firefox for my browser app, and looking for alternatives for other apps. &lt;br&gt;&lt;br&gt;However there are some services like Google maps and YouTube that I can&amp;#x27;t find a viable replacement for that actually meets the needs I have for the apps. &lt;br&gt;&lt;br&gt;Is there any benefit to using alternative front end apps for things like Maps and YouTube? Or is it exactly the same privacy wise? &lt;br&gt;&lt;br&gt;Trying to figure out if it&amp;#x27;s marginally better, or just a new coat of paint with no actual benefits whatsoever. &lt;br&gt;&lt;br&gt;(I&amp;#x27;m aware of the irony of asking this on the degoogle sub, but I figured y&amp;#x27;all would know best what the benefits and drawbacks are to these apps.)</content>
     <link href="https://www.reddit.com/r/degoogle/comments/1yyir8p/any_benefit_to_using_alternate_front_end_apps_for/"/>
     <published>2027-01-01T01:12:50.717000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yyhopg/protonvpn_has_no_app_tittle_and_icon_in_android/</id>
-    <title>ProtonVPN Has No App Tittle and Icon in Android Recent Apps Preview</title>
-    <updated>2027-01-01T00:11:38.084000+00:00</updated>
-    <author>
-      <name>/u/rabbitissmall</name>
-    </author>
-    <content type="html">What&amp;#x27;s causing it? Is anybody else experiencing this issue? &lt;br&gt;&lt;br&gt;The App Tittle and Icon are just missing, or is it actually an intended feature?</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yyhopg/protonvpn_has_no_app_tittle_and_icon_in_android/"/>
-    <published>2027-01-01T00:11:38.084000+00:00</published>
   </entry>
 </feed>
