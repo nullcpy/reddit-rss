@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2027-01-02T02:43:12.224000+00:00</updated>
+  <updated>2027-01-02T03:32:51.211000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yzczd1/lunora_actual_good_rust_music_player/</id>
+    <title>Lunora, actual good rust music player</title>
+    <updated>2027-01-02T03:32:51.211000+00:00</updated>
+    <author>
+      <name>/u/Puzzleheaded_Tap_831</name>
+    </author>
+    <content type="html">only 22-30mb ram when playing compared to spotify&amp;#x27;s 800mb! &lt;a href="https://github.com/foidslayer1337/Lunora-windows-android"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yzczd1/lunora_actual_good_rust_music_player/"/>
+    <published>2027-01-02T03:32:51.211000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/coolgithubprojects/comments/1yzc1jc/we_built_custroll_a_selfhosted_server_that_allows/</id>
     <title>We built Custroll, a self-hosted server that allows any AI agent to control your Windows and Android devices. Built with Rust.</title>
@@ -27,16 +38,5 @@
     <content type="html">Hi!&lt;br&gt;&lt;br&gt;Some backstory, I used to use AESCrypt for quiet some time but then the developer decided to start charging for a license. I searched a ton online for alternatives and found PicoCrypt but that is now an archived project as of 2025.&lt;br&gt;&lt;br&gt;The fork PicoCrypt-NG was pretty much the same thing and although I used them quite a bit too, I found that it only had the option to use the XChaCha20 encryption algorithm and not AES-256. Some PCs are faster encrypting/decrypting AES256 because of special CPU instructions.&lt;br&gt;&lt;br&gt;I also found PicoCrypt had limited options on the context menu. I always wanted something like AESCrypt and its context menu, but didn&amp;#x27;t want to pay a license for it.&lt;br&gt;&lt;br&gt;I wanted to choose between XChaCha20 and AES-256, and I wanted to encrypt and decrypt files and folders directly from the Windows File Explorer right-click menu.&lt;br&gt;&lt;br&gt;That&amp;#x27;s why I created GanCrypt. It is written in C#/.NET 11 and uses libsodium for handling the encryption/decryption itself.&lt;br&gt;&lt;br&gt;What do you guys think? &lt;a href="https://github.com/Nexstrism/GanCrypt"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yzbz4z/gancrypt_i_created_a_filefolder_encrypter_for/"/>
     <published>2027-01-02T02:39:51.517000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yzboey/looking_for_opensource_maintainers_who_want/</id>
-    <title>Looking for open-source maintainers who want beginner contributors</title>
-    <updated>2027-01-02T02:24:23.988000+00:00</updated>
-    <author>
-      <name>/u/590971</name>
-    </author>
-    <content type="html">Hey everyone!&lt;br&gt;&lt;br&gt;I’m trying something new. I’m planning to visit colleges in month end or next mnth...and teach students how GitHub and open-source contributions work.&lt;br&gt;&lt;br&gt;After the session, I want to share few repositories and issues where students can get some hands-on experience. I’d love to include projects where maintainers are open to reviewing student pull requests and merging suitable contributions. I feel this would motivate students a lot more than sending them to random repositories.&lt;br&gt;&lt;br&gt;If you’d like your project to get more activity and attract new contributors, you can submit it here:&lt;br&gt;&lt;br&gt;https://docs.google.com/forms/d/e/1FAIpQLScQJlKw-otO0oysG0mlHJ7Uy__-gGvRS6Wf-KjYBpHX1N2lKQ/viewform&lt;br&gt;&lt;br&gt;I’m only collecting your GitHub profile and repository link. No phone numbers, email addresses, or other contact details are required.&lt;br&gt;&lt;br&gt;Thanks! &lt;a href="https://github.com/sonalisrisivani"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yzboey/looking_for_opensource_maintainers_who_want/"/>
-    <published>2027-01-02T02:24:23.988000+00:00</published>
   </entry>
 </feed>

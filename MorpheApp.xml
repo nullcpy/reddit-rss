@@ -2,10 +2,69 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/MorpheApp/.rss</id>
   <title>r/MorpheApp</title>
-  <updated>2027-01-02T02:48:11.302000+00:00</updated>
+  <updated>2027-01-02T03:47:14.516000+00:00</updated>
   <link href="https://www.reddit.com/r/MorpheApp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/MorpheApp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yzd8v8/google_photos_missing_on_device_albums/</id>
+    <title>Google photos missing on device albums</title>
+    <updated>2027-01-02T03:47:14.516000+00:00</updated>
+    <author>
+      <name>/u/freshuynh11</name>
+    </author>
+    <content type="html">Some of my albums on Samsung device are missing from Google photos (kazexor patches 1.169.0) &lt;br&gt;&lt;br&gt;Google photos 8.4.0.1038368332</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yzd8v8/google_photos_missing_on_device_albums/"/>
+    <published>2027-01-02T03:47:14.516000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yzd2x0/is_there_any_way_to_remove_these_features_on/</id>
+    <title>Is there any way to remove these features on youtube?</title>
+    <updated>2027-01-02T03:38:14.220000+00:00</updated>
+    <author>
+      <name>/u/Competitive-Dot-5017</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/vfpqhxbgp7bi1.jpeg" alt="Is there any way to remove these features on youtube?" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yzd2x0"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yzd2x0/is_there_any_way_to_remove_these_features_on/"/>
+    <link href="https://i.redd.it/vfpqhxbgp7bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <link href="https://i.redd.it/h07z6xbgp7bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-02T03:38:14.220000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yzd15y/patch_request_patches_for_google_messages/</id>
+    <title>[Patch Request) Patches for Google Messages</title>
+    <updated>2027-01-02T03:35:35.731000+00:00</updated>
+    <author>
+      <name>/u/Jeff2900</name>
+    </author>
+    <content type="html">Specifically reworking the UI for Google Messages. The one that they have now and have had for years is pretty garb and it&amp;#x27;s not really getting any better</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yzd15y/patch_request_patches_for_google_messages/"/>
+    <published>2027-01-02T03:35:35.731000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yzcts0/a_community_tool_to_check_security_of_patches_for/</id>
+    <title>A community tool to check security of patches for everyday Android users?</title>
+    <updated>2027-01-02T03:24:36.638000+00:00</updated>
+    <author>
+      <name>/u/improvingdayby_day</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/67hjr2p5n7bi1.png" alt="A community tool to check security of patches for everyday Android users?" loading="lazy"&gt; &lt;a href="https://i.redd.it/67hjr2p5n7bi1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yzcts0/a_community_tool_to_check_security_of_patches_for/"/>
+    <link href="https://i.redd.it/67hjr2p5n7bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-02T03:24:36.638000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/MorpheApp/comments/1yzckka/how_do_i_report_this_bug/</id>
+    <title>How do I report this bug?</title>
+    <updated>2027-01-02T03:10:54.238000+00:00</updated>
+    <author>
+      <name>/u/Psychological-Mix727</name>
+    </author>
+    <content type="html">Hello everyone, i hope everyone is having a Happy New Year. I&amp;#x27;ve noticed that every time I opened the YouTube morphed app, it directly opens the last reel I&amp;#x27;ve watched, instead of going to the home page. It&amp;#x27;s a minor bug, but an annoying bug regardless lol. Any help will be immensely appreciated 👍 &lt;img src="https://v.redd.it/4jqahazpk7bi1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801454118%2CMDIyYjM5OTdjYjhlMjI5ZDRjMGFkMWQzMzcxMDNiNzE0ZWVmOTliMTBmZjUxZDJjZmU4NjBjZDhmMzEwYzhiZQ%3D%3D" alt="How do I report this bug?" loading="lazy"&gt; &lt;a href="https://imgur.com/a/rF6m5cV"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/MorpheApp/comments/1yzckka/how_do_i_report_this_bug/"/>
+    <link href="https://v.redd.it/4jqahazpk7bi1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801454118%2CMDIyYjM5OTdjYjhlMjI5ZDRjMGFkMWQzMzcxMDNiNzE0ZWVmOTliMTBmZjUxZDJjZmU4NjBjZDhmMzEwYzhiZQ%3D%3D"/>
+    <published>2027-01-02T03:10:54.238000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/MorpheApp/comments/1yzc4wc/is_it_okay_to_clear_this/</id>
     <title>Is it okay to clear this?</title>
@@ -240,65 +299,5 @@
     <link href="https://i.redd.it/0b6akkbww4bi1.jpeg" rel="enclosure" type="image/jpeg"/>
     <link href="https://i.redd.it/2utp1kbww4bi1.jpeg" rel="enclosure" type="image/jpeg"/>
     <published>2027-01-01T18:14:07.025000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yz03vp/youtube_smart_tv_activity_running_on_the/</id>
-    <title>YouTube smart TV activity running on the background</title>
-    <updated>2027-01-01T17:47:44.767000+00:00</updated>
-    <author>
-      <name>/u/mhn89013</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/y8zjt1o8s4bi1.jpeg" alt="YouTube smart TV activity running on the background" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yz03vp"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yz03vp/youtube_smart_tv_activity_running_on_the/"/>
-    <link href="https://i.redd.it/y8zjt1o8s4bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/dow31mr8s4bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2027-01-01T17:47:44.767000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yyzp4q/what_does_this_setting_do_in_yt/</id>
-    <title>What does this setting do in YT?</title>
-    <updated>2027-01-01T17:30:17.153000+00:00</updated>
-    <author>
-      <name>/u/hotice890</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/i85o0qj4p4bi1.jpeg" alt="What does this setting do in YT?" loading="lazy"&gt; &lt;a href="https://i.redd.it/i85o0qj4p4bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyzp4q/what_does_this_setting_do_in_yt/"/>
-    <link href="https://i.redd.it/i85o0qj4p4bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2027-01-01T17:30:17.153000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yyynn8/button_like_invisible/</id>
-    <title>Button Like Invisible</title>
-    <updated>2027-01-01T16:47:05.006000+00:00</updated>
-    <author>
-      <name>/u/United_Fault_</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/j9hooi1fh4bi1.jpeg" alt="Button Like Invisible" loading="lazy"&gt; &lt;a href="https://i.redd.it/j9hooi1fh4bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyynn8/button_like_invisible/"/>
-    <link href="https://i.redd.it/j9hooi1fh4bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2027-01-01T16:47:05.006000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yyyhu7/reddit_no_adver/</id>
-    <title>Reddit no adver</title>
-    <updated>2027-01-01T16:40:15.803000+00:00</updated>
-    <author>
-      <name>/u/Financial_Vast_6340</name>
-    </author>
-    <content type="html">Is there any patch from someone without ads? I now have this one: binoculars-patches and this still shows ads</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyyhu7/reddit_no_adver/"/>
-    <published>2027-01-01T16:40:15.803000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/MorpheApp/comments/1yyye9k/como_se_quita_la_barra_esa_del_teclado/</id>
-    <title>Como se quita la barra esa del teclado</title>
-    <updated>2027-01-01T16:35:56.730000+00:00</updated>
-    <author>
-      <name>/u/Benyamin_DP</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/5uirp0iff4bi1.jpeg" alt="Como se quita la barra esa del teclado" loading="lazy"&gt; &lt;a href="https://i.redd.it/5uirp0iff4bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/MorpheApp/comments/1yyye9k/como_se_quita_la_barra_esa_del_teclado/"/>
-    <link href="https://i.redd.it/5uirp0iff4bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2027-01-01T16:35:56.730000+00:00</published>
   </entry>
 </feed>

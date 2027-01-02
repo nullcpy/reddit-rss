@@ -2,10 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2027-01-02T02:24:12.228000+00:00</updated>
+  <updated>2027-01-02T03:25:52.990000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yzcun7/spotify_but_better/</id>
+    <title>Spotify but better ?</title>
+    <updated>2027-01-02T03:25:52.990000+00:00</updated>
+    <author>
+      <name>/u/Saint_Sleepy</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/wgjsew3ul7bi1.png" alt="Spotify but better ?" loading="lazy"&gt; &lt;a href="https://i.redd.it/wgjsew3ul7bi1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yzcun7/spotify_but_better/"/>
+    <link href="https://i.redd.it/wgjsew3ul7bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-02T03:25:52.990000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yzcgv7/cinejoy_not_opening_in_brave_browser/</id>
+    <title>Cinejoy not opening in brave browser</title>
+    <updated>2027-01-02T03:05:33.922000+00:00</updated>
+    <author>
+      <name>/u/outerspace_thought12</name>
+    </author>
+    <content type="html">for some reason, cinejoy.[pk] never opens up in Brave browser. If I access it through google, it&amp;#x27;ll open, but I don&amp;#x27;t want to use google.&lt;br&gt;Any idea what&amp;#x27;s up with it? It&amp;#x27;s not like cinejoy is down or anything, this issue is specific with brave.&lt;br&gt;I&amp;#x27;ve also turned off safe browsing so not sure what to do next. Any help is appreciated</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yzcgv7/cinejoy_not_opening_in_brave_browser/"/>
+    <published>2027-01-02T03:05:33.922000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yzboa8/are_there_any_issues_with_pirated_epub_files_on/</id>
     <title>Are there any issues with pirated epub files on ereaders?</title>
@@ -24,9 +47,9 @@
     <author>
       <name>/u/Arniel_Gane</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/hvazznyx77bi1/HLSPlaylist.m3u8?f=hd%2ChlsSpecOrder%2Cvp9%2ChlsMatchRes&amp;amp;v=1&amp;amp;a=1801450618%2CNTViYmQyOGIyZDlhNzM5NTIzYjkzZmUyNDZjYmUxZDRmM2FlZGQwYzUxZDZjYTUwYmU0MmUwNTY1NzIwMmU2Nw%3D%3D" alt="Doomsday DCP Censorship" loading="lazy"&gt; &lt;a href="https://v.redd.it/hvazznyx77bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/hvazznyx77bi1/HLSPlaylist.m3u8?f=hd%2ChlsSpecOrder%2Cvp9%2ChlsMatchRes&amp;amp;v=1&amp;amp;a=1801453703%2CYTQ3MDBmYmI4YzU3MTY3MzQ0YjQ4MGU0NTM1Yjc1MjM5ZTljYmY4OTQ2YjM1OWU1NzRhMmIwMGFhOTZhYTgzMA%3D%3D" alt="Doomsday DCP Censorship" loading="lazy"&gt; &lt;a href="https://v.redd.it/hvazznyx77bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yzb7o5/doomsday_dcp_censorship/"/>
-    <link href="https://v.redd.it/hvazznyx77bi1/HLSPlaylist.m3u8?f=hd%2ChlsSpecOrder%2Cvp9%2ChlsMatchRes&amp;v=1&amp;a=1801450618%2CNTViYmQyOGIyZDlhNzM5NTIzYjkzZmUyNDZjYmUxZDRmM2FlZGQwYzUxZDZjYTUwYmU0MmUwNTY1NzIwMmU2Nw%3D%3D"/>
+    <link href="https://v.redd.it/hvazznyx77bi1/HLSPlaylist.m3u8?f=hd%2ChlsSpecOrder%2Cvp9%2ChlsMatchRes&amp;v=1&amp;a=1801453703%2CYTQ3MDBmYmI4YzU3MTY3MzQ0YjQ4MGU0NTM1Yjc1MjM5ZTljYmY4OTQ2YjM1OWU1NzRhMmIwMGFhOTZhYTgzMA%3D%3D"/>
     <published>2027-01-02T02:00:47.583000+00:00</published>
   </entry>
   <entry>
@@ -95,17 +118,6 @@
     <content type="html">Whats are your go to&amp;#x27;s for High Resolution Audio.. &lt;br&gt;&lt;br&gt;24bit or higher. &lt;br&gt;&lt;br&gt;Thanks!</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yz86ez/high_resolution_audio/"/>
     <published>2027-01-01T23:36:11.548000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yz819k/ripping_regionally_locked_movies_off_google/</id>
-    <title>Ripping regionally locked movies off Google Play/Amazon?</title>
-    <updated>2027-01-01T23:29:24.579000+00:00</updated>
-    <author>
-      <name>/u/bill_loney538</name>
-    </author>
-    <content type="html">Theres a couple movies and episodes I&amp;#x27;m trying to get a hold of, that cannot be found anywhere else other than Amazon and Google Play (for rent or purchase). There are no copies of these anywhere else on the internet, legally or illegally, and DVD releases were never made. &lt;br&gt;&lt;br&gt;I know Streamfab and how to use it, but it still requires me having an account that can view the content on the streaming services. &lt;br&gt;&lt;br&gt;For both Amazon and Google Play, Ive tried creating US based accounts while using a VPN and turning off location services, which does correctly make a US based account. However, they both require a US based payment method. I have tried purchasing US gift cards for these services, but there are always issues and it doesnt accept them, or doesnt let me purchase the show without also adding a real US card also. &lt;br&gt;&lt;br&gt;I really dont want to waste more money on gift cards that arent even going to work, and theres no way I can get a US based credit/debit card. &lt;br&gt;&lt;br&gt;Anyone know a workaround?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yz819k/ripping_regionally_locked_movies_off_google/"/>
-    <published>2027-01-01T23:29:24.579000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yz7x8x/looking_for_anime_site_with_good_closed_captions/</id>
@@ -238,9 +250,9 @@
     <author>
       <name>/u/CoderLuii</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/ri97tqr515bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801450619%2CMzJkYzY5MThiNjNmOWYzZjEwN2YyNzgyODY1NzczODZmZDdiNGNlNWJlNzQ4MTkzZWI3M2YxMjNmMWViNTljNQ%3D%3D" alt="Made my own self-hosted Netflix. The whole thing is 20 MB" loading="lazy"&gt; &lt;a href="https://v.redd.it/ri97tqr515bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/ri97tqr515bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder%2Cvp9%2ChlsMatchRes&amp;amp;v=1&amp;amp;a=1801453703%2CNjNlN2M1OGFkYjc4NGJhMWI3YTE3Y2ZkMWZiNTJhM2FkMTUzMzFjZTU2ZDU5NjFiOWJiMTdkNTcwNWE3ZWFhNA%3D%3D" alt="Made my own self-hosted Netflix. The whole thing is 20 MB" loading="lazy"&gt; &lt;a href="https://v.redd.it/ri97tqr515bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yz2dal/made_my_own_selfhosted_netflix_the_whole_thing_is/"/>
-    <link href="https://v.redd.it/ri97tqr515bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801450619%2CMzJkYzY5MThiNjNmOWYzZjEwN2YyNzgyODY1NzczODZmZDdiNGNlNWJlNzQ4MTkzZWI3M2YxMjNmMWViNTljNQ%3D%3D"/>
+    <link href="https://v.redd.it/ri97tqr515bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder%2Cvp9%2ChlsMatchRes&amp;v=1&amp;a=1801453703%2CNjNlN2M1OGFkYjc4NGJhMWI3YTE3Y2ZkMWZiNTJhM2FkMTUzMzFjZTU2ZDU5NjFiOWJiMTdkNTcwNWE3ZWFhNA%3D%3D"/>
     <published>2027-01-01T19:20:29.173000+00:00</published>
   </entry>
   <entry>
@@ -285,16 +297,5 @@
     <content type="html">I want to download movies on ipad for traveling, but I&amp;#x27;m not able to find reliable sources</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yz1ay6/downloading_movies_on_ipad/"/>
     <published>2027-01-01T18:36:50.732000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yz0zja/anywhere_to_get_passes_content_or_easy_way_to/</id>
-    <title>Anywhere to get Passes content or easy way to download from there?</title>
-    <updated>2027-01-01T18:23:44.009000+00:00</updated>
-    <author>
-      <name>/u/Atharos</name>
-    </author>
-    <content type="html">Hi all, &lt;br&gt;&lt;br&gt;I&amp;#x27;m currently looking to find a website that share Passes content similar to Pawchive. &lt;br&gt;&lt;br&gt;Additionally, is there a workaround to downloading pictures/whole profiles of accounts you have subscriptions too? It&amp;#x27;s currently a massive pain in the ass trying to screenshot everything.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yz0zja/anywhere_to_get_passes_content_or_easy_way_to/"/>
-    <published>2027-01-01T18:23:44.009000+00:00</published>
   </entry>
 </feed>

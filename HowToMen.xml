@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/HowToMen/.rss</id>
   <title>r/HowToMen</title>
-  <updated>2027-01-02T02:53:56.778000+00:00</updated>
+  <updated>2027-01-02T03:35:32.844000+00:00</updated>
   <link href="https://www.reddit.com/r/HowToMen/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/HowToMen</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/HowToMen/comments/1yzd14r/app_i_built_plica_a_free_minimal_pdf_reader_and/</id>
+    <title>[APP] I built Plica — A free, minimal PDF reader and editor for Android | No accounts, no uploads | Also available on Windows &amp; Web</title>
+    <updated>2027-01-02T03:35:32.844000+00:00</updated>
+    <author>
+      <name>/u/W_Maleesha</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/zehrshzxo7bi1.png" alt="[APP] I built Plica — A free, minimal PDF reader and editor for Android | No accounts, no uploads | Also available on Windows &amp;amp; Web" loading="lazy"&gt; &lt;a href="https://i.redd.it/zehrshzxo7bi1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/HowToMen/comments/1yzd14r/app_i_built_plica_a_free_minimal_pdf_reader_and/"/>
+    <link href="https://i.redd.it/zehrshzxo7bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-02T03:35:32.844000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/HowToMen/comments/1yzcz5d/app_promotion_personal_planner_i_built_a_free/</id>
+    <title>[App] [Promotion] Personal Planner - I built a free planner because I kept underestimating my tasks</title>
+    <updated>2027-01-02T03:32:30.727000+00:00</updated>
+    <author>
+      <name>/u/Randomdude_030406</name>
+    </author>
+    <content type="html">&lt;img src="https://v.redd.it/fqkciqrjo7bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801454388%2CYjU3Y2U3MGYyMDRjMTIxZmFhMTI4ZDEzNjY1ODc1ZTYxZmI2MDE2MWE4YmIzYjZhOTE0M2RiYWY0OTk2ZDUzMw%3D%3D" alt="[App] [Promotion] Personal Planner - I built a free planner because I kept underestimating my tasks" loading="lazy"&gt; &lt;a href="https://v.redd.it/fqkciqrjo7bi1"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/HowToMen/comments/1yzcz5d/app_promotion_personal_planner_i_built_a_free/"/>
+    <link href="https://v.redd.it/fqkciqrjo7bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801454388%2CYjU3Y2U3MGYyMDRjMTIxZmFhMTI4ZDEzNjY1ODc1ZTYxZmI2MDE2MWE4YmIzYjZhOTE0M2RiYWY0OTk2ZDUzMw%3D%3D"/>
+    <published>2027-01-02T03:32:30.727000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/HowToMen/comments/1yzc8td/app_i_built_a_free_open_source_alternative_to/</id>
     <title>[App] I built a free, open source alternative to CamScanner</title>
@@ -51,9 +75,9 @@
     <author>
       <name>/u/Independent_Air_1982</name>
     </author>
-    <content type="html">Hey everyone! I recently developed this new Aura effect where you can isolate any subject on your wallpaper, or use layer masks to reveal hidden text with a glowing aura on touch.&lt;br&gt;&lt;br&gt;​I’d really appreciate some honest feedback from this community: do you like how it looks? Any suggestions on what I could tweak or add to make it even better? &lt;img src="https://v.redd.it/klnp4ytzj6bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801451306%2CZjk3NjBiMDQ2MmU1NjYwNDgxZGRhNzU0NjdiMzgzZDY1MmM5ZWY0M2I0NzY0ZGViZTRkZmFlZjI0MWEyNjljZg%3D%3D" alt="[HELP] I just built this interactive &amp;quot;Aura&amp;quot; effect for Android live wallpapers — would love your feedback!" loading="lazy"&gt; &lt;a href="https://www.reddit.com/r/Fluidpaper/comments/1yz8cx2/aura_implemented_on_fluidpaper/"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">Hey everyone! I recently developed this new Aura effect where you can isolate any subject on your wallpaper, or use layer masks to reveal hidden text with a glowing aura on touch.&lt;br&gt;&lt;br&gt;​I’d really appreciate some honest feedback from this community: do you like how it looks? Any suggestions on what I could tweak or add to make it even better? &lt;img src="https://v.redd.it/klnp4ytzj6bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801454389%2CZDI5YzY5NjlmNzA1NTg2ODdmMDRhMjVhODRmMDVjZDllOTFjYjM0YTA4MzZmNzliZDRhMmQ4MGFmNmM5Y2FhNg%3D%3D" alt="[HELP] I just built this interactive &amp;quot;Aura&amp;quot; effect for Android live wallpapers — would love your feedback!" loading="lazy"&gt; &lt;a href="https://www.reddit.com/r/Fluidpaper/comments/1yz8cx2/aura_implemented_on_fluidpaper/"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/HowToMen/comments/1yz8gwi/help_i_just_built_this_interactive_aura_effect/"/>
-    <link href="https://v.redd.it/klnp4ytzj6bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801451306%2CZjk3NjBiMDQ2MmU1NjYwNDgxZGRhNzU0NjdiMzgzZDY1MmM5ZWY0M2I0NzY0ZGViZTRkZmFlZjI0MWEyNjljZg%3D%3D"/>
+    <link href="https://v.redd.it/klnp4ytzj6bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801454389%2CZDI5YzY5NjlmNzA1NTg2ODdmMDRhMjVhODRmMDVjZDllOTFjYjM0YTA4MzZmNzliZDRhMmQ4MGFmNmM5Y2FhNg%3D%3D"/>
     <published>2027-01-01T23:50:21.898000+00:00</published>
   </entry>
   <entry>
@@ -169,9 +193,9 @@
     <author>
       <name>/u/Independent-D1ck</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/9qf61wnax4bi1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801451306%2CMDdjYTk3NTE4Mjc2N2JiYTY2N2I4MDg5NTU2NjgxNWI3MjJjYjNhMzA5YmM3YzYwZGRjNWQxMWIzNmUwZjNkNQ%3D%3D" alt="[App] [Promotion] I built an offline light-beam &amp;amp; hex puzzle game (Prism Trail) - giving away 30 lifetime promo codes" loading="lazy"&gt; &lt;a href="https://v.redd.it/9qf61wnax4bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/9qf61wnax4bi1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801454389%2CMGE5OTU4MWI2MGVhNDJkZjYyZjIwNTJmYTdhMTU4ZmJlZWUxYTFlZmNmOThmZTUzNjc1MDRlYWZkOWE4ZDYyMw%3D%3D" alt="[App] [Promotion] I built an offline light-beam &amp;amp; hex puzzle game (Prism Trail) - giving away 30 lifetime promo codes" loading="lazy"&gt; &lt;a href="https://v.redd.it/9qf61wnax4bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/HowToMen/comments/1yz0sz9/app_promotion_i_built_an_offline_lightbeam_hex/"/>
-    <link href="https://v.redd.it/9qf61wnax4bi1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801451306%2CMDdjYTk3NTE4Mjc2N2JiYTY2N2I4MDg5NTU2NjgxNWI3MjJjYjNhMzA5YmM3YzYwZGRjNWQxMWIzNmUwZjNkNQ%3D%3D"/>
+    <link href="https://v.redd.it/9qf61wnax4bi1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801454389%2CMGE5OTU4MWI2MGVhNDJkZjYyZjIwNTJmYTdhMTU4ZmJlZWUxYTFlZmNmOThmZTUzNjc1MDRlYWZkOWE4ZDYyMw%3D%3D"/>
     <published>2027-01-01T18:16:10.986000+00:00</published>
   </entry>
   <entry>
@@ -181,9 +205,9 @@
     <author>
       <name>/u/Kenshi12099</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/diy8b56kw4bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801451306%2CMzcxOTM3MjJjODk2NTA0YTgzYTU2M2NhNzViMmNhY2I1NTZkYWI5Zjc1NWZiMDAxNTQ1MzYxODBmMzM5ZTAzNw%3D%3D" alt="[App]MetroWin Launcher and MetroGram 27.1S is out now!" loading="lazy"&gt; &lt;a href="https://v.redd.it/diy8b56kw4bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/diy8b56kw4bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801454389%2CZmQ2MWZmZWIxZGRiMjFiNDI4ZGQ2MTFjNmU4NTUwYzQyMTM5NGFiZjhkYTA2MjEyMDQzMTQyZjcxMGI5ZmQwZg%3D%3D" alt="[App]MetroWin Launcher and MetroGram 27.1S is out now!" loading="lazy"&gt; &lt;a href="https://v.redd.it/diy8b56kw4bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/HowToMen/comments/1yz0s0n/appmetrowin_launcher_and_metrogram_271s_is_out_now/"/>
-    <link href="https://v.redd.it/diy8b56kw4bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801451306%2CMzcxOTM3MjJjODk2NTA0YTgzYTU2M2NhNzViMmNhY2I1NTZkYWI5Zjc1NWZiMDAxNTQ1MzYxODBmMzM5ZTAzNw%3D%3D"/>
+    <link href="https://v.redd.it/diy8b56kw4bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801454389%2CZmQ2MWZmZWIxZGRiMjFiNDI4ZGQ2MTFjNmU4NTUwYzQyMTM5NGFiZjhkYTA2MjEyMDQzMTQyZjcxMGI5ZmQwZg%3D%3D"/>
     <published>2027-01-01T18:15:04.762000+00:00</published>
   </entry>
   <entry>
@@ -221,9 +245,9 @@
     <author>
       <name>/u/Unplannedkitty</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/fzyrzj9tg4bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801451306%2CZDM3OTA3ZTE4YjM0M2MwNTA5ZTRmOThkYzI3ZGQ5YTkxYWI3YTYzZDBiZDc5YjkxOWVmZjFmNWY0ZmE1MTY4Nw%3D%3D" alt="[App] [Promotion] Grind Size - Dial in the perfect espresso. Giveaway lifetime access." loading="lazy"&gt; &lt;a href="https://v.redd.it/fzyrzj9tg4bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/fzyrzj9tg4bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801454389%2CODc0NjBkZmRmZjViZjY0Y2U4MTRjNTY2MjViNjgxYTBlZjFiZTIyNDkyODcwMmFhNmRiNGU1ZDc2ZjAxNDVhMg%3D%3D" alt="[App] [Promotion] Grind Size - Dial in the perfect espresso. Giveaway lifetime access." loading="lazy"&gt; &lt;a href="https://v.redd.it/fzyrzj9tg4bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/HowToMen/comments/1yyylpe/app_promotion_grind_size_dial_in_the_perfect/"/>
-    <link href="https://v.redd.it/fzyrzj9tg4bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801451306%2CZDM3OTA3ZTE4YjM0M2MwNTA5ZTRmOThkYzI3ZGQ5YTkxYWI3YTYzZDBiZDc5YjkxOWVmZjFmNWY0ZmE1MTY4Nw%3D%3D"/>
+    <link href="https://v.redd.it/fzyrzj9tg4bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801454389%2CODc0NjBkZmRmZjViZjY0Y2U4MTRjNTY2MjViNjgxYTBlZjFiZTIyNDkyODcwMmFhNmRiNGU1ZDc2ZjAxNDVhMg%3D%3D"/>
     <published>2027-01-01T16:44:49.922000+00:00</published>
   </entry>
   <entry>
@@ -233,9 +257,9 @@
     <author>
       <name>/u/Top-Gur-647</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/0fhrlpc3e4bi1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801451306%2CMmIwODk4YzdjNzYzM2Q4MTgwYThlYWE3ZDcxN2ZmZjA2ZmQzZWUzYjM3NjMwODA0M2Q2YzBjYWE1NjQxODg1Nw%3D%3D" alt="[App] FILMKIT — A virtual 35mm film camera for Android" loading="lazy"&gt; &lt;a href="https://v.redd.it/0fhrlpc3e4bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/0fhrlpc3e4bi1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801454389%2CMzFiMjJkN2U0OGEwYTA5NTQ3OTI1NzA0YjNhZGEwYTdkN2JkMmI4ZTQ2MDgzNmFiYTExMzAwYjFkOWFjM2I4Nw%3D%3D" alt="[App] FILMKIT — A virtual 35mm film camera for Android" loading="lazy"&gt; &lt;a href="https://v.redd.it/0fhrlpc3e4bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/HowToMen/comments/1yyyde2/app_filmkit_a_virtual_35mm_film_camera_for_android/"/>
-    <link href="https://v.redd.it/0fhrlpc3e4bi1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801451306%2CMmIwODk4YzdjNzYzM2Q4MTgwYThlYWE3ZDcxN2ZmZjA2ZmQzZWUzYjM3NjMwODA0M2Q2YzBjYWE1NjQxODg1Nw%3D%3D"/>
+    <link href="https://v.redd.it/0fhrlpc3e4bi1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801454389%2CMzFiMjJkN2U0OGEwYTA5NTQ3OTI1NzA0YjNhZGEwYTdkN2JkMmI4ZTQ2MDgzNmFiYTExMzAwYjFkOWFjM2I4Nw%3D%3D"/>
     <published>2027-01-01T16:34:52.676000+00:00</published>
   </entry>
   <entry>
@@ -261,9 +285,9 @@
     <author>
       <name>/u/Inside-Ad6893</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/r45wya5s84bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801451306%2CNjgyZTIwZTYyNmE2NmI0ZGI3MTViNzc2MTQ5ZGViNjEyM2JjMDZiZjA2MmM0MzlhNTVkMGJhN2E5YjgzNzUwNg%3D%3D" alt="[App] I made a beautiful moon phase and eclipse tracker with no ads for Android" loading="lazy"&gt; &lt;a href="https://v.redd.it/r45wya5s84bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/r45wya5s84bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801454389%2CYzAyMjI2ZGVhYmE5ZjM2ODU0MTE2MGQyN2VmNDBmNWZmZDllYjUzYzRiMmFiNmM2NGM4ZWU5MWNjNjAxNWEyMQ%3D%3D" alt="[App] I made a beautiful moon phase and eclipse tracker with no ads for Android" loading="lazy"&gt; &lt;a href="https://v.redd.it/r45wya5s84bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/HowToMen/comments/1yyxj6w/app_i_made_a_beautiful_moon_phase_and_eclipse/"/>
-    <link href="https://v.redd.it/r45wya5s84bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801451306%2CNjgyZTIwZTYyNmE2NmI0ZGI3MTViNzc2MTQ5ZGViNjEyM2JjMDZiZjA2MmM0MzlhNTVkMGJhN2E5YjgzNzUwNg%3D%3D"/>
+    <link href="https://v.redd.it/r45wya5s84bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&amp;v=1&amp;a=1801454389%2CYzAyMjI2ZGVhYmE5ZjM2ODU0MTE2MGQyN2VmNDBmNWZmZDllYjUzYzRiMmFiNmM2NGM4ZWU5MWNjNjAxNWEyMQ%3D%3D"/>
     <published>2027-01-01T15:59:11.595000+00:00</published>
   </entry>
   <entry>
@@ -314,35 +338,5 @@
     <link href="https://i.redd.it/r02sqjeol3bi1.png" rel="enclosure" type="image/png"/>
     <link href="https://i.redd.it/7aza3knol3bi1.png" rel="enclosure" type="image/png"/>
     <published>2027-01-01T13:49:13.700000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/HowToMen/comments/1yyuafs/app_promo_pluto_crossed_1200_downloads_on_github/</id>
-    <title>[App] [Promo] Pluto crossed 1,200 downloads on GitHub in our first 10 days. Thank you ❤️</title>
-    <updated>2027-01-01T13:21:43.525000+00:00</updated>
-    <author>
-      <name>/u/_v1sh3sh_</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/gm2zxhjfg3bi1.png" alt="[App] [Promo] Pluto crossed 1,200 downloads on GitHub in our first 10 days. Thank you ❤️" loading="lazy"&gt; &lt;a href="https://i.redd.it/gm2zxhjfg3bi1.png"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/HowToMen/comments/1yyuafs/app_promo_pluto_crossed_1200_downloads_on_github/"/>
-    <link href="https://i.redd.it/gm2zxhjfg3bi1.png" rel="enclosure" type="image/png"/>
-    <published>2027-01-01T13:21:43.525000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/HowToMen/comments/1yyt8wh/promo_audiomix_new_material_you_yt_music_client/</id>
-    <title>[promo]  AUDIOMIX— New Material You YT music client</title>
-    <updated>2027-01-01T12:21:53.801000+00:00</updated>
-    <author>
-      <name>/u/DuckOrganic1802</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/4ll5qxa672bi1.jpeg" alt="[promo]  AUDIOMIX— New Material You YT music client" loading="lazy"&gt; &lt;a href="https://www.reddit.com/r/YouTubeMusicClients/comments/1yyq966/audiomix_not_another_bitchord_copycat/"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/HowToMen/comments/1yyt8wh/promo_audiomix_new_material_you_yt_music_client/"/>
-    <link href="https://i.redd.it/4ll5qxa672bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/lvm30ya672bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/6iof5ya672bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/jjowoya672bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/jknvdya672bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/ayu2wxa672bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/nwzq8ya672bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2027-01-01T12:21:53.801000+00:00</published>
   </entry>
 </feed>

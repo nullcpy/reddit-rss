@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/InternetPiracy/.rss</id>
   <title>r/InternetPiracy</title>
-  <updated>2027-01-02T02:25:10.875000+00:00</updated>
+  <updated>2027-01-02T03:29:36.143000+00:00</updated>
   <link href="https://www.reddit.com/r/InternetPiracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/InternetPiracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/InternetPiracy/comments/1yzcx4m/link_pls/</id>
+    <title>Link pls</title>
+    <updated>2027-01-02T03:29:36.143000+00:00</updated>
+    <author>
+      <name>/u/Remote-Tell-7293</name>
+    </author>
+    <content type="html">Could someone send me the doomsday leaked movie link pls 😊✌️</content>
+    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yzcx4m/link_pls/"/>
+    <published>2027-01-02T03:29:36.143000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/InternetPiracy/comments/1yzboyo/lootlabs_admaven_pandaauth_delta_bypassed/</id>
     <title>LootLabs. AdMaven. PandaAuth. Delta. Bypassed.</title>
@@ -271,16 +282,5 @@
     <content type="html">&lt;a href="https://www.reddit.com/r/InternetPiracy/comments/1yyj4ng/what_can_be_used_instead_since_annas_archive_got/"&gt;What can be used instead since Anna&amp;#x27;s Archive got taken down?&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/InternetPiracy/comments/1yyj4ng/what_can_be_used_instead_since_annas_archive_got/"/>
     <published>2027-01-01T01:35:18.331000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/InternetPiracy/comments/1yyixz2/how_long_is_doomsday_whenever_i_try_to_stream_it/</id>
-    <title>How long is doomsday, whenever I try to stream it, it says that it's 2:22 long but people say it's 2:30</title>
-    <updated>2027-01-01T01:23:57.938000+00:00</updated>
-    <author>
-      <name>/u/ExpressNewspaper3030</name>
-    </author>
-    <content type="html">&lt;a href="https://www.reddit.com/r/InternetPiracy/comments/1yyixz2/how_long_is_doomsday_whenever_i_try_to_stream_it/"&gt;How long is doomsday, whenever I try to stream it, it says that it&amp;#x27;s 2:22 long but people say it&amp;#x27;s 2:30&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/InternetPiracy/comments/1yyixz2/how_long_is_doomsday_whenever_i_try_to_stream_it/"/>
-    <published>2027-01-01T01:23:57.938000+00:00</published>
   </entry>
 </feed>
