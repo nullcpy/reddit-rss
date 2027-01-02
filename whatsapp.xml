@@ -2,10 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/whatsapp/.rss</id>
   <title>r/whatsapp</title>
-  <updated>2027-01-02T01:11:25.647000+00:00</updated>
+  <updated>2027-01-02T07:06:19.837000+00:00</updated>
   <link href="https://www.reddit.com/r/whatsapp/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/whatsapp</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yzgt6s/whatsapp_deleting_from_phone_on_its_own/</id>
+    <title>WhatsApp deleting from phone on its own.</title>
+    <updated>2027-01-02T07:06:19.837000+00:00</updated>
+    <author>
+      <name>/u/Sailor_Rican91</name>
+    </author>
+    <content type="html">For the past 3 days or so, my WhatsApp has been deleting itself from my phone (Samsung 26S+). I keep downloading the app again and again but cannot get it to stay on my phone. &lt;br&gt;&lt;br&gt;Has anyone else been experiencing this issue as of late? &lt;br&gt;&lt;br&gt;Also, how do resolve this issue? &lt;br&gt;&lt;br&gt;Thanks in advanced.</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yzgt6s/whatsapp_deleting_from_phone_on_its_own/"/>
+    <published>2027-01-02T07:06:19.837000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yzgrjx/title_instagram_falsely_suspended_me_for_being/</id>
+    <title>Title: Instagram falsely suspended me for being under 13</title>
+    <updated>2027-01-02T07:03:36.982000+00:00</updated>
+    <author>
+      <name>/u/Hanzo_Malaysia</name>
+    </author>
+    <content type="html">I&amp;#x27;m 15, born in 2011, and my Instagram account was disabled for allegedly being under 13. &lt;br&gt;&lt;br&gt;I tried appealing with my legal passport, but the upload process wouldn&amp;#x27;t work. Instagram then told me I couldn&amp;#x27;t request another review. &lt;br&gt;&lt;br&gt;My Facebook account, which was connected through the same Accounts Center, was disabled too. &lt;br&gt;&lt;br&gt;Now WhatsApp says my account violates its age requirements and tells me to visit Facebook to confirm my age. However, Facebook is disabled, so I&amp;#x27;m stuck in a loop. &lt;br&gt;&lt;br&gt;I had around 990 Instagram followers (peaked at 1,007). &lt;br&gt;&lt;br&gt;Has anyone experienced this? Is there any way to reach an actual Meta support representative or get a manual age-verification review? &lt;br&gt;&lt;br&gt;Any genuine advice would be appreciated!</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yzgrjx/title_instagram_falsely_suspended_me_for_being/"/>
+    <published>2027-01-02T07:03:36.982000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yzfzk4/only_receive_notifications_when_opening_app_or/</id>
+    <title>Only receive notifications when opening app or after extended time period</title>
+    <updated>2027-01-02T06:18:26.470000+00:00</updated>
+    <author>
+      <name>/u/specialfungus</name>
+    </author>
+    <content type="html">Hello,&lt;br&gt;My girlfriends WhatsApp has some strange behavior - if I (or anyone else) send her a message while her phone is locked, it will register as sent but undelivered (one tick on my device) until she opens WhatsApp or after some time has passed, usually about 10 mins, sometimes more. &lt;br&gt;&lt;br&gt;This has happened across different devices, first on her android then still after she updated to a recent iPhone, it happens when we’re on the same WiFi sitting next to each other or when on cell service like 5g. &lt;br&gt;&lt;br&gt;If she has WhatsApp open then messages will deliver instantly. &lt;br&gt;&lt;br&gt;If I compare the behavior to mine, she will send me a message, it’ll register as two ticks almost immediately and I will get the notification, as expected. &lt;br&gt;&lt;br&gt;I can’t work out why messages won’t deliver to her phone (two ticks) until she opens WhatsApp or 10 ish mins pass - does anyone have any ideas? &lt;br&gt;&lt;br&gt;Thanks!</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yzfzk4/only_receive_notifications_when_opening_app_or/"/>
+    <published>2027-01-02T06:18:26.470000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yzdo75/how_to_uplift_the_ban/</id>
+    <title>How to uplift the ban?</title>
+    <updated>2027-01-02T04:10:12.426000+00:00</updated>
+    <author>
+      <name>/u/DevanshGarg31</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/wwmg9bjav7bi1.jpeg" alt="How to uplift the ban?" loading="lazy"&gt; &lt;a href="https://i.redd.it/wwmg9bjav7bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yzdo75/how_to_uplift_the_ban/"/>
+    <link href="https://i.redd.it/wwmg9bjav7bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-02T04:10:12.426000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/whatsapp/comments/1yza91x/props_to_the_whatsapp_devs/</id>
     <title>props to the whatsapp devs 🎉</title>
@@ -38,5 +83,208 @@
     <content type="html">WhatsApp number blocked for age requirement since 27 Nov, DOB verified, still blocked. Anyone recovered? &lt;br&gt;&lt;br&gt;adult of legal age, number blocked age flag, Instagram DOB verified, Threads ID passed, appeals loop Go to Instagram, no human review. Temporary number works, need old chats/work. &lt;br&gt;&lt;br&gt;Anyone same recovered? Steps?</content>
     <link href="https://www.reddit.com/r/whatsapp/comments/1yz9q6a/age_violation_loop/"/>
     <published>2027-01-02T00:45:46.745000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yz81sd/my_friend_account_seems_to_be_hacked/</id>
+    <title>My friend account seems to be hacked</title>
+    <updated>2027-01-01T23:30:06.029000+00:00</updated>
+    <author>
+      <name>/u/Woody_within_woods69</name>
+    </author>
+    <content type="html">My friends account seems to be hacked. &lt;br&gt;&lt;br&gt;She never receives messages unless she is online in the chat, and someone called her saying that she was calling him on WhatsApp calls and keeps spamming him with messages all day. The purpose of the messages are not clear, and they keep changing the group admin settings for random old group chats. &lt;br&gt;&lt;br&gt;She updated her IPhone to the latest version, and did the 2FA and the usual security procedure, and it didn&amp;#x27;t work out, she then deleted it and wasn&amp;#x27;t able to sign in again. &lt;br&gt;&lt;br&gt;My question is do they have access to our old chat history and photos and videos? And is there a way to solve this mess?</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yz81sd/my_friend_account_seems_to_be_hacked/"/>
+    <published>2027-01-01T23:30:06.029000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yz61l4/does_anyone_have_this/</id>
+    <title>Does anyone have this?</title>
+    <updated>2027-01-01T21:59:32.033000+00:00</updated>
+    <author>
+      <name>/u/No_Afternoon3387</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/50orv3o516bi1.png" alt="Does anyone have this?" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yz61l4"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yz61l4/does_anyone_have_this/"/>
+    <link href="https://i.redd.it/50orv3o516bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/4d2k04o516bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-01T21:59:32.033000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yz5zup/whatsapp_business_status_freezing_20000_contacts/</id>
+    <title>WhatsApp Business Status Freezing – 20,000 Contacts and 4 Months Without a Solution!</title>
+    <updated>2027-01-01T21:57:15.789000+00:00</updated>
+    <author>
+      <name>/u/malinatsheh</name>
+    </author>
+    <content type="html">WhatsApp Business Status Freezing – 20,000 Contacts, 4,000–6,000 Views, and Four Months Without a Solution!&lt;br&gt;I run an online clothing business in Palestine with approximately 20,000 contacts and 4,000–6,000 daily Status views.&lt;br&gt;For the past four months, I have been experiencing serious issues with WhatsApp Business on my iPhone 17 Pro Max.&lt;br&gt;My business depends heavily on publishing 50–80 Status updates daily.&lt;br&gt;The main problems are:&lt;br&gt;WhatsApp freezes or crashes after publishing only 5–10 photos.&lt;br&gt;The problem becomes significantly worse during peak hours.&lt;br&gt;Loading accumulated Status views in the morning takes 2–3 hours.&lt;br&gt;My iPhone heats up significantly.&lt;br&gt;Publishing Status updates late at night is noticeably easier.&lt;br&gt;I have tried reinstalling WhatsApp, updating iOS, switching between WhatsApp and WhatsApp Business, resetting network settings, and testing another iPhone.&lt;br&gt;Nothing has permanently resolved the issue.&lt;br&gt;WhatsApp Support has escalated my report, but after four months, there is still no solution or clear timeframe.&lt;br&gt;Are other business owners with large contact lists experiencing the same problem?&lt;br&gt;I would like to connect with affected users worldwide so we can collectively escalate this issue to Meta and demand a permanent solution.&lt;br&gt;WhatsApp Status is essential to our businesses. We deserve real solutions, not endless automated responses.</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yz5zup/whatsapp_business_status_freezing_20000_contacts/"/>
+    <published>2027-01-01T21:57:15.789000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yz5mi1/notification_issues/</id>
+    <title>Notification issues</title>
+    <updated>2027-01-01T21:40:32.850000+00:00</updated>
+    <author>
+      <name>/u/corvidace</name>
+    </author>
+    <content type="html">Since about 20th December, I’ve been having issues with receiving certain notifications. There doesn’t seem to be any rule or pattern to it, but I keep not having any sort of notif, alert, sound ect. Both on my lockscreen, or appearing as notification banner. It’s happening both with messages from group chats and individuals. &lt;br&gt;&lt;br&gt;I have an iPhone 18 pro for reference. I’ve so far tried checking and resetting my in app WhatsApp notification settings, done the same with it in my phone settings. Made sure that focus isn’t on, nor is scheduled summary. Everything in my settings would suggest I should be getting notifs as per usual but I still keep missing messages and only seeing them when I open the app. &lt;br&gt;&lt;br&gt;I’ve tried contacting both WhatsApp support and Apple support. Both times I’ve been put through to ai chat bots. The WhatsApp one said it’d submit a bug report. But I’m unsure of what to do if there’s still no change in this? Wondered if anyone was experiencing similar and/or had any fixes. Thanks</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yz5mi1/notification_issues/"/>
+    <published>2027-01-01T21:40:32.850000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yz5iql/copyright_issues_on_whatsapp_channels_seeking/</id>
+    <title>Copyright issues on WhatsApp Channels: seeking advice and experiences</title>
+    <updated>2027-01-01T21:36:00.066000+00:00</updated>
+    <author>
+      <name>/u/Gloomy-Ad9684</name>
+    </author>
+    <content type="html">Hello everyone! I recently created a WhatsApp channel focused on football nostalgia, where I share historical photos and videos, as well as content about legendary players, memorable matches, teams, and football-related anniversaries. &lt;br&gt;&lt;br&gt;Not long ago, I posted a short video of Olivier Giroud scoring his famous &amp;quot;scorpion kick&amp;quot; goal. Shortly after, I received a notification from WhatsApp that my channel had been suspended due to a copyright claim filed by the Premier League. I deleted the video, and the channel was restored. &lt;br&gt;&lt;br&gt;This has left me concerned about how copyright rules are applied on WhatsApp Channels—especially since I’d like to continue sharing historical football content. Do you think it’s feasible to keep posting this kind of material, or will it be too difficult to manage these issues?</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yz5iql/copyright_issues_on_whatsapp_channels_seeking/"/>
+    <published>2027-01-01T21:36:00.066000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yz4yo6/se_pueden_restaurar_fotos_mandadas_en_whatsapp/</id>
+    <title>¿Se pueden restaurar fotos mandadas en WhatsApp (comprimidas) tratando de recuperar los datos originales?</title>
+    <updated>2027-01-01T21:11:27.916000+00:00</updated>
+    <author>
+      <name>/u/VolksAristokrat53</name>
+    </author>
+    <content type="html">Saludos, como dice el título, me gustaría saber si existe alguna manera de recuperar todos los datos originales de una foto que me manden por WhatsApp, Telegram u otra app que comprima las imágenes, ya que quiero tener las fotos con la mejor calidad posible, porque me duelen los ojos al ver detalles tan pixelados. Soy muy detallista y eso me suele estresar, ¿saben algo de esto?</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yz4yo6/se_pueden_restaurar_fotos_mandadas_en_whatsapp/"/>
+    <published>2027-01-01T21:11:27.916000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yz3qh8/alguém_sabe_uma_boa_razão_pra_usar_a_opção_apagar/</id>
+    <title>Alguém sabe uma boa razão pra usar a opção "apagar pra mim"? Juro que isso só serve pra nos fodermos</title>
+    <updated>2027-01-01T20:18:29.390000+00:00</updated>
+    <author>
+      <name>/u/chiquicoin</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1yz3qh8/alguém_sabe_uma_boa_razão_pra_usar_a_opção_apagar/"&gt;Alguém sabe uma boa razão pra usar a opção &amp;quot;apagar pra mim&amp;quot;? Juro que isso só serve pra nos fodermos&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yz3qh8/alguém_sabe_uma_boa_razão_pra_usar_a_opção_apagar/"/>
+    <published>2027-01-01T20:18:29.390000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yyyz65/everyone_having_issues_with_whatsapp_rn/</id>
+    <title>Everyone having issues with WhatsApp rn ??</title>
+    <updated>2027-01-01T17:00:35.352000+00:00</updated>
+    <author>
+      <name>/u/Possible-Isopod2094</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/9ezisaxtj4bi1.png" alt="Everyone having issues with WhatsApp rn ??" loading="lazy"&gt; &lt;a href="https://i.redd.it/9ezisaxtj4bi1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yyyz65/everyone_having_issues_with_whatsapp_rn/"/>
+    <link href="https://i.redd.it/9ezisaxtj4bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-01T17:00:35.352000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yyyk7b/i_keep_receiving_calls_from_ukraine/</id>
+    <title>I keep receiving calls from Ukraine</title>
+    <updated>2027-01-01T16:43:01.744000+00:00</updated>
+    <author>
+      <name>/u/eli_nonbinary_pal</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/nk60cv3pg4bi1.png" alt="I keep receiving calls from Ukraine" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yyyk7b"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yyyk7b/i_keep_receiving_calls_from_ukraine/"/>
+    <link href="https://i.redd.it/nk60cv3pg4bi1.png" rel="enclosure" type="image/png"/>
+    <link href="https://i.redd.it/15z9ti5pg4bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-01T16:43:01.744000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yyxzig/samsung_to_samsung_whatsapp_chat_transfer/</id>
+    <title>Samsung to Samsung WhatsApp chat transfer</title>
+    <updated>2027-01-01T16:18:13.982000+00:00</updated>
+    <author>
+      <name>/u/Majestic_You_7929</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1yyxzig/samsung_to_samsung_whatsapp_chat_transfer/"&gt;Samsung to Samsung WhatsApp chat transfer&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yyxzig/samsung_to_samsung_whatsapp_chat_transfer/"/>
+    <published>2027-01-01T16:18:13.982000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yyx9wm/apple_watch_notifications/</id>
+    <title>Apple Watch notifications</title>
+    <updated>2027-01-01T15:47:43.866000+00:00</updated>
+    <author>
+      <name>/u/ShashankBeligere</name>
+    </author>
+    <content type="html">So, I&amp;#x27;ve been having this issue for a while now. When I&amp;#x27;m using WhatsApp and my phone is locked, I don&amp;#x27;t receive incoming call notifications on my watch. The call only shows up on my phone, and my watch doesn&amp;#x27;t ring. Is this a bug or some kind of restriction? &lt;br&gt;&lt;br&gt;I&amp;#x27;ve also noticed that when I receive multiple messages, only one notification shows up on my watch instead of all of them, which means I could be missing messages unless I open the app. &lt;br&gt;&lt;br&gt;Cross posting to r/AppleWatch too.</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yyx9wm/apple_watch_notifications/"/>
+    <published>2027-01-01T15:47:43.866000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yytrdu/my_whatsapp_banned_defnitevely/</id>
+    <title>my whatsapp banned defnitevely</title>
+    <updated>2027-01-01T12:52:46.998000+00:00</updated>
+    <author>
+      <name>/u/OverallCategory6192</name>
+    </author>
+    <content type="html">heloo i already respect th ruesl of whssap but thes days whatsapp banned my whatssup without any explaination</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yytrdu/my_whatsapp_banned_defnitevely/"/>
+    <published>2027-01-01T12:52:46.998000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yyq57q/turn_off_invite_to_whatsapp_in_contacts/</id>
+    <title>Turn Off “Invite to WhatsApp” in contacts</title>
+    <updated>2027-01-01T08:59:07.565000+00:00</updated>
+    <author>
+      <name>/u/deepckid</name>
+    </author>
+    <content type="html">This is an irritating feature. Anyone know how to fix it? It’s ALMOST as annoying as having NO ACCESS to your contacts unless you click to open a message.</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yyq57q/turn_off_invite_to_whatsapp_in_contacts/"/>
+    <published>2027-01-01T08:59:07.565000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yypmf0/did_whatsapp_stopped_working_for_anyone_with_a/</id>
+    <title>did whatsapp stopped working for anyone with a vulnerable version of iOS?</title>
+    <updated>2027-01-01T08:23:40.879000+00:00</updated>
+    <author>
+      <name>/u/record_only_water</name>
+    </author>
+    <content type="html">currently i&amp;#x27;m not opening the app, and just checking my messages through the web interface.</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yypmf0/did_whatsapp_stopped_working_for_anyone_with_a/"/>
+    <published>2027-01-01T08:23:40.879000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yymipk/read_receipts_are_blue_ticks_still_sent_to_the/</id>
+    <title>[Read Receipts] Are blue ticks still sent to the sender if you open an unread message after 1 year?</title>
+    <updated>2027-01-01T05:03:25.987000+00:00</updated>
+    <author>
+      <name>/u/Vanquisher_84</name>
+    </author>
+    <content type="html">A weird question but I&amp;#x27;m really curious.</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yymipk/read_receipts_are_blue_ticks_still_sent_to_the/"/>
+    <published>2027-01-01T05:03:25.987000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yylupr/abrir_whatsapp_en_otro_telefono_sin_tener_que/</id>
+    <title>Abrir Whatsapp en otro telefono sin tener que aceptar el nuevo inicio de sesion</title>
+    <updated>2027-01-01T04:21:19.063000+00:00</updated>
+    <author>
+      <name>/u/bycisne</name>
+    </author>
+    <content type="html">Se rompió mi celular y el táctil de la pantalla física quedó inutilizable, así que intenté abrir Whatsapp en otro celular y poniendo mi chip, pero al intentar iniciar sesion me dice que debo poner &amp;quot;aceptar&amp;quot; en mi antiguo celular en el cual aún está mi cuenta, pero no puedo hacerlo. ¿Hay alguna solución para esto? Gracias!</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yylupr/abrir_whatsapp_en_otro_telefono_sin_tener_que/"/>
+    <published>2027-01-01T04:21:19.063000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yykfgh/meta_ai_write_support/</id>
+    <title>Meta AI write support?</title>
+    <updated>2027-01-01T02:54:15.405000+00:00</updated>
+    <author>
+      <name>/u/Sure-Guest1588</name>
+    </author>
+    <content type="html">Just curious, who of you got “waiting tools” in the text box? I like the idea but for some reason as European we don’t get this integrated except that we get just the meta ai bot.</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yykfgh/meta_ai_write_support/"/>
+    <published>2027-01-01T02:54:15.405000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/whatsapp/comments/1yyij30/whatsapp_releases_sim_binding_in_india_on_android/</id>
+    <title>WhatsApp releases SIM binding in India on Android and iOS!</title>
+    <updated>2027-01-01T01:00:04.695000+00:00</updated>
+    <author>
+      <name>/u/WABetaInfo</name>
+    </author>
+    <content type="html">&lt;a href="https://www.reddit.com/r/whatsapp/comments/1yyij30/whatsapp_releases_sim_binding_in_india_on_android/"&gt;WhatsApp releases SIM binding in India on Android and iOS!&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/whatsapp/comments/1yyij30/whatsapp_releases_sim_binding_in_india_on_android/"/>
+    <published>2027-01-01T01:00:04.695000+00:00</published>
   </entry>
 </feed>

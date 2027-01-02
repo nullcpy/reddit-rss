@@ -2,10 +2,54 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/linuxquestions/.rss</id>
   <title>r/linuxquestions</title>
-  <updated>2027-01-02T03:40:57.720000+00:00</updated>
+  <updated>2027-01-02T06:27:41.764000+00:00</updated>
   <link href="https://www.reddit.com/r/linuxquestions/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/linuxquestions</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yzg5cu/if_i_switch_to_mint_what_would_be_the_difficulties/</id>
+    <title>If I switch to mint what would be the difficulties?</title>
+    <updated>2027-01-02T06:27:41.764000+00:00</updated>
+    <author>
+      <name>/u/yasaremirkizil</name>
+    </author>
+    <content type="html">I have a really weak windows 10 laptop that we use for our work. It has intel celeron N4020 cpu and 4gb ram. Would be any significant change in performance if I switch to mint? Also the laptop is used by people who are not that great with computers generally. Its not like they dont have any idea but they are not too knowledgeable either. We use office (excel) too much but I suppose wps office or Libre office would be enough.</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yzg5cu/if_i_switch_to_mint_what_would_be_the_difficulties/"/>
+    <published>2027-01-02T06:27:41.764000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yzg1cc/trajectory_of_linux_distros_in_recent_times/</id>
+    <title>Trajectory of Linux Distros in Recent Times</title>
+    <updated>2027-01-02T06:21:14.660000+00:00</updated>
+    <author>
+      <name>/u/KeyPerformance9442</name>
+    </author>
+    <content type="html">Hello there. I hope you&amp;#x27;re having a great day. I have a few questions. I want to paint the context first. &lt;br&gt;&lt;br&gt;Recently, I have been observing a surge in development of new linux distros. I discovered WildOS, LunariaOS, LumaOS, Kons K1 Sovereign, and such. These distros definitely look dazzling with its modern features and outlook, and either of them could help introduce linux to a newcomer. &lt;br&gt;&lt;br&gt;My questions are:&lt;br&gt;&lt;br&gt;Is it me or do you also think that there have been far too many distros whose number outdo their utility?&lt;br&gt;&lt;br&gt;Since it is better to have options in linux but how many is too many? Is there even a right number? Is too many even a correct line of thought?&lt;br&gt;&lt;br&gt;When you see a new distro being introduced, do you try them in live usb or in a virtual environment?&lt;br&gt;&lt;br&gt;Do you also think &amp;quot;To each their own but still, who is going to use this when there are numerous trustworthy alternatives available?&amp;quot;</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yzg1cc/trajectory_of_linux_distros_in_recent_times/"/>
+    <published>2027-01-02T06:21:14.660000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yzf50r/linux_mint_27_223_hp_15s_series_builtin_left/</id>
+    <title>[Linux Mint 27 / 22.3] HP 15s series – Built-in left speaker crackles and distorts on Linux, but works normally on Windows 11</title>
+    <updated>2027-01-02T05:30:54.465000+00:00</updated>
+    <author>
+      <name>/u/wave_altrove</name>
+    </author>
+    <content type="html">Hi everyone, &lt;br&gt;&lt;br&gt;I&amp;#x27;m facing a persistent audio issue on my HP 15s-series laptop running Linux Mint, and I&amp;#x27;m hoping someone can help. &lt;br&gt;&lt;br&gt;Problem &lt;br&gt;&lt;br&gt;The built-in speakers produce distorted, crackling, robotic/glitchy audio at moderate-to-higher volume. At around 20–30% volume, the sound is mostly clean. &lt;br&gt;&lt;br&gt;The left speaker is noticeably worse: &lt;br&gt;&lt;br&gt;Left channel has crackling and distortion. &lt;br&gt;&lt;br&gt;Right channel sounds completely clear. &lt;br&gt;&lt;br&gt;The distortion varies depending on the audio track. &lt;br&gt;&lt;br&gt;Important observations &lt;br&gt;&lt;br&gt;The issue occurs on both Linux Mint 22.3 and Linux Mint 27. &lt;br&gt;&lt;br&gt;Both built-in speakers work normally in Windows 11 on the same laptop. &lt;br&gt;&lt;br&gt;Wired earphones sound perfectly clear on Linux. &lt;br&gt;&lt;br&gt;The issue happens in multiple players, including Celluloid and Gapless. &lt;br&gt;&lt;br&gt;This doesn&amp;#x27;t appear to be an application-specific issue. &lt;br&gt;&lt;br&gt;Hardware and software details &lt;br&gt;&lt;br&gt;Laptop: HP 15s series (eq1xxx family) &lt;br&gt;&lt;br&gt;Audio codec: Realtek ALC236 &lt;br&gt;&lt;br&gt;Audio driver: snd_hda_intel &lt;br&gt;&lt;br&gt;Current OS: Linux Mint 27 &lt;br&gt;&lt;br&gt;Kernel: 7.0.0-56-generic &lt;br&gt;&lt;br&gt;Audio server: PipeWire 1.6.2 / WirePlumber &lt;br&gt;&lt;br&gt;Desktop: Cinnamon 6.8.7 &lt;br&gt;&lt;br&gt;Things I&amp;#x27;ve already checked &lt;br&gt;&lt;br&gt;Left/right audio balance is equal. &lt;br&gt;&lt;br&gt;ALSA Speaker Playback channels are both enabled. &lt;br&gt;&lt;br&gt;Codec amp values show matching left/right values. &lt;br&gt;&lt;br&gt;The analog stereo output profile is active. &lt;br&gt;&lt;br&gt;The HP-specific ALC236 codec fixup is detected by the kernel. &lt;br&gt;&lt;br&gt;Temporarily disabling snd_hda_intel power saving made no difference. &lt;br&gt;&lt;br&gt;No obvious ALSA mixer imbalance or audio routing problem has been found. &lt;br&gt;&lt;br&gt;Questions &lt;br&gt;&lt;br&gt;Could this be an ALC236 codec or snd_hda_intel driver configuration issue? &lt;br&gt;&lt;br&gt;Is there a known Linux audio quirk affecting this HP laptop series? &lt;br&gt;&lt;br&gt;Could PipeWire or ALSA be handling the built-in speaker channels incorrectly? &lt;br&gt;&lt;br&gt;Are there any safe diagnostic steps or known fixes worth trying? &lt;br&gt;&lt;br&gt;I&amp;#x27;d prefer to solve this through Linux audio configuration, since the speakers work normally in Windows 11. &lt;br&gt;&lt;br&gt;Any suggestions would be appreciated. Thanks!</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yzf50r/linux_mint_27_223_hp_15s_series_builtin_left/"/>
+    <published>2027-01-02T05:30:54.465000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/linuxquestions/comments/1yzezjj/wanting_to_switch_back_to_windows_after_a_year_or/</id>
+    <title>Wanting to switch back to windows after a year or so</title>
+    <updated>2027-01-02T05:22:13.511000+00:00</updated>
+    <author>
+      <name>/u/CoverRight9314</name>
+    </author>
+    <content type="html">What the title is saying. I’ve started using Linux for like a year or so but I’ve had so many problems that are just so niche I can’t seem to find a solution for. Two recent ones are that I have a dual boot window/linux setup, and when I play video on Linux, I get insane network jitters and ping spikes but they are absent on the windows boot. Tried switching to iwd and changing network config setting and didn’t work. The other is that on my laptop, Linux won’t sleep properly, as after the laptop is open, the display stays black while everything else stays on, which doesn’t happen on the windows boot. Tried changing my nvidia driver and tried changing the nvidia setting. How do yall deal with these problems that feel like no solution ever works?</content>
+    <link href="https://www.reddit.com/r/linuxquestions/comments/1yzezjj/wanting_to_switch_back_to_windows_after_a_year_or/"/>
+    <published>2027-01-02T05:22:13.511000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/linuxquestions/comments/1yzd4q4/tvremote_or_controllerfriendly_options_for/</id>
     <title>Tv-remote or controller-friendly options for watching youtube tv on desktop linux?</title>
@@ -236,49 +280,5 @@
     <content type="html">I use Fedora w/ GNOME (Wayland if that helps) I was watching a yt video (on Waterfox) and taking notes in Obsidian.. now I&amp;#x27;m watching it and at times I want to hold spacebar (that temporarily 2x&amp;#x27;s the speed) or smtimes use arrow keys to seek For this I gotta keep switching the windows (even if they&amp;#x27;re side by side, I gotta switch focus) And to make it worse for sm reason when I switch back to yt I have t pause and then play by tapping the video frame with mouse for the spacebar thing to become functional again... like what So yeah.. maybe I could be typing.. but when I press arrow keys or hold spacebar it goes to yt. &lt;br&gt;&lt;br&gt;Now on second thought I realize just how bad of an idea this is, but ig I&amp;#x27;ll still post so that if someone knows a diff way to solve this, or just to discuss focusing multiple windows... &lt;br&gt;&lt;br&gt;So yeahh.. All that.</content>
     <link href="https://www.reddit.com/r/linuxquestions/comments/1yyx1pj/can_you_focus_two_windows_at_the_same_time/"/>
     <published>2027-01-01T15:37:21.159000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yywo5p/planning_a_norouter_linux_to_android_transfer/</id>
-    <title>Planning a no-router Linux to Android transfer tool (BLE + Wi-Fi Direct + QUIC), looking for feedback before I start</title>
-    <updated>2027-01-01T15:19:46.770000+00:00</updated>
-    <author>
-      <name>/u/harsha2910</name>
-    </author>
-    <content type="html">I&amp;#x27;m thinking about building an open-source file transfer tool between Linux and Android that doesn&amp;#x27;t rely on a shared Wi-Fi router, and I want to catch any obvious flaws before I put real time into v1. &lt;br&gt;&lt;br&gt;The main annoyance is campus or conference Wi-Fi with client isolation turned on, or just not having Wi-Fi around. LocalSend and default KDE Connect break in those spots. I know open-quickshare already does no-network transfers, which is great, though third-party Quick Share clients are tied to Google&amp;#x27;s protocol and usually stuck on &amp;quot;Everyone&amp;quot; visibility. I&amp;#x27;d rather build a small clean-room setup meant just for paired devices. &lt;br&gt;&lt;br&gt;Need feedback on this</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yywo5p/planning_a_norouter_linux_to_android_transfer/"/>
-    <published>2027-01-01T15:19:46.770000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yywhef/some_steam_games_visually_freezing_but_are_being/</id>
-    <title>Some steam games visually freezing but are being recorded fine as if they arent. [Arch KDE Wayland]</title>
-    <updated>2027-01-01T15:11:08.903000+00:00</updated>
-    <author>
-      <name>/u/Maybe_A_Zombie</name>
-    </author>
-    <content type="html">I have had this issue before with phasmophobia but now its happening really bad on &amp;quot;What Remains of Edith Finch&amp;quot;. The intro doesnt get past the part where the screen fades to the game and just freezes with the text &amp;quot;What Remains of Edith Finch&amp;quot; on the screen... BUT if I record it using steams recording feature, it shows the game playing perfectly fine. Anyone know why this happens? Any Fixes? &lt;br&gt;&lt;br&gt;Ive tried all different types of proton (GE, experimental, stable, older versions). Ive also tried updating my system and rebooting my PC and the game. Finally, I turned off steams recording, any sort of screen recording program, and turned off the steam overlay. The game DID run fine once, but soon froze again when I tried pausing during a cutscene. &lt;br&gt;&lt;br&gt;I did mention this happened with phasmophobia before so I should also probably explain what happened with that. Sometimes when I would open the steam overlay, the screen would begin flickering black and lag... slowly it would speed up the flickering until it just went black. I eventually realized the game recorded fine still as well which is so weird.</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yywhef/some_steam_games_visually_freezing_but_are_being/"/>
-    <published>2027-01-01T15:11:08.903000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yyum3m/windows_alternatives/</id>
-    <title>Windows Alternatives</title>
-    <updated>2027-01-01T13:39:54.795000+00:00</updated>
-    <author>
-      <name>/u/Not_Mister_Disney</name>
-    </author>
-    <content type="html">Recently took the hell jump fully into Linux at the end of last year. I went with Arch with Hyprland because I’m masochistic[?]. Started with updating Windows 11 after some time due to laptop injury damage. I installed on my Envy x360 got the rotation and a on-screen keyboard with the major assistance of Claude. &lt;br&gt;&lt;br&gt;I did copy some things from Omarachy like it’s “control menu” and “theme switcher” using rofi &lt;br&gt;&lt;br&gt;I’m still trying to figure what to use and for what. There are some many different utilities that do the same thing. &lt;br&gt;&lt;br&gt;Then, there’s security; as far as I know there’s no Defender. I did discover ufw and did a default deny incoming and allow outgoing [I think] with only allows for local send and ssh. What the best security practices? &lt;br&gt;&lt;br&gt;Like which ones for Bluetooth, WiFi, Camera images, photos, etc… &lt;br&gt;&lt;br&gt;Also, how do you handle Microsoft applications like Office and Teams. &lt;br&gt;&lt;br&gt;And what freaking terminal/shell to pick? &lt;br&gt;&lt;br&gt;Other concerns are about industry software like blender, Adobe, Solidworks, Matlab, …… &lt;br&gt;&lt;br&gt;UPDATE ?: How do you do virtual machines and docker when there is no applications [As far as I know]</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyum3m/windows_alternatives/"/>
-    <published>2027-01-01T13:39:54.795000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/linuxquestions/comments/1yyu9ox/have_there_been_a_lot_more_new_linux_custom/</id>
-    <title>Have there been a lot more new Linux custom shells, UI designs, apps, and plugins popping up lately?</title>
-    <updated>2027-01-01T13:20:31.314000+00:00</updated>
-    <author>
-      <name>/u/EktaRandomUsername</name>
-    </author>
-    <content type="html">I feel like I&amp;#x27;ve been seeing them everywhere recently. Every sub reddit is filled with something like &amp;quot;I made...&amp;quot;</content>
-    <link href="https://www.reddit.com/r/linuxquestions/comments/1yyu9ox/have_there_been_a_lot_more_new_linux_custom/"/>
-    <published>2027-01-01T13:20:31.314000+00:00</published>
   </entry>
 </feed>

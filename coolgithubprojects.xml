@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/coolgithubprojects/.rss</id>
   <title>r/coolgithubprojects</title>
-  <updated>2027-01-02T03:32:51.211000+00:00</updated>
+  <updated>2027-01-02T07:12:20.714000+00:00</updated>
   <link href="https://www.reddit.com/r/coolgithubprojects/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/coolgithubprojects</subtitle>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yzczd1/lunora_actual_good_rust_music_player/</id>
-    <title>Lunora, actual good rust music player</title>
-    <updated>2027-01-02T03:32:51.211000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yzgwxp/i_made_this_open_source_python_tool_that_lets_any/</id>
+    <title>I made this open source python tool that lets any model work on huge aerial photos too big to open in one go.</title>
+    <updated>2027-01-02T07:12:20.714000+00:00</updated>
     <author>
-      <name>/u/Puzzleheaded_Tap_831</name>
+      <name>/u/abhi_uno</name>
     </author>
-    <content type="html">only 22-30mb ram when playing compared to spotify&amp;#x27;s 800mb! &lt;a href="https://github.com/foidslayer1337/Lunora-windows-android"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yzczd1/lunora_actual_good_rust_music_player/"/>
-    <published>2027-01-02T03:32:51.211000+00:00</published>
+    <content type="html">Aerial and drone maps can be tens of thousands of pixels wide, and most AI models only take small images. So you have to cut the map into pieces, run the model on each one, and put everything back in the right place.&lt;br&gt;&lt;br&gt;Orthotile does the cutting and the putting back. You bring the model. In the video, it cuts a photo of farm fields into 15 tiles, a simple colour rule stands in for the model and marks the green fields, and the pieces are joined into one map. The result keeps its real-world coordinates, so it opens in the right spot in mapping software like QGIS.&lt;br&gt;&lt;br&gt;It doesn&amp;#x27;t load the whole photo at once, so the photo can be bigger than your memory. It&amp;#x27;s free (Apache 2.0) and runs on Windows, macOS and Linux. It only takes normal colour images for now.&lt;br&gt;&lt;br&gt;It is a low-memory alternative to SAHI for huge aerial images. It cuts the image into tiles, lets you run any model on them, and joins the results back into one map with the original coordinates. Cutting a 20000x20000 image took 983 MB of memory, where SAHI needed 2599 MB. SAHI is about twice as fast though, and it&amp;#x27;s still the better choice if you want it to run the model and merge duplicate boxes for you.&lt;br&gt;&lt;br&gt;Docs, with a sample photo to try: https://abhitronix.github.io/Orthotile/&lt;br&gt;&lt;br&gt;Code: https://github.com/abhiTronix/Orthotile&lt;br&gt;&lt;br&gt;What would you want to find in a giant aerial photo? &lt;a href="https://github.com/abhiTronix/Orthotile"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yzgwxp/i_made_this_open_source_python_tool_that_lets_any/"/>
+    <published>2027-01-02T07:12:20.714000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yzc1jc/we_built_custroll_a_selfhosted_server_that_allows/</id>
-    <title>We built Custroll, a self-hosted server that allows any AI agent to control your Windows and Android devices. Built with Rust.</title>
-    <updated>2027-01-02T02:43:12.224000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yzgpdm/hey_everyone_i_just_recently_made_a_free_site/</id>
+    <title>Hey Everyone! I just recently made a free site that shows how to turn off AI in apps and grades how hard each company makes it.</title>
+    <updated>2027-01-02T07:00:14.292000+00:00</updated>
     <author>
-      <name>/u/MAKHLWF</name>
+      <name>/u/No-Park-2894</name>
     </author>
-    <content type="html">CUSTROLL is a self-hosted server built with Rust that you can host on your Debian or Ubuntu server. It allows any AI agent to control your Android phone or Windows PC through a client that sends the current screen information through an accessibility tree and optionally a screenshot with perfect pixel matching.&lt;br&gt;&lt;br&gt;This allows for quick and fast actions for most apps with the possibilities of control drawing applications like games. The nature of an accessibility tree to make the process token efficient and precise item spotting. And it supports dragging and dropping and different gesture types.&lt;br&gt;&lt;br&gt;The setup is extremely easy and straightforward and has additional features that allow it to send and receive files, send you notifications, and even call your device once an operation has been finished. The application is fairly new and it gets updated as always. I&amp;#x27;m looking forward for your comments. Try that and let me know what do you think and how can we improve it. &lt;a href="https://github.com/sheko404/custroll"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yzc1jc/we_built_custroll_a_selfhosted_server_that_allows/"/>
-    <published>2027-01-02T02:43:12.224000+00:00</published>
+    <content type="html">Hey Everyone! I got tired of digging through settings every time an app added AI, so I put all the steps in one place.&lt;br&gt;&lt;br&gt;Every app gets a grade from A to F depending on the ways to turn of AI.&lt;br&gt;&lt;br&gt;Each page has the steps, a link to the company&amp;#x27;s own help page, and the date it was checked. There are also copy and paste commands for Windows, with an undo. It&amp;#x27;s free and open source, with no ads, tracking or account.&lt;br&gt;&lt;br&gt;Most steps come from the help pages, so they haven&amp;#x27;t all been tried on a real device yet. If you have two minutes, try an app you use and tell me what&amp;#x27;s wrong.&lt;br&gt;&lt;br&gt;Thank you!&lt;br&gt;&lt;br&gt;https://justturnitoff.github.io&lt;br&gt;&lt;br&gt;Code: https://github.com/justturnitoff/justturnitoff.github.io &lt;a href="https://github.com/justturnitoff/justturnitoff.github.io"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yzgpdm/hey_everyone_i_just_recently_made_a_free_site/"/>
+    <published>2027-01-02T07:00:14.292000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yzbz4z/gancrypt_i_created_a_filefolder_encrypter_for/</id>
-    <title>GanCrypt - I created a file/folder encrypter for windows</title>
-    <updated>2027-01-02T02:39:51.517000+00:00</updated>
+    <id>https://www.reddit.com/r/coolgithubprojects/comments/1yzfr1c/droidsend_my_first_opensource_repo_send_files/</id>
+    <title>DroidSend, my first open-source repo (send files between Android phones)</title>
+    <updated>2027-01-02T06:05:21.274000+00:00</updated>
     <author>
-      <name>/u/InversePinkyPromise</name>
+      <name>/u/vahan_gev</name>
     </author>
-    <content type="html">Hi!&lt;br&gt;&lt;br&gt;Some backstory, I used to use AESCrypt for quiet some time but then the developer decided to start charging for a license. I searched a ton online for alternatives and found PicoCrypt but that is now an archived project as of 2025.&lt;br&gt;&lt;br&gt;The fork PicoCrypt-NG was pretty much the same thing and although I used them quite a bit too, I found that it only had the option to use the XChaCha20 encryption algorithm and not AES-256. Some PCs are faster encrypting/decrypting AES256 because of special CPU instructions.&lt;br&gt;&lt;br&gt;I also found PicoCrypt had limited options on the context menu. I always wanted something like AESCrypt and its context menu, but didn&amp;#x27;t want to pay a license for it.&lt;br&gt;&lt;br&gt;I wanted to choose between XChaCha20 and AES-256, and I wanted to encrypt and decrypt files and folders directly from the Windows File Explorer right-click menu.&lt;br&gt;&lt;br&gt;That&amp;#x27;s why I created GanCrypt. It is written in C#/.NET 11 and uses libsodium for handling the encryption/decryption itself.&lt;br&gt;&lt;br&gt;What do you guys think? &lt;a href="https://github.com/Nexstrism/GanCrypt"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yzbz4z/gancrypt_i_created_a_filefolder_encrypter_for/"/>
-    <published>2027-01-02T02:39:51.517000+00:00</published>
+    <content type="html">I wanted to start learning how open source works, so I published a small side project I built for fun: https://github.com/vahan-gev/droidsend&lt;br&gt;&lt;br&gt;DroidSend sends photos, videos, files, notes, and links between Android phones. You pick a nearby phone straight from the share sheet, and transfers go over local Wi-Fi or directly with Wi-Fi Aware. They&amp;#x27;re encrypted, and nothing arrives until the receiver accepts it.&lt;br&gt;&lt;br&gt;It does the basics right now, and I&amp;#x27;d love to make it weirder and more fun. What feels missing? Clipboard sync, sending to a laptop, group sends, something I haven&amp;#x27;t thought of? Any idea is welcome, even the silly ones. &lt;a href="https://github.com/vahan-gev/droidsend"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/coolgithubprojects/comments/1yzfr1c/droidsend_my_first_opensource_repo_send_files/"/>
+    <published>2027-01-02T06:05:21.274000+00:00</published>
   </entry>
 </feed>

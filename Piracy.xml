@@ -2,10 +2,79 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/Piracy/.rss</id>
   <title>r/Piracy</title>
-  <updated>2027-01-02T03:25:52.990000+00:00</updated>
+  <updated>2027-01-02T06:34:14.051000+00:00</updated>
   <link href="https://www.reddit.com/r/Piracy/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/Piracy</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yzg9it/doomsday_1080_quality_confusion/</id>
+    <title>Doomsday 1080 quality confusion</title>
+    <updated>2027-01-02T06:34:14.051000+00:00</updated>
+    <author>
+      <name>/u/dark_knight_898</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/3w9v2xlzk8bi1.jpeg" alt="Doomsday 1080 quality confusion" loading="lazy"&gt; &lt;a href="https://i.redd.it/3w9v2xlzk8bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yzg9it/doomsday_1080_quality_confusion/"/>
+    <link href="https://i.redd.it/3w9v2xlzk8bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-02T06:34:14.051000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yzfia4/z_library_issues/</id>
+    <title>Z Library Issues</title>
+    <updated>2027-01-02T05:52:01.977000+00:00</updated>
+    <author>
+      <name>/u/Thin_Art3876</name>
+    </author>
+    <content type="html">I&amp;#x27;m trying to download Dune from Z Lib, but whenever I do it returns &amp;quot;Daily limit reached&amp;quot; even though I haven&amp;#x27;t even downloaded a single book. And it&amp;#x27;s been this way for several days now to the point where I&amp;#x27;m getting frustrated. I miss Anna 😢</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yzfia4/z_library_issues/"/>
+    <published>2027-01-02T05:52:01.977000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yzexwk/doomsday_4k_has_leaked/</id>
+    <title>Doomsday 4k has leaked</title>
+    <updated>2027-01-02T05:19:39.836000+00:00</updated>
+    <author>
+      <name>/u/Openmystry</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/zvcv9hko78bi1.png" alt="Doomsday 4k has leaked" loading="lazy"&gt; &lt;a href="https://i.redd.it/zvcv9hko78bi1.png"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yzexwk/doomsday_4k_has_leaked/"/>
+    <link href="https://i.redd.it/zvcv9hko78bi1.png" rel="enclosure" type="image/png"/>
+    <published>2027-01-02T05:19:39.836000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yzeqzf/alguien_ha_usado_kryoto/</id>
+    <title>¿Alguien ha usado Kryoto?</title>
+    <updated>2027-01-02T05:09:17.436000+00:00</updated>
+    <author>
+      <name>/u/GuapisimoZatra</name>
+    </author>
+    <content type="html">&lt;img src="https://i.redd.it/6ry3j3zq58bi1.jpeg" alt="¿Alguien ha usado Kryoto?" loading="lazy"&gt; &lt;a href="https://i.redd.it/6ry3j3zq58bi1.jpeg"&gt;[link]&lt;/a&gt;</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yzeqzf/alguien_ha_usado_kryoto/"/>
+    <link href="https://i.redd.it/6ry3j3zq58bi1.jpeg" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-02T05:09:17.436000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yzefn3/whats_the_situation_for_archives_openlibrary_and/</id>
+    <title>What's the situation for Archive's OpenLibrary and LCPDF?</title>
+    <updated>2027-01-02T04:52:24.586000+00:00</updated>
+    <author>
+      <name>/u/nexttonormal</name>
+    </author>
+    <content type="html">Found a rarish scan on IA&amp;#x27;s OL as an LCPDF, but only readable in browser &amp;amp; Thorium. I&amp;#x27;m familiar with the Epubor protocol, but I can&amp;#x27;t seem to find any info on this specific workaround? 🤷 Do I have to screen grab each page, or is there something streamlined? Suggestions welcomed, thanks &amp;amp; Happy New Year!</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yzefn3/whats_the_situation_for_archives_openlibrary_and/"/>
+    <published>2027-01-02T04:52:24.586000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yze2s3/use_of_trainers_cheat_engine_and_such/</id>
+    <title>use of trainers (cheat engine and such)</title>
+    <updated>2027-01-02T04:32:40.085000+00:00</updated>
+    <author>
+      <name>/u/InkedVinny</name>
+    </author>
+    <content type="html">Hello guys, so i was thinking, we all know and some use the &amp;quot;good old&amp;quot; trainers, cheat engine, cheat happens and the one i used the most in the last few years wemod, but since the wemod &amp;quot;felas&amp;quot; decided to nuke their own thing by going paid sub AND u even have a 3 hour limit for those who dont pay, there is no use at all in using this &amp;quot;thing&amp;quot; &lt;br&gt;&lt;br&gt;With all the AI stuff going around and new tech, anyone know any alternatives? like what wemod used to be &lt;br&gt;&lt;br&gt;Ofc i can just go back to cheat engine i guess but still, we all know the issue with it</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yze2s3/use_of_trainers_cheat_engine_and_such/"/>
+    <published>2027-01-02T04:32:40.085000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yzcun7/spotify_but_better/</id>
     <title>Spotify but better ?</title>
@@ -47,9 +116,9 @@
     <author>
       <name>/u/Arniel_Gane</name>
     </author>
-    <content type="html">&lt;img src="https://v.redd.it/hvazznyx77bi1/HLSPlaylist.m3u8?f=hd%2ChlsSpecOrder%2Cvp9%2ChlsMatchRes&amp;amp;v=1&amp;amp;a=1801453703%2CYTQ3MDBmYmI4YzU3MTY3MzQ0YjQ4MGU0NTM1Yjc1MjM5ZTljYmY4OTQ2YjM1OWU1NzRhMmIwMGFhOTZhYTgzMA%3D%3D" alt="Doomsday DCP Censorship" loading="lazy"&gt; &lt;a href="https://v.redd.it/hvazznyx77bi1"&gt;[link]&lt;/a&gt;</content>
+    <content type="html">&lt;img src="https://v.redd.it/hvazznyx77bi1/HLSPlaylist.m3u8?f=hd%2ChlsSpecOrder&amp;amp;v=1&amp;amp;a=1801466064%2CMjNkOWViYTE4MTc1ZTYwMmI5ZGRlNzYxZTFiOGZmYmFiNWEzZDEzZGJmMzM2ZjY5ZDI3YjM2MzVlODUwNmU3NA%3D%3D" alt="Doomsday DCP Censorship" loading="lazy"&gt; &lt;a href="https://v.redd.it/hvazznyx77bi1"&gt;[link]&lt;/a&gt;</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yzb7o5/doomsday_dcp_censorship/"/>
-    <link href="https://v.redd.it/hvazznyx77bi1/HLSPlaylist.m3u8?f=hd%2ChlsSpecOrder%2Cvp9%2ChlsMatchRes&amp;v=1&amp;a=1801453703%2CYTQ3MDBmYmI4YzU3MTY3MzQ0YjQ4MGU0NTM1Yjc1MjM5ZTljYmY4OTQ2YjM1OWU1NzRhMmIwMGFhOTZhYTgzMA%3D%3D"/>
+    <link href="https://v.redd.it/hvazznyx77bi1/HLSPlaylist.m3u8?f=hd%2ChlsSpecOrder&amp;v=1&amp;a=1801466064%2CMjNkOWViYTE4MTc1ZTYwMmI5ZGRlNzYxZTFiOGZmYmFiNWEzZDEzZGJmMzM2ZjY5ZDI3YjM2MzVlODUwNmU3NA%3D%3D"/>
     <published>2027-01-02T02:00:47.583000+00:00</published>
   </entry>
   <entry>
@@ -154,17 +223,6 @@
     <published>2027-01-01T23:16:44.940000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yz79x6/pirating_online_drm_protected_films/</id>
-    <title>Pirating online DRM protected films</title>
-    <updated>2027-01-01T22:54:59.691000+00:00</updated>
-    <author>
-      <name>/u/tmrcz</name>
-    </author>
-    <content type="html">is there a way for a mortal noob to download protected content from ninateka pl and filmio hu?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yz79x6/pirating_online_drm_protected_films/"/>
-    <published>2027-01-01T22:54:59.691000+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yz5wbx/i_catflix_just_a_fork_of_pstream/</id>
     <title>I catflix just a fork of p-stream?</title>
     <updated>2027-01-01T21:52:54.580000+00:00</updated>
@@ -174,6 +232,17 @@
     <content type="html">I found a lot of stuff like their extension or backend source code leading to p-stream. why? i found it in FMHY but it&amp;#x27;s a new domain and i don&amp;#x27;t know about it&amp;#x27;s safety. it looks cool though.</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yz5wbx/i_catflix_just_a_fork_of_pstream/"/>
     <published>2027-01-01T21:52:54.580000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/Piracy/comments/1yz4jen/theres_a_secret_pink_room_on_the_internet_dont/</id>
+    <title>There's a secret pink room on the internet. don't knock, just enter.</title>
+    <updated>2027-01-01T20:53:21.071000+00:00</updated>
+    <author>
+      <name>/u/TheGreatTwnX</name>
+    </author>
+    <content type="html">ok you&amp;#x27;re in. close the door. &lt;br&gt;&lt;br&gt;this is PinkRoom: https://www.pinkroom.net &lt;br&gt;&lt;br&gt;it has every NEW Hentai. a lot of it, many categories, english subs, fast asf and no acc needed. i made it because every other site looks like it was made in 2009 (they were). &lt;br&gt;&lt;br&gt;you press play and it actually plays. i do a few banners cause the server isn&amp;#x27;t free tho. &lt;br&gt;&lt;br&gt;also i filmed the promo with my mic on, so 100k people on twitter heard a random grandma apologizing for disturbing. she didn&amp;#x27;t knock either. &lt;br&gt;&lt;br&gt;look around and tell me what&amp;#x27;s missing. i&amp;#x27;m fixing stuff tonight.</content>
+    <link href="https://www.reddit.com/r/Piracy/comments/1yz4jen/theres_a_secret_pink_room_on_the_internet_dont/"/>
+    <published>2027-01-01T20:53:21.071000+00:00</published>
   </entry>
   <entry>
     <id>https://www.reddit.com/r/Piracy/comments/1yz4ir1/why_is_there_no_mention_of_a_way_to_watch/</id>
@@ -220,82 +289,5 @@
     <content type="html">In mobile it had simple no nonsense interface. Simple to navigate, search and access. Don&amp;#x27;t know if any other matches it&amp;#x27;s comfortness.</content>
     <link href="https://www.reddit.com/r/Piracy/comments/1yz3c3m/missing_animepahe_badly/"/>
     <published>2027-01-01T20:01:28.485000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yz385b/gotta_be_honest_im_not_into_these_ai_upscaled_or/</id>
-    <title>Gotta be honest, im not into these ai upscaled or frame interpolated torrents. People who do this think they're creating cool things but I'd rather watch a movie as it was intended.</title>
-    <updated>2027-01-01T19:57:03.951000+00:00</updated>
-    <author>
-      <name>/u/stupidlittlekids</name>
-    </author>
-    <content type="html">Maybe I&amp;#x27;m too old school?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yz385b/gotta_be_honest_im_not_into_these_ai_upscaled_or/"/>
-    <published>2027-01-01T19:57:03.951000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yz2ylf/is_this_leak_overloading_download_sites/</id>
-    <title>Is this Leak Overloading Download Sites?</title>
-    <updated>2027-01-01T19:45:43.216000+00:00</updated>
-    <author>
-      <name>/u/DeathToSocialMedia</name>
-    </author>
-    <content type="html">I went to a favorite site of mine, now private unfortunately, and got this: &lt;br&gt;&lt;br&gt;SQL ERROR [ mysqli ] &lt;br&gt;&lt;br&gt;Too many connections [1040] &lt;br&gt;&lt;br&gt;This site is now invite only, so I&amp;#x27;m kind of surprised that it could still get overwhelmed like this? If that is indeed what is happening. Which I think it is.</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yz2ylf/is_this_leak_overloading_download_sites/"/>
-    <published>2027-01-01T19:45:43.216000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yz2dal/made_my_own_selfhosted_netflix_the_whole_thing_is/</id>
-    <title>Made my own self-hosted Netflix. The whole thing is 20 MB</title>
-    <updated>2027-01-01T19:20:29.173000+00:00</updated>
-    <author>
-      <name>/u/CoderLuii</name>
-    </author>
-    <content type="html">&lt;img src="https://v.redd.it/ri97tqr515bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder%2Cvp9%2ChlsMatchRes&amp;amp;v=1&amp;amp;a=1801453703%2CNjNlN2M1OGFkYjc4NGJhMWI3YTE3Y2ZkMWZiNTJhM2FkMTUzMzFjZTU2ZDU5NjFiOWJiMTdkNTcwNWE3ZWFhNA%3D%3D" alt="Made my own self-hosted Netflix. The whole thing is 20 MB" loading="lazy"&gt; &lt;a href="https://v.redd.it/ri97tqr515bi1"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yz2dal/made_my_own_selfhosted_netflix_the_whole_thing_is/"/>
-    <link href="https://v.redd.it/ri97tqr515bi1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder%2Cvp9%2ChlsMatchRes&amp;v=1&amp;a=1801453703%2CNjNlN2M1OGFkYjc4NGJhMWI3YTE3Y2ZkMWZiNTJhM2FkMTUzMzFjZTU2ZDU5NjFiOWJiMTdkNTcwNWE3ZWFhNA%3D%3D"/>
-    <published>2027-01-01T19:20:29.173000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yz20j8/srstop_down/</id>
-    <title>Srstop down</title>
-    <updated>2027-01-01T19:05:49.452000+00:00</updated>
-    <author>
-      <name>/u/TiaT1312</name>
-    </author>
-    <content type="html">Anyone else having trouble with srstop(dot)link? Any new links for this?</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yz20j8/srstop_down/"/>
-    <published>2027-01-01T19:05:49.452000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yz1cec/breakdown_clearing_up_the_avengers_doomsday_leak/</id>
-    <title>[Breakdown] Clearing up the Avengers: Doomsday leak confusion — what's real, what's mislabeled, and whether the 4K is an AI upscale (with native frame &amp; MediaInfo checks)</title>
-    <updated>2027-01-01T18:38:32.447000+00:00</updated>
-    <author>
-      <name>/u/The_umm-who-_-</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/dln06a6915bi1.jpeg" alt="[Breakdown] Clearing up the Avengers: Doomsday leak confusion — what&amp;#x27;s real, what&amp;#x27;s mislabeled, and whether the 4K is an AI upscale (with native frame &amp;amp; MediaInfo checks)" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yz1cec"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yz1cec/breakdown_clearing_up_the_avengers_doomsday_leak/"/>
-    <link href="https://i.redd.it/dln06a6915bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/jyf9u1f915bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/cqxrcsl915bi1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/e0ol1ts915bi1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/xmgz78z915bi1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/k6108xha15bi1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/mcdq14na15bi1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/5suixosa15bi1.png" rel="enclosure" type="image/png"/>
-    <link href="https://i.redd.it/flarr6xa15bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/3w81d30b15bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2027-01-01T18:38:32.447000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/Piracy/comments/1yz1ay6/downloading_movies_on_ipad/</id>
-    <title>Downloading movies on ipad?</title>
-    <updated>2027-01-01T18:36:50.732000+00:00</updated>
-    <author>
-      <name>/u/AbooTea_</name>
-    </author>
-    <content type="html">I want to download movies on ipad for traveling, but I&amp;#x27;m not able to find reliable sources</content>
-    <link href="https://www.reddit.com/r/Piracy/comments/1yz1ay6/downloading_movies_on_ipad/"/>
-    <published>2027-01-01T18:36:50.732000+00:00</published>
   </entry>
 </feed>

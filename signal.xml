@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/signal/.rss</id>
   <title>r/signal</title>
-  <updated>2027-01-01T08:02:18.346000+00:00</updated>
+  <updated>2027-01-02T06:45:09.046000+00:00</updated>
   <link href="https://www.reddit.com/r/signal/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/signal</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/signal/comments/1yzgg6q/explain_signal_to_me_like_im_5_please/</id>
+    <title>Explain Signal to me like I’m 5, please</title>
+    <updated>2027-01-02T06:45:09.046000+00:00</updated>
+    <author>
+      <name>/u/musclesmarinara1</name>
+    </author>
+    <content type="html">I just caught my dad (69m) on Signal, starting a chat with a lady saying “hi there babe I’m ‘redacted’ 🥰”. &lt;br&gt;&lt;br&gt;For context, my dad is married to my mom still, and three months ago he revealed to my brother and I he had a 14-year affair. My poor mom is a devout Christian, and has been trying her hardest to make it work. &lt;br&gt;&lt;br&gt;I just caught my dad on Signal (I was able to sneak a picture and ask ChatGPT what the app was) while he was in front of me on a recliner when he apparently thought we were all in bed. I am here at my folks’ place until Sunday with my wife and brother celebrating a late Christmas. &lt;br&gt;&lt;br&gt;Worst of all, I can see in their conversation that this lady lives in LA, where my parents are getting ready to spend the next 3 months during winter. &lt;br&gt;&lt;br&gt;Is this some kind of Onlyfans-type app, where my dad is using this as some kind of porn-stand in, or do people generally use Signal to meet up? Either way, I feel obligated to show my mom, but since I have no clue what Signal is, just looking to gather some context. Thanks. &lt;img src="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" alt="Explain Signal to me like I’m 5, please" loading="lazy"&gt;</content>
+    <link href="https://www.reddit.com/r/signal/comments/1yzgg6q/explain_signal_to_me_like_im_5_please/"/>
+    <link href="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" rel="enclosure" type="image/jpeg"/>
+    <published>2027-01-02T06:45:09.046000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/signal/comments/1yypan0/has_anyone_managed_to_get_signal_video_calls/</id>
     <title>Has anyone managed to get Signal video calls working on a TV with an external webcam?</title>
@@ -295,17 +307,5 @@
     <link href="https://www.reddit.com/r/signal/comments/1ys0aci/last_couple_of_updates_causing_weird_app/"/>
     <link href="https://emoji.redditmedia.com/7jhvwsc5aezz_t5_3nqvj/snoo_thoughtful" rel="enclosure" type="image/jpeg"/>
     <published>2026-12-23T18:21:51.030000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/signal/comments/1yrq9v6/muse/</id>
-    <title>Muse</title>
-    <updated>2026-12-23T10:33:12.157000+00:00</updated>
-    <author>
-      <name>/u/SvenGriem</name>
-    </author>
-    <content type="html">Am I the only one that switched from WhatsApp to Signal after Meta launched their new assistent called Muse? &lt;img src="https://emoji.redditmedia.com/hxrobn3pfax11_t5_2s9g5/speech" alt="Muse" loading="lazy"&gt;</content>
-    <link href="https://www.reddit.com/r/signal/comments/1yrq9v6/muse/"/>
-    <link href="https://emoji.redditmedia.com/hxrobn3pfax11_t5_2s9g5/speech" rel="enclosure" type="image/jpeg"/>
-    <published>2026-12-23T10:33:12.157000+00:00</published>
   </entry>
 </feed>

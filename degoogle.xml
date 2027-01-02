@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.reddit.com/r/degoogle/.rss</id>
   <title>r/degoogle</title>
-  <updated>2027-01-02T03:00:04.505000+00:00</updated>
+  <updated>2027-01-02T04:29:45.124000+00:00</updated>
   <link href="https://www.reddit.com/r/degoogle/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Atom feed for r/degoogle</subtitle>
+  <entry>
+    <id>https://www.reddit.com/r/degoogle/comments/1yze0vl/any_good_apps_for_bookmarks_and_reading_pdfsword/</id>
+    <title>Any good apps for bookmarks and reading pdfs/word docs!</title>
+    <updated>2027-01-02T04:29:45.124000+00:00</updated>
+    <author>
+      <name>/u/addictwithareddit</name>
+    </author>
+    <content type="html">Heyoo! I got the major ADHD and lowkey I’ve been wanting to find an app/centralized place where I can browse “read later” articles and links + pdfs/docx i can click on to read. &lt;br&gt;&lt;br&gt;I guess say, I’m searching the web and find a cool article, I’d ideally want to share it to the app where I can view it later. Say I’m in one of those websites to where it just shows a pdf, id also would want that to show up in the app as well. &lt;br&gt;&lt;br&gt;I hope this makes sense lol i am the big eeeepy. Ideally I guess, Id want something where things are organized into a bookshelf or list, and something where I can just export the website/file to the app via share. &lt;br&gt;&lt;br&gt;Let me know if yall need more clarification lel</content>
+    <link href="https://www.reddit.com/r/degoogle/comments/1yze0vl/any_good_apps_for_bookmarks_and_reading_pdfsword/"/>
+    <published>2027-01-02T04:29:45.124000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/degoogle/comments/1yzccwi/aurora_store_alternatives/</id>
     <title>Aurora Store alternatives</title>
@@ -283,23 +294,5 @@
     <link href="https://i.redd.it/q6mrsx45s0bi1.png" rel="enclosure" type="image/png"/>
     <link href="https://i.redd.it/shv1y685s0bi1.png" rel="enclosure" type="image/png"/>
     <published>2027-01-01T04:20:04.265000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reddit.com/r/degoogle/comments/1yyl3rx/dumbify_os_the_degoogled_experience_based_on/</id>
-    <title>Dumbify OS, the degoogled experience based on Lineage OS</title>
-    <updated>2027-01-01T03:34:53.615000+00:00</updated>
-    <author>
-      <name>/u/Pleasant-Intern-3195</name>
-    </author>
-    <content type="html">&lt;img src="https://i.redd.it/y7nv13zqj0bi1.jpeg" alt="Dumbify OS, the degoogled experience based on Lineage OS" loading="lazy"&gt; &lt;a href="https://www.reddit.com/gallery/1yyl3rx"&gt;[link]&lt;/a&gt;</content>
-    <link href="https://www.reddit.com/r/degoogle/comments/1yyl3rx/dumbify_os_the_degoogled_experience_based_on/"/>
-    <link href="https://i.redd.it/y7nv13zqj0bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/ywbk83zqj0bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/vx63n3zqj0bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/wm22u3zqj0bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/r4q8e3zqj0bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/tliub3zqj0bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <link href="https://i.redd.it/0mkc53zqj0bi1.jpeg" rel="enclosure" type="image/jpeg"/>
-    <published>2027-01-01T03:34:53.615000+00:00</published>
   </entry>
 </feed>
